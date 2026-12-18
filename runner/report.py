@@ -34,6 +34,8 @@ def render_report(run: LanguageRun) -> str:
         ("Chunks translated / planned", f"{run.chunks_run} / {run.chunks_planned}"),
         ("Model requests", f"{run.requests}"),
         ("Repaired after validator feedback", f"{run.repaired}"),
+        ("Repaired by validation pass", f"{run.validation_repaired}"),
+        ("Auto-waived placeholders", f"{len(run.auto_waived)}"),
         ("Tokens in / out", f"{run.tokens_in} / {run.tokens_out}"),
         ("Model", f"`{run.model or '—'}` via `{run.provider or '—'}`"),
         ("Output catalogue", f"`{run.dist_file}`" if run.dist_file else "—"),
@@ -62,6 +64,23 @@ def render_report(run: LanguageRun) -> str:
         lines.append("")
         for c in failed:
             lines.append(f"- `{c.name}`: {c.error or 'unknown error'}")
+        lines.append("")
+
+    if run.auto_waived:
+        lines.append("### Auto-waived placeholders")
+        lines.append("")
+        lines.append("These translations naturally drop only English grammar placeholders (plural `%s`, pronoun slots "
+                     "such as `{her}`/`{them}`) and keep every data placeholder. Their indices were added to "
+                     "`placeholder_exceptions` in `work/config.json` so the validator accepts them from now on.")
+        lines.append("")
+        for w in run.auto_waived[:50]:
+            src = w.msgid.replace("\n", "\\n")
+            if len(src) > 110:
+                src = src[:107] + "..."
+            dropped = ", ".join(f"`{d}`" for d in w.dropped)
+            lines.append(f"- `[{w.i}]` dropped {dropped} :: `{src}`")
+        if len(run.auto_waived) > 50:
+            lines.append(f"- ... and {len(run.auto_waived) - 50} more")
         lines.append("")
 
     if run.fallbacks:

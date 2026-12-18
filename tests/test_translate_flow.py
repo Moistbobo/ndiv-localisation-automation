@@ -1,17 +1,22 @@
 from __future__ import annotations
 
+import json
+
 import polib
 
+from runner.placeholders import dropped_grammar_placeholders
 from runner.providers import FakeProvider, ProviderError
+from runner.report import render_report
 from runner.translate import (
     RunOptions,
+    index_validation_errors,
     parse_import_errors,
     run_language,
     select_chunks,
 )
 from runner.workspace import load_workspace
 
-from conftest import pot_index
+from conftest import make_repo, pot_index
 
 QUIET = lambda *a, **k: None  # noqa: E731
 
@@ -222,3 +227,180 @@ def test_retryable_provider_error_is_retried(repo, pot_v1):
     run = run_language(repo, "zh_CN", pot_v1, "0.7.6", FlakyProvider(), logger=QUIET, sleep=lambda _s: None)
     assert run.status == "updated"
     assert run.fallbacks == [] and run.validation.errors == 0
+
+
+# -- whole-catalogue validation repair pass ----------------------------------
+
+def _set_translations(repo, mapping, lang="zh_CN"):
+    ws = load_workspace(repo, lang)
+    units = ws.units
+    remaining = dict(mapping)
+    for u in units:
+        if u["msgid"] in remaining:
+            u["msgstr"] = remaining.pop(u["msgid"])
+            u["status"] = "translated"
+    assert not remaining, f"msgids not found: {sorted(remaining)}"
+    (ws.work / "units.json").write_text(json.dumps(units, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def _write_pot(path, msgids):
+    po = polib.POFile(wrapwidth=0)
+    po.metadata = {
+        "Project-Id-Version": "Never Die in Vain (fixture)",
+        "MIME-Version": "1.0",
+        "Content-Type": "text/plain; charset=UTF-8",
+        "Content-Transfer-Encoding": "8bit",
+    }
+    for n, msgid in enumerate(msgids):
+        po.append(polib.POEntry(msgid=msgid, msgstr="", comment="interface",
+                                occurrences=[("scripts/test.gd", str(n + 1))]))
+    po.save(str(path))
+
+
+class MappingProvider(FakeProvider):
+    """FakeProvider that returns fixed translations for selected msgids."""
+
+    def __init__(self, mapping):
+        super().__init__()
+        self.mapping = dict(mapping)
+
+    def translate(self, request):
+        resp = super().translate(request)
+        for entry in request.entries:
+            if entry["msgid"] in self.mapping:
+                resp.translations[entry["i"]] = self.mapping[entry["msgid"]]
+        return resp
+
+
+def test_grammar_only_placeholder_classification():
+    assert dropped_grammar_placeholders("PACK %d%s", "包 %d") == ["%s"]
+    assert dropped_grammar_placeholders("NOT THEIR TURN (after %d more sortie%s of yours)", "…%d…") == ["%s"]
+    assert dropped_grammar_placeholders("CONVOYS THROUGH %d%s, LOST %d%s", "…%d…%d…") == ["%s", "%s"]
+    assert dropped_grammar_placeholders("%s WIN%s!", "%s の勝利！") == ["%s"]
+    assert dropped_grammar_placeholders("%s WIN%s  (%s)    Esc / LEAVE TABLE", "%s 勝利 (%s) …") == ["%s"]
+    assert dropped_grammar_placeholders("End it with {her}?", "関係を終わらせる？") == ["{her}"]
+    assert dropped_grammar_placeholders("Ask {them} out", "交際を申し込む") == ["{them}"]
+    assert dropped_grammar_placeholders("{THEY} {HAS} AN ANSWER", "返事が出た") == ["{THEY}", "{HAS}"]
+    assert dropped_grammar_placeholders(
+        "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together.",
+        "{name} からはすでに答えをもらった。まずは一緒に飛ぶことだ。あと {n} 回、二人で出撃し、二人とも帰還する。",
+    ) == ["{their}", "{them}", "{s}"]
+    # data placeholders must never be waived
+    assert dropped_grammar_placeholders("Destroy %s targets", "目标摧毁") is None
+    assert dropped_grammar_placeholders("Destroy %s targets", "Destroy  targets") is None
+    assert dropped_grammar_placeholders("Not now: {theyre} grieving (lost {who})", "今は無理：喪に服している") is None
+    assert dropped_grammar_placeholders("%s, you're clear to engage.", "clear") is None
+    assert dropped_grammar_placeholders("Destroy %s targets", "Destroy %s targets") is None
+
+
+def test_index_validation_errors_accepts_indexed_and_old_lines():
+    units = [
+        {"i": 5, "msgid": "End it with {her}?", "layer": "player"},
+        {"i": 9, "msgid": "Destroy %s targets", "layer": "player"},
+        {"i": 1, "msgid": "Crash report saved.", "layer": "dev"},
+    ]
+    indexed, unattributed = index_validation_errors([
+        "[5] placeholder mismatch: ['{her}'] vs [] :: 'End it with {her}?'",
+        "placeholder mismatch: ['%s'] vs [] :: 'Destroy %s targets'",
+        "output PO msgid list/order differs from the source POT",
+    ], units)
+    assert indexed == {5: ["placeholder mismatch: ['{her}'] vs [] :: 'End it with {her}?'"],
+                       9: ["placeholder mismatch: ['%s'] vs [] :: 'Destroy %s targets'"]}
+    assert unattributed == ["output PO msgid list/order differs from the source POT"]
+
+
+def test_validation_pass_repairs_kept_entry(repo, pot_v1):
+    idx = pot_index()["Destroy %s targets"]
+    _full(repo, pot_v1)
+    _set_translations(repo, {"Destroy %s targets": "【译文】Destroy targets"})
+
+    provider = FakeProvider()
+    run = _full(repo, pot_v1, provider)
+    assert run.status == "updated"
+    assert run.validation.errors == 0
+    assert run.validation_repaired == 1
+    assert run.fallbacks == [] and run.auto_waived == []
+    assert run.requests == 1
+    assert any(idx in call for call in provider.calls)
+    assert (run.previous_version, run.translation_version) == ("v1.0.2", "v1.0.3")
+    assert run.dist_file and (repo / run.dist_file).is_file()
+    units = _units_by_msgid(repo)
+    assert "%s" in units["Destroy %s targets"]["msgstr"]
+    assert load_workspace(repo, "zh_CN").config["placeholder_exceptions"] == []
+
+
+def test_validation_pass_auto_waives_grammar_placeholders_and_falls_back_for_data(tmp_path, pot_v1):
+    repo = make_repo(tmp_path)
+    ws = load_workspace(repo, "zh_CN")
+    msgids = [
+        "PACK %d%s",
+        "Ask {them} out",
+        "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together.",
+        "Destroy %s targets",
+        "Start Mission",
+    ]
+    pot = tmp_path / "grammar.pot"
+    _write_pot(pot, msgids)
+    (ws.root / "data" / "source.pot").write_bytes(pot.read_bytes())
+
+    run1 = _full(repo, pot)
+    assert run1.status == "updated" and run1.validation.errors == 0
+    idx = {u["msgid"]: u["i"] for u in ws.units}
+
+    broken = {
+        "PACK %d%s": "包 %d",
+        "Ask {them} out": "申请交往",
+        "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together.":
+            "{name} 已经给了你答案。先和对方一起飞：再一起出击 {n} 次，两个人都要回来。",
+        "Destroy %s targets": "摧毁目标",
+    }
+    _set_translations(repo, broken)
+
+    provider = MappingProvider(broken)
+    run2 = _full(repo, pot, provider)
+    assert run2.status == "updated"
+    assert run2.validation.errors == 0
+    assert run2.validation_repaired == 0
+    assert run2.requests == 2  # two validation-repair rounds, each one batch of 4 entries
+    waived = {w.i: w.dropped for w in run2.auto_waived}
+    assert waived == {
+        idx["PACK %d%s"]: ["%s"],
+        idx["Ask {them} out"]: ["{them}"],
+        idx[list(broken)[2]]: ["{their}", "{them}", "{s}"],
+    }
+    assert [f.i for f in run2.fallbacks] == [idx["Destroy %s targets"]]
+    assert "placeholder mismatch" in run2.fallbacks[0].error
+    assert (run2.previous_version, run2.translation_version) == ("v1.0.2", "v1.0.3")
+
+    saved = load_workspace(repo, "zh_CN").config
+    assert saved["placeholder_exceptions"] == sorted(idx[k] for k in list(broken)[:3])
+    units = _units_by_msgid(repo)
+    assert units["PACK %d%s"]["msgstr"] == "包 %d"                 # natural translation kept
+    assert units["Ask {them} out"]["msgstr"] == "申请交往"
+    assert units["Destroy %s targets"]["msgstr"] == "Destroy %s targets"  # English fallback
+    assert units["Start Mission"]["msgstr"].startswith("【译文】")
+
+    body = render_report(run2)
+    assert "### Auto-waived placeholders" in body
+    assert "dropped `%s`" in body and "dropped `{them}`" in body
+    assert "### Entries that fell back to English" in body
+    assert "| Auto-waived placeholders | 3 |" in body
+
+
+def test_validation_repair_provider_error_fails_run(repo, pot_v1):
+    idx = pot_index()["Destroy %s targets"]
+    _full(repo, pot_v1)
+    _set_translations(repo, {"Destroy %s targets": "【译文】Destroy targets"})
+
+    class DownProvider(FakeProvider):
+        def translate(self, request):
+            raise ProviderError("endpoint down", retryable=False)
+
+    run = _full(repo, pot_v1, DownProvider())
+    assert run.status == "failed"
+    assert "provider error during validation repair" in (run.error or "")
+    assert run.fallbacks == [] and run.auto_waived == []  # no fallback or waiver applied on an outage
+    assert run.validation.errors >= 1
+    units = _units_by_msgid(repo)
+    assert units["Destroy %s targets"]["msgstr"] == "【译文】Destroy targets"  # untouched, no silent English
+    assert idx == pot_index()["Destroy %s targets"]

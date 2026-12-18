@@ -75,6 +75,9 @@ def publish_run(
             ref = str(existing[0]["number"])
             url = existing[0].get("url") or ""
             runner(["gh", "pr", "edit", ref, "--title", title, "--body-file", body_path], repo)
+            if not draft:
+                # A re-run that fixed a previously failed/partial branch turns the draft PR ready.
+                runner(["gh", "pr", "ready", ref], repo, check=False)
         else:
             cmd = ["gh", "pr", "create", "--base", base, "--head", branch, "--title", title, "--body-file", body_path]
             if draft:

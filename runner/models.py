@@ -12,6 +12,13 @@ class Fallback:
 
 
 @dataclass
+class AutoWaiver:
+    i: int
+    msgid: str
+    dropped: list[str] = field(default_factory=list)
+
+
+@dataclass
 class ChunkOutcome:
     name: str
     entries: int = 0
@@ -68,6 +75,8 @@ class LanguageRun:
     tokens_in: int = 0
     tokens_out: int = 0
     repaired: int = 0
+    validation_repaired: int = 0
+    auto_waived: list[AutoWaiver] = field(default_factory=list)
     fallbacks: list[Fallback] = field(default_factory=list)
 
     validation: ValidationReport | None = None

@@ -46,3 +46,14 @@ def test_user_prompt_lists_only_supplied_entries(repo):
     assert "Kagari" in text
     assert "scripts/hud.gd" in text and "note" in text
     assert text.rstrip().endswith("above.")
+
+
+def test_user_prompt_carries_validator_feedback(repo):
+    entries = [
+        {"i": 3, "msgid": "Destroy %s targets", "previous_translation": "【译文】Destroy targets",
+         "problem": "placeholders differ: ['%s'] -> []"},
+    ]
+    text = build_user_prompt(entries)
+    assert '"previous_translation": "【译文】Destroy targets"' in text
+    assert '"problem": "placeholders differ' in text
+    assert "rejected attempt" in text

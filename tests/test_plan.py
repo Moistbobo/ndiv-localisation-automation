@@ -51,6 +51,21 @@ def test_plan_unknown_language_and_missing_pot(repo, pot_v1):
         plan_all(repo, repo / "pot" / "nope.pot")
 
 
+def test_plan_includes_language_with_only_validation_errors(repo, pot_v1):
+    from runner.workspace import load_workspace
+
+    run_language(repo, "zh_CN", pot_v1, "0.7.6", FakeProvider(), logger=lambda *_: None)
+    ws = load_workspace(repo, "zh_CN")
+    units = ws.units
+    for u in units:
+        if u["msgid"] == "Destroy %s targets":
+            u["msgstr"] = "【译文】Destroy targets"
+    (ws.work / "units.json").write_text(__import__("json").dumps(units, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    p = plan_all(repo, pot_v1)[0]
+    assert (p.pending, p.validation_errors) == (0, 1)
+    assert github_matrix([p]) == {"include": [{"lang": "zh_CN", "language_name": "Simplified Chinese", "pending": 0}]}
+
+
 def test_plan_discovers_multiple_languages(repo, tmp_path, pot_v1):
     make_repo(tmp_path, lang="ja")  # adds ndiv_translation_ja next to the zh_CN workspace
     assert discover_languages(repo) == ["ja", "zh_CN"]

@@ -99,13 +99,25 @@ def entry_payload(entry: dict) -> dict:
         value = entry.get(key)
         if value:
             item[key] = value
+    if entry.get("previous_translation"):
+        item["previous_translation"] = entry["previous_translation"]
+    if entry.get("problem"):
+        item["problem"] = entry["problem"]
     return item
 
 
 def build_user_prompt(entries: list[dict]) -> str:
     payload = [entry_payload(e) for e in entries]
+    note = ""
+    if any(e.get("problem") for e in entries):
+        note = (
+            'Entries with a "problem" field were rejected by a validator; "previous_translation" is the '
+            "rejected attempt. Return a corrected translation that fixes the problem while preserving the "
+            "source's placeholders, whitespace, newlines and face tags.\n\n"
+        )
     return (
         f"Translate these {len(payload)} entries into the target language.\n\n"
+        + note
         + json.dumps(payload, ensure_ascii=False, indent=1)
         + '\n\nReturn the JSON object {"translations": {"<i>": "<translation>", ...}} covering every "i" above.'
     )

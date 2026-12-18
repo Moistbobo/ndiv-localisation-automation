@@ -8,28 +8,34 @@ Everything lives here: the runner, the language workspaces (`ndiv_translation_<l
 
 1. Drop the new template as `pot/ndiv-<game-version>.pot` (e.g. `pot/ndiv-0.7.7.pot`) on `main`.
 2. The **Localise** workflow runs:
-   - **plan** — runs `build` in a scratch copy of every workspace, counts pending player entries per language, skips languages with 0 pending.
-   - **translate** — one job per language with pending entries (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently only `ja`):
+   - **plan** — runs `build` in a scratch copy of every workspace, counts pending player entries per language; a language with 0 pending is validated in the scratch copy so old validator errors still schedule a repair run. Skips only languages with 0 pending and 0 validation errors.
+   - **translate** — one job per language with pending entries or validation errors (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently only `ja`):
      1. archive the outgoing `data/source.pot` to `data/archive/ndiv-<sha12>.pot`, install the new POT
      2. `build` → `chunks` (only new/changed msgids are pending; unchanged ones keep their translations)
-     3. per chunk: LLM batch → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds)
-     4. `apply --batch <this run's batches>` → `export` → `validate --complete` → `consistency`
-     5. bump `translation_version` → `ndiv_translation_<lang>/dist/<po_language>_<version>.po`
-     6. commit the workspace on branch `loc/<lang>/<game-version>`, open/update the PR
+     3. per chunk: LLM batch → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds, with the rejected translation and error message)
+     4. `apply --batch <this run's batches>` → `export` → `validate --complete`
+     5. **validation repair pass** over the whole catalogue (`runner/translate.py`):
+        - entries whose only validator error is a dropped English grammar placeholder (plural `%s`, pronoun slots such as `{her}`, `{them}`, `{theyre}`, `{THEY}`, `{HAS}`, `{s}`) are accepted as-is and their indices are added to `placeholder_exceptions` in `work/config.json` (reported as "auto-waived"; no model call, natural translation kept)
+        - every other flagged entry (kept or newly translated) is sent back to the model with its rejected translation and the validator message, through `repair-map`, for up to 2 rounds
+        - entries still failing fall back to the English source and are listed as "fell back to English (needs review)"
+     6. `consistency`
+     7. bump `translation_version` → `ndiv_translation_<lang>/dist/<po_language>_<version>.po`
+     8. commit the workspace on branch `loc/<lang>/<game-version>`, open/update the PR (an existing draft PR becomes ready when the re-run is clean)
 3. Review and merge the language PR. Artifacts on the run hold the report, `.po` and validation output.
 
 Run statuses:
 
 | status | meaning | PR |
 |---|---|---|
-| `updated` | every player entry translated, `validate --complete` has 0 errors | ready PR |
+| `updated` | every player entry translated, `validate --complete` has 0 errors after the validation repair pass | ready PR |
 | `partial` | `--limit` smoke run or untranslated entries remain | draft PR |
-| `failed` | a chunk's provider call failed or validation reported errors | draft PR with report |
-| `up_to_date` | nothing pending for this POT | no branch, no PR |
+| `failed` | a chunk/apply call failed, the provider failed during validation repair, or validation still reports errors that could not be auto-repaired (non-entry/structural errors, or a fallback that itself was rejected) | draft PR with report |
+| `up_to_date` | nothing pending and 0 validation errors for this POT | no branch, no PR |
 
 If an entry still fails validation after the repair rounds, the runner keeps the **English source unchanged** for
-that entry so the batch imports and lists it under "fell back to English (needs review)" in the PR. A provider
-outage instead fails the chunk and yields a draft PR with the error.
+that entry so the run can finish and lists it under "fell back to English (needs review)" in the PR. A provider
+outage instead fails the chunk (or the validation pass) and yields a draft PR with the error; nothing is silently
+replaced with English on an outage. `--limit` smoke runs skip the whole-catalogue validation repair pass.
 
 ### Providers
 
@@ -82,7 +88,10 @@ First real test: `provider: fake`, `dry_run: true` (no API calls, no changes), t
 A language exists if `ndiv_translation_<lang>/work/config.json` exists in this repo. Currently: **Japanese only**
 (`ndiv_translation_ja/`, 12,406 player entries). To enable another language, add its workspace folder
 (`work/config.json`, `profile.json`, `glossary.md`, `TRANSLATOR_BRIEF.md`, `speaker_map.md`, `units.json`,
-`tools/ndiv_loc.py`, `data/source.pot`). The existing workspaces from `ndiv_localisations` can be copied in as-is.
+`tools/ndiv_loc.py`, `data/source.pot`). The existing workspaces from `ndiv_localisations` can be copied in, but
+refresh their `tools/ndiv_loc.py` from `ndiv_translation_ja/tools/ndiv_loc.py` first: the runner needs the
+indexed `validate` error lines (`[<i>] ...`) and the `repair-map` subcommand (an older tool still works through the
+msgid-snippet fallback, but cannot apply repairs).
 
 ## Running locally
 
@@ -117,7 +126,8 @@ optional `OPENCODE_PROVIDER_ID` (default `opencode`), and run with `--provider o
   from earlier POT versions cannot break it.
 - `out/<lang>.po`, `out/validate_report.txt`, `out/consistency_report.txt` — rendered catalogue and reports.
 - `dist/<po_language>_<version>.po` — deliverable for this release, named like the in-game file.
-- `work/config.json` — `translation_version` bumped.
+- `work/config.json` — `translation_version` bumped; `placeholder_exceptions` gains any auto-waived indices.
+- `work/maps/validation_repair.json` — last map used by the validation repair pass (audit trail).
 
 PR branch: `loc/<lang>/<game-version>`, reused on re-runs of the same POT so a fixed re-run updates the open PR.
 Labels `localisation` and `lang:<code>` are created and added (best effort).
@@ -134,7 +144,8 @@ runner/
   pot.py              version derivation and bump
   prompt.py           static system prompt (brief, glossary, speaker map, profile, term checks) + batch payload
   batching.py         token-bounded batching inside a chunk
-  translate.py        per-language pipeline and per-chunk repair/fallback loop
+  translate.py        per-language pipeline, per-chunk repair/fallback loop, whole-catalogue validation repair
+  placeholders.py     grammar-only placeholder classification (auto-waive policy)
   providers/          base contract + JSON parser, openai_compat.py, opencode_v2.py, fake.py
   models.py           result dataclasses
   report.py           markdown / JSON reports for PR body and job summary
@@ -143,10 +154,12 @@ runner/
 tests/                pytest suite: fixture POTs, fixture workspace, fake provider, real ndiv_loc.py
 ```
 
-## Updating the vendored test copy of `ndiv_loc.py`
+## Updating the workspace copies of `ndiv_loc.py`
 
-The runner executes the workspace's own `tools/ndiv_loc.py`; only the test fixture carries a copy. Refresh it from
-a workspace when the CLI changes and rerun `python -m pytest -q`.
+The runner executes each workspace's own `tools/ndiv_loc.py`. When the CLI changes, update
+`ndiv_translation_ja/tools/ndiv_loc.py` and copy it to every other `ndiv_translation_*/tools/ndiv_loc.py` and to
+`tests/fixtures/workspace/tools/ndiv_loc.py` (the test copy must stay byte-identical), then rerun
+`python -m pytest -q`.
 
 ## Roadmap
 

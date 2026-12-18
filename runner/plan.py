@@ -1,12 +1,14 @@
 """Plan which languages have pending work for a new POT (without touching the real workspaces)."""
 from __future__ import annotations
 
+import re
 import shutil
 import tempfile
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
 from .workspace import (
+    CliError,
     Workspace,
     discover_languages,
     load_workspace,
@@ -26,6 +28,7 @@ class LanguagePlan:
     player_total: int
     translated: int
     translation_version: str = ""
+    validation_errors: int = 0
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -50,7 +53,22 @@ def plan_language(repo: Path, lang: str, pot_path: Path) -> LanguagePlan:
         shutil.copyfile(pot_path, scratch.pot_path)
         scratch.cli("build")
         units = scratch.units
-    pending = len(pending_units(units))
+        pending = len(pending_units(units))
+        validation_errors = 0
+        if pending == 0:
+            # Nothing to translate: still check the kept catalogue so old validator errors get repaired.
+            try:
+                scratch.cli("export")
+                scratch.cli("validate", "--complete", check=False)
+                report = scratch_root / "out" / "validate_report.txt"
+                if report.exists():
+                    lines = report.read_text(encoding="utf-8").splitlines()
+                    if len(lines) > 1:
+                        m = re.search(r"errors:\s*(\d+)", lines[1])
+                        if m:
+                            validation_errors = int(m.group(1))
+            except CliError:
+                validation_errors = 1
     players = [u for u in units if u.get("layer") == "player"]
     return LanguagePlan(
         lang=lang,
@@ -59,6 +77,7 @@ def plan_language(repo: Path, lang: str, pot_path: Path) -> LanguagePlan:
         player_total=len(players),
         translated=len(players) - pending,
         translation_version=cfg.get("translation_version", ""),
+        validation_errors=validation_errors,
     )
 
 
@@ -80,12 +99,12 @@ def plan_all(repo: Path, pot_path: Path, languages: list[str] | None = None) -> 
 
 
 def github_matrix(plans: list[LanguagePlan]) -> dict:
-    """Matrix payload for GitHub Actions: only languages with pending work."""
+    """Matrix payload for GitHub Actions: languages with pending entries or validation errors to repair."""
     return {
         "include": [
             {"lang": p.lang, "language_name": p.language_name, "pending": p.pending}
             for p in plans
-            if p.pending > 0
+            if p.pending > 0 or p.validation_errors > 0
         ]
     }
 
@@ -99,7 +118,12 @@ def render_plan(plans: list[LanguagePlan], pot_path: Path, pot_version: str) -> 
         "|---|---|---:|---:|---:|---|---|",
     ]
     for p in plans:
-        action = "translate" if p.pending > 0 else "skip (up to date)"
+        if p.pending > 0:
+            action = "translate"
+        elif p.validation_errors > 0:
+            action = f"repair validation ({p.validation_errors} error(s))"
+        else:
+            action = "skip (up to date)"
         lines.append(
             f"| `{p.lang}` | {p.language_name} | {p.pending} | {p.translated} | {p.player_total} | "
             f"{p.translation_version or '—'} | {action} |"

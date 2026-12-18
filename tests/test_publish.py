@@ -91,6 +91,7 @@ def test_existing_pr_is_updated_not_recreated(repo):
     assert not any(c[:3] == ["gh", "pr", "create"] for c in runner.cmds)
     edit = next(c for c in runner.cmds if c[:3] == ["gh", "pr", "edit"] and "--title" in c)
     assert edit[3] == "7"
+    assert ["gh", "pr", "ready", "7"] in runner.cmds
     assert runner.bodies == ["## new body\n"]
     # labels are added to the same PR; label creation is best effort
     assert any(c[:3] == ["gh", "pr", "edit"] and "--add-label" in c and c[3] == "7" for c in runner.cmds)

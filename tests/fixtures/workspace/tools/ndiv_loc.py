@@ -5,7 +5,7 @@ Run from a language workspace created with `init`. The workspace holds
 work/config.json, work/profile.json and work/units.json; the game's POT is
 never modified.
 
-Subcommands: init, build, classify, chunks, import-map, apply, export,
+Subcommands: init, build, classify, chunks, import-map, repair-map, apply, export,
 validate, consistency, status, review, install, quote.
 """
 from __future__ import annotations
@@ -512,6 +512,59 @@ def cmd_chunks(args):
 # import-map / apply / export
 # ---------------------------------------------------------------------------
 
+def check_entry_translation(prof, exceptions, u, tgt, target_script, acc_chars):
+    """Per-entry checks shared by import-map and repair-map. Returns (errors, warnings)."""
+    i, src = u["i"], u["msgid"]
+    errors, warnings = [], []
+    if not isinstance(tgt, str) or not tgt.strip():
+        errors.append(f"[{i}] empty translation (keep the English source unchanged and flag it if an entry must stay English)")
+        return errors, warnings
+    ls, lt = src[: len(src) - len(src.lstrip())], tgt[: len(tgt) - len(tgt.lstrip())]
+    ts, tt = src[len(src.rstrip()):], tgt[len(tgt.rstrip()):]
+    if ls != lt:
+        errors.append(f"[{i}] leading whitespace differs: {ls!r} -> {lt!r} :: {src[:60]!r}")
+    if ts != tt:
+        errors.append(f"[{i}] trailing whitespace differs: {ts!r} -> {tt!r} :: {src[:60]!r}")
+    if src.count("\n") != tgt.count("\n"):
+        errors.append(f"[{i}] newline count {src.count(chr(10))} -> {tgt.count(chr(10))} :: {src[:70]!r}")
+    if i not in exceptions and PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt):
+        errors.append(f"[{i}] placeholders differ: {PLACEHOLDER_RE.findall(src)} -> {PLACEHOLDER_RE.findall(tgt)} :: {src[:70]!r}")
+    m = LEADING_FACE_RE.match(src)
+    if m and not tgt.startswith(m.group(1)):
+        errors.append(f"[{i}] leading face tag {m.group(1)} missing")
+    if prof.get("forbid_ascii_question") and tgt != src and "?" in PLACEHOLDER_RE.sub("", tgt):
+        errors.append(f"[{i}] ASCII '?' used outside a placeholder; questions in this language use {prof.get('question_mark', '?')!r} :: {tgt[:70]!r}")
+    if "\ufffd" in tgt:
+        errors.append(f"[{i}] replacement character U+FFFD in translation")
+    letters = [c for c in src if c.isalpha()]
+    if acc_chars and letters and not any(c.islower() for c in letters if c.isascii()):
+        acc = [w for w in WORD_RE.findall(tgt) if w.isupper() and any(c in acc_chars for c in w)]
+        if acc:
+            errors.append(f"[{i}] accented capitals in an ALL-CAPS string: {acc} :: {tgt[:70]!r}")
+    if tgt == src:
+        warnings.append(f"[{i}] identical to English (only OK for acronyms, names, keys or flagged non-player text): {src[:60]!r}")
+    if target_script and not target_script.search(tgt) and tgt != src:
+        warnings.append(f"[{i}] no {prof.get('target_script_name', 'target-script')} characters: {tgt[:60]!r}")
+    if u["main"] == "interface" and "\n" not in src and len(src) >= 8 and len(tgt) > 1.6 * len(src) + 6:
+        warnings.append(f"[{i}] long UI translation ({len(src)}->{len(tgt)}): {tgt[:60]!r}")
+    return errors, warnings
+
+
+def _load_map(path: Path):
+    if not path.exists():
+        raise SystemExit(f"missing map file: {path}")
+    raw = read_json(path)
+    if not isinstance(raw, dict):
+        raise SystemExit('map must be a JSON object: {"<index>": "<translation>"}')
+    mp = {}
+    for k, v in raw.items():
+        try:
+            mp[int(k)] = v
+        except ValueError:
+            raise SystemExit(f"non-integer key in map: {k!r}")
+    return mp
+
+
 def cmd_import_map(args):
     sys.stdout.reconfigure(encoding="utf-8")
     ws = WS(find_root(args.root))
@@ -522,18 +575,7 @@ def cmd_import_map(args):
     chunk = read_json(chunk_path)
     entries = chunk["entries"]
     by_i = {u["i"]: u for u in entries}
-    map_path = ws.work / "maps" / f"{name}.json"
-    if not map_path.exists():
-        raise SystemExit(f"missing map file: {map_path}")
-    raw = read_json(map_path)
-    if not isinstance(raw, dict):
-        raise SystemExit('map must be a JSON object: {"<index>": "<translation>"}')
-    mp = {}
-    for k, v in raw.items():
-        try:
-            mp[int(k)] = v
-        except ValueError:
-            raise SystemExit(f"non-integer key in map: {k!r}")
+    mp = _load_map(ws.work / "maps" / f"{name}.json")
     missing = sorted(set(by_i) - set(mp))
     extra = sorted(set(mp) - set(by_i))
     errors, warnings = [], []
@@ -546,39 +588,9 @@ def cmd_import_map(args):
     target_script = safe_re(prof["target_script_regex"]) if prof.get("target_script_regex") else None
     acc_chars = accent_set(prof)
     for i in sorted(set(by_i) & set(mp)):
-        u = by_i[i]
-        src, tgt = u["msgid"], mp[i]
-        if not isinstance(tgt, str) or not tgt.strip():
-            errors.append(f"[{i}] empty translation (keep the English source unchanged and flag it if an entry must stay English)")
-            continue
-        ls, lt = src[: len(src) - len(src.lstrip())], tgt[: len(tgt) - len(tgt.lstrip())]
-        ts, tt = src[len(src.rstrip()):], tgt[len(tgt.rstrip()):]
-        if ls != lt:
-            errors.append(f"[{i}] leading whitespace differs: {ls!r} -> {lt!r} :: {src[:60]!r}")
-        if ts != tt:
-            errors.append(f"[{i}] trailing whitespace differs: {ts!r} -> {tt!r} :: {src[:60]!r}")
-        if src.count("\n") != tgt.count("\n"):
-            errors.append(f"[{i}] newline count {src.count(chr(10))} -> {tgt.count(chr(10))} :: {src[:70]!r}")
-        if i not in exceptions and PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt):
-            errors.append(f"[{i}] placeholders differ: {PLACEHOLDER_RE.findall(src)} -> {PLACEHOLDER_RE.findall(tgt)} :: {src[:70]!r}")
-        m = LEADING_FACE_RE.match(src)
-        if m and not tgt.startswith(m.group(1)):
-            errors.append(f"[{i}] leading face tag {m.group(1)} missing")
-        if prof.get("forbid_ascii_question") and tgt != src and "?" in PLACEHOLDER_RE.sub("", tgt):
-            errors.append(f"[{i}] ASCII '?' used outside a placeholder; questions in this language use {prof.get('question_mark', '?')!r} :: {tgt[:70]!r}")
-        if "\ufffd" in tgt:
-            errors.append(f"[{i}] replacement character U+FFFD in translation")
-        letters = [c for c in src if c.isalpha()]
-        if acc_chars and letters and not any(c.islower() for c in letters if c.isascii()):
-            acc = [w for w in WORD_RE.findall(tgt) if w.isupper() and any(c in acc_chars for c in w)]
-            if acc:
-                errors.append(f"[{i}] accented capitals in an ALL-CAPS string: {acc} :: {tgt[:70]!r}")
-        if tgt == src:
-            warnings.append(f"[{i}] identical to English (only OK for acronyms, names, keys or flagged non-player text): {src[:60]!r}")
-        if target_script and not target_script.search(tgt) and tgt != src:
-            warnings.append(f"[{i}] no {prof.get('target_script_name', 'target-script')} characters: {tgt[:60]!r}")
-        if u["main"] == "interface" and "\n" not in src and len(src) >= 8 and len(tgt) > 1.6 * len(src) + 6:
-            warnings.append(f"[{i}] long UI translation ({len(src)}->{len(tgt)}): {tgt[:60]!r}")
+        errs, warns = check_entry_translation(prof, exceptions, by_i[i], mp[i], target_script, acc_chars)
+        errors.extend(errs)
+        warnings.extend(warns)
     if errors:
         print(f"ERRORS: {len(errors)} (fix the map and run again)")
         for e in errors[:40]:
@@ -596,6 +608,54 @@ def cmd_import_map(args):
             print("  warn " + w)
         if len(warnings) > 12:
             print(f"  ... and {len(warnings) - 12} more warnings")
+
+
+def cmd_repair_map(args):
+    """Validate a map of {index: translation} for any player entries and write the valid ones to units.
+
+    Unlike import-map the indices do not have to belong to a chunk: this is used to repair
+    entries flagged by `validate` across the whole catalogue. Valid entries are saved even
+    when other entries in the same map are rejected.
+    """
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    map_path = Path(args.map)
+    if not map_path.is_absolute() and not map_path.exists():
+        map_path = ws.work / "maps" / map_path
+    mp = _load_map(map_path)
+    units = ws.units
+    by_i = {u["i"]: u for u in units}
+    prof = ws.profile
+    exceptions = set(ws.config.get("placeholder_exceptions", []))
+    target_script = safe_re(prof["target_script_regex"]) if prof.get("target_script_regex") else None
+    acc_chars = accent_set(prof)
+    errors, applied = [], []
+    for i in sorted(mp):
+        u = by_i.get(i)
+        if u is None:
+            errors.append(f"[{i}] no unit with this index")
+            continue
+        if u.get("layer") != "player":
+            errors.append(f"[{i}] refusing to translate non-player unit ({u.get('layer')}): {u['msgid'][:70]!r}")
+            continue
+        errs, _warns = check_entry_translation(prof, exceptions, u, mp[i], target_script, acc_chars)
+        if errs:
+            errors.extend(errs)
+            continue
+        if u.get("msgstr") != mp[i]:
+            u["msgstr"] = mp[i]
+            u["status"] = "translated"
+        applied.append(i)
+    if applied:
+        ws.save_units(units)
+    if errors:
+        print(f"ERRORS: {len(errors)} ({len(applied)} entries applied, {len(mp) - len(applied)} rejected)")
+        for e in errors[:40]:
+            print("  " + e)
+        if len(errors) > 40:
+            print(f"  ... and {len(errors) - 40} more")
+        raise SystemExit(1)
+    print(f"OK: repair-map: {len(applied)} entries applied")
 
 
 def iter_batches(ws: WS, files=None):
@@ -686,26 +746,26 @@ def cmd_validate(args):
         src, tgt, layer, i = u["msgid"], u.get("msgstr", ""), u.get("layer", "player"), u["i"]
         if layer != "player":
             if tgt.strip():
-                errors.append(f"non-player entry has a translation ({layer}): {src[:70]!r}")
+                errors.append(f"[{i}] non-player entry has a translation ({layer}): {src[:70]!r}")
             continue
         if not tgt.strip():
             continue
         if tgt == src:
             warnings.append(f"identical to English: {src[:70]!r}")
         if i not in exceptions and PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt):
-            errors.append(f"placeholder mismatch: {PLACEHOLDER_RE.findall(src)} vs {PLACEHOLDER_RE.findall(tgt)} :: {src[:60]!r}")
+            errors.append(f"[{i}] placeholder mismatch: {PLACEHOLDER_RE.findall(src)} vs {PLACEHOLDER_RE.findall(tgt)} :: {src[:60]!r}")
         m = LEADING_FACE_RE.match(src)
         if m and not tgt.startswith(m.group(1)):
-            errors.append(f"leading face tag {m.group(1)} missing: {src[:60]!r}")
+            errors.append(f"[{i}] leading face tag {m.group(1)} missing: {src[:60]!r}")
         if src.count("\n") != tgt.count("\n"):
-            errors.append(f"newline count {src.count(chr(10))} -> {tgt.count(chr(10))}: {src[:60]!r}")
+            errors.append(f"[{i}] newline count {src.count(chr(10))} -> {tgt.count(chr(10))}: {src[:60]!r}")
         if prof.get("forbid_ascii_question") and tgt != src and "?" in PLACEHOLDER_RE.sub("", tgt):
-            errors.append(f"ASCII '?' used outside a placeholder; this language uses {prof.get('question_mark', '?')!r}: {src[:60]!r}")
+            errors.append(f"[{i}] ASCII '?' used outside a placeholder; this language uses {prof.get('question_mark', '?')!r}: {src[:60]!r}")
         letters = [c for c in src if c.isalpha()]
         if acc_chars and letters and not any(c.islower() for c in letters if c.isascii()):
             acc = [w for w in WORD_RE.findall(tgt) if w.isupper() and any(c in acc_chars for c in w)]
             if acc:
-                errors.append(f"accented capitals in ALL-CAPS string {acc}: {tgt[:60]!r}")
+                errors.append(f"[{i}] accented capitals in ALL-CAPS string {acc}: {tgt[:60]!r}")
         if target_script and not target_script.search(tgt) and tgt != src:
             warnings.append(f"no {prof.get('target_script_name', 'target-script')} characters: {src[:60]!r}")
         if JAPANESE_RE.search(src) and not JAPANESE_RE.search(tgt):
@@ -943,6 +1003,10 @@ def main():
     p = sub.add_parser("import-map", help="validate work/maps/<chunk>.json and create its batch")
     p.add_argument("chunk")
     p.set_defaults(func=cmd_import_map)
+
+    p = sub.add_parser("repair-map", help="validate a {index: translation} map for any player entries and save the valid ones")
+    p.add_argument("map", help="map JSON path (or a file name under work/maps/)")
+    p.set_defaults(func=cmd_repair_map)
 
     p = sub.add_parser("review", help="render batches as an English / translation markdown review")
     p.add_argument("batch", nargs="+", help="batch names or JSON paths")
