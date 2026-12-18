@@ -14,11 +14,14 @@ from .pot import derive_pot_version
 from .workspace import discover_languages, load_workspace
 
 RELEASE_NOTES_DIR = Path(".github") / "release_notes"
+RELEASE_DOWNLOAD_URL = (
+    "https://github.com/Moistbobo/ndiv-localisation-automation/releases/download/{tag}/{asset}"
+)
 
 ENGLISH_NOTICE = """AI-generated translations for NDIV {game_version}.
 
 ### Installing
-- Extract the `.po` file into your `user-dropbox` folder (requires 0.7.6+)
+- Download the `.zip` for your language below and extract the `.po` file into your `user-dropbox` folder (requires 0.7.6+)
 - Switch to the language under **Settings > Gameplay > Language**"""
 
 
@@ -69,15 +72,17 @@ def available_languages(repo: Path) -> list:
     return workspaces
 
 
-def _release_notes(repo: Path, lang: str, game_version: str) -> str:
+def _release_notes(repo: Path, lang: str, values: dict[str, str]) -> str:
     path = Path(repo) / RELEASE_NOTES_DIR / f"{lang}.md"
     if not path.is_file():
         raise ValueError(
             f"missing {path}: add the notice and installation instructions translated for {lang!r} "
-            f"(use {{game_version}} for the game version)"
+            f"(use {{game_version}}, {{asset_name}} and {{asset_url}} for the release details)"
         )
     text = path.read_text(encoding="utf-8").strip()
-    return text.replace("{game_version}", game_version)
+    for key, value in values.items():
+        text = text.replace("{" + key + "}", value)
+    return text
 
 
 def prepare_release(
@@ -123,10 +128,25 @@ def prepare_release(
         raise ValueError("no available languages: enable a workspace with a translated out/<lang>.po first")
 
     sections = [ENGLISH_NOTICE.format(game_version=game_version)]
+    asset_urls = {
+        item.lang: RELEASE_DOWNLOAD_URL.format(tag=tag, asset=item.asset_name)
+        for item in languages
+    }
     for item in languages:
-        sections.append(_release_notes(repo, item.lang, game_version))
+        sections.append(
+            _release_notes(
+                repo,
+                item.lang,
+                {
+                    "game_version": game_version,
+                    "asset_name": item.asset_name,
+                    "asset_url": asset_urls[item.lang],
+                },
+            )
+        )
     files = "\n".join(
-        f"- `{item.asset_name}` — contains `{item.po_name}` ({item.language_name} / {item.po_language})"
+        f"- [{item.asset_name}]({asset_urls[item.lang]}) — contains `{item.po_name}` "
+        f"({item.language_name} / {item.po_language})"
         for item in languages
     )
     body = "\n\n---\n\n".join(sections) + f"\n\n---\n\n**Files**\n{files}\n"
