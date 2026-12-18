@@ -46,7 +46,7 @@ def _proc(cmd, rc, stdout=""):
 
 def _run(status="updated", lang="zh_CN"):
     return LanguageRun(lang=lang, language_name="Simplified Chinese", pot_version="0.7.7",
-                       translation_version="v1.0.2", status=status)
+                       translation_version="2", status=status)
 
 
 def test_branch_name():
@@ -63,14 +63,14 @@ def test_updated_run_creates_non_draft_pr(repo):
     assert cmds[1] == ["git", "checkout", "-B", "loc/zh_CN/0.7.7"]
     assert cmds[2] == ["git", "add", "-A", "--", "ndiv_translation_zh_CN"]
     commit = next(c for c in cmds if c[:3] == ["git", "commit", "-m"])
-    assert "NDIV 0.7.7" in commit[3] and "v1.0.2" in commit[3]
+    assert "NDIV 0.7.7" in commit[3] and "-> 2" in commit[3]
     assert ["git", "push", "--force-with-lease", "-u", "origin", "loc/zh_CN/0.7.7"] in cmds
 
     create = next(c for c in cmds if c[:3] == ["gh", "pr", "create"])
     assert "--draft" not in create
     assert create[create.index("--base") + 1] == "main"
     assert create[create.index("--head") + 1] == "loc/zh_CN/0.7.7"
-    assert create[create.index("--title") + 1] == "Localisation zh_CN v1.0.2 (NDIV 0.7.7)"
+    assert create[create.index("--title") + 1] == "Localisation zh_CN 2 (NDIV 0.7.7)"
     assert runner.bodies == ["## body\n"]
     assert any(c[:4] == ["gh", "pr", "edit", "https://github.com/o/r/pull/5"] and "--add-label" in c for c in cmds)
 

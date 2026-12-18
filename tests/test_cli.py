@@ -17,11 +17,30 @@ def test_derive_pot_version(tmp_path):
 
 
 def test_bump_version():
-    assert bump_version("v1.0.1") == "v1.0.2"
-    assert bump_version("1.2.9") == "1.2.10"
-    assert bump_version("v2.10.0") == "v2.10.1"
+    assert bump_version("1") == "2"
+    assert bump_version("41") == "42"
+    # legacy major.minor.patch labels migrate through their patch number
+    assert bump_version("v1.0.1") == "2"
+    assert bump_version("1.2.9") == "10"
     with pytest.raises(ValueError):
         bump_version("v1.0")
+    with pytest.raises(ValueError):
+        bump_version("latest")
+
+
+def test_next_translation_version_is_strictly_increasing(repo):
+    from runner.translate import next_translation_version
+    from runner.workspace import load_workspace
+
+    ws = load_workspace(repo, "zh_CN")
+    assert next_translation_version(ws, "2") == "3"
+    dist = ws.root / "dist"
+    dist.mkdir(exist_ok=True)
+    (dist / "简体中文_7.po").write_text("x", encoding="utf-8")
+    assert next_translation_version(ws, "2") == "8"   # existing delivered integer wins
+    (dist / "简体中文_7.po").unlink()
+    (dist / "简体中文_v1.0.7.po").write_text("x", encoding="utf-8")
+    assert next_translation_version(ws, "v1.0.1") == "8"  # legacy deliverable is respected too
 
 
 def test_make_provider(monkeypatch):
@@ -105,9 +124,9 @@ def test_run_cli_dry_run_fake_provider(repo, pot_v1, tmp_path, capsys):
     assert "dry run" in md
     data = json.loads((reports / "zh_CN.json").read_text(encoding="utf-8"))
     assert data["status"] == "updated" and data["pr_url"] is None
-    assert data["dist_file"].endswith("简体中文_v1.0.2.po")
+    assert data["dist_file"].endswith("简体中文_2.po")
     gh = dict(line.split("=", 1) for line in gh_out.read_text(encoding="utf-8").splitlines())
-    assert gh["status"] == "updated" and gh["translation_version"] == "v1.0.2"
+    assert gh["status"] == "updated" and gh["translation_version"] == "2"
     assert "status=updated" in capsys.readouterr().err
 
 

@@ -12,7 +12,7 @@ from pathlib import Path
 from .batching import DEFAULT_MAX_BATCH_CHARS, DEFAULT_MAX_BATCH_ENTRIES, make_batches
 from .models import AutoWaiver, ChunkOutcome, ConsistencyReport, Fallback, LanguageRun, ValidationReport
 from .placeholders import dropped_grammar_placeholders
-from .pot import bump_version
+from .pot import bump_version, version_to_int
 from .prompt import build_static_prompt, build_user_prompt
 from .providers.base import Provider, ProviderError, TranslationRequest
 from .workspace import (
@@ -27,6 +27,7 @@ from .workspace import (
 
 IMPORT_ERR_RE = re.compile(r"^\s+\[(\d+)\]\s+(.+)$")
 INDEXED_ERROR_RE = re.compile(r"^\[(\d+)\]\s+(.+)$")
+VERSION_SUFFIX_RE = re.compile(r"_v?(\d+(?:\.\d+){0,2})\.po$")
 KEPT_RE = re.compile(r"kept (\d+) translations")
 VALIDATION_FIRST_RE = re.compile(r"player-facing: (\d+) / (\d+) translated; left English by design: (\d+)")
 VALIDATION_SECOND_RE = re.compile(r"errors: (\d+)\s+warnings: (\d+)")
@@ -71,6 +72,30 @@ def parse_import_errors(stdout: str) -> dict[int, str]:
 def read_manifest_names(manifest: Path) -> list[str]:
     lines = Path(manifest).read_text(encoding="utf-8").splitlines()[1:]
     return [line.split("\t")[0] for line in lines if line.strip()]
+
+
+def next_translation_version(ws: Workspace, previous_version: str) -> str:
+    """Next strictly increasing integer version, looking at existing deliverables too.
+
+    The config's translation_version is the baseline; any numeric or legacy version
+    found in dist/*.po or releases/*.po raises the baseline so a new output can never
+    reuse or go below a version already shipped in this workspace.
+    """
+    best, best_n = previous_version, version_to_int(previous_version)
+    for folder in (ws.root / "dist", ws.root / "releases"):
+        if not folder.is_dir():
+            continue
+        for path in folder.glob("*.po"):
+            m = VERSION_SUFFIX_RE.search(path.name)
+            if not m:
+                continue
+            try:
+                n = version_to_int(m.group(1))
+            except ValueError:
+                continue
+            if n > best_n:
+                best, best_n = m.group(1), n
+    return bump_version(best)
 
 
 def select_chunks(chunks: list[dict], limit: int | None) -> list[dict]:
@@ -556,7 +581,7 @@ def run_language(
         run.status = "updated"
 
     if run.pending_before > run.pending_after or content_repaired:
-        version = options.translation_version or bump_version(previous_version)
+        version = options.translation_version or next_translation_version(ws, previous_version)
         run.translation_version = version
         cfg = ws.config  # reload: the repair pass may have added placeholder_exceptions
         cfg["translation_version"] = version

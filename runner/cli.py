@@ -175,7 +175,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--pot", required=True, help="new POT file (absolute or relative to --repo)")
     p.add_argument("--lang", required=True, help="language code, e.g. ja")
     p.add_argument("--pot-version", help="game version label (default: derived from the POT file name)")
-    p.add_argument("--translation-version", help="override the output version label (default: patch bump)")
+    p.add_argument("--translation-version", help="override the output version label (default: next integer)")
     p.add_argument("--limit", type=int, help="translate only the first whole chunks up to this many entries")
     p.add_argument("--dry-run", action="store_true", help="translate locally but never push or open a PR")
     p.add_argument("--no-publish", action="store_true", help="alias for --dry-run for publishing only")

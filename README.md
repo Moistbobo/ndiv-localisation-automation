@@ -76,7 +76,7 @@ Actions → **Localise** → Run workflow:
 | `pot_version` | `""` | game version; empty = derived from the file name |
 | `languages` | `""` | e.g. `ja`; empty = every `ndiv_translation_*` workspace in this repo |
 | `limit` | `0` | smoke test: only whole first chunks up to N entries |
-| `translation_version` | `""` | output label; empty = patch bump (`v1.0.1` → `v1.0.2`) |
+| `translation_version` | `""` | output label; a strictly increasing integer (empty = next integer in this workspace) |
 | `provider` | `openai_compat` | `opencode_v2`, or `fake` for a free offline run |
 | `dry_run` | `false` | translate but never push or open PRs |
 
@@ -126,7 +126,10 @@ optional `OPENCODE_PROVIDER_ID` (default `opencode`), and run with `--provider o
   from earlier POT versions cannot break it.
 - `out/<lang>.po`, `out/validate_report.txt`, `out/consistency_report.txt` — rendered catalogue and reports.
 - `dist/<po_language>_<version>.po` — deliverable for this release, named like the in-game file.
-- `work/config.json` — `translation_version` bumped; `placeholder_exceptions` gains any auto-waived indices.
+- `work/config.json` — `translation_version` bumped (plain strictly increasing integer: `2` → `3`); legacy
+  `vM.m.p` values migrate through their patch number (`v1.0.2` → `3`), and existing numeric versions in
+  `dist/`/`releases/` raise the baseline so a new output never reuses an old number. `placeholder_exceptions`
+  gains any auto-waived indices.
 - `work/maps/validation_repair.json` — last map used by the validation repair pass (audit trail).
 
 PR branch: `loc/<lang>/<game-version>`, reused on re-runs of the same POT so a fixed re-run updates the open PR.

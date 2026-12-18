@@ -22,11 +22,25 @@ def derive_pot_version(pot_path: Path) -> str:
 
 
 _BUMP_RE = re.compile(r"^(v?)(\d+)\.(\d+)\.(\d+)$")
+_INT_RE = re.compile(r"^\d+$")
+
+
+def version_to_int(version: str) -> int:
+    """The integer a translation_version stands for.
+
+    Plain integers ("2") map to themselves. Legacy major.minor.patch labels
+    ("v1.0.2", "1.2.9") are migrated through their patch number (2, 9), so the
+    first bumped integer is one higher than the last released patch.
+    """
+    text = version.strip()
+    if _INT_RE.match(text):
+        return int(text)
+    m = _BUMP_RE.match(text)
+    if m:
+        return int(m.group(4))
+    raise ValueError(f"translation_version {version!r} is not an integer (or legacy X.Y.Z)")
 
 
 def bump_version(version: str) -> str:
-    """v1.0.1 -> v1.0.2 (patch bump); raises ValueError for anything else."""
-    m = _BUMP_RE.match(version.strip())
-    if not m:
-        raise ValueError(f"cannot auto-bump translation_version {version!r}; pass --translation-version")
-    return f"{m.group(1)}{m.group(2)}.{m.group(3)}.{int(m.group(4)) + 1}"
+    """1 -> 2; legacy v1.0.2 -> 3. Returns a plain integer string."""
+    return str(version_to_int(version) + 1)

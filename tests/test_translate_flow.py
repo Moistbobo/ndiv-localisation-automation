@@ -64,13 +64,13 @@ def test_full_run_fresh_workspace(repo, pot_v1):
     assert run.failed_chunks == [] and run.fallbacks == []
     assert run.chunks_planned == run.chunks_run > 1
     assert run.requests == run.chunks_run  # every chunk fits one batch in the fixture
-    assert (run.previous_version, run.translation_version) == ("v1.0.1", "v1.0.2")
+    assert (run.previous_version, run.translation_version) == ("v1.0.1", "2")
     assert run.model == "fake-model" and run.provider == "fake"
     assert run.kept == 0
 
     ws = load_workspace(repo, "zh_CN")
-    assert ws.config["translation_version"] == "v1.0.2"
-    assert run.dist_file == "ndiv_translation_zh_CN/dist/简体中文_v1.0.2.po"
+    assert ws.config["translation_version"] == "2"
+    assert run.dist_file == "ndiv_translation_zh_CN/dist/简体中文_2.po"
     dist = repo / run.dist_file
     assert dist.is_file() and dist.read_bytes() == ws.out_po.read_bytes()
 
@@ -144,7 +144,7 @@ def test_limit_produces_partial_run_then_rerun_completes(repo, pot_v1):
     assert run.translated == 3 and run.pending_after == 21
     assert run.chunks_run < run.chunks_planned
     assert run.validation.errors == 0
-    assert (run.previous_version, run.translation_version) == ("v1.0.1", "v1.0.2")
+    assert (run.previous_version, run.translation_version) == ("v1.0.1", "2")
     assert run.dist_file and (repo / run.dist_file).is_file()
 
     units = _units_by_msgid(repo)
@@ -154,7 +154,7 @@ def test_limit_produces_partial_run_then_rerun_completes(repo, pot_v1):
     run2 = _full(repo, pot_v1)
     assert run2.status == "updated"
     assert (run2.kept, run2.pending_before, run2.translated, run2.pending_after) == (3, 21, 21, 0)
-    assert (run2.previous_version, run2.translation_version) == ("v1.0.2", "v1.0.3")
+    assert (run2.previous_version, run2.translation_version) == ("2", "3")
     assert run2.validation.errors == 0
 
 
@@ -166,7 +166,7 @@ def test_incremental_update_with_new_pot_translates_only_new_and_changed(repo, p
     assert run2.status == "updated"
     assert (run2.pending_before, run2.translated, run2.pending_after) == (3, 3, 0)
     assert run2.kept == 22
-    assert (run2.previous_version, run2.translation_version) == ("v1.0.2", "v1.0.3")
+    assert (run2.previous_version, run2.translation_version) == ("2", "3")
     assert run2.validation.errors == 0
 
     ws = load_workspace(repo, "zh_CN")
@@ -183,7 +183,7 @@ def test_incremental_update_with_new_pot_translates_only_new_and_changed(repo, p
     assert units["Confirm"]["msgstr"].startswith("【译文】")
     assert units["Cancel"]["msgstr"].startswith("【译文】")
     assert "Settings" not in units and "Resume" not in units
-    assert run1.translation_version == "v1.0.2"
+    assert run1.translation_version == "2"
 
 
 def test_rerun_same_pot_is_up_to_date(repo, pot_v1):
@@ -193,7 +193,7 @@ def test_rerun_same_pot_is_up_to_date(repo, pot_v1):
     assert run.status == "up_to_date"
     assert run.pending_before == 0 and run.pending_after == 0
     assert provider.calls == []
-    assert run.translation_version == "v1.0.2"  # unchanged
+    assert run.translation_version == "2"  # unchanged
     assert run.dist_file is None
 
 
@@ -322,7 +322,7 @@ def test_validation_pass_repairs_kept_entry(repo, pot_v1):
     assert run.fallbacks == [] and run.auto_waived == []
     assert run.requests == 1
     assert any(idx in call for call in provider.calls)
-    assert (run.previous_version, run.translation_version) == ("v1.0.2", "v1.0.3")
+    assert (run.previous_version, run.translation_version) == ("2", "3")
     assert run.dist_file and (repo / run.dist_file).is_file()
     units = _units_by_msgid(repo)
     assert "%s" in units["Destroy %s targets"]["msgstr"]
@@ -370,7 +370,7 @@ def test_validation_pass_auto_waives_grammar_placeholders_and_falls_back_for_dat
     }
     assert [f.i for f in run2.fallbacks] == [idx["Destroy %s targets"]]
     assert "placeholder mismatch" in run2.fallbacks[0].error
-    assert (run2.previous_version, run2.translation_version) == ("v1.0.2", "v1.0.3")
+    assert (run2.previous_version, run2.translation_version) == ("2", "3")
 
     saved = load_workspace(repo, "zh_CN").config
     assert saved["placeholder_exceptions"] == sorted(idx[k] for k in list(broken)[:3])
