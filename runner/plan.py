@@ -31,6 +31,7 @@ class LanguagePlan:
     translated: int
     translation_version: str = ""
     validation_errors: int = 0
+    enabled: bool = True
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -80,6 +81,7 @@ def plan_language(repo: Path, lang: str, pot_path: Path) -> LanguagePlan:
         translated=len(players) - pending,
         translation_version=cfg.get("translation_version", ""),
         validation_errors=validation_errors,
+        enabled=cfg.get("enabled", True) is not False,
     )
 
 
@@ -101,12 +103,12 @@ def plan_all(repo: Path, pot_path: Path, languages: list[str] | None = None) -> 
 
 
 def github_matrix(plans: list[LanguagePlan]) -> dict:
-    """Matrix payload for GitHub Actions: languages with pending entries or validation errors to repair."""
+    """Matrix payload for GitHub Actions: enabled languages with pending entries or validation errors."""
     return {
         "include": [
             {"lang": p.lang, "language_name": p.language_name, "pending": p.pending}
             for p in plans
-            if p.pending > 0 or p.validation_errors > 0
+            if p.enabled and (p.pending > 0 or p.validation_errors > 0)
         ]
     }
 
@@ -120,7 +122,9 @@ def render_plan(plans: list[LanguagePlan], pot_path: Path, pot_version: str) -> 
         "|---|---|---:|---:|---:|---|---|",
     ]
     for p in plans:
-        if p.pending > 0:
+        if not p.enabled:
+            action = "skip (disabled: set enabled true in work/config.json when ready)"
+        elif p.pending > 0:
             action = "translate"
         elif p.validation_errors > 0:
             action = f"repair validation ({p.validation_errors} error(s))"

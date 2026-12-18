@@ -66,6 +66,23 @@ def test_plan_includes_language_with_only_validation_errors(repo, pot_v1):
     assert github_matrix([p]) == {"include": [{"lang": "zh_CN", "language_name": "Simplified Chinese", "pending": 0}]}
 
 
+def test_plan_skips_disabled_language_in_matrix(repo, pot_v1):
+    from runner.workspace import load_workspace
+
+    ws = load_workspace(repo, "zh_CN")
+    cfg = ws.config
+    cfg["enabled"] = False
+    ws.save_config(cfg)
+    plans = plan_all(repo, pot_v1)
+    assert plans[0].enabled is False and plans[0].pending == 24
+    assert github_matrix(plans) == {"include": []}
+    # an existing language without the flag stays enabled (default true)
+    cfg.pop("enabled")
+    ws.save_config(cfg)
+    assert plan_all(repo, pot_v1)[0].enabled is True
+    assert github_matrix(plan_all(repo, pot_v1))["include"][0]["lang"] == "zh_CN"
+
+
 def test_plan_discovers_multiple_languages(repo, tmp_path, pot_v1):
     make_repo(tmp_path, lang="ja")  # adds translations/ndiv_translation_ja next to the zh_CN workspace
     assert discover_languages(repo) == ["ja", "zh_CN"]

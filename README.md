@@ -9,7 +9,7 @@ Everything lives here: the runner, the language workspaces (`translations/ndiv_t
 1. Drop the new template as `pot/ndiv-<game-version>.pot` (e.g. `pot/ndiv-0.7.7.pot`) on `main`.
 2. The **Localise** workflow runs:
    - **plan** — runs `build` in a scratch copy of every workspace, counts pending player entries per language; a language with 0 pending is validated in the scratch copy so old validator errors still schedule a repair run. Skips only languages with 0 pending and 0 validation errors.
-   - **translate** — one job per language with pending entries or validation errors (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently only `ja`):
+   - **translate** — one job per language with pending entries or validation errors (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja` and `zh_TW`; `la` is scaffolded but not yet ready):
      1. archive the outgoing `data/source.pot` to `data/archive/ndiv-<sha12>.pot`, install the new POT
      2. `build` → `chunks` (only new/changed msgids are pending; unchanged ones keep their translations)
      3. per chunk: LLM batch → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds, with the rejected translation and error message)
@@ -75,11 +75,24 @@ First real test: `provider: fake`, `dry_run: true` (no API calls, no changes), t
 
 ## Languages
 
-A language exists if `translations/ndiv_translation_<lang>/work/config.json` exists in this repo. Currently: **Japanese only**
-(`translations/ndiv_translation_ja/`, 12,406 player entries). To enable another language, add its workspace folder
-under `translations/` (`work/config.json`, `profile.json`, `glossary.md`, `TRANSLATOR_BRIEF.md`, `speaker_map.md`,
-`units.json`, `tools/ndiv_loc.py`, `data/source.pot`). The existing workspaces from `ndiv_localisations` can be copied
-in, but refresh their `tools/ndiv_loc.py` from `translations/ndiv_translation_ja/tools/ndiv_loc.py` first: the runner needs the
+A language exists if `translations/ndiv_translation_<lang>/work/config.json` exists in this repo. Present workspaces:
+
+| Language | Folder | State |
+|---|---|---|
+| Japanese (`ja`) | `translations/ndiv_translation_ja/` | translated (12,406 player entries; 120 pending for NDIV 0.7.7) |
+| Traditional Chinese (`zh_TW`) | `translations/ndiv_translation_zh_TW/` | translated (12,406 player entries; 120 pending for NDIV 0.7.7) |
+| Latin (`la`) | `translations/ndiv_translation_la/` | **scaffold only** — glossary, profile notes and term checks still draft |
+
+To add a new language, use the project skill in `.opencode/skills/ndiv-add-language/` (OpenCode loads it
+automatically when asked to add a language). `scripts/new_language.py` scaffolds the workspace from bundled
+templates; `work/profile.json`, `work/glossary.md` and the language-specific parts of `work/config.json` must
+then be completed (see its `SKILL.md` and `references/`); `scripts/verify_language.py` checks the scaffold with
+`runner plan` plus an offline fake-provider run on a temporary copy. New scaffolds start with `"enabled": false`
+in `work/config.json`: `plan` still reports them, but the workflow's translate matrix skips them until the flag is
+flipped to `true`, so a POT push never translates a language with draft documents. A finished workspace needs `work/config.json`,
+`profile.json`, `glossary.md`, `TRANSLATOR_BRIEF.md`, `speaker_map.md`, `tools/ndiv_loc.py` and `data/source.pot`;
+`units.json` is built by the first run. Workspaces copied from `ndiv_localisations` must have their
+`tools/ndiv_loc.py` refreshed from `translations/ndiv_translation_ja/tools/ndiv_loc.py`: the runner needs the
 indexed `validate` error lines (`[<i>] ...`) and the `repair-map` subcommand (an older tool still works through the
 msgid-snippet fallback, but cannot apply repairs).
 
@@ -124,7 +137,11 @@ Labels `localisation` and `lang:<code>` are created and added (best effort).
 ```
 pot/                  ndiv-<version>.pot drop folder
 translations/
-  ndiv_translation_ja/  Japanese workspace (binding glossary, profile, units, audit trail)
+  ndiv_translation_ja/    Japanese workspace (binding glossary, profile, units, audit trail)
+  ndiv_translation_zh_TW/ Traditional Chinese workspace
+  ndiv_translation_la/    Latin workspace (scaffold; glossary/profile/terms still draft)
+.opencode/skills/
+  ndiv-add-language/      project skill for onboarding a new language (scaffold + verify scripts, templates, guides)
 runner/
   cli.py              python -m runner plan | run
   plan.py             discover languages, count pending entries in scratch copies, matrix + markdown summary
@@ -155,4 +172,4 @@ The runner executes each workspace's own `tools/ndiv_loc.py`. When the CLI chang
   built separately from the Muv-Luv Codex; only the distilled, cited bank would be committed here.
 - **LLM QA/fix pass** generating `zz_fixes` batches from consistency findings before publishing.
 - Reuse hints for changed msgids (previous translation suggested to the model).
-- Add the remaining language workspaces (`zh_TW`, `zh_CN`).
+- Complete the Latin (`la`) workspace documents (glossary, profile notes, term checks) before its first translation run.
