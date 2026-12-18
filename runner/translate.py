@@ -10,7 +10,16 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .batching import DEFAULT_MAX_BATCH_CHARS, DEFAULT_MAX_BATCH_ENTRIES, make_batches
-from .models import AutoWaiver, ChunkOutcome, ConsistencyReport, Fallback, LanguageRun, ValidationReport
+from .models import (
+    AutoWaiver,
+    ChunkOutcome,
+    ConsistencyReport,
+    Fallback,
+    FixApplied,
+    FixUnresolved,
+    LanguageRun,
+    ValidationReport,
+)
 from .placeholders import dropped_grammar_placeholders
 from .pot import bump_version, version_to_int
 from .prompt import build_static_prompt, build_user_prompt
@@ -43,6 +52,9 @@ class RunOptions:
     concurrency: int = 3
     dry_run: bool = False
     translation_version: str | None = None
+    fix_msgid: str | None = None
+    fix_problem: str = ""
+    fix_translation: str | None = None
 
 
 def _request(provider: Provider, entries: list[dict], system: str, sleep=time.sleep, attempts: int = 3):
@@ -333,6 +345,154 @@ def _repair_validation_errors(
     return changed
 
 
+def _apply_repair_map(ws: Workspace, mapping: dict[int, str]) -> tuple[set[int], dict[int, str]]:
+    """Apply {index: translation} through repair-map; return (applied indices, {index: error})."""
+    map_path = ws.work / "maps" / "validation_repair.json"
+    write_json(map_path, {str(i): mapping[i] for i in sorted(mapping)})
+    res = ws.cli("repair-map", str(map_path), check=False)
+    rejected = parse_import_errors(res.stdout)
+    if res.returncode != 0 and not rejected:
+        msg = f"repair-map failed: {res.output[:300]}"
+        rejected = {i: msg for i in mapping}
+    return set(mapping) - set(rejected), rejected
+
+
+def _apply_fix_requests(
+    ws: Workspace,
+    run: LanguageRun,
+    provider: Provider,
+    system: str,
+    opts: RunOptions,
+    logger=print,
+    sleep=time.sleep,
+) -> None:
+    """Apply open file fix requests and an optional inline fix request.
+
+    Explicit corrections go straight through repair-map (so the validator still checks
+    them). A request with only a `problem` asks the model for a corrected translation,
+    retrying with validator feedback like the chunk repair loop. A fix that cannot be
+    applied leaves the old translation untouched and is reported as unresolved.
+    """
+    file_requests = ws.load_fix_requests()
+    work: list[tuple[dict, str, int | None]] = []
+    for ridx, req in enumerate(file_requests):
+        if str(req.get("status", "open")) == "open":
+            work.append((req, "file", ridx))
+    if opts.fix_msgid:
+        work.append((
+            {
+                "id": "inline",
+                "msgid": opts.fix_msgid,
+                "problem": opts.fix_problem or "",
+                "translation": opts.fix_translation,
+            },
+            "inline",
+            None,
+        ))
+    if not work:
+        return
+
+    touched = False
+    for pos, (req, origin, ridx) in enumerate(work, start=1):
+        req_id = str(req.get("id") or ("inline" if origin == "inline" else f"request-{pos}"))
+        msgid = req.get("msgid")
+        if not isinstance(msgid, str) or not msgid:
+            run.fixes_unresolved.append(FixUnresolved(id=req_id, msgid="", error="missing msgid", origin=origin))
+            logger(f"[{ws.lang}] fix {req_id} unresolved: missing msgid")
+            if origin == "file" and ridx is not None:
+                file_requests[ridx]["error"] = "missing msgid"
+                touched = True
+            continue
+
+        units = ws.units
+        matches = [u for u in units if u.get("layer") == "player" and u["msgid"] == msgid]
+        if len(matches) != 1:
+            error = ("msgid not found in the current player catalogue" if not matches
+                     else f"msgid matches {len(matches)} player units")
+            run.fixes_unresolved.append(FixUnresolved(id=req_id, msgid=msgid, error=error, origin=origin))
+            logger(f"[{ws.lang}] fix {req_id} unresolved: {error}")
+            if origin == "file" and ridx is not None:
+                file_requests[ridx]["id"] = req_id
+                file_requests[ridx]["error"] = error
+                touched = True
+            continue
+
+        u = matches[0]
+        idx, old = u["i"], u.get("msgstr", "")
+        explicit = req.get("translation")
+        text: str | None = None
+        error: str | None = None
+        source = "explicit"
+        if isinstance(explicit, str) and explicit.strip():
+            applied, errors = _apply_repair_map(ws, {idx: explicit})
+            if idx in applied:
+                text = explicit
+            else:
+                error = errors.get(idx, "repair-map rejected the translation")
+        else:
+            source = "model"
+            problem = str(req.get("problem") or "").strip() or (
+                "flagged as incorrect by a reviewer; provide a corrected translation"
+            )
+            previous = old
+            last_error: str | None = None
+            for _attempt in range(max(1, opts.validation_repair_rounds)):
+                entry = {"i": idx, "msgid": msgid, "problem": problem}
+                if previous:
+                    entry["previous_translation"] = previous
+                for key in ("main", "comment"):
+                    if u.get(key):
+                        entry[key] = u[key]
+                try:
+                    response = _request(provider, [entry], system, sleep=sleep)
+                except ProviderError as exc:
+                    run.error = f"provider error during fix request: {exc}"
+                    error = f"provider error: {exc}"
+                    break
+                run.requests += 1
+                run.tokens_in += response.input_tokens or 0
+                run.tokens_out += response.output_tokens or 0
+                candidate = response.translations.get(idx)
+                if not isinstance(candidate, str) or not candidate.strip():
+                    last_error = "model returned no translation"
+                    break
+                applied, errors = _apply_repair_map(ws, {idx: candidate})
+                if idx in applied:
+                    text = candidate
+                    break
+                last_error = errors.get(idx, "repair-map rejected the translation")
+                previous = candidate
+                problem = last_error
+            if text is None and error is None:
+                error = last_error or "model returned no translation"
+
+        if text is not None:
+            run.fixes_applied.append(FixApplied(
+                id=req_id, msgid=msgid, i=idx, old=old, new=text, source=source, origin=origin,
+            ))
+            logger(f"[{ws.lang}] fix {req_id}: {source} translation applied to [{idx}] {msgid[:60]!r}")
+            if origin == "file" and ridx is not None:
+                req = file_requests[ridx]
+                req["id"] = req_id
+                req["status"] = "applied"
+                req["applied_by"] = source
+                req["applied_version"] = ""
+                req.pop("error", None)
+                touched = True
+        else:
+            error = error or "unknown error"
+            run.fixes_unresolved.append(FixUnresolved(id=req_id, msgid=msgid, error=error, origin=origin))
+            logger(f"[{ws.lang}] fix {req_id} unresolved: {error}")
+            if origin == "file" and ridx is not None:
+                file_requests[ridx]["id"] = req_id
+                file_requests[ridx]["error"] = error
+                touched = True
+        if run.error and run.error.startswith("provider error during fix request"):
+            break
+    if touched:
+        ws.save_fix_requests(file_requests)
+
+
 def parse_consistency(report_path: Path) -> ConsistencyReport:
     rep = ConsistencyReport()
     if not report_path.exists():
@@ -554,6 +714,8 @@ def run_language(
     else:
         logger(f"[{lang}] nothing to translate ({run.player_total} player entries already translated); checking validation")
 
+    _apply_fix_requests(ws, run, provider, system, options, logger=logger, sleep=sleep)
+
     ws.cli("export")
     complete = options.limit is None
     run.validation = _run_validate(ws, complete)
@@ -565,7 +727,8 @@ def run_language(
         waived_or_repaired = content_repaired or bool(run.auto_waived)
         run.pending_after = len(pending_units(ws.units))
 
-    if run.pending_before == 0 and not waived_or_repaired and run.validation.errors == 0 and not run.error:
+    if (run.pending_before == 0 and not waived_or_repaired and run.validation.errors == 0 and not run.error
+            and not run.fixes_applied and not run.fixes_unresolved):
         run.status = "up_to_date"
         logger(f"[{lang}] up to date ({run.player_total} player entries already translated, 0 validation errors)")
         return run
@@ -573,14 +736,14 @@ def run_language(
     ws.cli("consistency", check=False)
     run.consistency = parse_consistency(ws.root / "out" / "consistency_report.txt")
 
-    if run.error or chunk_failed or run.validation.errors:
+    if run.error or chunk_failed or run.validation.errors or run.fixes_unresolved:
         run.status = "failed"
     elif run.pending_after > 0:
         run.status = "partial"
     else:
         run.status = "updated"
 
-    if run.pending_before > run.pending_after or content_repaired:
+    if run.pending_before > run.pending_after or content_repaired or run.fixes_applied:
         version = options.translation_version or next_translation_version(ws, previous_version)
         run.translation_version = version
         cfg = ws.config  # reload: the repair pass may have added placeholder_exceptions
@@ -591,6 +754,17 @@ def run_language(
         dist_dir.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ws.out_po, dist_dir / dist_name)
         run.dist_file = str((dist_dir / dist_name).relative_to(repo)).replace("\\", "/")
+
+    if any(f.origin == "file" for f in run.fixes_applied):
+        saved = ws.load_fix_requests()
+        applied_ids = {f.id for f in run.fixes_applied if f.origin == "file"}
+        updated_version = False
+        for req in saved:
+            if str(req.get("id") or "") in applied_ids and req.get("status") == "applied" and not req.get("applied_version"):
+                req["applied_version"] = run.translation_version
+                updated_version = True
+        if updated_version:
+            ws.save_fix_requests(saved)
 
     logger(f"[{lang}] status={run.status} translated={run.translated} pending_after={run.pending_after} "
            f"fallbacks={len(run.fallbacks)} validation_errors={run.validation.errors}")

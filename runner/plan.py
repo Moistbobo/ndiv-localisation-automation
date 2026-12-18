@@ -34,6 +34,7 @@ class LanguagePlan:
     enabled: bool = True
     is_new: bool = False
     allow_new: bool = False
+    fix_requests: int = 0
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -62,11 +63,19 @@ def _has_existing_translations(ws: Workspace) -> bool:
     return any((u.get("msgstr") or "").strip() for u in units if u.get("layer") == "player")
 
 
-def plan_language(repo: Path, lang: str, pot_path: Path, *, allow_new: bool = False) -> LanguagePlan:
+def plan_language(
+    repo: Path,
+    lang: str,
+    pot_path: Path,
+    *,
+    allow_new: bool = False,
+    inline_fix: bool = False,
+) -> LanguagePlan:
     """Count pending player entries if `pot_path` replaced the workspace POT."""
     real = load_workspace(repo, lang)
     cfg = real.config
     is_new = not _has_existing_translations(real)
+    fix_requests = len(real.open_fix_requests()) + (1 if inline_fix else 0)
     with tempfile.TemporaryDirectory(prefix=f"loc-plan-{lang}-") as tmp:
         scratch_root = Path(tmp) / workspace_root(repo, lang).name
         _copy_workspace_for_scratch(workspace_root(repo, lang), scratch_root)
@@ -103,6 +112,7 @@ def plan_language(repo: Path, lang: str, pot_path: Path, *, allow_new: bool = Fa
         enabled=cfg.get("enabled", True) is not False,
         is_new=is_new,
         allow_new=bool(allow_new and is_new),
+        fix_requests=fix_requests,
     )
 
 
@@ -112,11 +122,13 @@ def plan_all(
     languages: list[str] | None = None,
     *,
     allow_new: bool = False,
+    inline_fix_lang: str | None = None,
 ) -> list[LanguagePlan]:
     """Plan the selected languages.
 
     `allow_new` only takes effect together with an explicit `languages` selection: naming a
     brand-new language is the manual start that lets it past the new-language gate.
+    `inline_fix_lang` counts a transient manual fix request (workflow_dispatch) as fix work.
     """
     available = discover_languages(repo)
     if not available:
@@ -129,13 +141,23 @@ def plan_all(
     else:
         selected = available
     explicit = set(languages or [])
+    if inline_fix_lang and inline_fix_lang not in selected:
+        raise ValueError(f"--fix-lang {inline_fix_lang!r} is not among the selected languages: {', '.join(selected)}")
     pot_path = Path(pot_path)
     if not pot_path.is_file():
         raise FileNotFoundError(f"POT not found: {pot_path}")
     return [
-        plan_language(repo, lang, pot_path, allow_new=allow_new and lang in explicit)
+        plan_language(
+            repo, lang, pot_path,
+            allow_new=allow_new and lang in explicit,
+            inline_fix=bool(inline_fix_lang == lang),
+        )
         for lang in selected
     ]
+
+
+def _has_work(p: LanguagePlan) -> bool:
+    return p.pending > 0 or p.validation_errors > 0 or p.fix_requests > 0
 
 
 def github_matrix(plans: list[LanguagePlan]) -> dict:
@@ -144,7 +166,7 @@ def github_matrix(plans: list[LanguagePlan]) -> dict:
         "include": [
             {"lang": p.lang, "language_name": p.language_name, "pending": p.pending}
             for p in plans
-            if p.enabled and (not p.is_new or p.allow_new) and (p.pending > 0 or p.validation_errors > 0)
+            if p.enabled and (not p.is_new or p.allow_new) and _has_work(p)
         ]
     }
 
@@ -154,23 +176,28 @@ def render_plan(plans: list[LanguagePlan], pot_path: Path, pot_version: str) -> 
     lines = [
         f"### Localisation plan — POT `{Path(pot_path).name}` (game version {pot_version or '?'})",
         "",
-        "| Language | Name | Pending | Translated | Player entries | Translation version | Action |",
-        "|---|---|---:|---:|---:|---|---|",
+        "| Language | Name | Pending | Translated | Player entries | Translation version | Fix requests | Action |",
+        "|---|---|---:|---:|---:|---|---:|---|",
     ]
     for p in plans:
         if not p.enabled:
             action = "skip (disabled: set enabled true in work/config.json when ready)"
         elif p.is_new and not p.allow_new:
             action = "skip (new language: manual start required; dispatch with languages=" + p.lang + ")"
-        elif p.pending > 0:
-            action = "translate"
-        elif p.validation_errors > 0:
-            action = f"repair validation ({p.validation_errors} error(s))"
+        elif _has_work(p):
+            parts = []
+            if p.pending > 0:
+                parts.append("translate")
+            if p.fix_requests > 0:
+                parts.append(f"apply {p.fix_requests} fix request(s)")
+            if p.validation_errors > 0:
+                parts.append(f"repair validation ({p.validation_errors} error(s))")
+            action = " + ".join(parts)
         else:
             action = "skip (up to date)"
         lines.append(
             f"| `{p.lang}` | {p.language_name} | {p.pending} | {p.translated} | {p.player_total} | "
-            f"{p.translation_version or '—'} | {action} |"
+            f"{p.translation_version or '—'} | {p.fix_requests} | {action} |"
         )
     lines.append("")
     return "\n".join(lines)

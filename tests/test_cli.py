@@ -133,6 +133,24 @@ def test_run_cli_dry_run_fake_provider(repo, pot_v1, tmp_path, capsys):
     assert "status=updated" in capsys.readouterr().err
 
 
+def test_run_cli_inline_fix_options(repo, pot_v1, tmp_path):
+    reports = tmp_path / "reports"
+    base = ["run", "--repo", str(repo), "--pot", str(pot_v1), "--lang", "zh_CN", "--pot-version", "0.7.6",
+            "--provider", "fake", "--dry-run", "--report-dir", str(reports)]
+    assert main(base) == 0
+    rc = main(base + ["--fix-msgid", "Start Mission", "--fix-problem", "wrong tone",
+                      "--fix-translation", "【内联】Start Mission"])
+    assert rc == 0
+    data = json.loads((reports / "zh_CN.json").read_text(encoding="utf-8"))
+    assert data["status"] == "updated"
+    assert [(f["id"], f["origin"], f["source"], f["new"]) for f in data["fixes_applied"]] == [
+        ("inline", "inline", "explicit", "【内联】Start Mission")
+    ]
+    assert data["translation_version"] == "3"
+    # fix options without a msgid are rejected
+    assert main(base + ["--fix-translation", "x"]) == 2
+
+
 def test_run_cli_unknown_language_exits_2(repo, pot_v1, tmp_path):
     rc = main(["run", "--repo", str(repo), "--pot", str(pot_v1), "--lang", "xx", "--pot-version", "0.7.6",
                "--provider", "fake", "--dry-run", "--report-dir", str(tmp_path / "reports")])

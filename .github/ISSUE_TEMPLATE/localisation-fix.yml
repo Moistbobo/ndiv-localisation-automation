@@ -1,0 +1,53 @@
+name: Localisation fix request
+description: Report a localised string that looks wrong or needs different wording.
+title: "[Fix] "
+labels: ["translation-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the localisation. A human reviews every request
+        before it is passed to the localisation agent, so please include a clear
+        screenshot of the in-game text (and optionally what it should say instead).
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      description: Which translation is the text from?
+      options:
+        - Japanese (ja)
+        - Traditional Chinese (zh_TW)
+        - Latin (la)
+        - Not sure / other
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot of the text
+      description: Drag and drop or paste one or more screenshots showing the text in game. You can also add a short transcription here.
+      placeholder: Paste or drag your screenshot(s) here...
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should it be? (optional)
+      description: Suggested replacement wording. Leave blank if you only know the current text looks wrong.
+      placeholder: Leave blank if you are not sure what it should be.
+    validations:
+      required: false
+  - type: input
+    id: context
+    attributes:
+      label: Where in the game? (optional)
+      description: Menu, mission, dialogue, tutorial, etc.
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else? (optional)
+      description: Any extra context that helps us find the string.
+    validations:
+      required: false

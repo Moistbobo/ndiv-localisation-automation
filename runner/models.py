@@ -19,6 +19,25 @@ class AutoWaiver:
 
 
 @dataclass
+class FixApplied:
+    id: str
+    msgid: str
+    i: int
+    old: str
+    new: str
+    source: str = "explicit"    # explicit | model
+    origin: str = "file"        # file | inline
+
+
+@dataclass
+class FixUnresolved:
+    id: str
+    msgid: str
+    error: str
+    origin: str = "file"        # file | inline
+
+
+@dataclass
 class ChunkOutcome:
     name: str
     entries: int = 0
@@ -78,6 +97,8 @@ class LanguageRun:
     validation_repaired: int = 0
     auto_waived: list[AutoWaiver] = field(default_factory=list)
     fallbacks: list[Fallback] = field(default_factory=list)
+    fixes_applied: list[FixApplied] = field(default_factory=list)
+    fixes_unresolved: list[FixUnresolved] = field(default_factory=list)
 
     validation: ValidationReport | None = None
     consistency: ConsistencyReport | None = None

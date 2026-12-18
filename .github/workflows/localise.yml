@@ -1,10 +1,13 @@
 name: Localise
 
 # Push a new POT to pot/ndiv-<game-version>.pot (for example pot/ndiv-0.7.7.pot) on main.
+# A push touching translations/ndiv_translation_*/work/fix_requests.json also triggers a run so
+# ad-hoc string fixes are applied to the existing catalogue; workflow_dispatch accepts an inline
+# fix request (languages=<one code>, fix_msgid, optional fix_problem / fix_translation).
 # The workflow plans every translations/ndiv_translation_* workspace in this repository, runs one
-# translation job per language with pending entries, and opens/updates one pull request
-# per language (branch loc/<lang>/<game-version>) with the updated workspace and the
-# rendered catalogue under translations/ndiv_translation_<lang>/dist/.
+# translation job per language with pending entries, validation errors or fix requests, and
+# opens/updates one pull request per language (branch loc/<lang>/<game-version>) with the
+# updated workspace and the rendered catalogue under translations/ndiv_translation_<lang>/dist/.
 #
 # Providers:
 #   openai_compat (default) - direct POST {LLM_BASE_URL}/chat/completions (OpenAI, OpenRouter, OpenCode gateway, ...)
@@ -26,6 +29,7 @@ on:
       - main
     paths:
       - "pot/*.pot"
+      - "translations/ndiv_translation_*/work/fix_requests.json"
   workflow_dispatch:
     inputs:
       pot_path:
@@ -56,6 +60,18 @@ on:
         description: "Translate but do not push branches or open pull requests"
         type: boolean
         default: false
+      fix_msgid:
+        description: "Inline fix request (optional): exact English msgid; set languages to exactly one language code"
+        type: string
+        default: ""
+      fix_problem:
+        description: "Inline fix request: what is wrong / how it should read (optional if fix_translation is given)"
+        type: string
+        default: ""
+      fix_translation:
+        description: "Inline fix request: exact replacement translation (optional; empty = ask the model)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -126,10 +142,25 @@ jobs:
         env:
           EVENT_NAME: ${{ github.event_name }}
           INPUT_LANGUAGES: ${{ inputs.languages }}
+          INPUT_FIX_MSGID: ${{ inputs.fix_msgid }}
+          INPUT_FIX_PROBLEM: ${{ inputs.fix_problem }}
+          INPUT_FIX_TRANSLATION: ${{ inputs.fix_translation }}
           POT_PATH: ${{ steps.pot.outputs.pot_path }}
           POT_VERSION: ${{ steps.pot.outputs.pot_version }}
         run: |
           set -euo pipefail
+          fix_lang=""
+          if [ -n "$INPUT_FIX_MSGID" ]; then
+            read -r -a fix_langs <<< "$(printf '%s' "$INPUT_LANGUAGES" | tr ',' ' ')"
+            if [ "${#fix_langs[@]}" -ne 1 ]; then
+              echo "::error::An inline fix request (fix_msgid) requires languages to be exactly one language code, e.g. 'ja'."
+              exit 1
+            fi
+            fix_lang="${fix_langs[0]}"
+          elif [ -n "$INPUT_FIX_PROBLEM" ] || [ -n "$INPUT_FIX_TRANSLATION" ]; then
+            echo "::error::fix_problem / fix_translation require fix_msgid (exact English source string)."
+            exit 1
+          fi
           args=(plan --repo "$GITHUB_WORKSPACE" --pot "$POT_PATH" --pot-version "$POT_VERSION"
                 --out .loc-auto/plan.json --summary .loc-auto/plan.md --github-output "$GITHUB_OUTPUT")
           if [ -n "$INPUT_LANGUAGES" ]; then
@@ -138,6 +169,9 @@ jobs:
             if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
               args+=(--start-new)
             fi
+          fi
+          if [ -n "$fix_lang" ]; then
+            args+=(--fix-lang "$fix_lang")
           fi
           python -m runner "${args[@]}"
           cat .loc-auto/plan.md >> "$GITHUB_STEP_SUMMARY"
@@ -198,6 +232,9 @@ jobs:
           INPUT_LIMIT: ${{ inputs.limit }}
           INPUT_PROVIDER: ${{ inputs.provider }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_FIX_MSGID: ${{ inputs.fix_msgid }}
+          INPUT_FIX_PROBLEM: ${{ inputs.fix_problem }}
+          INPUT_FIX_TRANSLATION: ${{ inputs.fix_translation }}
         run: |
           set -uo pipefail
           args=(run --repo "$GITHUB_WORKSPACE" --pot "$POT_PATH" --lang "$LANG_CODE"
@@ -208,6 +245,11 @@ jobs:
           if [ -n "$INPUT_TRANSLATION_VERSION" ]; then args+=(--translation-version "$INPUT_TRANSLATION_VERSION"); fi
           if [ -n "$INPUT_LIMIT" ] && [ "$INPUT_LIMIT" != "0" ]; then args+=(--limit "$INPUT_LIMIT"); fi
           if [ "$INPUT_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          if [ -n "$INPUT_FIX_MSGID" ]; then
+            args+=(--fix-msgid "$INPUT_FIX_MSGID")
+            if [ -n "$INPUT_FIX_PROBLEM" ]; then args+=(--fix-problem "$INPUT_FIX_PROBLEM"); fi
+            if [ -n "$INPUT_FIX_TRANSLATION" ]; then args+=(--fix-translation "$INPUT_FIX_TRANSLATION"); fi
+          fi
           rc=0
           python -m runner "${args[@]}" || rc=$?
           exit "$rc"

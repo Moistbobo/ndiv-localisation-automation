@@ -56,4 +56,4 @@ def test_user_prompt_carries_validator_feedback(repo):
     text = build_user_prompt(entries)
     assert '"previous_translation": "【译文】Destroy targets"' in text
     assert '"problem": "placeholders differ' in text
-    assert "rejected attempt" in text
+    assert "previous attempt" in text

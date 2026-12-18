@@ -404,3 +404,164 @@ def test_validation_repair_provider_error_fails_run(repo, pot_v1):
     units = _units_by_msgid(repo)
     assert units["Destroy %s targets"]["msgstr"] == "【译文】Destroy targets"  # untouched, no silent English
     assert idx == pot_index()["Destroy %s targets"]
+
+
+# -- fix requests ------------------------------------------------------------
+
+def _add_fix_request(repo, request, lang="zh_CN"):
+    ws = load_workspace(repo, lang)
+    requests = ws.load_fix_requests()
+    request.setdefault("status", "open")
+    requests.append(request)
+    ws.save_fix_requests(requests)
+
+
+def test_explicit_fix_request_updates_existing_entry_without_model_call(repo, pot_v1):
+    _full(repo, pot_v1)
+    old = _units_by_msgid(repo)["Start Mission"]["msgstr"]
+    _add_fix_request(repo, {"id": "fix-1", "msgid": "Start Mission", "problem": "wrong tone",
+                            "translation": "【修正】Start Mission"})
+    provider = FakeProvider()
+    run = _full(repo, pot_v1, provider)
+    assert run.status == "updated"
+    assert provider.calls == [] and run.requests == 0
+    assert [(f.id, f.i, f.source, f.origin) for f in run.fixes_applied] == [
+        ("fix-1", pot_index()["Start Mission"], "explicit", "file")
+    ]
+    assert run.fixes_unresolved == []
+    assert (run.fixes_applied[0].old, run.fixes_applied[0].new) == (old, "【修正】Start Mission")
+    assert (run.pending_before, run.pending_after) == (0, 0)
+    assert (run.previous_version, run.translation_version) == ("2", "3")
+    assert run.dist_file and (repo / run.dist_file).is_file()
+    assert _units_by_msgid(repo)["Start Mission"]["msgstr"] == "【修正】Start Mission"
+    saved = load_workspace(repo, "zh_CN").load_fix_requests()
+    assert (saved[0]["status"], saved[0]["applied_version"], saved[0]["applied_by"]) == ("applied", "3", "explicit")
+    body = render_report(run)
+    assert "### Fix requests" in body and "fix-1" in body and "【修正】Start Mission" in body
+    assert "| Fix requests applied | 1 |" in body and "| Fix requests unresolved | 0 |" in body
+    # an applied request is not re-applied on the next run
+    again = _full(repo, pot_v1, FakeProvider())
+    assert again.status == "up_to_date" and again.fixes_applied == []
+
+
+def test_model_fix_request_uses_previous_translation_and_problem(repo, pot_v1):
+    _full(repo, pot_v1)
+    idx = pot_index()["Destroy %s targets"]
+    old = _units_by_msgid(repo)["Destroy %s targets"]["msgstr"]
+    _add_fix_request(repo, {"id": "fix-2", "msgid": "Destroy %s targets", "problem": "sounds awkward"})
+
+    class CapturingMappingProvider(MappingProvider):
+        def __init__(self):
+            super().__init__({"Destroy %s targets": "【修改】摧毁 %s 目标"})
+            self.requests = []
+
+        def translate(self, request):
+            self.requests.append(request)
+            return super().translate(request)
+
+    provider = CapturingMappingProvider()
+    run = _full(repo, pot_v1, provider)
+    assert run.status == "updated" and run.requests == 1
+    assert len(provider.requests) == 1
+    entry = provider.requests[0].entries[0]
+    assert entry["i"] == idx
+    assert entry["previous_translation"] == old and entry["problem"] == "sounds awkward"
+    assert '"problem": "sounds awkward"' in provider.requests[0].user
+    assert run.fixes_applied[0].source == "model" and run.fixes_applied[0].new == "【修改】摧毁 %s 目标"
+    assert _units_by_msgid(repo)["Destroy %s targets"]["msgstr"] == "【修改】摧毁 %s 目标"
+    saved = load_workspace(repo, "zh_CN").load_fix_requests()[0]
+    assert (saved["status"], saved["applied_by"], saved["applied_version"]) == ("applied", "model", "3")
+
+
+def test_explicit_fix_validation_failure_keeps_old_and_marks_unresolved(repo, pot_v1):
+    _full(repo, pot_v1)
+    old = _units_by_msgid(repo)["Destroy %s targets"]["msgstr"]
+    _add_fix_request(repo, {"id": "fix-bad", "msgid": "Destroy %s targets",
+                            "translation": "【坏】Destroy targets"})
+    provider = FakeProvider()
+    run = _full(repo, pot_v1, provider)
+    assert run.status == "failed"
+    assert run.fixes_applied == [] and len(run.fixes_unresolved) == 1
+    assert run.fixes_unresolved[0].id == "fix-bad" and "placeholder" in run.fixes_unresolved[0].error
+    assert provider.calls == []
+    assert _units_by_msgid(repo)["Destroy %s targets"]["msgstr"] == old
+    saved = load_workspace(repo, "zh_CN").load_fix_requests()[0]
+    assert saved["status"] == "open" and "placeholder" in saved["error"]
+    assert run.translation_version == "2" and run.dist_file is None
+    assert "Unresolved (the previous translation was kept)" in render_report(run)
+
+
+def test_model_fix_retries_then_reports_unresolved(repo, pot_v1):
+    _full(repo, pot_v1)
+    idx = pot_index()["Destroy %s targets"]
+    old = _units_by_msgid(repo)["Destroy %s targets"]["msgstr"]
+    _add_fix_request(repo, {"id": "fix-bad-model", "msgid": "Destroy %s targets", "problem": "looks wrong"})
+    provider = FakeProvider(always_faults={idx: "drop_placeholder"})
+    run = _full(repo, pot_v1, provider)
+    assert run.status == "failed"
+    assert run.fixes_applied == [] and len(run.fixes_unresolved) == 1
+    assert "placeholder" in run.fixes_unresolved[0].error
+    assert run.requests == 2                      # initial model attempt + one validator-feedback retry
+    assert _units_by_msgid(repo)["Destroy %s targets"]["msgstr"] == old
+    saved = load_workspace(repo, "zh_CN").load_fix_requests()[0]
+    assert saved["status"] == "open" and "placeholder" in saved["error"]
+
+
+def test_provider_error_during_fix_request_fails_without_losing_old_translation(repo, pot_v1):
+    _full(repo, pot_v1)
+    old = _units_by_msgid(repo)["Start Mission"]["msgstr"]
+    _add_fix_request(repo, {"id": "fix-down", "msgid": "Start Mission", "problem": "looks wrong"})
+
+    class DownProvider(FakeProvider):
+        def translate(self, request):
+            raise ProviderError("endpoint down", retryable=False)
+
+    run = _full(repo, pot_v1, DownProvider())
+    assert run.status == "failed"
+    assert "provider error during fix request" in (run.error or "")
+    assert run.fixes_applied == [] and len(run.fixes_unresolved) == 1
+    assert _units_by_msgid(repo)["Start Mission"]["msgstr"] == old
+    saved = load_workspace(repo, "zh_CN").load_fix_requests()[0]
+    assert saved["status"] == "open" and "provider error" in saved["error"]
+
+
+def test_multiple_fix_requests_apply_clean_ones_and_fail_if_one_unresolved(repo, pot_v1):
+    _full(repo, pot_v1)
+    old_bad = _units_by_msgid(repo)["Destroy %s targets"]["msgstr"]
+    _add_fix_request(repo, {"id": "good", "msgid": "Start Mission", "translation": "【修正】Start Mission"})
+    _add_fix_request(repo, {"id": "bad", "msgid": "Destroy %s targets", "translation": "【坏】Destroy targets"})
+    run = _full(repo, pot_v1, FakeProvider())
+    assert run.status == "failed"
+    assert [f.id for f in run.fixes_applied] == ["good"]
+    assert [f.id for f in run.fixes_unresolved] == ["bad"]
+    units = _units_by_msgid(repo)
+    assert units["Start Mission"]["msgstr"] == "【修正】Start Mission"
+    assert units["Destroy %s targets"]["msgstr"] == old_bad
+    saved = {r["id"]: r for r in load_workspace(repo, "zh_CN").load_fix_requests()}
+    assert saved["good"]["status"] == "applied" and saved["good"]["applied_version"] == "3"
+    assert saved["bad"]["status"] == "open" and "placeholder" in saved["bad"]["error"]
+    assert (run.previous_version, run.translation_version) == ("2", "3")
+
+
+def test_inline_fix_request_applies_without_touching_fix_requests_file(repo, pot_v1):
+    _full(repo, pot_v1)
+    run = _full(repo, pot_v1, FakeProvider(), RunOptions(
+        fix_msgid="Start Mission", fix_translation="【内联】Start Mission"))
+    assert run.status == "updated"
+    assert [(f.id, f.origin, f.source) for f in run.fixes_applied] == [("inline", "inline", "explicit")]
+    assert _units_by_msgid(repo)["Start Mission"]["msgstr"] == "【内联】Start Mission"
+    ws = load_workspace(repo, "zh_CN")
+    assert not ws.fix_requests_path.exists()
+    assert run.translation_version == "3"
+    body = render_report(run)
+    assert "`inline` (inline, explicit)" in body
+
+
+def test_unknown_msgid_fix_request_is_unresolved(repo, pot_v1):
+    _full(repo, pot_v1)
+    _add_fix_request(repo, {"id": "missing", "msgid": "No such string", "problem": "looks wrong"})
+    run = _full(repo, pot_v1, FakeProvider())
+    assert run.status == "failed" and run.fixes_applied == []
+    assert "not found" in run.fixes_unresolved[0].error
+    saved = load_workspace(repo, "zh_CN").load_fix_requests()[0]
+    assert saved["status"] == "open" and "not found" in saved["error"]

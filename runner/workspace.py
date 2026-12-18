@@ -106,6 +106,32 @@ class Workspace:
     def save_config(self, cfg: dict) -> None:
         write_json(self.work / "config.json", cfg)
 
+    # -- fix requests -----------------------------------------------------
+    @property
+    def fix_requests_path(self) -> Path:
+        return self.work / "fix_requests.json"
+
+    def load_fix_requests(self) -> list[dict]:
+        its = self.fix_requests_path
+        if not its.is_file():
+            return []
+        data = read_json(its)
+        if isinstance(data, dict):
+            requests = data.get("requests", [])
+        elif isinstance(data, list):
+            requests = data
+        else:
+            raise ValueError(f"{its} must contain a JSON object with a 'requests' list")
+        if not isinstance(requests, list):
+            raise ValueError(f"{its}: 'requests' must be a list")
+        return [dict(item) for item in requests if isinstance(item, dict)]
+
+    def open_fix_requests(self) -> list[dict]:
+        return [r for r in self.load_fix_requests() if str(r.get("status", "open")) == "open"]
+
+    def save_fix_requests(self, requests: list[dict]) -> None:
+        write_json(self.fix_requests_path, {"requests": requests})
+
     # -- data -------------------------------------------------------------
     @property
     def units(self) -> list[dict]:

@@ -36,6 +36,8 @@ def render_report(run: LanguageRun) -> str:
         ("Repaired after validator feedback", f"{run.repaired}"),
         ("Repaired by validation pass", f"{run.validation_repaired}"),
         ("Auto-waived placeholders", f"{len(run.auto_waived)}"),
+        ("Fix requests applied", f"{len(run.fixes_applied)}"),
+        ("Fix requests unresolved", f"{len(run.fixes_unresolved)}"),
         ("Tokens in / out", f"{run.tokens_in} / {run.tokens_out}"),
         ("Model", f"`{run.model or '—'}` via `{run.provider or '—'}`"),
         ("Output catalogue", f"`{run.dist_file}`" if run.dist_file else "—"),
@@ -82,6 +84,38 @@ def render_report(run: LanguageRun) -> str:
         if len(run.auto_waived) > 50:
             lines.append(f"- ... and {len(run.auto_waived) - 50} more")
         lines.append("")
+
+    if run.fixes_applied or run.fixes_unresolved:
+        lines.append("### Fix requests")
+        lines.append("")
+        if run.fixes_applied:
+            lines.append("Applied:")
+            lines.append("")
+            for fx in run.fixes_applied:
+                old = fx.old.replace("\n", "\\n")
+                new = fx.new.replace("\n", "\\n")
+                src = fx.msgid.replace("\n", "\\n")
+                if len(old) > 90:
+                    old = old[:87] + "..."
+                if len(new) > 90:
+                    new = new[:87] + "..."
+                if len(src) > 110:
+                    src = src[:107] + "..."
+                lines.append(
+                    f"- `{fx.id}` ({fx.origin}, {fx.source}): `{old}` -> `{new}` for [{fx.i}] `{src}`"
+                )
+            lines.append("")
+            lines.append("")
+        if run.fixes_unresolved:
+            lines.append("Unresolved (the previous translation was kept):")
+            lines.append("")
+            for fx in run.fixes_unresolved:
+                src = fx.msgid.replace("\n", "\\n")
+                if len(src) > 110:
+                    src = src[:107] + "..."
+                lines.append(f"- `{fx.id}` ({fx.origin}): {fx.error} :: `{src}`")
+            lines.append("")
+            lines.append("")
 
     if run.fallbacks:
         lines.append("### Entries that fell back to English (needs a human)")

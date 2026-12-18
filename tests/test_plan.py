@@ -99,6 +99,44 @@ def test_plan_skips_disabled_language_in_matrix(repo, pot_v1, pot_v2):
     assert github_matrix(plan_all(repo, pot_v2))["include"][0]["lang"] == "zh_CN"
 
 
+def test_plan_schedules_existing_language_with_open_fix_requests(repo, pot_v1):
+    from runner.plan import render_plan
+    from runner.workspace import load_workspace
+
+    run_language(repo, "zh_CN", pot_v1, "0.7.6", FakeProvider(), logger=lambda *_: None)
+    ws = load_workspace(repo, "zh_CN")
+    ws.save_fix_requests([{"id": "1", "msgid": "Start Mission", "problem": "looks wrong", "status": "open"}])
+    plans = plan_all(repo, pot_v1)
+    assert plans[0].fix_requests == 1 and plans[0].pending == 0
+    assert github_matrix(plans) == {"include": [{"lang": "zh_CN", "language_name": "Simplified Chinese", "pending": 0}]}
+    table = render_plan(plans, pot_v1, "0.7.6")
+    assert "apply 1 fix request(s)" in table and "| Fix requests |" in table
+    # applied requests are not work
+    ws.save_fix_requests([{"id": "1", "msgid": "Start Mission", "status": "applied", "applied_version": "2"}])
+    plans = plan_all(repo, pot_v1)
+    assert plans[0].fix_requests == 0
+    assert github_matrix(plans) == {"include": []}
+
+
+def test_plan_new_language_fix_requests_need_manual_start(repo, pot_v1):
+    from runner.workspace import load_workspace
+
+    ws = load_workspace(repo, "zh_CN")
+    ws.save_fix_requests([{"id": "1", "msgid": "Start Mission", "problem": "looks wrong", "status": "open"}])
+    plans = plan_all(repo, pot_v1)
+    assert plans[0].is_new is True and plans[0].fix_requests == 1
+    assert github_matrix(plans) == {"include": []}
+
+
+def test_plan_inline_fix_lang_counts_as_work(repo, pot_v1):
+    run_language(repo, "zh_CN", pot_v1, "0.7.6", FakeProvider(), logger=lambda *_: None)
+    plans = plan_all(repo, pot_v1, inline_fix_lang="zh_CN")
+    assert plans[0].fix_requests == 1
+    assert github_matrix(plans)["include"][0]["lang"] == "zh_CN"
+    with pytest.raises(ValueError, match="fix-lang"):
+        plan_all(repo, pot_v1, ["zh_CN"], inline_fix_lang="ja")
+
+
 def test_plan_discovers_multiple_languages(repo, tmp_path, pot_v1):
     make_repo(tmp_path, lang="ja")  # adds translations/ndiv_translation_ja next to the zh_CN workspace
     assert discover_languages(repo) == ["ja", "zh_CN"]

@@ -70,8 +70,54 @@ Actions → **Localise** → Run workflow:
 | `translation_version` | `""` | output label; a strictly increasing integer (empty = next integer in this workspace) |
 | `provider` | `openai_compat` | `fake` for a free offline run |
 | `dry_run` | `false` | translate but never push or open PRs |
+| `fix_msgid` | `""` | inline fix request: exact English `msgid`; set `languages` to exactly one language code |
+| `fix_problem` | `""` | inline fix request: what is wrong / how it should read (optional with `fix_translation`) |
+| `fix_translation` | `""` | inline fix request: exact replacement translation (optional; empty = let the model rewrite it) |
 
 First real test: `provider: fake`, `dry_run: true` (no API calls, no changes), then a real run.
+
+## Fixing an existing string
+
+Ad-hoc review notes ("this string looks wrong", optionally with the wording it should have) go through
+the same pipeline as new POT entries. There are two capture methods:
+
+1. **Fix-request file** — append an open request to `translations/ndiv_translation_<lang>/work/fix_requests.json`
+   and push to `main`; the `Localise` workflow triggers on changes to that file:
+
+   ```json
+   {"requests": [{"id": "2026-12-18-001", "msgid": "Destroy %s targets",
+                  "problem": "reviewer says this reads wrong", "translation": null, "status": "open"}]}
+   ```
+
+   `msgid` is the exact English source (stable across POT versions, not the POT index). Set
+   `translation` to apply an explicit replacement verbatim, or leave it `null` to have the model
+   retranslate with the current translation + `problem` (validator feedback still retries it).
+   The `.opencode/skills/ndiv-fix-string/` skill helps an agent locate the `msgid` and write the request.
+
+2. **Inline manual dispatch** — Actions → **Localise** → Run workflow with `languages=<one code>` (e.g. `ja`),
+   `fix_msgid`, optional `fix_problem` and/or `fix_translation`. Nothing is committed by hand; the fix and
+   its report land in the language PR.
+
+What the run does:
+
+- `plan` counts open requests (and an inline request) as work and schedules the language even when there are
+  0 pending POT entries and 0 validation errors. Fix requests do not bypass the new-language manual-start gate.
+- Explicit fixes and accepted model fixes are applied through `repair-map` (so the validator checks them) to
+  the existing unit, then the normal export/validate/validation-repair flow runs.
+- A fix that fails validation or lookup keeps the **old** translation, is reported as unresolved with the
+  reason, and makes the run `failed` (draft PR) until the request is fixed or removed. A clean fix bumps the
+  integer `translation_version` and produces a ready PR.
+- Applied file requests are marked `"status": "applied"` with `applied_version` and `applied_by`
+  (`explicit` or `model`); unresolved ones stay `open` with an `error`. Inline requests are recorded in the
+  report/PR body only. The PR report has a **Fix requests** section (old → new, unresolved reasons).
+
+### User issue intake
+
+`.github/ISSUE_TEMPLATE/localisation-fix.yml` is the public issue form: language dropdown, required
+screenshot of the in-game text, optional "What should it be?", and optional context. Issues are an **intake
+queue only** — a human reviews every request, then asks an agent to process it using
+`.opencode/skills/ndiv-fix-issue/` (which locates the string from the screenshot/text and submits it via one of
+the two capture methods above). Issues are never passed to the translation workflow automatically.
 
 ## Languages
 
@@ -144,7 +190,9 @@ Environment for real runs (flags `--model`, `--base-url`, `--provider` override 
   `vM.m.p` values migrate through their patch number (`v1.0.2` → `3`), and existing numeric versions in
   `dist/`/`releases/` raise the baseline so a new output never reuses an old number. `placeholder_exceptions`
   gains any auto-waived indices.
-- `work/maps/validation_repair.json` — last map used by the validation repair pass (audit trail).
+- `work/maps/validation_repair.json` — last map used by the validation repair / fix-request pass (audit trail).
+- `work/fix_requests.json` — present only when fix requests exist; applied/unresolved requests update their
+  `status`/`error`/`applied_version` fields in the language PR.
 
 PR branch: `loc/<lang>/<game-version>`, reused on re-runs of the same POT so a fixed re-run updates the open PR.
 Labels `localisation` and `lang:<code>` are created and added (best effort).
@@ -159,16 +207,20 @@ translations/
   ndiv_translation_ja/    Japanese workspace (binding glossary, profile, units, audit trail)
   ndiv_translation_zh_TW/ Traditional Chinese workspace
   ndiv_translation_la/    Latin workspace (scaffold; glossary/profile/terms still draft)
+.github/ISSUE_TEMPLATE/
+  localisation-fix.yml    user fix-request issue form (screenshot + optional correction; human-reviewed intake)
 .opencode/skills/
   ndiv-add-language/      project skill for onboarding a new language (scaffold + verify scripts, templates, guides)
+  ndiv-fix-string/        project skill: submit a fix request (fix_requests.json or inline dispatch)
+  ndiv-fix-issue/         project skill: turn a reviewed fix-request issue into a fix request
 runner/
   cli.py              python -m runner plan | run
-  plan.py             discover languages, count pending entries in scratch copies, matrix + markdown summary
-  workspace.py        workspace access, shared tools/ndiv_loc.py subprocess wrapper, POT install/archive
+  plan.py             discover languages, count pending entries / fix requests in scratch copies, matrix + summary
+  workspace.py        workspace access, shared tools/ndiv_loc.py subprocess wrapper, POT install/archive, fix_requests.json
   pot.py              version derivation and bump
   prompt.py           static system prompt (brief, glossary, speaker map, profile, term checks) + batch payload
   batching.py         token-bounded batching inside a chunk
-  translate.py        per-language pipeline, per-chunk repair/fallback loop, whole-catalogue validation repair
+  translate.py        per-language pipeline, per-chunk repair/fallback loop, validation repair, fix requests
   placeholders.py     grammar-only placeholder classification (auto-waive policy)
   providers/          base contract + JSON parser, openai_compat.py, fake.py
   models.py           result dataclasses

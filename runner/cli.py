@@ -64,7 +64,10 @@ def cmd_plan(args) -> int:
     pot = Path(args.pot)
     if not pot.is_absolute():
         pot = repo / pot
-    plans = plan_all(repo, pot, _split_languages(args.languages), allow_new=args.start_new)
+    plans = plan_all(
+        repo, pot, _split_languages(args.languages),
+        allow_new=args.start_new, inline_fix_lang=args.fix_lang or None,
+    )
     for p in plans:
         flags = []
         if p.is_new:
@@ -73,7 +76,8 @@ def cmd_plan(args) -> int:
             flags.append("disabled")
         suffix = f" [{'; '.join(flags)}]" if flags else ""
         _log(f"plan: {p.lang} ({p.language_name}): pending={p.pending} "
-             f"translated={p.translated}/{p.player_total} version={p.translation_version}{suffix}")
+             f"translated={p.translated}/{p.player_total} version={p.translation_version}"
+             f"{f' fix_requests={p.fix_requests}' if p.fix_requests else ''}{suffix}")
     matrix = github_matrix(plans)
     payload = {"pot": str(pot), "plans": [p.to_dict() for p in plans], "matrix": matrix}
     if args.out:
@@ -101,6 +105,8 @@ def cmd_run(args) -> int:
         pot = repo / pot
     if not pot.is_file():
         raise FileNotFoundError(f"POT not found: {pot}")
+    if (args.fix_problem or args.fix_translation) and not args.fix_msgid:
+        raise ValueError("--fix-problem and --fix-translation require --fix-msgid")
     pot_version = args.pot_version or derive_pot_version(pot)
     provider = make_provider(args.provider, args.lang, args.model, args.base_url)
     concurrency = args.concurrency or int(os.environ.get("LLM_CONCURRENCY", "3") or 3)
@@ -110,6 +116,9 @@ def cmd_run(args) -> int:
         translation_version=args.translation_version,
         concurrency=concurrency,
         max_repair_rounds=args.max_repair_rounds,
+        fix_msgid=args.fix_msgid,
+        fix_problem=args.fix_problem or "",
+        fix_translation=args.fix_translation,
     )
     run = run_language(repo, args.lang, pot, pot_version, provider, options, logger=_log)
     if run.status != "up_to_date":
@@ -152,6 +161,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--languages", help="comma/space separated language filter")
     p.add_argument("--start-new", action="store_true",
                    help="manually start brand-new languages named in --languages (ignored without an explicit selection)")
+    p.add_argument("--fix-lang", help="language with a manual inline fix request; counts as fix work")
     p.add_argument("--out", help="write the plan JSON here")
     p.add_argument("--summary", help="write a markdown plan table here (for the job summary)")
     p.add_argument("--pot-version", help="game version label shown in the summary (optional)")
@@ -172,6 +182,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--base-url", help="LLM base URL (openai_compat); default: $LLM_BASE_URL[_<LANG>]")
     p.add_argument("--concurrency", type=int, help="chunks translated in parallel (default: $LLM_CONCURRENCY or 3)")
     p.add_argument("--max-repair-rounds", type=int, default=3)
+    p.add_argument("--fix-msgid", help="inline fix request: exact English msgid of the string to fix")
+    p.add_argument("--fix-problem", help="inline fix request: what is wrong with the current translation")
+    p.add_argument("--fix-translation", help="inline fix request: exact replacement translation (skips the model)")
     p.add_argument("--base-branch", default="main")
     p.add_argument("--report-dir", help="where to write <lang>.md and <lang>.json (default: .loc-auto/reports)")
     p.add_argument("--github-output", help="append status/pr_url/... to this $GITHUB_OUTPUT file")
