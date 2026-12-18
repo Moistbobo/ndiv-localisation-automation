@@ -2,119 +2,1439 @@
  "batch": "i01",
  "entries": [
   {
-   "i": 336,
-   "msgid": "MISSION PARAMETERS  作戦諸元",
-   "translation": "作戦諸元"
+   "i": 36,
+   "msgid": "paste your key, if it needs one",
+   "translation": "キーが必要な場合は貼り付けてください"
   },
   {
-   "i": 356,
-   "msgid": "R  READY TO SORTIE: %s",
-   "translation": "R  出撃準備完了：%s"
+   "i": 86,
+   "msgid": "%s'S GPU SETTINGS AT MOST (YOURS: %s)",
+   "translation": "%s の GPU 設定を上限（あなた: %s）"
   },
   {
-   "i": 961,
-   "msgid": "TYPE-65 AWAY",
-   "translation": "TYPE-65 投擲"
+   "i": 94,
+   "msgid": "Integrated graphics (%s): the test flies %s's GPU settings at most before it checks its pick, so the chip isn't overloaded by the test.%s",
+   "translation": "内蔵グラフィック（%s）：テストは選択を確認する前に最大でも %s の GPU 設定で実行されるため、チップがテストで過負荷になりません。%s"
   },
   {
-   "i": 2181,
-   "msgid": "Click: crack it open and sip it.",
-   "translation": "クリック：開封して一口飲む。"
+   "i": 95,
+   "msgid": " Your own settings weren't flown: their BEFORE is predicted.",
+   "translation": " あなた自身の設定は実行されていません。その BEFORE は予測値です。"
   },
   {
-   "i": 2565,
-   "msgid": "THE SUPPORT NEEDS BOTH HANDS: %s NOW HOLDS THE %s",
-   "translation": "支援には両手が必要：%s が %s を装備"
+   "i": 96,
+   "msgid": "The game crashed or froze in an earlier test on this graphics card, at %s (pass %d): this one, and the pick, stay at %s's GPU settings or lighter.%s",
+   "translation": "このグラフィックカードでの以前のテストで、%s（パス %d）でゲームがクラッシュまたはフリーズしました。今回と選択は %s の GPU 設定かそれ以下に抑えられます。%s"
   },
   {
-   "i": 2652,
-   "msgid": "BOARD",
-   "translation": "作戦板"
+   "i": 97,
+   "msgid": "PASS 1 flies your current settings (%s).",
+   "translation": "パス 1 は現在の設定（%s）で実行します。"
+  },
+  {
+   "i": 98,
+   "msgid": "this PC has integrated graphics",
+   "translation": "この PC は内蔵グラフィックです"
+  },
+  {
+   "i": 99,
+   "msgid": "PASS 1 flies %s's GPU settings, lighter than yours (%s): %s.",
+   "translation": "パス 1 は %s の GPU 設定（あなたの設定 %s より軽い）で実行します：%s。"
+  },
+  {
+   "i": 118,
+   "msgid": "TREE DESTRUCTION RANGE (CPU) 300 M: the CPU holds %d fps with it too.",
+   "translation": "樹木破壊範囲（CPU）300 M：これでも CPU は %d fps を維持します。"
+  },
+  {
+   "i": 119,
+   "msgid": "TREE DESTRUCTION RANGE (CPU) 160 M: the CPU can't spare the extra for 300 M.",
+   "translation": "樹木破壊範囲（CPU）160 M：300 M に割く余力が CPU にありません。"
+  },
+  {
+   "i": 136,
+   "msgid": "%s PASS 2 flies a probe: lighter or heavier GPU settings, to tell what your CPU and your graphics card each cost. PASS 3 flies the settings it picked, to check them: if they run slower than predicted, it picks lighter ones. All run uncapped.",
+   "translation": "%s パス 2 はプローブを実行します。GPU 設定を軽くしたり重くしたりして、CPU とグラフィックカードがそれぞれどれだけ負荷になるかを調べます。パス 3 は選んだ設定で実行して確認し、予測より遅ければもっと軽い設定を選びます。すべて上限なしで実行します。"
+  },
+  {
+   "i": 146,
+   "msgid": "BEFORE  your settings (%s), %s",
+   "translation": "BEFORE  あなたの設定（%s）、%s"
+  },
+  {
+   "i": 168,
+   "msgid": ", %d sorties",
+   "translation": "、出撃 %d 回"
+  },
+  {
+   "i": 175,
+   "msgid": "%d kills",
+   "translation": "%d 機撃破"
+  },
+  {
+   "i": 181,
+   "msgid": "(see them on the uniform display in your quarters)",
+   "translation": "（自室の制服ディスプレイで確認できます）"
+  },
+  {
+   "i": 200,
+   "msgid": "%s, %s (sortie %d)",
+   "translation": "%s、%s（出撃 %d）"
+  },
+  {
+   "i": 654,
+   "msgid": "%s (%d left)",
+   "translation": "%s（残り %d）"
+  },
+  {
+   "i": 835,
+   "msgid": "*crushes the empty can*",
+   "translation": "*空き缶を潰す*"
+  },
+  {
+   "i": 836,
+   "msgid": "*crumples the empty packet*",
+   "translation": "*空き袋をくしゃくしゃにする*"
+  },
+  {
+   "i": 966,
+   "msgid": "%s after the sortie: new sortie     %s: close",
+   "translation": "%s 出撃後：新しい出撃     %s：閉じる"
+  },
+  {
+   "i": 980,
+   "msgid": "return cut",
+   "translation": "返し斬り"
+  },
+  {
+   "i": 983,
+   "msgid": "TYPE-65 KNIFE   [%s] SLASH / SLASH / STAB   [5] SHEATHE",
+   "translation": "TYPE-65 KNIFE   [%s] 斬り / 斬り / 突き   [5] 納刀"
+  },
+  {
+   "i": 1042,
+   "msgid": "couldn't copy it into %s",
+   "translation": "%s にコピーできませんでした"
+  },
+  {
+   "i": 1044,
+   "msgid": "couldn't save it as %s",
+   "translation": "%s として保存できませんでした"
+  },
+  {
+   "i": 1045,
+   "msgid": "there's a mistake in %s: fix or delete it first",
+   "translation": "%s に誤りがあります。先に修正するか削除してください"
+  },
+  {
+   "i": 1046,
+   "msgid": "couldn't save it in %s",
+   "translation": "%s に保存できませんでした"
+  },
+  {
+   "i": 1054,
+   "msgid": "custom pilot",
+   "translation": "カスタムパイロット"
+  },
+  {
+   "i": 1056,
+   "msgid": "left upper arm",
+   "translation": "左上腕"
+  },
+  {
+   "i": 1057,
+   "msgid": "left forearm",
+   "translation": "左前腕"
+  },
+  {
+   "i": 1058,
+   "msgid": "left hand",
+   "translation": "左手"
+  },
+  {
+   "i": 1059,
+   "msgid": "right upper arm",
+   "translation": "右上腕"
+  },
+  {
+   "i": 1060,
+   "msgid": "right forearm",
+   "translation": "右前腕"
+  },
+  {
+   "i": 1061,
+   "msgid": "right hand",
+   "translation": "右手"
+  },
+  {
+   "i": 1062,
+   "msgid": "left thigh",
+   "translation": "左太もも"
+  },
+  {
+   "i": 1063,
+   "msgid": "left shin",
+   "translation": "左すね"
+  },
+  {
+   "i": 1064,
+   "msgid": "left foot",
+   "translation": "左足"
+  },
+  {
+   "i": 1065,
+   "msgid": "right thigh",
+   "translation": "右太もも"
+  },
+  {
+   "i": 1066,
+   "msgid": "right shin",
+   "translation": "右すね"
+  },
+  {
+   "i": 1067,
+   "msgid": "right foot",
+   "translation": "右足"
+  },
+  {
+   "i": 1068,
+   "msgid": "the file can't be opened",
+   "translation": "ファイルを開けません"
+  },
+  {
+   "i": 1069,
+   "msgid": "the file is over %d MB",
+   "translation": "ファイルが %d MB を超えています"
+  },
+  {
+   "i": 1070,
+   "msgid": "it's compressed (%s): export it without",
+   "translation": "圧縮されています（%s）：圧縮せずにエクスポートしてください"
+  },
+  {
+   "i": 1071,
+   "msgid": "there's no model in it",
+   "translation": "モデルが入っていません"
+  },
+  {
+   "i": 1072,
+   "msgid": "it has no skeleton (it has to be rigged as a person)",
+   "translation": "スケルトンがありません（人型としてリグ付けする必要があります）"
+  },
+  {
+   "i": 1073,
+   "msgid": "no bone found for: %s",
+   "translation": "次のボーンが見つかりません：%s"
+  },
+  {
+   "i": 1074,
+   "msgid": "it isn't standing upright in its rest pose",
+   "translation": "レストポーズで直立していません"
+  },
+  {
+   "i": 1075,
+   "msgid": "it has %d triangles: %d is the most",
+   "translation": "三角形が %d あります：最大は %d です"
+  },
+  {
+   "i": 1082,
+   "msgid": "can't be used: %s",
+   "translation": "使用できません：%s"
+  },
+  {
+   "i": 1214,
+   "msgid": "\"calibre\" must be millimetres, over 0 and under 1000: left out",
+   "translation": "「calibre」はミリメートル単位で 0 より大きく 1000 未満でなければなりません：除外されました"
+  },
+  {
+   "i": 1215,
+   "msgid": "\"calibre\" must be a number of millimetres or a few letters: left out",
+   "translation": "「calibre」はミリメートルの数値か数文字でなければなりません：除外されました"
+  },
+  {
+   "i": 1474,
+   "msgid": "FORMATION LOCK ENABLED   [F]",
+   "translation": "編隊ロック 有効   [F]"
+  },
+  {
+   "i": 1475,
+   "msgid": "FORMATION LOCK DISABLED   [F]",
+   "translation": "編隊ロック 無効   [F]"
+  },
+  {
+   "i": 1618,
+   "msgid": "TREE DESTRUCTION RANGE (CPU)",
+   "translation": "樹木破壊範囲（CPU）"
+  },
+  {
+   "i": 1619,
+   "msgid": "How far from you trees can be shot down. 300 M lets you bring down woods further out, but costs more CPU in big fights. 160 M is how it worked before 0.7.8. SHARP and NATIVE use 300 M, the other presets 160 M. Unlike the other CPU options, this one changes the fight, not just the look.",
+   "translation": "自分からどれだけ離れた樹木まで撃ち倒せるかの距離。300 M にするとより遠くの森も倒せるようになるが、大規模な戦闘では CPU 負荷が増える。160 M は 0.7.8 以前と同じ動作。SHARP と NATIVE は 300 M、その他のプリセットは 160 M。他の CPU オプションと違い、これは見た目だけでなく戦闘そのものを変える。"
+  },
+  {
+   "i": 1717,
+   "msgid": "VIEW ONLY",
+   "translation": "表示のみ"
+  },
+  {
+   "i": 1718,
+   "msgid": "VIEW + HUD",
+   "translation": "表示 + HUD"
+  },
+  {
+   "i": 1734,
+   "msgid": "PERFORMANCE: CPU  (looks only, except tree destruction)",
+   "translation": "パフォーマンス：CPU  （見た目のみ、樹木破壊を除く）"
+  },
+  {
+   "i": 1742,
+   "msgid": "OPENGL, as this graphics card can start neither",
+   "translation": "OPENGL（このグラフィックカードではどちらも起動できないため）"
+  },
+  {
+   "i": 1812,
+   "msgid": "no password",
+   "translation": "パスワードなし"
+  },
+  {
+   "i": 1831,
+   "msgid": "set up",
+   "translation": "設定済み"
+  },
+  {
+   "i": 1832,
+   "msgid": "not set up",
+   "translation": "未設定"
+  },
+  {
+   "i": 1857,
+   "msgid": "the router refused (code %d)",
+   "translation": "ルーターが拒否しました（コード %d）"
+  },
+  {
+   "i": 2206,
+   "msgid": "(click to hand the papers over)",
+   "translation": "（クリックして書類を渡す）"
+  },
+  {
+   "i": 2208,
+   "msgid": "the photo on the shelf",
+   "translation": "棚の上の写真"
+  },
+  {
+   "i": 2210,
+   "msgid": "the radio",
+   "translation": "ラジオ"
+  },
+  {
+   "i": 2229,
+   "msgid": "unpack your bag into the wardrobe",
+   "translation": "バッグの中身をクローゼットにしまう"
+  },
+  {
+   "i": 2230,
+   "msgid": "the view",
+   "translation": "景色"
+  },
+  {
+   "i": 2239,
+   "msgid": "go to bed",
+   "translation": "ベッドに入る"
+  },
+  {
+   "i": 2350,
+   "msgid": "QUARTERS %02d: ITS PILOT ISN'T ON THE BASE. CLEAR IT OUT?",
+   "translation": "居室 %02d：担当パイロットは基地に不在。片付ける？"
+  },
+  {
+   "i": 2351,
+   "msgid": "QUARTERS %02d: ANOTHER PILOT'S ROOM.",
+   "translation": "居室 %02d：別のパイロットの部屋。"
+  },
+  {
+   "i": 2362,
+   "msgid": "Quarters %02d: another pilot's room.",
+   "translation": "居室 %02d：別のパイロットの部屋。"
+  },
+  {
+   "i": 2506,
+   "msgid": "   (not bound)",
+   "translation": "   （未割り当て）"
+  },
+  {
+   "i": 2539,
+   "msgid": "%s BREACHED",
+   "translation": "%s 突破"
+  },
+  {
+   "i": 2540,
+   "msgid": "%s SEVERED - TANK LOST",
+   "translation": "%s 切断 - タンク喪失"
+  },
+  {
+   "i": 2541,
+   "msgid": "%s DESTROYED",
+   "translation": "%s 破壊"
+  },
+  {
+   "i": 2682,
+   "msgid": "MY LIVERIES",
+   "translation": "マイリバリー"
+  },
+  {
+   "i": 2683,
+   "msgid": "Delete this livery",
+   "translation": "このリバリーを削除"
   },
   {
    "i": 2684,
-   "msgid": "VEND  ",
-   "translation": "購入  "
+   "msgid": "name this livery",
+   "translation": "このリバリーに名前を付ける"
   },
   {
-   "i": 3265,
-   "msgid": "ENEMY TSF %s   %.0f / %.0f",
-   "translation": "敵 TSF %s   %.0f / %.0f"
+   "i": 2685,
+   "msgid": "REPLACE",
+   "translation": "置き換え"
   },
   {
-   "i": 3266,
-   "msgid": "BLOCKED",
-   "translation": "防御"
+   "i": 2686,
+   "msgid": "REPLACED:  %s",
+   "translation": "置き換えました：  %s"
   },
   {
-   "i": 3267,
-   "msgid": "HIT",
-   "translation": "命中"
+   "i": 2687,
+   "msgid": "SAVED:  %s",
+   "translation": "保存：  %s"
   },
   {
-   "i": 3288,
-   "msgid": "AUTO-CONFIGURE GRAPHICS",
-   "translation": "グラフィック自動設定"
+   "i": 2688,
+   "msgid": "%d LIVERIES AT MOST: DELETE ONE FIRST",
+   "translation": "塗装は最大 %d 件：先に1つ削除"
   },
   {
-   "i": 3289,
-   "msgid": "A ~2 minute test flight that measures this PC, then picks the best graphics settings for a steady frame rate.\nNothing is saved until you press APPLY.",
-   "translation": "この PC を計測する約2分のテスト飛行を行い、安定したフレームレートになる最適なグラフィック設定を選びます。\n「適用」を押すまで何も保存されません。"
+   "i": 2689,
+   "msgid": "PRESS X AGAIN TO DELETE:  %s",
+   "translation": "削除するには X をもう一度押す：  %s"
   },
   {
-   "i": 3290,
-   "msgid": "MODS",
-   "translation": "MOD"
+   "i": 2690,
+   "msgid": "DELETED:  %s",
+   "translation": "削除：  %s"
   },
   {
-   "i": 3291,
-   "msgid": "CREDITS",
-   "translation": "クレジット"
+   "i": 2797,
+   "msgid": "slow, heavy,\nbuilt to soak",
+   "translation": "遅く、重く、\n耐えるための設計"
   },
   {
-   "i": 3292,
-   "msgid": "ABOUT / LEGAL",
-   "translation": "このゲームについて / 法的情報"
+   "i": 2800,
+   "msgid": "lighter,\ndodge, don't soak",
+   "translation": "軽く、\n回避して耐えない"
   },
   {
-   "i": 3311,
-   "msgid": "Every setting back to how it was when you first started the game. It asks first.",
-   "translation": "すべての設定をゲーム開始時の状態に戻します。実行前に確認します。"
+   "i": 2803,
+   "msgid": "avionics, data link,\nclose combat",
+   "translation": "アビオニクス、データリンク、\n近接戦闘"
   },
   {
-   "i": 3317,
-   "msgid": "Put every setting back to how it was when you first started the game? That's graphics, audio, gameplay, the HUD, your keys and the controller.\n\nYour pilots, mods, hosting details, saved servers and AI chat setup stay as they are.",
-   "translation": "すべての設定をゲーム開始時の状態に戻しますか？対象はグラフィック、オーディオ、ゲームプレイ、HUD、キー設定、コントローラーです。\n\nパイロット、MOD、ホスト設定、保存したサーバー、AI チャット設定はそのまま残ります。"
+   "i": 2827,
+   "msgid": "joint war effort",
+   "translation": "共同戦争遂行"
+  },
+  {
+   "i": 2829,
+   "msgid": "eastern front line",
+   "translation": "東部前線"
+  },
+  {
+   "i": 2833,
+   "msgid": "fighting in exile",
+   "translation": "亡命先での戦い"
+  },
+  {
+   "i": 2834,
+   "msgid": "fast, low, getting there",
+   "translation": "速く、低く、目的地へ"
+  },
+  {
+   "i": 2835,
+   "msgid": "legs, units, hops: fighting",
+   "translation": "脚、ユニット、跳躍：戦闘"
+  },
+  {
+   "i": 2845,
+   "msgid": "boost back on below a third",
+   "translation": "3分の1未満でブースト再開"
+  },
+  {
+   "i": 2847,
+   "msgid": "burned by: hover, pushing, dashes, climbs",
+   "translation": "消費：ホバー、押し込み、ダッシュ、上昇"
+  },
+  {
+   "i": 2854,
+   "msgid": "arms safe + pintles out",
+   "translation": "武装：安全装置 ON ＋ ピントル展開"
+  },
+  {
+   "i": 2855,
+   "msgid": "= pintles only",
+   "translation": "= ピントルのみ"
+  },
+  {
+   "i": 2870,
+   "msgid": "room sealed, name on the wall",
+   "translation": "部屋は封鎖され、壁に名が残る"
+  },
+  {
+   "i": 2977,
+   "msgid": "is busy at another game",
+   "translation": "別のゲームで対戦中"
+  },
+  {
+   "i": 3241,
+   "msgid": "the land: towns, farms, forests",
+   "translation": "大地：町、農場、森林"
+  },
+  {
+   "i": 3243,
+   "msgid": "the wing",
+   "translation": "編隊"
+  },
+  {
+   "i": 3244,
+   "msgid": "cockpit and weapons",
+   "translation": "コックピットと武装"
+  },
+  {
+   "i": 3245,
+   "msgid": "ground detail and farm fields",
+   "translation": "地上のディテールと農地"
+  },
+  {
+   "i": 3246,
+   "msgid": "waiting for the workers",
+   "translation": "ワーカーを待機中"
+  },
+  {
+   "i": 3247,
+   "msgid": "instruments and orders",
+   "translation": "計器と命令"
+  },
+  {
+   "i": 3248,
+   "msgid": "the sortie plan and the radio",
+   "translation": "出撃計画と無線"
+  },
+  {
+   "i": 3250,
+   "msgid": "PINTLE AUTO: ON, THEY PICK AND FIRE",
+   "translation": "ピントル自動：ON、自動選択して射撃"
+  },
+  {
+   "i": 3251,
+   "msgid": "PINTLE AUTO: OFF, ON THE TRIGGERS",
+   "translation": "ピントル自動：OFF、引き金は手動"
+  },
+  {
+   "i": 3256,
+   "msgid": "JUMP MODE: TSF FOREFRONT STYLE   [9]",
+   "translation": "跳躍モード：TSF FOREFRONT 方式   [9]"
+  },
+  {
+   "i": 3257,
+   "msgid": "JUMP MODE: STANDARD   [9]",
+   "translation": "跳躍モード：標準   [9]"
   },
   {
    "i": 3318,
-   "msgid": "Every setting is back to its default.",
-   "translation": "すべての設定が既定値に戻りました。"
+   "msgid": "BACK TO THE MAIN MENU",
+   "translation": "メインメニューへ戻る"
   },
   {
    "i": 3319,
-   "msgid": "\n\nRestart the game to finish: the renderer only changes when it starts.",
-   "translation": "\n\n完了するにはゲームを再起動してください。レンダラーは起動時にのみ切り替わります。"
+   "msgid": "RETURNING TO BASE",
+   "translation": "基地へ帰投"
   },
   {
-   "i": 3320,
-   "msgid": "RESET EVERYTHING",
-   "translation": "すべてリセット"
+   "i": 3332,
+   "msgid": "SENSOR FEED OFF  映像停止   [%s]",
+   "translation": "センサー映像 OFF  映像停止   [%s]"
   },
   {
-   "i": 4283,
-   "msgid": "AUDIO",
-   "translation": "オーディオ"
+   "i": 3333,
+   "msgid": "SENSOR FEED ON   [%s]",
+   "translation": "センサー映像 ON   [%s]"
   },
   {
-   "i": 4284,
-   "msgid": "Volume, music, voices and subtitles.",
-   "translation": "音量、音楽、音声、字幕。"
+   "i": 3390,
+   "msgid": "CAMPAIGN",
+   "translation": "キャンペーン"
   },
   {
-   "i": 4289,
-   "msgid": "GAMEPLAY",
-   "translation": "ゲームプレイ"
+   "i": 3391,
+   "msgid": "SORTIES",
+   "translation": "出撃"
+  },
+  {
+   "i": 3424,
+   "msgid": "\nIt was running on DIRECTX 12, so the game will use VULKAN from the next start\n(SETTINGS > GRAPHICS > RENDERER).",
+   "translation": "\nDIRECTX 12 で動作していたため、次回起動から VULKAN を使用します\n（設定 > グラフィック > レンダラー）。"
+  },
+  {
+   "i": 3466,
+   "msgid": "Needs your own pilot: make one on PILOT AND WING, or at the base (SORTIES). Scenes fly the standard fit.",
+   "translation": "自分のパイロットが必要：PILOT AND WING で作成するか、基地（出撃）で作成してください。シーンでは標準装備で飛行します。"
+  },
+  {
+   "i": 3469,
+   "msgid": "PILOT   %s",
+   "translation": "パイロット   %s"
+  },
+  {
+   "i": 3470,
+   "msgid": "(none yet)",
+   "translation": "（未登録）"
+  },
+  {
+   "i": 3472,
+   "msgid": "Slot %d is empty: SORTIES signs up a new pilot.",
+   "translation": "スロット %d は空き：出撃で新しいパイロットを登録します。"
+  },
+  {
+   "i": 3473,
+   "msgid": "No pilot of your own yet: SORTIES signs one up.",
+   "translation": "まだ自分のパイロットがいない：出撃で登録できる。"
+  },
+  {
+   "i": 3474,
+   "msgid": "// CAMPAIGN",
+   "translation": "// キャンペーン"
+  },
+  {
+   "i": 3475,
+   "msgid": "FLY THE PROLOGUE AGAIN",
+   "translation": "プロローグをもう一度プレイ"
+  },
+  {
+   "i": 3476,
+   "msgid": "CONTINUE",
+   "translation": "続きから"
+  },
+  {
+   "i": 3477,
+   "msgid": "PRESS AGAIN: START OVER",
+   "translation": "もう一度押す：最初からやり直し"
+  },
+  {
+   "i": 3478,
+   "msgid": "NEW GAME",
+   "translation": "はじめから"
+  },
+  {
+   "i": 3479,
+   "msgid": "Finished: the story goes as far as FIREFLIES for now. More of it comes in a later update.",
+   "translation": "クリア：ストーリーは今のところ FIREFLIES まで。続きは今後のアップデートで追加される。"
+  },
+  {
+   "i": 3480,
+   "msgid": "You are Cadet Yuma Kirishima of Hotaru Flight. Next: %s.",
+   "translation": "あなたは Hotaru 小隊の候補生 Yuma Kirishima。次：%s。"
+  },
+  {
+   "i": 3481,
+   "msgid": "You play Cadet Yuma Kirishima of Hotaru Flight. It has its own character and base: your sortie pilots aren't in it.",
+   "translation": "プレイするのは Hotaru 小隊の候補生 Yuma Kirishima。独自のキャラクターと基地があり、自分の出撃パイロットは登場しない。"
+  },
+  {
+   "i": 3487,
+   "msgid": "The game is running from inside its .zip.\nUnzip it to a folder first, or your RENDERER and RENDER THREAD choices won't be kept.",
+   "translation": "ゲームは .zip の中から実行されている。\n先にフォルダへ展開しないと、RENDERER と RENDER THREAD の設定は保存されない。"
+  },
+  {
+   "i": 3488,
+   "msgid": "Your graphics card stopped responding last time.\nA lower preset in GRAPHICS or a newer graphics driver may help.",
+   "translation": "前回、グラフィックカードが応答を停止した。\nGRAPHICS のプリセットを下げるか、新しいグラフィックドライバーにすると改善するかもしれない。"
+  },
+  {
+   "i": 3489,
+   "msgid": "On an AMD card, SETTINGS > GRAPHICS > RENDERER: VULKAN may help too.",
+   "translation": "AMD のカードでは、SETTINGS > GRAPHICS > RENDERER を VULKAN にすると効果があるかもしれない。"
+  },
+  {
+   "i": 3490,
+   "msgid": "Your graphics card (%s) can't run DIRECTX 12 or VULKAN,\nso the game is using OpenGL, where the world can look broken or black.\nA newer graphics driver may help. If not, the card is too old:\nthe game needs a GeForce GTX 600, Radeon HD 7000, Intel 2015 or newer.",
+   "translation": "グラフィックカード（%s）は DIRECTX 12 も VULKAN も実行できないため、\nゲームは OpenGL を使用している。OpenGL では世界が乱れて見えたり真っ黒になったりすることがある。\n新しいグラフィックドライバーで改善するかもしれない。それでもだめならカードが古すぎる：\nゲームには GeForce GTX 600、Radeon HD 7000、Intel 2015 以降が必要。"
+  },
+  {
+   "i": 3491,
+   "msgid": "AMD",
+   "translation": "AMD"
+  },
+  {
+   "i": 3492,
+   "msgid": "RADEON",
+   "translation": "RADEON"
+  },
+  {
+   "i": 3493,
+   "msgid": "ATI ",
+   "translation": "ATI "
+  },
+  {
+   "i": 3505,
+   "msgid": "%s OFF",
+   "translation": "%sオフ"
+  },
+  {
+   "i": 3509,
+   "msgid": "ASSIST OFF",
+   "translation": "アシストオフ"
+  },
+  {
+   "i": 3510,
+   "msgid": "ASSIST ON  %dm",
+   "translation": "アシストオン  %dm"
+  },
+  {
+   "i": 3541,
+   "msgid": "SORTIES  /  出撃",
+   "translation": "出撃"
+  },
+  {
+   "i": 3567,
+   "msgid": "   [%s's slot if they board]",
+   "translation": "   [%sが搭乗した場合の席]"
+  },
+  {
+   "i": 3575,
+   "msgid": "ストーリーはホスト専用。\nStory missions are host only for now: the lobby owner flies them.",
+   "translation": "ストーリーはホスト専用。\nストーリー任務は今のところホスト専用：ロビーのオーナーが飛ぶ。"
+  },
+  {
+   "i": 3579,
+   "msgid": "単独出撃は禁止。僚機を選べ。\nYou can't fly alone: pick at least one wingman in the WING.",
+   "translation": "単独出撃は禁止。僚機を選べ。\n単独では出撃できない：WING で僚機を少なくとも 1 機選ぶこと。"
+  },
+  {
+   "i": 3581,
+   "msgid": "SORTIE PILOTS ONLY",
+   "translation": "出撃パイロット専用"
+  },
+  {
+   "i": 3582,
+   "msgid": "CAMPAIGN ONLY",
+   "translation": "キャンペーン専用"
+  },
+  {
+   "i": 3592,
+   "msgid": "PROLOGUE: you are Cadet Yuma Kirishima, Hotaru-4. You've finished it: fly any part again.\nKurenai's simulator is always open. The sorties are for your own pilots: SORTIES on the main menu.",
+   "translation": "プロローグ：あなたは Hotaru-4、候補生 Yuma Kirishima。クリア済み：どの部分でも再飛行できる。\nKurenai のシミュレーターはいつでも開いている。出撃は自分のパイロット用：メインメニューの出撃から。"
+  },
+  {
+   "i": 3593,
+   "msgid": "PROLOGUE: you are Cadet Yuma Kirishima, Hotaru-4. Fly the prologue in order.\nKurenai's simulator is always open. The sorties are for your own pilots: SORTIES on the main menu.",
+   "translation": "プロローグ：あなたは Hotaru-4、候補生 Yuma Kirishima。プロローグを順番に飛ぼう。\nKurenai のシミュレーターはいつでも開いている。出撃は自分のパイロット用：メインメニューの出撃から。"
+  },
+  {
+   "i": 3597,
+   "msgid": "SORTIES  (repeatable operations)",
+   "translation": "出撃  （繰り返し可能な作戦）"
+  },
+  {
+   "i": 3663,
+   "msgid": "REFUSED: %s",
+   "translation": "拒否：%s"
+  },
+  {
+   "i": 3674,
+   "msgid": "(none given)",
+   "translation": "（指定なし）"
+  },
+  {
+   "i": 3675,
+   "msgid": "give the mod a name",
+   "translation": "MOD に名前を付けてください"
+  },
+  {
+   "i": 3676,
+   "msgid": "couldn't make the folder %s",
+   "translation": "フォルダ %s を作成できなかった"
+  },
+  {
+   "i": 3678,
+   "msgid": "no folder mod \"%s\"",
+   "translation": "フォルダ MOD「%s」は存在しない"
+  },
+  {
+   "i": 3679,
+   "msgid": "can't write %s into a mod",
+   "translation": "%s を MOD に書き込めない"
+  },
+  {
+   "i": 3680,
+   "msgid": "couldn't write %s",
+   "translation": "%s を書き込めなかった"
+  },
+  {
+   "i": 3682,
+   "msgid": "its folder couldn't be zipped",
+   "translation": "フォルダを zip にできなかった"
+  },
+  {
+   "i": 3683,
+   "msgid": "not a readable zip",
+   "translation": "読み取れる zip ではない"
+  },
+  {
+   "i": 3684,
+   "msgid": "a file outside the game's folder: %s",
+   "translation": "ゲームのフォルダ外のファイル：%s"
+  },
+  {
+   "i": 3685,
+   "msgid": "it carries code (%s): mods may only hold assets and data",
+   "translation": "コード（%s）が含まれている：MOD に置けるのはアセットとデータのみ"
+  },
+  {
+   "i": 3686,
+   "msgid": "it carries engine settings (%s)",
+   "translation": "エンジン設定（%s）が含まれている"
+  },
+  {
+   "i": 3687,
+   "msgid": "couldn't check the compressed resource %s",
+   "translation": "圧縮リソース %s を確認できませんでした"
+  },
+  {
+   "i": 3688,
+   "msgid": "a script inside %s: mods may only hold assets and data",
+   "translation": "%s 内のスクリプト：MOD に含められるのはアセットとデータのみです"
+  },
+  {
+   "i": 3689,
+   "msgid": "%s points outside the game (user://)",
+   "translation": "%s がゲーム外を指しています（user://）"
+  },
+  {
+   "i": 3690,
+   "msgid": "couldn't read the resource %s",
+   "translation": "リソース %s を読み込めませんでした"
+  },
+  {
+   "i": 3691,
+   "msgid": "%s points outside the game (%s)",
+   "translation": "%s がゲーム外を指しています（%s）"
+  },
+  {
+   "i": 3695,
+   "msgid": "%s uses a script that isn't the game's (%s)",
+   "translation": "%s はゲームのものではないスクリプトを使用しています（%s）"
+  },
+  {
+   "i": 3708,
+   "msgid": "LOADED (off from the next launch)",
+   "translation": "読み込み済み（次回起動時から無効）"
+  },
+  {
+   "i": 3715,
+   "msgid": "too big",
+   "translation": "サイズが大きすぎます"
+  },
+  {
+   "i": 3728,
+   "msgid": "not a readable %s",
+   "translation": "読み込み可能な %s ではありません"
+  },
+  {
+   "i": 3729,
+   "msgid": "under a second long",
+   "translation": "長さが 1 秒未満です"
+  },
+  {
+   "i": 3842,
+   "msgid": "%s: move   %s: aim",
+   "translation": "%s：移動   %s：照準"
+  },
+  {
+   "i": 3856,
+   "msgid": "COLOUR 4",
+   "translation": "カラー4"
+  },
+  {
+   "i": 3857,
+   "msgid": "COLOUR 5",
+   "translation": "カラー5"
+  },
+  {
+   "i": 3858,
+   "msgid": "COLOUR 6",
+   "translation": "カラー6"
+  },
+  {
+   "i": 3859,
+   "msgid": "COLOUR 7",
+   "translation": "カラー7"
+  },
+  {
+   "i": 3860,
+   "msgid": "COLOUR 8",
+   "translation": "カラー8"
+  },
+  {
+   "i": 3862,
+   "msgid": "PLATE",
+   "translation": "プレート"
+  },
+  {
+   "i": 3863,
+   "msgid": "WHOLE PART",
+   "translation": "パーツ全体"
+  },
+  {
+   "i": 3864,
+   "msgid": "PAINT GOES ON THE TSF, NOT ITS WEAPONS OR HANDS",
+   "translation": "塗装できるのは TSF 本体のみ。武器と手には塗れません"
+  },
+  {
+   "i": 3865,
+   "msgid": "LIGHTS AND INTAKES DON'T TAKE PAINT",
+   "translation": "ライトと吸気口には塗装できません"
+  },
+  {
+   "i": 3866,
+   "msgid": "%d PAINTED AREAS AT MOST ON ONE TSF",
+   "translation": "1 機の TSF の塗装範囲は最大 %d か所"
+  },
+  {
+   "i": 3867,
+   "msgid": "%d PALETTES AT MOST: DELETE ONE FIRST",
+   "translation": "パレットは最大 %d 個：先に 1 つ削除してください"
+  },
+  {
+   "i": 3868,
+   "msgid": "This TSF can't be painted by part.",
+   "translation": "この TSF はパーツ単位で塗装できません。"
+  },
+  {
+   "i": 3869,
+   "msgid": "PALETTE",
+   "translation": "パレット"
+  },
+  {
+   "i": 3870,
+   "msgid": "MY PALETTES",
+   "translation": "マイパレット"
+  },
+  {
+   "i": 3871,
+   "msgid": "name this palette",
+   "translation": "このパレットに名前を付ける"
+  },
+  {
+   "i": 3872,
+   "msgid": "BRUSH",
+   "translation": "ブラシ"
+  },
+  {
+   "i": 3873,
+   "msgid": "Click the TSF to paint what's lit up. Right click picks up the colour under the pointer.",
+   "translation": "TSF をクリックすると、ハイライトされた部分を塗装します。右クリックでポインター下の色を取得します。"
+  },
+  {
+   "i": 3874,
+   "msgid": "Change a colour on the left and everything painted with it changes too. Each TSF keeps its own paint.",
+   "translation": "左側で色を変更すると、その色で塗装した部分もすべて変わります。塗装は TSF ごとに保存されます。"
+  },
+  {
+   "i": 3875,
+   "msgid": "Delete this palette",
+   "translation": "このパレットを削除"
+  },
+  {
+   "i": 3876,
+   "msgid": "BOTH SIDES  [M]",
+   "translation": "両側  [M]"
+  },
+  {
+   "i": 3877,
+   "msgid": "ERASER  [X]",
+   "translation": "消しゴム  [X]"
+  },
+  {
+   "i": 3878,
+   "msgid": "UNDO  [Z]",
+   "translation": "元に戻す  [Z]"
+  },
+  {
+   "i": 3879,
+   "msgid": "CLEAR ALL",
+   "translation": "すべて消去"
+  },
+  {
+   "i": 3880,
+   "msgid": "PAINTED AREAS  %d / %d",
+   "translation": "塗装範囲  %d / %d"
+  },
+  {
+   "i": 3881,
+   "msgid": "Pick a colour, then click a part of the TSF",
+   "translation": "色を選び、TSF のパーツをクリック"
+  },
+  {
+   "i": 3882,
+   "msgid": "ERASER",
+   "translation": "消しゴム"
+  },
+  {
+   "i": 3883,
+   "msgid": "CLICK  paint      RIGHT CLICK  pick up a colour      DRAG  turn the TSF      WHEEL  zoom      1 - 8  colour      Q / E  tabs      ESC  done",
+   "translation": "クリック  塗装      右クリック  色を取得      ドラッグ  TSF を回転      ホイール  ズーム      1 - 8  色      Q / E  タブ      ESC  完了"
+  },
+  {
+   "i": 3913,
+   "msgid": "RETURN TO LOBBY on the pause menu, dead, the sortie flown on",
+   "translation": "ポーズメニュー、戦死、出撃完了のいずれかでロビーへ戻る"
+  },
+  {
+   "i": 3922,
+   "msgid": "ABANDON SORTIE on the pause menu",
+   "translation": "ポーズメニューで出撃を中止"
+  },
+  {
+   "i": 3923,
+   "msgid": "QUIT TO DESKTOP on the pause menu: the record first",
+   "translation": "ポーズメニューの「デスクトップへ戻る」：記録が先に保存される"
+  },
+  {
+   "i": 3924,
+   "msgid": "closing the game (QUIT TO DESKTOP on the pause menu)",
+   "translation": "ゲームを終了する（ポーズメニューの「デスクトップへ戻る」）"
+  },
+  {
+   "i": 3968,
+   "msgid": "That's the story so far. More of it comes in a later update. The MISSION BOARD in the ready room has the sorties, and Captain Kurenai's simulator is open.",
+   "translation": "これがここまでの物語だ。続きは今後のアップデートで追加される。待機室の作戦板に出撃任務があり、Kurenai 大尉のシミュレーターも使える。"
+  },
+  {
+   "i": 3969,
+   "msgid": "FLY ANOTHER PILOT",
+   "translation": "別のパイロットで飛ぶ"
+  },
+  {
+   "i": 3970,
+   "msgid": "YOUR PILOTS  /  衛士",
+   "translation": "自分のパイロット  /  衛士"
+  },
+  {
+   "i": 3971,
+   "msgid": "\"%s\"   %s   %s, %d sorties",
+   "translation": "\"%s\"   %s   %s、%d 出撃"
+  },
+  {
+   "i": 4023,
+   "msgid": "// PILOTS",
+   "translation": "// パイロット"
+  },
+  {
+   "i": 4024,
+   "msgid": "They fly the offline sorties and multiplayer, each with their own record, room and TSF. Clothing and cards are shared by all of them. The campaign has a character of its own.",
+   "translation": "オフラインの出撃とマルチプレイを飛ぶのは彼らで、記録・部屋・TSF はそれぞれ専用だ。衣装とカードは全員で共有する。キャンペーンには専用のキャラクターがいる。"
+  },
+  {
+   "i": 4025,
+   "msgid": "CALLSIGN: the one they go by everywhere, from the whole list or typed.",
+   "translation": "コールサイン：あらゆる場面で使われる名前。一覧から選ぶか、自分で入力する。"
+  },
+  {
+   "i": 4026,
+   "msgid": "RETIRE: they leave the service for good. Their slot and room are free again.",
+   "translation": "退役：除隊は恒久的。スロットと部屋が再び空く。"
+  },
+  {
+   "i": 4027,
+   "msgid": "FLY THIS PILOT: the one you walk the base with, offline and in multiplayer.",
+   "translation": "このパイロットで飛ぶ：オフラインでもマルチプレイでも、基地を共に歩くパイロット。"
+  },
+  {
+   "i": 4028,
+   "msgid": "NEW PILOT: to the base, to sign one up.",
+   "translation": "新規パイロット：基地へ行き、新たに登録する。"
+  },
+  {
+   "i": 4029,
+   "msgid": "SLOT %d   FLYING",
+   "translation": "スロット %d   搭乗中"
+  },
+  {
+   "i": 4030,
+   "msgid": "SLOT %d",
+   "translation": "スロット %d"
+  },
+  {
+   "i": 4031,
+   "msgid": "%d sorties   %d kills",
+   "translation": "%d 出撃   %d 撃破数"
+  },
+  {
+   "i": 4032,
+   "msgid": "NEW PILOT",
+   "translation": "新規パイロット"
+  },
+  {
+   "i": 4033,
+   "msgid": "FLY THIS PILOT",
+   "translation": "このパイロットで飛ぶ"
+  },
+  {
+   "i": 4034,
+   "msgid": "PRESS AGAIN: RETIRE",
+   "translation": "もう一度押すと退役"
+  },
+  {
+   "i": 4035,
+   "msgid": "RETIRE",
+   "translation": "退役"
+  },
+  {
+   "i": 4036,
+   "msgid": "%s has left the service.",
+   "translation": "%s は退役した。"
+  },
+  {
+   "i": 4037,
+   "msgid": "%s couldn't be retired: their file couldn't be moved.",
+   "translation": "%s を退役させられなかった：ファイルを移動できなかった。"
+  },
+  {
+   "i": 4038,
+   "msgid": "// CALLSIGN: %s",
+   "translation": "// コールサイン：%s"
+  },
+  {
+   "i": 4039,
+   "msgid": "Any callsign from the list (the wing's voices say it on the radio), or type your own (text only: the radio calls you by your slot). Online, the host turns away one another pilot there already holds.",
+   "translation": "一覧からコールサインを選ぶ（編隊の音声が無線で呼ぶ）、または自分で入力する（文字のみ：無線ではスロットで呼ばれる）。オンラインでは、他のパイロットが既に使っているコールサインはホストが拒否する。"
+  },
+  {
+   "i": 4151,
+   "msgid": "%s left the table",
+   "translation": "%s がテーブルを離れた"
+  },
+  {
+   "i": 4161,
+   "msgid": "%s left the lobby",
+   "translation": "%s がロビーを離れた"
+  },
+  {
+   "i": 4165,
+   "msgid": "%s left the lounge",
+   "translation": "%s がラウンジを離れた"
+  },
+  {
+   "i": 4173,
+   "msgid": "no ball hit",
+   "translation": "ボール未接触"
+  },
+  {
+   "i": 4174,
+   "msgid": "the 8 first on an open table",
+   "translation": "オープンテーブルで 8 番を先に"
+  },
+  {
+   "i": 4175,
+   "msgid": "not the 8 first",
+   "translation": "先に 8 番を当てず"
+  },
+  {
+   "i": 4176,
+   "msgid": "the wrong ball first",
+   "translation": "先に誤った球を当てた"
+  },
+  {
+   "i": 4177,
+   "msgid": "the 8 first",
+   "translation": "先に 8 番"
+  },
+  {
+   "i": 4178,
+   "msgid": "potted the 8",
+   "translation": "8 番を落とした"
+  },
+  {
+   "i": 4179,
+   "msgid": "the 8 on a foul (%s)",
+   "translation": "ファウルで 8 番（%s）"
+  },
+  {
+   "i": 4180,
+   "msgid": "the 8 potted early",
+   "translation": "8 番を早々に落とした"
+  },
+  {
+   "i": 4181,
+   "msgid": "the shot limit (fewer balls left)",
+   "translation": "ショット数上限（残り球が少ない）"
+  },
+  {
+   "i": 4189,
+   "msgid": "  (behind the line for the break)",
+   "translation": "  （ブレイクはラインの後方から）"
+  },
+  {
+   "i": 4323,
+   "msgid": "not on DIRECTX 12",
+   "translation": "DIRECTX 12 を使用していない"
+  },
+  {
+   "i": 4324,
+   "msgid": "an AMD card (AMD's Vulkan driver crashed mission loads)",
+   "translation": "AMD のカード（AMD の Vulkan ドライバが任務のロードでクラッシュする）"
+  },
+  {
+   "i": 4325,
+   "msgid": "the player picked DIRECTX 12 in SETTINGS",
+   "translation": "プレイヤーが設定で DIRECTX 12 を選んだ"
+  },
+  {
+   "i": 4431,
+   "msgid": "LIVERY",
+   "translation": "カラーリング"
+  },
+  {
+   "i": 4461,
+   "msgid": "lobby password",
+   "translation": "ロビーパスワード"
+  },
+  {
+   "i": 4476,
+   "msgid": "name not found",
+   "translation": "名前が見つからない"
+  },
+  {
+   "i": 4477,
+   "msgid": "no answer",
+   "translation": "応答なし"
+  },
+  {
+   "i": 4480,
+   "msgid": "PLAYERS ONLY",
+   "translation": "プレイヤーのみ"
+  },
+  {
+   "i": 4481,
+   "msgid": "Permadeath: a pilot who dies in a mission is gone.",
+   "translation": "永久死亡：任務で死亡したパイロットは帰還しない。"
+  },
+  {
+   "i": 4482,
+   "msgid": "Players who die in a mission are back alive at the base afterwards. Wingmates who die are gone.",
+   "translation": "任務で死亡したプレイヤーは、後で基地で生き返る。死亡した僚機は帰還しない。"
+  },
+  {
+   "i": 4483,
+   "msgid": "Wingmates who die in a mission are back alive at the base afterwards. Players who die are gone.",
+   "translation": "任務で死亡した僚機は、後で基地で生き返る。死亡したプレイヤーは帰還しない。"
+  },
+  {
+   "i": 4484,
+   "msgid": "Everyone who dies in a mission is back alive at the base afterwards.",
+   "translation": "任務で死亡した者は全員、後で基地で生き返る。"
+  },
+  {
+   "i": 4486,
+   "msgid": "on your network",
+   "translation": "あなたのネットワーク内"
+  },
+  {
+   "i": 4487,
+   "msgid": "address hidden",
+   "translation": "アドレス非公開"
+  },
+  {
+   "i": 4488,
+   "msgid": "on your network: can't be checked from here",
+   "translation": "あなたのネットワーク内：ここからは確認できない"
+  },
+  {
+   "i": 4490,
+   "msgid": "MODS DIFFER",
+   "translation": "MOD 不一致"
+  },
+  {
+   "i": 4492,
+   "msgid": "Your gun and shield mods aren't the same as the host's, so you can't join yet. Press JOIN to see which ones they have.",
+   "translation": "武器とシールドの MOD がホストと一致しないため、まだ参加できない。JOIN を押すとホストの MOD を確認できる。"
+  },
+  {
+   "i": 4609,
+   "msgid": "GROUND SKATE POSE",
+   "translation": "地上スケート姿勢"
+  },
+  {
+   "i": 4610,
+   "msgid": "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once.",
+   "translation": "ON：地面すれすれをブーストで進むと、TSF は低く広いスケート姿勢になる。OFF：元の姿勢。  即時適用される。"
+  },
+  {
+   "i": 4613,
+   "msgid": "HIT INTERFERENCE",
+   "translation": "被弾干渉"
+  },
+  {
+   "i": 4614,
+   "msgid": "LORE cockpit: the picture breaks up for a moment when your TSF is hit. VIEW ONLY: the HUD stays steady. OFF: none of it.  Applies at once.",
+   "translation": "LORE コックピット：TSF が被弾すると映像が一瞬乱れる。VIEW ONLY：HUD は安定したまま。OFF：どちらもなし。  即時適用される。"
+  },
+  {
+   "i": 4615,
+   "msgid": "SQUADMATE MARKERS",
+   "translation": "僚機マーカー"
+  },
+  {
+   "i": 4616,
+   "msgid": "SUBTLE: a small faint triangle over each of your flight, gone when you're close. BOLD: a bigger green one with the distance, always there, and they're green on the radar too.  Applies at once.",
+   "translation": "SUBTLE：小隊の各機の上に小さく薄い三角形。近づくと消える。BOLD：距離表示付きの大きめの緑の三角形が常に表示され、レーダー上でも緑になる。  即時適用される。"
+  },
+  {
+   "i": 4617,
+   "msgid": "BOLD",
+   "translation": "BOLD"
+  },
+  {
+   "i": 4618,
+   "msgid": "LORE COCKPIT SEAT",
+   "translation": "LORE コックピット座席"
+  },
+  {
+   "i": 4619,
+   "msgid": "LORE cockpit, with the sensor feed on. SHOWN: the seat, consoles and your pilot are half see-through. HIDDEN: none of them, just the world. With the feed off they're always there.  Applies at once.",
+   "translation": "LORE コックピットでセンサー映像をオンの状態。SHOWN：座席、コンソール、パイロットが半透明になる。HIDDEN：それらは消え、景色だけになる。映像がオフのときは常に表示される。  即時適用される。"
+  },
+  {
+   "i": 4620,
+   "msgid": "SHOWN",
+   "translation": "SHOWN"
+  },
+  {
+   "i": 4621,
+   "msgid": "DEATH SEQUENCES",
+   "translation": "死亡演出"
+  },
+  {
+   "i": 4622,
+   "msgid": "ON: your own death plays out in front of you. OFF: the picture just fades to static, then the mission info.  Applies at once.",
+   "translation": "ON：自分の死が目の前で展開される。OFF：画面が砂嵐にフェードし、任務情報へ切り替わる。  即時適用される。"
+  },
+  {
+   "i": 4626,
+   "msgid": "none plugged in",
+   "translation": "接続なし"
+  },
+  {
+   "i": 4689,
+   "msgid": "出撃の中止は編隊長のみ可能。\nOnly the sortie leader can cancel.",
+   "translation": "出撃の中止は編隊長のみ可能。\n出撃を中止できるのは編隊長のみ。"
+  },
+  {
+   "i": 4691,
+   "msgid": "ストーリーはホスト専用。\nStory missions are host only: you stay in the lobby for this one.",
+   "translation": "ストーリーはホスト専用。\nストーリー任務はホスト専用：この任務ではロビーに残ることになる。"
+  },
+  {
+   "i": 4692,
+   "msgid": "%s isn't seated in the briefing room: they'll stay at the base.",
+   "translation": "%s は作戦説明室にいないため、基地に残ることになる。"
+  },
+  {
+   "i": 4693,
+   "msgid": "%s aren't seated in the briefing room: they'll stay at the base.",
+   "translation": "%s は作戦説明室にいないため、基地に残ることになる。"
+  },
+  {
+   "i": 4695,
+   "msgid": "The wing is launching. Sit in the briefing room and press R to go with them.",
+   "translation": "編隊が出撃を開始する。作戦説明室に座って R を押すと同行できる。"
+  },
+  {
+   "i": 4931,
+   "msgid": "BRACED",
+   "translation": "踏ん張り"
+  },
+  {
+   "i": 4957,
+   "msgid": "SYSTEM VOICE ON   [B]",
+   "translation": "システム音声 ON   [B]"
+  },
+  {
+   "i": 4958,
+   "msgid": "SYSTEM VOICE OFF   [B]",
+   "translation": "システム音声 OFF   [B]"
+  },
+  {
+   "i": 5076,
+   "msgid": "5  off its pylon, two hands",
+   "translation": "5  両手でパイロンから外す"
+  },
+  {
+   "i": 5098,
+   "msgid": "%d targets left",
+   "translation": "残りの目標 %d"
+  },
+  {
+   "i": 5102,
+   "msgid": "%d left",
+   "translation": "残り %d"
+  },
+  {
+   "i": 5171,
+   "msgid": "%s: its base machine must be one of %s",
+   "translation": "%s：ベース機は %s のいずれかでなければならない"
+  },
+  {
+   "i": 5172,
+   "msgid": "its base machine %s isn't in this build: on the F-4",
+   "translation": "ベース機 %s はこのビルドに存在しない：F-4 に置き換え"
+  },
+  {
+   "i": 5174,
+   "msgid": "no file ",
+   "translation": "ファイルなし "
+  },
+  {
+   "i": 5177,
+   "msgid": "%d triangles: over the limit of %d",
+   "translation": "%d 個の三角形：上限 %d を超過"
+  },
+  {
+   "i": 5179,
+   "msgid": "its joints were found but no mesh hangs on one",
+   "translation": "関節は見つかったが、どの関節にもメッシュが付いていない"
+  },
+  {
+   "i": 5180,
+   "msgid": "%d triangles hang on no joint the game uses: left out",
+   "translation": "%d 個の三角形がゲームの使用するどの関節にも属していない：除外"
+  },
+  {
+   "i": 5181,
+   "msgid": "the upper arms",
+   "translation": "上腕"
+  },
+  {
+   "i": 5182,
+   "msgid": "the thighs",
+   "translation": "大腿"
+  },
+  {
+   "i": 5183,
+   "msgid": "the shins",
+   "translation": "下腿"
+  },
+  {
+   "i": 5354,
+   "msgid": "It takes you straight into a mission. Use that, not CAMPAIGN or SORTIES, which open the isometric base.",
+   "translation": "任務へ直接移動する。アイソメトリック基地を開く CAMPAIGN や SORTIES ではなく、こちらを使う。"
   }
  ]
 }
