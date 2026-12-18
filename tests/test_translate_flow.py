@@ -70,7 +70,7 @@ def test_full_run_fresh_workspace(repo, pot_v1):
 
     ws = load_workspace(repo, "zh_CN")
     assert ws.config["translation_version"] == "2"
-    assert run.dist_file == "ndiv_translation_zh_CN/dist/简体中文_2.po"
+    assert run.dist_file == "translations/ndiv_translation_zh_CN/dist/简体中文_2.po"
     dist = repo / run.dist_file
     assert dist.is_file() and dist.read_bytes() == ws.out_po.read_bytes()
 

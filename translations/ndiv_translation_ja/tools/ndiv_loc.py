@@ -262,7 +262,7 @@ def cmd_init(args):
     pot = Path(args.pot).resolve()
     if not pot.exists():
         raise SystemExit(f"POT not found: {pot}")
-    ws = Path(args.workspace).resolve() if args.workspace else (Path.cwd() / f"ndiv_translation_{lang}").resolve()
+    ws = Path(args.workspace).resolve() if args.workspace else (Path.cwd() / "translations" / f"ndiv_translation_{lang}").resolve()
     if (ws / "work" / "config.json").exists() and not args.force:
         raise SystemExit(f"{ws} already has work/config.json; pass --force to rewrite config/templates (translations are kept)")
     install_dir = Path(args.install_dir).resolve()
@@ -977,7 +977,7 @@ def main():
     p.add_argument("--lang", required=True, help="language code, e.g. el, fr, pt_BR")
     p.add_argument("--name", required=True, help="language name shown to humans, e.g. Greek")
     p.add_argument("--pot", required=True, help="path to mods/MODDING_KIT/ndiv.pot")
-    p.add_argument("--workspace", help="workspace folder (default: ./ndiv_translation_<lang>)")
+    p.add_argument("--workspace", help="workspace folder (default: ./translations/ndiv_translation_<lang>)")
     p.add_argument("--install-dir", required=True, help="the game's user-dropbox folder")
     p.add_argument("--profile", help="profile name in scripts/profiles or a path (default: el for Greek, generic otherwise)")
     p.add_argument("--force", action="store_true", help="rewrite config/templates if the workspace already exists")

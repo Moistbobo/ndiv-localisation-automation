@@ -10,6 +10,7 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
+WORKSPACES_DIR = "translations"
 WORKSPACE_PREFIX = "ndiv_translation_"
 
 
@@ -44,24 +45,29 @@ def write_json(path: Path, data) -> None:
 
 
 def discover_languages(repo: Path) -> list[str]:
-    """Language codes that have a workspace under the repo, in directory order."""
+    """Language codes that have a workspace under translations/, in directory order."""
     repo = Path(repo)
     langs = []
-    for child in sorted(repo.glob(f"{WORKSPACE_PREFIX}*")):
+    base = repo / WORKSPACES_DIR
+    if not base.is_dir():
+        return langs
+    for child in sorted(base.glob(f"{WORKSPACE_PREFIX}*")):
         if (child / "work" / "config.json").is_file():
             langs.append(child.name[len(WORKSPACE_PREFIX):])
     return langs
 
 
 def workspace_root(repo: Path, lang: str) -> Path:
-    return Path(repo) / f"{WORKSPACE_PREFIX}{lang}"
+    return Path(repo) / WORKSPACES_DIR / f"{WORKSPACE_PREFIX}{lang}"
 
 
 def load_workspace(repo: Path, lang: str) -> "Workspace":
     root = workspace_root(repo, lang)
     if not (root / "work" / "config.json").is_file():
         available = ", ".join(discover_languages(repo)) or "none"
-        raise FileNotFoundError(f"no {WORKSPACE_PREFIX}{lang} workspace under {repo} (available: {available})")
+        raise FileNotFoundError(
+            f"no {WORKSPACES_DIR}/{WORKSPACE_PREFIX}{lang} workspace under {repo} (available: {available})"
+        )
     return Workspace(root)
 
 

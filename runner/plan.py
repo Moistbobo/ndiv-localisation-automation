@@ -8,6 +8,8 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 
 from .workspace import (
+    WORKSPACES_DIR,
+    WORKSPACE_PREFIX,
     CliError,
     Workspace,
     discover_languages,
@@ -84,7 +86,7 @@ def plan_language(repo: Path, lang: str, pot_path: Path) -> LanguagePlan:
 def plan_all(repo: Path, pot_path: Path, languages: list[str] | None = None) -> list[LanguagePlan]:
     available = discover_languages(repo)
     if not available:
-        raise ValueError(f"no ndiv_translation_*/work/config.json workspaces under {repo}")
+        raise ValueError(f"no {WORKSPACES_DIR}/{WORKSPACE_PREFIX}*/work/config.json workspaces under {repo}")
     if languages:
         unknown = [lang for lang in languages if lang not in available]
         if unknown:

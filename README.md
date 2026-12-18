@@ -2,7 +2,7 @@
 
 Push a new `ndiv.pot` to `pot/` → GitHub Actions translates it with AI, one pipeline per language → the updated workspace and the rendered `.po` come back as a pull request in this same repository.
 
-Everything lives here: the runner, the language workspaces (`ndiv_translation_<lang>/`), the POT drop folder (`pot/`).
+Everything lives here: the runner, the language workspaces (`translations/ndiv_translation_<lang>/`), the POT drop folder (`pot/`).
 
 ## Usage
 
@@ -19,7 +19,7 @@ Everything lives here: the runner, the language workspaces (`ndiv_translation_<l
         - every other flagged entry (kept or newly translated) is sent back to the model with its rejected translation and the validator message, through `repair-map`, for up to 2 rounds
         - entries still failing fall back to the English source and are listed as "fell back to English (needs review)"
      6. `consistency`
-     7. bump `translation_version` → `ndiv_translation_<lang>/dist/<po_language>_<version>.po`
+     7. bump `translation_version` → `translations/ndiv_translation_<lang>/dist/<po_language>_<version>.po`
      8. commit the workspace on branch `loc/<lang>/<game-version>`, open/update the PR (an existing draft PR becomes ready when the re-run is clean)
 3. Review and merge the language PR. Artifacts on the run hold the report, `.po` and validation output.
 
@@ -65,7 +65,7 @@ Actions → **Localise** → Run workflow:
 |---|---|---|
 | `pot_path` | `""` | POT under `pot/`; empty = latest changed `pot/*.pot` |
 | `pot_version` | `""` | game version; empty = derived from the file name |
-| `languages` | `""` | e.g. `ja`; empty = every `ndiv_translation_*` workspace in this repo |
+| `languages` | `""` | e.g. `ja`; empty = every `translations/ndiv_translation_*` workspace in this repo |
 | `limit` | `0` | smoke test: only whole first chunks up to N entries |
 | `translation_version` | `""` | output label; a strictly increasing integer (empty = next integer in this workspace) |
 | `provider` | `openai_compat` | `fake` for a free offline run |
@@ -75,11 +75,11 @@ First real test: `provider: fake`, `dry_run: true` (no API calls, no changes), t
 
 ## Languages
 
-A language exists if `ndiv_translation_<lang>/work/config.json` exists in this repo. Currently: **Japanese only**
-(`ndiv_translation_ja/`, 12,406 player entries). To enable another language, add its workspace folder
-(`work/config.json`, `profile.json`, `glossary.md`, `TRANSLATOR_BRIEF.md`, `speaker_map.md`, `units.json`,
-`tools/ndiv_loc.py`, `data/source.pot`). The existing workspaces from `ndiv_localisations` can be copied in, but
-refresh their `tools/ndiv_loc.py` from `ndiv_translation_ja/tools/ndiv_loc.py` first: the runner needs the
+A language exists if `translations/ndiv_translation_<lang>/work/config.json` exists in this repo. Currently: **Japanese only**
+(`translations/ndiv_translation_ja/`, 12,406 player entries). To enable another language, add its workspace folder
+under `translations/` (`work/config.json`, `profile.json`, `glossary.md`, `TRANSLATOR_BRIEF.md`, `speaker_map.md`,
+`units.json`, `tools/ndiv_loc.py`, `data/source.pot`). The existing workspaces from `ndiv_localisations` can be copied
+in, but refresh their `tools/ndiv_loc.py` from `translations/ndiv_translation_ja/tools/ndiv_loc.py` first: the runner needs the
 indexed `validate` error lines (`[<i>] ...`) and the `repair-map` subcommand (an older tool still works through the
 msgid-snippet fallback, but cannot apply repairs).
 
@@ -123,7 +123,8 @@ Labels `localisation` and `lang:<code>` are created and added (best effort).
 
 ```
 pot/                  ndiv-<version>.pot drop folder
-ndiv_translation_ja/  Japanese workspace (binding glossary, profile, units, audit trail)
+translations/
+  ndiv_translation_ja/  Japanese workspace (binding glossary, profile, units, audit trail)
 runner/
   cli.py              python -m runner plan | run
   plan.py             discover languages, count pending entries in scratch copies, matrix + markdown summary
@@ -144,7 +145,7 @@ tests/                pytest suite: fixture POTs, fixture workspace, fake provid
 ## Updating the workspace copies of `ndiv_loc.py`
 
 The runner executes each workspace's own `tools/ndiv_loc.py`. When the CLI changes, update
-`ndiv_translation_ja/tools/ndiv_loc.py` and copy it to every other `ndiv_translation_*/tools/ndiv_loc.py` and to
+`translations/ndiv_translation_ja/tools/ndiv_loc.py` and copy it to every other `translations/ndiv_translation_*/tools/ndiv_loc.py` and to
 `tests/fixtures/workspace/tools/ndiv_loc.py` (the test copy must stay byte-identical), then rerun
 `python -m pytest -q`.
 

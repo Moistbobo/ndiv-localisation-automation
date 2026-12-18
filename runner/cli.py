@@ -141,7 +141,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub = ap.add_subparsers(dest="command", required=True)
 
     p = sub.add_parser("plan", help="discover languages and count pending entries for a POT")
-    p.add_argument("--repo", required=True, help="localisation repo checkout (holds ndiv_translation_*)")
+    p.add_argument("--repo", required=True, help="localisation repo checkout (holds translations/ndiv_translation_*)")
     p.add_argument("--pot", required=True, help="new POT file (absolute or relative to --repo)")
     p.add_argument("--languages", help="comma/space separated language filter")
     p.add_argument("--out", help="write the plan JSON here")

@@ -13,7 +13,7 @@ from conftest import make_repo
 
 
 def test_plan_first_run_counts_pending_without_mutating(repo, pot_v1):
-    ws_root = repo / "ndiv_translation_zh_CN"
+    ws_root = repo / "translations" / "ndiv_translation_zh_CN"
     before = (ws_root / "data" / "source.pot").read_bytes()
     plans = plan_all(repo, pot_v1)
     assert len(plans) == 1
@@ -67,7 +67,7 @@ def test_plan_includes_language_with_only_validation_errors(repo, pot_v1):
 
 
 def test_plan_discovers_multiple_languages(repo, tmp_path, pot_v1):
-    make_repo(tmp_path, lang="ja")  # adds ndiv_translation_ja next to the zh_CN workspace
+    make_repo(tmp_path, lang="ja")  # adds translations/ndiv_translation_ja next to the zh_CN workspace
     assert discover_languages(repo) == ["ja", "zh_CN"]
     plans = plan_all(repo, pot_v1)
     assert [p.lang for p in plans] == ["ja", "zh_CN"]

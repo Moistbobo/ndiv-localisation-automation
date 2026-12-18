@@ -8,7 +8,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .models import LanguageRun
-from .workspace import WORKSPACE_PREFIX
+from .workspace import WORKSPACES_DIR, WORKSPACE_PREFIX
 
 
 class PublishError(RuntimeError):
@@ -50,7 +50,7 @@ def publish_run(
     repo = Path(repo)
     branch = run.branch or branch_name(run)
     draft = run.status != "updated"
-    ws_rel = f"{WORKSPACE_PREFIX}{run.lang}"
+    ws_rel = f"{WORKSPACES_DIR}/{WORKSPACE_PREFIX}{run.lang}"
 
     # Refresh the remote-tracking ref (if any) so --force-with-lease is accurate on re-runs.
     runner(["git", "fetch", "origin", f"{branch}:refs/remotes/{remote}/{branch}"], repo, check=False)

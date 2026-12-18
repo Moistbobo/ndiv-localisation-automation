@@ -1,10 +1,10 @@
 name: Localise
 
 # Push a new POT to pot/ndiv-<game-version>.pot (for example pot/ndiv-0.7.7.pot) on main.
-# The workflow plans every ndiv_translation_* workspace in this repository, runs one
+# The workflow plans every translations/ndiv_translation_* workspace in this repository, runs one
 # translation job per language with pending entries, and opens/updates one pull request
 # per language (branch loc/<lang>/<game-version>) with the updated workspace and the
-# rendered catalogue under ndiv_translation_<lang>/dist/.
+# rendered catalogue under translations/ndiv_translation_<lang>/dist/.
 #
 # Providers:
 #   openai_compat (default) - direct POST {LLM_BASE_URL}/chat/completions (OpenAI, OpenRouter, OpenCode gateway, ...)
@@ -227,6 +227,6 @@ jobs:
           path: |
             .loc-auto/reports/${{ matrix.lang }}.md
             .loc-auto/reports/${{ matrix.lang }}.json
-            ndiv_translation_${{ matrix.lang }}/dist/*.po
-            ndiv_translation_${{ matrix.lang }}/out/validate_report.txt
-            ndiv_translation_${{ matrix.lang }}/out/consistency_report.txt
+            translations/ndiv_translation_${{ matrix.lang }}/dist/*.po
+            translations/ndiv_translation_${{ matrix.lang }}/out/validate_report.txt
+            translations/ndiv_translation_${{ matrix.lang }}/out/consistency_report.txt

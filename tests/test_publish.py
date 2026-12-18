@@ -61,7 +61,7 @@ def test_updated_run_creates_non_draft_pr(repo):
 
     assert cmds[0] == ["git", "fetch", "origin", "loc/zh_CN/0.7.7:refs/remotes/origin/loc/zh_CN/0.7.7"]
     assert cmds[1] == ["git", "checkout", "-B", "loc/zh_CN/0.7.7"]
-    assert cmds[2] == ["git", "add", "-A", "--", "ndiv_translation_zh_CN"]
+    assert cmds[2] == ["git", "add", "-A", "--", "translations/ndiv_translation_zh_CN"]
     commit = next(c for c in cmds if c[:3] == ["git", "commit", "-m"])
     assert "NDIV 0.7.7" in commit[3] and "-> 2" in commit[3]
     assert ["git", "push", "--force-with-lease", "-u", "origin", "loc/zh_CN/0.7.7"] in cmds

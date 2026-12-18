@@ -12,7 +12,7 @@ FIXTURES = Path(__file__).parent / "fixtures"
 
 def make_repo(tmp_path: Path, pot: str = "mini.pot", lang: str = "zh_CN") -> Path:
     repo = tmp_path / "repo"
-    ws = repo / f"ndiv_translation_{lang}"
+    ws = repo / "translations" / f"ndiv_translation_{lang}"
     shutil.copytree(FIXTURES / "workspace", ws)
     (ws / "data").mkdir(parents=True, exist_ok=True)
     shutil.copyfile(FIXTURES / pot, ws / "data" / "source.pot")
