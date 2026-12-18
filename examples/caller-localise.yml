@@ -13,6 +13,8 @@ name: Localise
 
 on:
   push:
+    branches:
+      - main
     paths:
       - "pot/*.pot"
   workflow_dispatch:

@@ -19,9 +19,11 @@ on:
         type: string
         default: ""
       limit:
-        description: "Only translate whole first chunks up to N entries (0 = everything). For smoke tests."
-        type: number
-        default: 0
+        # Kept as a string on purpose: a workflow_dispatch number input passed through an
+        # expression into a `type: number` reusable-workflow input makes GitHub reject the call.
+        description: "Only translate whole first chunks up to N entries (0 or empty = everything). For smoke tests."
+        type: string
+        default: "0"
       translation_version:
         description: "Override the output version label, e.g. v1.0.2. Empty = patch bump of the workspace's version."
         type: string
@@ -231,7 +233,7 @@ jobs:
           if [ -n "${LLM_MODEL:-}" ]; then args+=(--model "$LLM_MODEL"); fi
           if [ -n "${LLM_BASE_URL:-}" ]; then args+=(--base-url "$LLM_BASE_URL"); fi
           if [ -n "$INPUT_TRANSLATION_VERSION" ]; then args+=(--translation-version "$INPUT_TRANSLATION_VERSION"); fi
-          if [ "$INPUT_LIMIT" != "0" ]; then args+=(--limit "$INPUT_LIMIT"); fi
+          if [ -n "$INPUT_LIMIT" ] && [ "$INPUT_LIMIT" != "0" ]; then args+=(--limit "$INPUT_LIMIT"); fi
           if [ "$INPUT_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
           rc=0
           python -m runner "${args[@]}" || rc=$?

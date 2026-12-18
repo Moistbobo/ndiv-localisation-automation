@@ -91,7 +91,7 @@ Then drop `dry_run` / `provider: fake` for the first real run, still with a smal
 | `pot_path` | `""` | POT in the caller repo; empty = latest changed `pot/*.pot` |
 | `pot_version` | `""` | game version; empty = derived from the file name (`ndiv-0.7.7.pot` → `0.7.7`) |
 | `languages` | `""` | e.g. `"ja zh_TW"`; empty = every `ndiv_translation_*` workspace |
-| `limit` | `0` | translate only whole first chunks up to N entries; 0 = all |
+| `limit` | `"0"` | translate only whole first chunks up to N entries; 0/empty = all. String input on purpose: a dispatch number expression passed into a number-typed input makes GitHub drop the call |
 | `translation_version` | `""` | override output label; empty = patch bump (`v1.0.1` → `v1.0.2`) |
 | `dry_run` | `false` | translate locally, never push or open PRs |
 | `provider` | `openai_compat` | or `fake` |
