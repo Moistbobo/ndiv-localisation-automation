@@ -197,7 +197,9 @@ jobs:
         run: |
           set -euo pipefail
           curl -fsSL https://opencode.ai/install | bash
-          opencode --version
+          # The installer appends ~/.opencode/bin to $GITHUB_PATH, which only applies to
+          # later steps, so check the binary through its full path here.
+          "$HOME/.opencode/bin/opencode" --version
 
       - name: Start OpenCode v2 server
         if: inputs.provider == 'opencode_v2' || inputs.provider == ''
