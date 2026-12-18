@@ -1,13 +1,13 @@
 {
  "chunk": "m01",
- "count": 350,
- "chars": 12567,
+ "count": 43,
+ "chars": 1312,
  "main": "mission",
  "note": "missions, sorties, objectives and place labels",
  "entries": [
   {
-   "i": 5262,
-   "msgid": "HIVE BEACH: HORDE",
+   "i": 6803,
+   "msgid": "T  the 87-P     YOU LEAD",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -16,4740 +16,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/hive_landing_horde.json:name",
-    "data/sorties/hive_landing_horde/sortie.json:story.debrief_title",
-    "data/sorties/hive_landing_horde/sortie.json:briefing_open.0.title"
-   ],
-   "comment": "mission\nJapanese in the game: ハイヴ海岸・大群"
-  },
-  {
-   "i": 5263,
-   "msgid": "HARD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/hive_landing_horde.json:difficulty_name",
-    "data/missions/hunt_laser_horde.json:difficulty_name",
-    "data/missions/line_cull.json:difficulty_name",
-    "data/missions/seawall.json:difficulty_name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5264,
-   "msgid": "Launch from the carrier into a pitched battle: about a thousand BETA spread over the beach, more rolling down off the plain. Thin them out so the landing force can come ashore, rearm at the FOB's frames if you can, then whatever the Hive sends at the fleet, and the army's push to the drift mouth.",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/hive_landing_horde.json:description"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5265,
-   "msgid": "OPERATION: LASERJAGD - HORDE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/hunt_laser_horde.json:name"
-   ],
-   "comment": "mission\nJapanese in the game: レーザーヤークト作戦・大群"
-  },
-  {
-   "i": 5266,
-   "msgid": "Hunt the Laser-class spread through one huge wave rolling on the line, before the droves behind it wear you down. Kill every Laser-class, get clear for the bombers, and at the higher grades hold the line while they're late.",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/hunt_laser_horde.json:description"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5267,
-   "msgid": "INCURSION: KUNIHARA",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/incursion.json:name",
-    "data/sorties/incursion/sortie.json:story.title",
-    "data/sorties/incursion/sortie.json:story.debrief_title",
-    "data/sorties/incursion/sortie.json:briefing_open.0.title"
-   ],
-   "comment": "mission\nJapanese in the game: 国原市街戦"
-  },
-  {
-   "i": 5268,
-   "msgid": "BETA have broken through the front and they're heading south down the valley. Meet them in Kunihara, an evacuated city with wide streets. They'll come in from two or three directions. No Laser-class got through, so it's a good one for a newer pilot.",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/incursion.json:description"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5269,
-   "msgid": "STORY - THE INTRO",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:difficulty_name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5270,
-   "msgid": "WAKABA",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.flight_name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5271,
-   "msgid": "FIRST SORTIE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.debrief_title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5272,
-   "msgid": "HARDSTAND 04",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.markers.places.my_spot.label",
-    "data/missions/tutorial_02.json:story.markers.places.my_spot.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5273,
-   "msgid": "PAD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.markers.places.pad.label",
-    "data/missions/intro_exercise.json:story.plan_labels.pad",
-    "data/missions/tutorial_02.json:story.markers.places.pad.label",
-    "data/missions/tutorial_02.json:story.plan_labels.pad"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5274,
-   "msgid": "MARKER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.markers.places.marker.label",
-    "data/missions/prologue_01.json:story.markers.places.w_mark.label",
-    "data/missions/prologue_01.json:story.markers.places.r_mark.label",
-    "data/missions/tutorial_02.json:story.markers.places.marker.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5275,
-   "msgid": "FLIGHT 1 START",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.markers.places.bout_me.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5276,
-   "msgid": "WAKABA 01",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.follow.slave.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5277,
-   "msgid": "INTERCEPT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.plan_labels.int_a",
-    "data/missions/intro_exercise.json:story.plan_labels.int_b"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5278,
-   "msgid": "SCRAMBLE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.plan_labels.scramble"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5279,
-   "msgid": "BOARD YOUR TSF",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.0.objective",
-    "data/missions/prologue_01.json:story.beats.0.objective",
-    "data/missions/story_alarm.json:story.beats.0.objective",
-    "data/missions/tutorial_02.json:story.beats.0.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5280,
-   "msgid": "SPACE / I  skip",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.0.key",
-    "data/missions/prologue_01.json:story.beats.0.key",
-    "data/missions/tutorial_02.json:story.beats.0.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5281,
-   "msgid": "STAND BY - HANGAR DOORS OPENING",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.1.objective",
-    "data/missions/story_alarm.json:story.beats.1.objective",
-    "data/missions/tutorial_02.json:story.beats.1.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5282,
-   "msgid": "WAIT FOR KAGARI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.1.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5283,
-   "msgid": "FOLLOW THE COLUMN OUT - FALL IN ON THE PAD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.2.objective",
-    "data/missions/story_alarm.json:story.beats.2.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5284,
-   "msgid": "W: WALK     A / D: STRAFE     MOUSE: TURN",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.2.key",
-    "data/missions/tutorial_02.json:story.beats.2.key",
-    "data/missions/tutorial_02.json:story.beats.3.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5285,
-   "msgid": "TAKE OFF - NOE - FORM ON KAGARI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.3.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5286,
-   "msgid": "CTRL: NOE FLIGHT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.3.key",
-    "data/missions/intro_exercise.json:story.beats.8.key",
-    "data/missions/prologue_01.json:story.beats.13.key",
-    "data/missions/prologue_01.json:story.beats.13.keys.walk",
-    "data/missions/prologue_01.json:story.beats.13.keys.jump",
-    "data/missions/story_01.json:story.beats.1.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5287,
-   "msgid": "FORMATION - MINAMIDA",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.4.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5288,
-   "msgid": "W / SHIFT: KEEP UP     MOUSE: STEER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.4.key",
-    "data/missions/tutorial_02.json:story.beats.6.key",
-    "data/missions/tutorial_02.json:story.beats.7.key",
-    "data/missions/tutorial_02.json:story.beats.8.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5289,
-   "msgid": "MINAMIDA - LAND AT YOUR START",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.5.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5290,
-   "msgid": "S: BRAKE     HOLD C: DOWN ONTO THE LEGS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.5.key",
-    "data/missions/intro_exercise.json:story.beats.21.key",
-    "data/missions/prologue_01.json:story.beats.15.key",
-    "data/missions/tutorial_02.json:story.beats.9.key",
-    "data/missions/tutorial_02.json:story.beats.18.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5291,
-   "msgid": "Flight 1 (blue): the south end",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.5.note"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5292,
-   "msgid": "PAINT BOUT - FLIGHT 1 v FLIGHT 2",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.6.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5293,
-   "msgid": "LEFT / RIGHT CLICK: FIRE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.6.key",
-    "data/missions/prologue_01.json:story.beats.17.key",
-    "data/missions/tutorial_02.json:story.beats.11.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5294,
-   "msgid": "Four hits and you're out",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.6.note"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5295,
-   "msgid": "FOUR PAINT HITS AND A MACHINE IS OUT\nLEFT / RIGHT CLICK: FIRE - the balls drop: aim a little high\nUse the houses for cover",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.6.keys.any"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5296,
-   "msgid": "CEASE FIRE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.7.objective",
-    "data/missions/tutorial_02.json:story.beats.12.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5297,
-   "msgid": "RTB - FORM ON KAGARI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.8.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5298,
-   "msgid": "BASE ALERT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.9.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5299,
-   "msgid": "LISTEN",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.9.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5300,
-   "msgid": "MASTER ARM - HAND GUNS ARMED",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.10.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5301,
-   "msgid": "1: ARM THE HAND GUNS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.10.key",
-    "data/missions/prologue_01.json:story.beats.16.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5302,
-   "msgid": "The switch under the guard: live rounds from here",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.10.note"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5303,
-   "msgid": "1: MASTER ARM - THE HAND GUNS ARMED\\nFlip the guard up and throw the switch",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.10.keys.any"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5304,
-   "msgid": "LIVE ROUNDS - RELOAD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.11.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5305,
-   "msgid": "The live ones off your hips: that's all there is",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.11.note"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5306,
-   "msgid": "R: RELOAD - the marker magazine out, a live one in\\nTHAT'S ALL YOU HAVE: MAKE IT COUNT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.11.keys.any"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5307,
-   "msgid": "FORM ON KURENAI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.12.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5308,
-   "msgid": "FOLLOW KURENAI - NOE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.12.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5309,
-   "msgid": "INTERCEPT - THE EAST PACK",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.13.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5310,
-   "msgid": "HIT THEIR BACKS - KEEP MOVING",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.13.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5311,
-   "msgid": "THE WEST PACK - FOLLOW KURENAI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.14.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5312,
-   "msgid": "FOLLOW KURENAI - LOW",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.14.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5313,
-   "msgid": "CONTACT BEHIND - THE TREES",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.15.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5314,
-   "msgid": "TURN ROUND",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.15.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5315,
-   "msgid": "GET TO SHIGURE - GET THEM OFF HER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.16.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5316,
-   "msgid": "SHE'S FROZEN - YOU'RE CLOSEST",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.16.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5317,
-   "msgid": "SHIGURE'S MOVING - TURN ON THEM",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.17.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5318,
-   "msgid": "ALL AT ONCE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.17.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5319,
-   "msgid": "INTERCEPT - THE WEST PACK",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.18.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5320,
-   "msgid": "ALL AT ONCE - PUT THEM DOWN",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.18.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5321,
-   "msgid": "SOUND OFF",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.19.objective",
-    "data/missions/story_01.json:story.beats.6.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5322,
-   "msgid": "FOLLOW KURENAI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.19.key",
-    "data/missions/story_alarm.json:story.beats.5.key",
-    "data/missions/story_alarm.json:story.beats.7.key",
-    "data/missions/story_alarm.json:story.beats.9.key",
-    "data/missions/story_alarm.json:story.beats.14.key",
-    "data/missions/story_alarm.json:story.beats.15.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5323,
-   "msgid": "RTB - YOUR HARDSTAND",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.20.objective",
-    "data/missions/tutorial_02.json:story.beats.17.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5324,
-   "msgid": "FOLLOW KURENAI HOME",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.20.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5325,
-   "msgid": "LAND ON HARDSTAND 04",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.21.objective",
-    "data/missions/tutorial_02.json:story.beats.18.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5326,
-   "msgid": "STAND DOWN",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:story.beats.22.objective",
-    "data/missions/prologue_01.json:story.beats.22.objective",
-    "data/missions/tutorial_02.json:story.beats.19.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5327,
-   "msgid": "motor pool trucks",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:allies.0.name",
-    "data/missions/prologue_01.json:allies.0.name",
-    "data/missions/tutorial_02.json:allies.0.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5328,
-   "msgid": "motor pool jeeps",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:allies.1.name",
-    "data/missions/prologue_01.json:allies.1.name",
-    "data/missions/tutorial_02.json:allies.1.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5329,
-   "msgid": "parked tanks",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:allies.2.name",
-    "data/missions/prologue_01.json:allies.2.name",
-    "data/missions/tutorial_02.json:allies.2.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5330,
-   "msgid": "parked ifv",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:allies.3.name",
-    "data/missions/prologue_01.json:allies.3.name",
-    "data/missions/tutorial_02.json:allies.3.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5331,
-   "msgid": "supply run",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:allies.4.name",
-    "data/missions/prologue_01.json:allies.4.name",
-    "data/missions/tutorial_02.json:allies.4.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5332,
-   "msgid": "duty jeep",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:allies.5.name",
-    "data/missions/prologue_01.json:allies.5.name",
-    "data/missions/tutorial_02.json:allies.5.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5333,
-   "msgid": "ifv drill",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:allies.6.name",
-    "data/missions/prologue_01.json:allies.6.name",
-    "data/missions/tutorial_02.json:allies.6.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5334,
-   "msgid": "perimeter patrol",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:allies.7.name",
-    "data/missions/prologue_01.json:allies.7.name",
-    "data/missions/tutorial_02.json:allies.7.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5335,
-   "msgid": "EXERCISE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:params.0.0"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5336,
-   "msgid": "Minamida village: 4 v 4, marker rounds, four hits and you're out",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_exercise.json:params.0.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5337,
-   "msgid": "SIMULATOR: ROUND 1",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_sim_1.json:name"
-   ],
-   "comment": "mission\nJapanese in the game: シミュレーター演習"
-  },
-  {
-   "i": 5338,
-   "msgid": "THE INTRO",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_sim_1.json:difficulty_name",
-    "data/missions/intro_sim_2.json:difficulty_name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5339,
-   "msgid": "4 v 4 in a mock city",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_sim_1.json:params.0.1",
-    "data/missions/intro_sim_2.json:params.0.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5340,
-   "msgid": "CADETS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_sim_1.json:story.flight_name",
-    "data/missions/intro_sim_2.json:story.flight_name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5341,
-   "msgid": "THE SIMULATOR",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_sim_1.json:story.debrief_title",
-    "data/missions/intro_sim_2.json:story.debrief_title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5342,
-   "msgid": "SIMULATOR: ROUND 2",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/intro_sim_2.json:name"
-   ],
-   "comment": "mission\nJapanese in the game: シミュレーター演習"
-  },
-  {
-   "i": 5343,
-   "msgid": "CULLING OPERATION: THE LINE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/line_cull.json:name"
-   ],
-   "comment": "mission\nJapanese in the game: 間引き作戦・境川"
-  },
-  {
-   "i": 5344,
-   "msgid": "A wave is marching on the Sakaigawa line and the guns can't stop that many. Go down into it with SHIDEN flight and help the guns kill two thousand of them before it reaches the trenches. The Laser-class are still in there.",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/line_cull.json:description"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5345,
-   "msgid": "PROLOGUE I: FIRST STEPS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:name"
-   ],
-   "comment": "mission\nJapanese in the game: 序章一「はじめの一歩」"
-  },
-  {
-   "i": 5346,
-   "msgid": "TUTORIAL - BASICS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:difficulty_name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5347,
-   "msgid": "Hotaru Flight's first session in the real machines, flown as Cadet Yuma Kirishima, Hotaru-4. 1st Lt. Tachibana takes her seven rookies through the basics on the Kitayama airfield: look and walk, the steady walk and the skim, the controls card, jumps and jump mode, climbing and landing, the terrain assist, the dash and the pivot burn, a short NOE loop, then the range north of the runway: the safeties, the Type 87 machine guns and their two modes (the 36 mm and the 120 mm), a magazine change, the positions in passing and the cadets' kit, a word on melee and the zoom, on plywood BETA that Fujimura painted. About six to eight minutes. Nobody dies today.",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:description"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5348,
-   "msgid": "RANGE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:steps.3",
-    "data/missions/prologue_01.json:briefing.2.params.0",
-    "data/missions/prologue_01.json:params.2.0"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5349,
-   "msgid": "HOTARU FLIGHT - FIRST STEPS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:slides.0.title",
-    "data/missions/prologue_01.json:briefing.0.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5350,
-   "msgid": "THE RANGE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:slides.1.title",
-    "data/missions/prologue_01.json:briefing.2.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5351,
-   "msgid": "pb1",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.0.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5352,
-   "msgid": "KITAYAMA FORWARD AIRFIELD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission",
-    "place name"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.0.do.0.label",
-    "data/missions/story_01.json:briefing.0.do.0.label",
-    "data/missions/story_alarm.json:briefing.0.do.0.label",
-    "data/missions/tutorial_02.json:briefing.0.do.0.label",
-    "data/sorties/zones/kitayama.json:start.pad.name",
-    "data/zones/kitayama.json:base.name"
-   ],
-   "comment": "mission, place name\nJapanese in the game: 北山前進飛行場"
-  },
-  {
-   "i": 5353,
-   "msgid": "HOTARU FLIGHT  x8",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.0.do.1.label",
-    "data/missions/story_01.json:briefing.12.do.0.label",
-    "data/missions/tutorial_02.json:briefing.0.do.1.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5354,
-   "msgid": "pb2",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.1.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5355,
-   "msgid": "LEGS, JETS, NOE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.1.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5356,
-   "msgid": "PROGRAMME",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.1.params.1",
-    "data/missions/prologue_01.json:params.1.0",
-    "data/missions/training.json:slides.1.title",
-    "data/missions/training.json:briefing.1.title",
-    "data/missions/training.json:params.1.0",
-    "data/missions/training_cqb.json:slides.1.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5357,
-   "msgid": "LEGS / JUMP MODE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.1.do.0.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5358,
-   "msgid": "NOE LOOP",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.1.do.1.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5359,
-   "msgid": "TURN POINT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.1.do.2.label",
-    "data/missions/prologue_01.json:story.markers.places.noe_mark.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5360,
-   "msgid": "pb3",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.2.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5361,
-   "msgid": "FIRING LINE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.2.do.0.label",
-    "data/missions/prologue_01.json:story.markers.places.range.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5362,
-   "msgid": "PLYWOOD BETA\n115 / 150 / 600 m",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:briefing.2.do.1.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5363,
-   "msgid": "Hotaru Flight: 1st Lt. Tachibana (Hotaru-1) and seven cadets. You are Hotaru-4",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:params.0.1",
-    "data/missions/tutorial_02.json:params.0.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5364,
-   "msgid": "Look, walk, Caps Lock walk, Shift skim, F1 card, jump, jump mode, climb, land, X assist, Alt dash, pivot burn, NOE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:params.1.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5365,
-   "msgid": "North of the runway: plywood Tank- and Soldier-class cut-outs, a cluster for the 120 mm",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:params.2.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5366,
-   "msgid": "The whole flight: two AC Type 87 machine guns. The positions (Gun Sweeper, Heavy Sweeper, Storm Vanguard) come later",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:params.3.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5367,
-   "msgid": "AC Type 87 machine guns in the hands (36 mm / 120 mm slug). Practice rounds on the range only. Safeties on everywhere else",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:params.4.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5368,
-   "msgid": "HOTARU FLIGHT  -  FIRST STEPS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5369,
-   "msgid": "HOTARU",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.flight_name",
-    "data/missions/story_01.json:story.flight_name",
-    "data/missions/tutorial_02.json:story.flight_name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5370,
-   "msgid": "FIRST SESSION COMPLETE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.debrief_title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5371,
-   "msgid": "HOTARU FLIGHT  初搭乗訓練終了",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.debrief_sub"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5372,
-   "msgid": "ace",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.liveries.instructor.decals.jump",
-    "data/missions/story_01.json:story.liveries.instructor.decals.jump",
-    "data/missions/tutorial_02.json:story.liveries.instructor.decals.jump"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5373,
-   "msgid": "MOUSE: LOOK AND TURN",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.1.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5374,
-   "msgid": "Swing the hull about: left, right, up and down",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.1.note"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5375,
-   "msgid": "MOUSE: LOOK AROUND\nleft / right turns the machine     up / down: the aim",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.1.keys.any"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5376,
-   "msgid": "WALK TO THE MARKER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.2.objective",
-    "data/missions/tutorial_02.json:story.beats.3.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5377,
-   "msgid": "W: WALK     A / D: SIDESTEP",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.2.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5378,
-   "msgid": "W: WALK TO THE MARKER     A / D: SIDESTEP",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.2.keys.walk"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5379,
-   "msgid": "HOLD C: DOWN ONTO THE LEGS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.2.keys.jump",
-    "data/missions/prologue_01.json:story.beats.3.keys.jump",
-    "data/missions/prologue_01.json:story.beats.4.keys.jump",
-    "data/missions/prologue_01.json:story.beats.6.keys.jump",
-    "data/missions/prologue_01.json:story.beats.9.key",
-    "data/missions/tutorial_02.json:story.beats.3.keys.jump"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5380,
-   "msgid": "CTRL: OUT OF NOE - THIS ONE'S ON THE LEGS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.2.keys.noe",
-    "data/missions/tutorial_02.json:story.beats.3.keys.noe"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5381,
-   "msgid": "STEADY WALK",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.3.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5382,
-   "msgid": "CAPS LOCK: WALK / RUN",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.3.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5383,
-   "msgid": "CAPS LOCK: STEADY WALK\nthen W: walk on, past the ground crew",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.3.keys.walk"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5384,
-   "msgid": "CTRL: OUT OF NOE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.3.keys.noe",
-    "data/missions/prologue_01.json:story.beats.4.keys.noe"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5385,
-   "msgid": "SKIM ON THE UNITS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.4.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5386,
-   "msgid": "CAPS LOCK: BACK TO THE RUN     SHIFT: SKIM",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.4.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5387,
-   "msgid": "CAPS LOCK: BACK TO THE RUN\nHOLD SHIFT + W: SKIM ALONG THE GROUND",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.4.keys.walk"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5388,
-   "msgid": "THE CONTROLS CARD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.5.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5389,
-   "msgid": "F1: CONTROLS CARD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.5.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5390,
-   "msgid": "F1: THE CONTROLS CARD\nhave a look, then F1 again to put it away",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.5.keys.any"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5391,
-   "msgid": "SPACE: JUMP",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.6.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5392,
-   "msgid": "SPACE: JUMP (once)\non the legs alone",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.6.keys.walk"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5393,
-   "msgid": "JUMP MODE - LIGHT THE UNITS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.7.objective",
-    "data/missions/tutorial_02.json:story.beats.4.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5394,
-   "msgid": "SPACE, SPACE: JUMP MODE     or X",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.7.key",
-    "data/missions/tutorial_02.json:story.beats.4.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5395,
-   "msgid": "Hold jump mode in the air for 3 seconds",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.7.note"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5396,
-   "msgid": "SPACE, SPACE: JUMP MODE\n(again at the top of the jump)     or   X: JUMP MODE + TERRAIN ASSIST",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.7.keys.walk"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5397,
-   "msgid": "JUMP MODE - HOLD IT THERE\nSPACE: up     C: down     W A S D: move",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.7.keys.jump",
-    "data/missions/tutorial_02.json:story.beats.4.keys.jump"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5398,
-   "msgid": "CTRL: OUT OF NOE - THIS ONE'S JUMP MODE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.7.keys.noe",
-    "data/missions/tutorial_02.json:story.beats.4.keys.noe"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5399,
-   "msgid": "CLIMB TO 50 m",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.8.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5400,
-   "msgid": "HOLD SPACE: CLIMB",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.8.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5401,
-   "msgid": "SPACE, SPACE: JUMP MODE, then HOLD SPACE: CLIMB",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.8.keys.walk"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5402,
-   "msgid": "HOLD SPACE: CLIMB TO 50 m",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.8.keys.jump"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5403,
-   "msgid": "CTRL: OUT OF NOE - JUMP MODE, THEN SPACE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.8.keys.noe"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5404,
-   "msgid": "HOLD C: DOWN ONTO THE LEGS\ntake it in the knees",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.9.keys.jump"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5405,
-   "msgid": "LANDED - STAND BY",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.9.keys.walk",
-    "data/missions/tutorial_02.json:story.beats.18.keys.done"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5406,
-   "msgid": "CTRL: OUT OF NOE, then HOLD C",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.9.keys.noe"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5407,
-   "msgid": "TERRAIN ASSIST - TO THE RANGE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.10.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5408,
-   "msgid": "X: JUMP MODE + TERRAIN ASSIST",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.10.keys.walk"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5409,
-   "msgid": "W A S D: FLY IT LOW TO THE MARKER\n(X: the assist on, if it's off)",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.10.keys.jump"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5410,
-   "msgid": "CTRL: OUT OF NOE, then X",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.10.keys.noe"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5411,
-   "msgid": "EVADE - THE DASH",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.11.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5412,
-   "msgid": "ALT + A / D: HARD DASH",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.11.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5413,
-   "msgid": "ALT + A or D: HARD DASH SIDEWAYS\n(a skim of ~150 m, then a hard plant)",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.11.keys.any"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5414,
-   "msgid": "THE PIVOT BURN",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.12.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5415,
-   "msgid": "Q + D  or  A + E: HALF TURN",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.12.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5416,
-   "msgid": "Q + D  (or A + E) TOGETHER: THE PIVOT BURN\na half turn on the spot",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.12.keys.any"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5417,
-   "msgid": "NOE - OUT TO THE MARKER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.13.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5418,
-   "msgid": "W: THROTTLE     MOUSE: STEER     SPACE / C: HEIGHT\nlow: out to the marker in the north",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.13.keys.noe"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5419,
-   "msgid": "NOE - BACK TO THE RANGE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.14.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5420,
-   "msgid": "W / SHIFT: KEEP IT LOW",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.14.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5421,
-   "msgid": "CTRL: NOE FLIGHT - BACK TO THE RANGE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.14.keys.walk",
-    "data/missions/prologue_01.json:story.beats.14.keys.jump"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5422,
-   "msgid": "BACK TO THE RANGE: LOW AND FAST\nS: slow down as you get there",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.14.keys.noe"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5423,
-   "msgid": "LAND ON THE FIRING LINE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.15.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5424,
-   "msgid": "S: BRAKE - SLOW RIGHT DOWN OVER THE MARKER\n(slow enough, it drops into JUMP MODE)",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.15.keys.noe"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5425,
-   "msgid": "HOLD C: DOWN ONTO THE LEGS\nW A S D: over the marker",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.15.keys.jump"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5426,
-   "msgid": "W: WALK ONTO THE MARKER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.15.keys.walk"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5427,
-   "msgid": "ON THE LINE - STAND BY",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.15.keys.done",
-    "data/missions/tutorial_02.json:story.beats.9.keys.done"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5428,
-   "msgid": "ARM THE WEAPONS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.16.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5429,
-   "msgid": "1: ARM THE HAND GUNS (TYPE 87)\n(the HUD says SAFE / ARMED)",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.16.keys.safe"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5430,
-   "msgid": "ARMED - STAND BY",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.16.keys.armed"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5431,
-   "msgid": "SHOOT THE TARGETS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.17.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5432,
-   "msgid": "LEFT / RIGHT CLICK: FIRE THE TYPE 87s\nput the reticle on the plywood     (4: the fire selector, AUTO / SEMI / BURST)",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.17.keys.any"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5433,
-   "msgid": "CHANGE MAGAZINES",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.18.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5434,
-   "msgid": "R: RELOAD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.18.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5435,
-   "msgid": "R: CHANGE MAGAZINES",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.18.keys.any"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5436,
-   "msgid": "THE 120 mm - INTO THE CLUSTER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.19.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5437,
-   "msgid": "G: 36 mm / 120 mm",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.19.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5438,
-   "msgid": "G: THE TYPE 87's OTHER MODE - THE 120 mm SLUG\nsix rounds a gun, no reload in the field",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.19.keys.g36"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5439,
-   "msgid": "LEFT / RIGHT CLICK: THE 120 mm INTO THE CLUSTER\n(G again: back to the 36 mm)",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.19.keys.g120"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5440,
-   "msgid": "THE KIT - LISTEN UP",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.20.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5441,
-   "msgid": "STAND BY",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.20.key",
-    "data/missions/tutorial_02.json:story.beats.10.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5442,
-   "msgid": "THE POSITIONS (later): GUN SWEEPER, HEAVY SWEEPER, STORM VANGUARD\nYOURS: TYPE 87 x2\nMELEE (the knife, 5): NOT FOR CADETS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.20.keys.any"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5443,
-   "msgid": "ZOOM - THE FAR TARGET",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.21.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5444,
-   "msgid": "Z: ZOOM",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.21.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5445,
-   "msgid": "Z: OPTICAL ZOOM ON / OFF\nfind the Soldier-class 600 m out",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.21.keys.zoom"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5446,
-   "msgid": "LEFT / RIGHT CLICK: SHOOT THE FAR TARGET\n(mouse wheel: closer)",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/prologue_01.json:story.beats.21.keys.zoomed"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5447,
-   "msgid": "The BETA are coming out of the sea at Shiomi's wall. Launch from the mountain, hold the wall as long as it stands, and buy the people on the expressway every minute you can. The wall will fall.",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/seawall.json:description"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5448,
-   "msgid": "PROLOGUE III: FIREFLIES",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:name"
-   ],
-   "comment": "mission\nJapanese in the game: 序章三「蛍」"
-  },
-  {
-   "i": 5449,
-   "msgid": "A prologue, flown as Cadet Yuma Kirishima, Hotaru-4: one of seven cadets fresh out of training under First Lieutenant Tachibana, on their first live sortie. A routine patrol out of the Kitayama forward airfield, checkpoints Asahi and Midori and home again. No Laser-class have been reported in the valley.",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:description"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5450,
-   "msgid": "LAUNCH",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:steps.0",
-    "data/sorties/seawall/start_hangar.json:beats.1.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5451,
-   "msgid": "PATROL",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:steps.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5452,
-   "msgid": "HOTARU FLIGHT - FIRST PATROL",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:slides.0.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5453,
-   "msgid": "THREATS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:slides.1.title",
-    "data/missions/story_01.json:briefing.8.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5454,
-   "msgid": "GOOD LUCK",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:slides.2.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5455,
-   "msgid": "hb1",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.0.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5456,
-   "msgid": "HOTARU FLIGHT - FIRST LIVE PATROL",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.0.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5457,
-   "msgid": "fb1",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.1.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5458,
-   "msgid": "SECTOR: KITAYAMA VALLEY",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.1.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5459,
-   "msgid": "NATIONAL ROAD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.1.do.0.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5460,
-   "msgid": "KITAGAWA RIVER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.1.do.1.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5461,
-   "msgid": "hb2",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.2.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5462,
-   "msgid": "ROUTE: ASAHI - MIDORI - HOME",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.2.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5463,
-   "msgid": "ROUTE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.2.params.0",
-    "data/missions/story_01.json:params.1.0",
-    "data/missions/story_alarm.json:slides.1.title",
-    "data/missions/story_alarm.json:briefing.3.title",
-    "data/missions/story_alarm.json:briefing.3.params.0",
-    "data/missions/story_alarm.json:briefing.3.do.0.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5464,
-   "msgid": "PATROL ROUTE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.2.do.1.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5465,
-   "msgid": "CP ASAHI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.2.do.2.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5466,
-   "msgid": "CP MIDORI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.2.do.3.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5467,
-   "msgid": "fb2",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.3.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5468,
-   "msgid": "LAUNCH - NOE UP THE RIVER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.3.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5469,
-   "msgid": "NOE  50 m",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.3.do.0.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5470,
-   "msgid": "HOTARU 01-07\nFORMATION LOCK ON",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.3.do.1.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5471,
-   "msgid": "fb3",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.4.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5472,
-   "msgid": "CHECKPOINT ASAHI - MINAMIDA",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.4.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5473,
-   "msgid": "CHECK THE OUTSKIRTS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.4.do.1.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5474,
-   "msgid": "CIVILIANS EVACUATED\nLAST WEEK",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.4.do.2.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5475,
-   "msgid": "fb4",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.5.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5476,
-   "msgid": "CHECKPOINT MIDORI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.5.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5477,
-   "msgid": "LOOK, THEN HOME",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.5.do.1.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5478,
-   "msgid": "SEISMIC TRACE 0217H  -  UNCONFIRMED",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.5.do.2.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5479,
-   "msgid": "fb6",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.6.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5480,
-   "msgid": "LANDMARK: KAMIYAMA DEPOT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.6.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5481,
-   "msgid": "KAMIYAMA DEPOT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission",
-    "radio"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.6.do.1.label",
-    "data/missions/story_01.json:story.depot.name",
-    "data/radio_lines.json:speakers.DP.name"
-   ],
-   "comment": "mission, radio"
-  },
-  {
-   "i": 5482,
-   "msgid": "FUEL AND AMMUNITION\nFOR THE SECTOR LINE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.6.do.2.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5483,
-   "msgid": "fb8",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.7.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5484,
-   "msgid": "THE LINES: OKUYAMA AND MIDORI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.7.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5485,
-   "msgid": "LINES",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.7.params.0",
-    "data/missions/story_01.json:params.2.0"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5486,
-   "msgid": "FORWARD LINE: OKUYAMA  奥山線",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.7.do.0.label",
-    "data/missions/story_01.json:front_lines.0.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5487,
-   "msgid": "SUPPLIES THE\nFORWARD LINE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.7.do.1.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5488,
-   "msgid": "BETA: UP THE VALLEYS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.7.do.2.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5489,
-   "msgid": "LAST LINE: MIDORI  緑線",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.7.do.3.label",
-    "data/missions/story_01.json:front_lines.1.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5490,
-   "msgid": "NOTHING BEHIND IT\nBUT THE BASE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.7.do.4.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5491,
-   "msgid": "hb3",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.8.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5492,
-   "msgid": "LASER CLASS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.8.params.0",
-    "data/missions/story_01.json:params.3.0",
-    "data/missions/story_alarm.json:briefing.3.params.1",
-    "data/missions/story_alarm.json:params.2.0"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5493,
-   "msgid": "ORDERS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.8.params.1",
-    "data/missions/story_01.json:params.4.0",
-    "data/missions/story_alarm.json:briefing.4.params.1",
-    "data/missions/story_alarm.json:params.3.0"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5494,
-   "msgid": "LASER-CLASS: NONE REPORTED\nIF BETA APPEAR: HOTARU-1'S ORDERS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.8.do.1.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5495,
-   "msgid": "fb7",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.9.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5496,
-   "msgid": "THREATS - THE OTHER KIND",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.9.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5497,
-   "msgid": "hb4",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.10.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5498,
-   "msgid": "THREATS - SMALL CLASSES",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.10.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5499,
-   "msgid": "TANK-CLASS: SMALL, IN NUMBERS\nLATCHED ON? SHAKE THEM OFF",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.10.do.0.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5500,
-   "msgid": "GRAPPLER-CLASS: KEEP YOUR DISTANCE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.10.do.1.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5501,
-   "msgid": "fb5",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.11.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5502,
-   "msgid": "RTB 1600H",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.11.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5503,
-   "msgid": "RTB  1600H",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.11.do.1.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5504,
-   "msgid": "PROPELLANT: NO HOVERING\nFOR THE SCENERY",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.11.do.2.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5505,
-   "msgid": "hb5",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.12.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5506,
-   "msgid": "hb6",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.13.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5507,
-   "msgid": "GOOD LUCK, FIREFLIES",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:briefing.13.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5508,
-   "msgid": "Hotaru Flight: 1st Lt. Tachibana (Hotaru-1) and seven cadets. You fly Hotaru-4, Cadet Kirishima",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:params.0.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5509,
-   "msgid": "Kitayama airfield > checkpoint Asahi (Minamida) > checkpoint Midori > home",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:params.1.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5510,
-   "msgid": "Forward: the Okuyama line, the regiment's, north of the Kamiyama depot (the depot supplies it). Last: the Midori line. Nothing between it and the base",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:params.2.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5511,
-   "msgid": "None reported in the valley",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:params.3.1",
-    "data/missions/story_alarm.json:params.2.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5512,
-   "msgid": "If BETA appear: follow Hotaru-1's orders",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:params.4.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5513,
-   "msgid": "HOTARU FLIGHT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.title",
-    "data/missions/story_01.json:story.debrief_title",
-    "data/missions/story_alarm.json:briefing.2.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5514,
-   "msgid": "EIGHT WENT OUT. NONE CAME HOME.   八機出撃、帰還なし",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.debrief_sub"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5515,
-   "msgid": "POST",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission",
-    "archive"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.markers.places.post.label",
-    "data/terminal_lore.json:entries.24.fields.1.0",
-    "data/terminal_lore.json:entries.25.fields.1.0"
-   ],
-   "comment": "mission, archive"
-  },
-  {
-   "i": 5516,
-   "msgid": "st_s3_n%d",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.count_barks.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5517,
-   "msgid": "KIA, NISHI-SAWA",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.flight.1.fate",
-    "data/missions/story_01.json:story.flight.3.fate"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5518,
-   "msgid": "STAND BY ON THE PAD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.0.objective",
-    "data/missions/story_alarm.json:story.beats.3.objective",
-    "data/sorties/laserjagd/start_pad.json:beats.0.objective",
-    "data/sorties/laserjagd_v2/start_pad.json:beats.0.objective",
-    "data/sorties/refugee/start_pad.json:beats.0.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5519,
-   "msgid": "WAIT FOR HOTARU-1",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.0.key",
-    "data/missions/tutorial_02.json:story.beats.1.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5520,
-   "msgid": "TAKE OFF - FORM ON HOTARU-1",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.1.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5521,
-   "msgid": "PATROL - CHECKPOINT ASAHI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.2.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5522,
-   "msgid": "PATROL - CHECKPOINT MIDORI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.3.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5523,
-   "msgid": "BETA INCURSION - KAMIYAMA VILLAGE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.4.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5524,
-   "msgid": "FOLLOW HOTARU-1   WEAPONS HOLD",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.4.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5525,
-   "msgid": "TAKE YOUR POST - EAST SIDE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.5.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5526,
-   "msgid": "JUMP MODE - DOWN ON YOUR POST   WEAPONS SAFE TILL HOTARU-1'S ORDER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.5.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5527,
-   "msgid": "HOLD WITH THE FLIGHT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.6.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5528,
-   "msgid": "ORDERS - HOLD THE KAMIYAMA DEPOT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.7.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5529,
-   "msgid": "FOLLOW HOTARU-1",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.7.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5530,
-   "msgid": "HOLD THE DEPOT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.8.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5531,
-   "msgid": "RING UP ROUND THE TANKS - HOLD THEM OFF",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.8.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5532,
-   "msgid": "WITHDRAW - CLIMB TO 600 m, HOTARU-1'S ORDER",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.9.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5533,
-   "msgid": "SPACE: CLIMB (NOE) - FOLLOW HOTARU-1",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.9.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5534,
-   "msgid": "LASER IRRADIATION - DESCEND",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.10.objective",
-    "data/missions/story_alarm.json:story.beats.10.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5535,
-   "msgid": "C: DIVE  -  GET UNDER THE CEILING",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.10.key",
-    "data/missions/story_alarm.json:story.beats.10.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5536,
-   "msgid": "RUN - ON THE DECK, FLAT OUT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.11.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5537,
-   "msgid": "KEEP UP WITH HOTARU-5 - BOOST, STAY LOW",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.11.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5538,
-   "msgid": "LAND - TAKE YOUR POST",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.12.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5539,
-   "msgid": "BACK TO BACK, FACE OUT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.12.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5540,
-   "msgid": "SURVIVE",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.13.objective",
-    "data/missions/story_01.json:story.beats.14.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5541,
-   "msgid": "st_s5_abandon",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:story.beats.13.stray.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5542,
-   "msgid": "depot trucks",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:allies.0.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5543,
-   "msgid": "fuel convoy",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:allies.1.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5544,
-   "msgid": "depot jeeps",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_01.json:allies.2.name"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5545,
-   "msgid": "THE ALARM",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:name",
-    "data/missions/story_alarm.json:slides.0.title",
-    "data/missions/story_alarm.json:story.title",
-    "data/missions/story_alarm.json:story.debrief_title"
-   ],
-   "comment": "mission\nJapanese in the game: 警報"
-  },
-  {
-   "i": 5546,
-   "msgid": "The klaxon's gone and the class are pilots as of this minute. Abnormal seismic contact has broken the Okuyama line, every wing is going north, and Hotaru Flight is alone at the Kamiyama depot. Follow Captain Kurenai up the valley and get to them.",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:description"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5547,
-   "msgid": "NORTH",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission",
-    "place name"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:steps.1",
-    "data/sorties/zones/kitayama.json:evac.large.axes.main.name"
-   ],
-   "comment": "mission, place name\nJapanese in the game: 北"
-  },
-  {
-   "i": 5548,
-   "msgid": "THE DEPOT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:steps.2"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5549,
-   "msgid": "al_b1",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.0.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5550,
-   "msgid": "ABNORMAL SEISMIC CONTACT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.0.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5551,
-   "msgid": "OKUYAMA LINE: BREACHED",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.0.do.3.text"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5552,
-   "msgid": "al_b2",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.1.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5553,
-   "msgid": "ALL WINGS TO THE NORTH",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.1.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5554,
-   "msgid": "KURENAI'S WING  x9",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.1.do.0.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5555,
-   "msgid": "al_b3",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.2.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5556,
-   "msgid": "KAMIYAMA DEPOT: HOTARU FLIGHT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.2.do.0.label"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5557,
-   "msgid": "al_b4",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.3.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5558,
-   "msgid": "al_b5",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.4.line"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5559,
-   "msgid": "TWO ELEMENTS",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:briefing.4.title"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5560,
-   "msgid": "Capt. Kurenai, Kagari (01), Tsukikage (02), Hayabusa (03), you (04). Second element: Shirasagi, Kogarashi, Ibuki, Shigure",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:params.0.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5561,
-   "msgid": "Airfield > east side of the valley > the Kamiyama depot",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:params.1.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5562,
-   "msgid": "Relieve Hotaru Flight. Break through anything on the way. Do as Capt. Kurenai says",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:params.3.1"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5563,
-   "msgid": "TOO LATE   間に合わず",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:story.debrief_sub"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5564,
-   "msgid": "WAIT FOR CAPT. KURENAI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:story.beats.1.key",
-    "data/missions/story_alarm.json:story.beats.3.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5565,
-   "msgid": "W: WALK   MOUSE: TURN",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:story.beats.2.key"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5566,
-   "msgid": "TAKE OFF - FORM ON KURENAI",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:story.beats.4.objective"
-   ],
-   "comment": "mission"
-  },
-  {
-   "i": 5567,
-   "msgid": "NORTH - RELIEVE HOTARU FLIGHT",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
+    "scripts/story_core.gd"
    ],
-   "flags": [],
-   "refs": [
-    "data/missions/story_alarm.json:story.beats.5.objective"
-   ],
    "comment": "mission"
   },
   {
-   "i": 5568,
-   "msgid": "BREAK THROUGH",
+   "i": 6804,
+   "msgid": "YOU LEAD   WEAPONS HOLD",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4758,14 +31,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.6.objective",
-    "data/missions/story_alarm.json:story.beats.8.objective"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5569,
-   "msgid": "KEEP MOVING - STAY WITH THE WING",
+   "i": 6805,
+   "msgid": "YOU LEAD",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4774,13 +46,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.6.key"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5570,
-   "msgid": "NORTH - DON'T STOP",
+   "i": 6806,
+   "msgid": "SPACE: CLIMB (NOE) - YOU LEAD",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4789,13 +61,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.7.objective"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5571,
-   "msgid": "HIT THEM ON THE MOVE - WATCH THE DESTROYER-CLASS",
+   "i": 6807,
+   "msgid": "CLIMB TO 600 m - YOU LEAD",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4804,13 +76,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.8.key"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5572,
-   "msgid": "CLIMB - OVER THE RIDGE",
+   "i": 6808,
+   "msgid": "YOU LEAD HOME     S: SLOW DOWN",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4819,13 +91,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.9.objective"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5573,
-   "msgid": "UNDER THE RIDGE - STAY ON THE DECK",
+   "i": 6809,
+   "msgid": "YOU LEAD - FULL BOOST",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4834,13 +106,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.11.objective"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5574,
-   "msgid": "FOLLOW KURENAI: UNDER 50 m",
+   "i": 6810,
+   "msgid": "YOU LEAD - BACKSPACE: SKIP TO THE DEBRIEF",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4849,13 +121,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.11.key"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5575,
-   "msgid": "KILL THE LASER-CLASS",
+   "i": 6811,
+   "msgid": "YOU LEAD - NOE, HOME",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4864,18 +136,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.12.objective",
-    "data/sorties/laserjagd/kill_assault.json:briefing.0.title",
-    "data/sorties/laserjagd/kill_assault.json:beats.0.objective",
-    "data/sorties/laserjagd_v2/kill_assault.json:name",
-    "data/sorties/laserjagd_v2/kill_assault.json:briefing.0.title",
-    "data/sorties/laserjagd_v2/kill_assault.json:beats.0.objective"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5576,
-   "msgid": "IGNORE THE SCREEN - LASER-CLASS ONLY",
+   "i": 6812,
+   "msgid": "YOU LEAD - STAY ON THE WATER",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4884,13 +151,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.12.key"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5577,
-   "msgid": "THE SKY IS OPEN",
+   "i": 6813,
+   "msgid": "YOU LEAD - STAND IN A FRAME BAY",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4899,14 +166,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.13.objective",
-    "data/sorties/laserjagd/kill_assault.json:beats.1.objective"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5578,
-   "msgid": "FALL BACK TO THE MINAMIDA LINE",
+   "i": 6814,
+   "msgid": "YOU LEAD - NOE - DON'T CLIMB",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4915,14 +181,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.beats.14.objective",
-    "data/missions/story_alarm.json:story.beats.15.objective"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5579,
-   "msgid": "MINAMIDA LINE",
+   "i": 6815,
+   "msgid": "YOU LEAD - SOUTH",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4931,14 +196,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.plan_labels.line",
-    "data/missions/story_alarm.json:story.plan_labels.h6"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5580,
-   "msgid": "EAST RIDGE",
+   "i": 6816,
+   "msgid": "YOU LEAD - F: FORMATION LOCK - BACKSPACE: SKIP TO THE DEBRIEF",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4947,28 +211,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/story_alarm.json:story.plan_labels.e2"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
-  },
-  {
-   "i": 5581,
-   "msgid": "TSF BASIC FLIGHT (KURENAI'S SIMULATOR)",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/training.json:name"
-   ],
-   "comment": "mission\nJapanese in the game: 戦術機基本操縦訓練"
   },
   {
-   "i": 5582,
-   "msgid": "SIMULATOR - OPTIONAL",
+   "i": 6817,
+   "msgid": "YOU LEAD, HOME - BACKSPACE: SKIP TO THE DEBRIEF",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4977,16 +226,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:difficulty_name",
-    "data/missions/training_cqb.json:difficulty_name",
-    "data/missions/training_moves.json:difficulty_name",
-    "data/missions/training_survival.json:difficulty_name"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5583,
-   "msgid": "Optional, any time, alone or with the others in your lobby: the simulator, as your own pilot. (The story's tutorials are PROLOGUE I and II on the STORY board; this is the refresher.) Captain Kurenai on the radio. Start on your feet and learn the machine one step at a time: look, walk, jump, hover, boost, then NOE flight and terrain-follow, the laser ceiling, and finally live fire on the range with your two AC Type 87s: plain painted training dummies, standing still. Nothing here can kill you for real. Next: ADVANCED MANOEUVRES, then COMBAT SURVIVAL, then CLOSE COMBAT.",
+   "i": 6818,
+   "msgid": "YOU LEAD - UP THE SOUTH ROAD",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -4995,13 +241,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:description"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5584,
-   "msgid": "GUNNERY",
+   "i": 6819,
+   "msgid": "YOU LEAD - NO FIRE SUPPORT",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5010,14 +256,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:steps.5",
-    "data/missions/training.json:briefing.1.slide.cards.5.name"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5585,
-   "msgid": "SIMULATOR: TSF BASIC FLIGHT",
+   "i": 6820,
+   "msgid": "BOMBERS INBOUND - YOU LEAD",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5026,13 +271,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:slides.0.title"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5586,
-   "msgid": "tr1",
+   "i": 6821,
+   "msgid": "THE VALLEY IS GONE - YOU LEAD: HOLD HERE",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5041,13 +286,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.0.line"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5587,
-   "msgid": "TSF BASIC FLIGHT",
+   "i": 6822,
+   "msgid": "YOU LEAD - EAST, NOW",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5056,14 +301,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.0.title",
-    "data/missions/training.json:briefing.0.slide.head"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5588,
-   "msgid": "CAPT. KURENAI'S SIMULATOR",
+   "i": 6823,
+   "msgid": "YOU LEAD - LOW AND FAST",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5072,17 +316,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.0.slide.sub",
-    "data/missions/training.json:briefing.2.slide.sub",
-    "data/missions/training_cqb.json:briefing.0.slide.sub",
-    "data/missions/training_moves.json:briefing.0.slide.sub",
-    "data/missions/training_survival.json:briefing.0.slide.sub"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5589,
-   "msgid": "Walking and jumping on the legs",
+   "i": 6824,
+   "msgid": "THE WAVE IS GONE - YOU LEAD: HOLD HERE",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5091,13 +331,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.0.slide.points.0"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5590,
-   "msgid": "Hovering and boosting on the jump units",
+   "i": 6825,
+   "msgid": "BOMBERS DELAYED - YOU LEAD",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5106,13 +346,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.0.slide.points.1"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5591,
-   "msgid": "NOE flight, low and fast",
+   "i": 6826,
+   "msgid": "YOU LEAD - NOE",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5121,13 +361,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.0.slide.points.2"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5592,
-   "msgid": "Gunnery on the range",
+   "i": 6827,
+   "msgid": "YOU LEAD - BACK IN, LOW",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5136,13 +376,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.0.slide.points.3"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5593,
-   "msgid": "tr2",
+   "i": 6828,
+   "msgid": "BOMBERS INBOUND - YOU LEAD, LOW AND FAST",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5151,13 +391,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.1.line"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5594,
-   "msgid": "WHAT YOU'LL FLY",
+   "i": 6829,
+   "msgid": "YOU LEAD: HOLD HERE",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5166,14 +406,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.1.slide.head",
-    "data/missions/training_moves.json:briefing.1.slide.head"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5595,
-   "msgid": "SPACE twice",
+   "i": 6830,
+   "msgid": "YOU LEAD - TO THE LASER-CLASS",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5182,13 +421,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.1.slide.cards.2.key"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5596,
-   "msgid": "LEFT / RIGHT CLICK",
+   "i": 6831,
+   "msgid": "YOU LEAD - STAY LOW, THEY GIVE THEMSELVES AWAY WHEN THEY FIRE",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5197,14 +436,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.1.slide.cards.5.key",
-    "data/missions/training_survival.json:briefing.1.slide.cards.0.key"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5597,
-   "msgid": "tr3",
+   "i": 6832,
+   "msgid": "YOU LEAD - OVER THE FIGHT, DON'T STOP",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5213,13 +451,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.2.line"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5598,
-   "msgid": "IN THE SIMULATOR",
+   "i": 6833,
+   "msgid": "YOU LEAD - STAY UP OVER THEM",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5228,14 +466,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.2.title",
-    "data/missions/training.json:briefing.2.slide.head"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5599,
-   "msgid": "Crash, and that step starts again",
+   "i": 6834,
+   "msgid": "YOU LEAD - OVER THE TRENCHES",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5244,13 +481,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.2.slide.points.0"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5600,
-   "msgid": "Do what she asks and it moves straight on",
+   "i": 6835,
+   "msgid": "YOU LEAD - OVER THEM, DON'T STOP",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5259,13 +496,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.2.slide.points.1"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5601,
-   "msgid": "Your guns stay SAFE until the range",
+   "i": 6836,
+   "msgid": "YOU LEAD - OVER THEM AT 30 M, MINIMUM ENGAGEMENT",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5274,13 +511,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.2.slide.points.2"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5602,
-   "msgid": "F1 shows every key",
+   "i": 6837,
+   "msgid": "YOU LEAD - NOE, HOME - BACKSPACE: SKIP TO THE DEBRIEF",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5289,13 +526,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:briefing.2.slide.points.3"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5603,
-   "msgid": "MODE",
+   "i": 6838,
+   "msgid": "YOU LEAD - UNDER THE CREST",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5304,16 +541,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:params.0.0",
-    "data/missions/training_cqb.json:params.0.0",
-    "data/missions/training_moves.json:params.0.0",
-    "data/missions/training_survival.json:params.0.0"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5604,
-   "msgid": "Simulator: no casualties. Lose the machine and the step restarts",
+   "i": 6839,
+   "msgid": "YOU LEAD - NOE, PUNCH THROUGH, MINIMUM ENGAGEMENT",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5322,16 +556,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:params.0.1",
-    "data/missions/training_cqb.json:params.0.1",
-    "data/missions/training_moves.json:params.0.1",
-    "data/missions/training_survival.json:params.0.1"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5605,
-   "msgid": "Walk  >  jump  >  hover  >  boost  >  NOE  >  terrain-follow  >  laser ceiling  >  gunnery",
+   "i": 6840,
+   "msgid": "THE VALLEY IS GONE - YOU LEAD",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5340,13 +571,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:params.1.1"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5606,
-   "msgid": "Simulated at 80 m above the ground",
+   "i": 6841,
+   "msgid": "YOU LEAD - THE TOWN IS LOST",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5355,14 +586,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:params.2.1",
-    "data/missions/training_survival.json:params.4.1"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5607,
-   "msgid": "AC Type 87 in each hand, SAFE until the range",
+   "i": 6842,
+   "msgid": "YOU LEAD - OVER THE TOWN",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5371,13 +601,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:params.3.1"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5608,
-   "msgid": "TARGETS",
+   "i": 6843,
+   "msgid": "YOU LEAD - DOWN THE EXPRESSWAY",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5386,15 +616,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:params.4.0",
-    "data/missions/training_cqb.json:params.3.0",
-    "data/missions/training_survival.json:params.3.0"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   },
   {
-   "i": 5609,
-   "msgid": "Static training dummies",
+   "i": 6844,
+   "msgid": "YOU LEAD - NOE, FULL BOOST",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5403,30 +631,13 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training.json:params.4.1",
-    "data/missions/training_cqb.json:params.3.1",
-    "data/missions/training_survival.json:params.3.1"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
-  },
-  {
-   "i": 5610,
-   "msgid": "TSF CLOSE COMBAT (KURENAI'S SIMULATOR)",
-   "main": "mission",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "data/missions/training_cqb.json:name"
-   ],
-   "comment": "mission\nJapanese in the game: 戦術機近接格闘訓練"
   },
   {
-   "i": 5611,
-   "msgid": "Optional, any time, alone or with the others in your lobby. Captain Kurenai on close combat: the loadouts the hangar fits and what each is for, holstering the rifles, the Type-79 sword off its pylon, quick and heavy cuts, the parry, the spin that throws off anything climbing on the hull, the blade braced out in NOE, and then a new fit, STORM VANGUARD, to learn the Type-92 shield. Every target is a static training dummy.",
+   "i": 6845,
+   "msgid": "YOU LEAD - LAND ON THE WALKWAY",
    "main": "mission",
    "speaker": "",
    "speaker_name": "",
@@ -5435,7 +646,7 @@
    ],
    "flags": [],
    "refs": [
-    "data/missions/training_cqb.json:description"
+    "scripts/story_core.gd"
    ],
    "comment": "mission"
   }
