@@ -35,8 +35,8 @@ outage instead fails the chunk and yields a draft PR with the error.
 
 | `provider` | What it calls | Credentials |
 |---|---|---|
-| `opencode_v2` (default) | the OpenCode v2 server API: the workflow installs the OpenCode CLI, starts `opencode serve` on `127.0.0.1:4096` and the runner posts each batch to `POST /api/experimental/generate/text` | the server reads `OPENCODE_API_KEY` (filled from `LLM_API_KEY`) or credentials imported from the `OPENCODE_AUTH_JSON` secret |
-| `openai_compat` | `POST {LLM_BASE_URL}/chat/completions` with JSON mode (OpenAI, OpenRouter, OpenCode gateway at `https://opencode.ai/inference/openai/v1`, vLLM, ...) | `LLM_API_KEY` (+ `LLM_BASE_URL`) |
+| `openai_compat` (default) | `POST {LLM_BASE_URL}/chat/completions` with JSON mode (OpenAI, OpenRouter, OpenCode gateway at `https://opencode.ai/inference/openai/v1`, vLLM, ...) | `LLM_API_KEY` (+ `LLM_BASE_URL`) |
+| `opencode_v2` | the OpenCode v2 server API: the workflow installs the OpenCode CLI, starts `opencode serve` on `127.0.0.1:4096` and the runner posts each batch to `POST /api/experimental/generate/text` | the server reads `OPENCODE_API_KEY` (filled from `LLM_API_KEY`) or credentials imported from the `OPENCODE_AUTH_JSON` secret |
 | `fake` | offline deterministic translator for tests | none |
 
 With `opencode_v2`, `LLM_MODEL` is the v2 model reference: a bare id (`deepseek-v4.1-flash`) uses the provider named
@@ -71,7 +71,7 @@ Actions → **Localise** → Run workflow:
 | `languages` | `""` | e.g. `ja`; empty = every `ndiv_translation_*` workspace in this repo |
 | `limit` | `0` | smoke test: only whole first chunks up to N entries |
 | `translation_version` | `""` | output label; empty = patch bump (`v1.0.1` → `v1.0.2`) |
-| `provider` | `opencode_v2` | `openai_compat`, or `fake` for a free offline run |
+| `provider` | `openai_compat` | `opencode_v2`, or `fake` for a free offline run |
 | `dry_run` | `false` | translate but never push or open PRs |
 
 First real test: `provider: fake`, `dry_run: true` (no API calls, no changes), then a real run. To check just the

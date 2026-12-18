@@ -7,13 +7,13 @@ name: Localise
 # rendered catalogue under ndiv_translation_<lang>/dist/.
 #
 # Providers:
-#   opencode_v2 (default) - the workflow installs the OpenCode CLI and starts `opencode serve`
+#   openai_compat (default) - direct POST {LLM_BASE_URL}/chat/completions (OpenAI, OpenRouter, OpenCode gateway, ...)
+#   opencode_v2           - the workflow installs the OpenCode CLI and starts `opencode serve`
 #                           (the v2 server API) on localhost, then the runner calls
 #                           POST /api/experimental/generate/text. The server holds the credentials:
 #                           OPENCODE_API_KEY comes from LLM_API_KEY, or put the output of
 #                           `opencode auth export` in the OPENCODE_AUTH_JSON secret to use a
 #                           subscription integration such as opencode-go.
-#   openai_compat         - direct POST {LLM_BASE_URL}/chat/completions (OpenAI, OpenRouter, ...)
 #   fake                  - free offline smoke test
 #
 # Repository secrets / variables (this repo):
@@ -57,9 +57,9 @@ on:
         type: string
         default: ""
       provider:
-        description: "opencode_v2 (OpenCode v2 server API), openai_compat, or fake for a free offline smoke test"
+        description: "openai_compat (default), opencode_v2 (OpenCode v2 server API), or fake for a free offline smoke test"
         type: string
-        default: opencode_v2
+        default: openai_compat
       dry_run:
         description: "Translate but do not push branches or open pull requests"
         type: boolean
@@ -192,7 +192,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Install OpenCode CLI
-        if: inputs.provider == 'opencode_v2' || inputs.provider == ''
+        if: inputs.provider == 'opencode_v2'
         shell: bash
         run: |
           set -euo pipefail
@@ -202,7 +202,7 @@ jobs:
           "$HOME/.opencode/bin/opencode" --version
 
       - name: Start OpenCode v2 server
-        if: inputs.provider == 'opencode_v2' || inputs.provider == ''
+        if: inputs.provider == 'opencode_v2'
         shell: bash
         env:
           OPENCODE_DISABLE_AUTOUPDATE: "1"
@@ -250,7 +250,7 @@ jobs:
           args=(run --repo "$GITHUB_WORKSPACE" --pot "$POT_PATH" --lang "$LANG_CODE"
                 --pot-version "$POT_VERSION" --base-branch main
                 --concurrency "${LLM_CONCURRENCY:-3}" --max-repair-rounds 3
-                --provider "${INPUT_PROVIDER:-opencode_v2}"
+                --provider "${INPUT_PROVIDER:-openai_compat}"
                 --report-dir "$GITHUB_WORKSPACE/.loc-auto/reports" --github-output "$GITHUB_OUTPUT")
           if [ -n "$INPUT_TRANSLATION_VERSION" ]; then args+=(--translation-version "$INPUT_TRANSLATION_VERSION"); fi
           if [ -n "$INPUT_LIMIT" ] && [ "$INPUT_LIMIT" != "0" ]; then args+=(--limit "$INPUT_LIMIT"); fi
