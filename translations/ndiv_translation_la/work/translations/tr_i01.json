@@ -1,0 +1,2160 @@
+{
+ "batch": "i01",
+ "entries": [
+  {
+   "i": 0,
+   "msgid": "30 MM ROTARY",
+   "translation": "30 MM ROTANS"
+  },
+  {
+   "i": 1,
+   "msgid": "EATEN ALIVE",
+   "translation": "VIVUM DEVORATUM"
+  },
+  {
+   "i": 2,
+   "msgid": "SELF-DESTRUCT",
+   "translation": "AUTODESTRUCTIO"
+  },
+  {
+   "i": 3,
+   "msgid": "OVERRUN",
+   "translation": "OBRUTUM"
+  },
+  {
+   "i": 5,
+   "msgid": "OUT OF PROPELLANT",
+   "translation": "SINE PROPULSORIO"
+  },
+  {
+   "i": 6,
+   "msgid": "JUMP UNIT LOST",
+   "translation": "UNITAS SALTUS AMISSA"
+  },
+  {
+   "i": 7,
+   "msgid": "PRESSED ON",
+   "translation": "PERREXIT"
+  },
+  {
+   "i": 8,
+   "msgid": "BROKE OFF",
+   "translation": "ABSCESSIT"
+  },
+  {
+   "i": 9,
+   "msgid": "OBJECTIVE COMPLETED BY THE WING",
+   "translation": "PROPOSITUM AB ALA PERFECTUM"
+  },
+  {
+   "i": 10,
+   "msgid": "objective NOT done",
+   "translation": "propositum NON perfectum"
+  },
+  {
+   "i": 11,
+   "msgid": "WITHDRAWING",
+   "translation": "SE RECIPIT"
+  },
+  {
+   "i": 12,
+   "msgid": "PRESSING THE ATTACK",
+   "translation": "IMPETUM URGET"
+  },
+  {
+   "i": 13,
+   "msgid": "EXTRACTED",
+   "translation": "EXTRACTUM"
+  },
+  {
+   "i": 14,
+   "msgid": "IN CONTACT",
+   "translation": "IN CONTACTU"
+  },
+  {
+   "i": 15,
+   "msgid": "SIGNAL LOST - %s",
+   "translation": "SIGNUM AMISSUM - %s"
+  },
+  {
+   "i": 16,
+   "msgid": "AFTER-ACTION: the flight %s",
+   "translation": "POST PUGNAM: Turma %s"
+  },
+  {
+   "i": 17,
+   "msgid": "%02d KIA %.0f%%",
+   "translation": "%02d IN PUGNA CECIDIT %.0f%%"
+  },
+  {
+   "i": 18,
+   "msgid": "One key for many companies' models. Get a key at openrouter.ai.",
+   "translation": "Una clavis pro exemplaribus multarum societatum. Clavem pete apud openrouter.ai."
+  },
+  {
+   "i": 19,
+   "msgid": "Uses the Ollama app on this PC. No key needed. Start Ollama, then press FIND MODELS. A model running on this PC shares your graphics card with the game.",
+   "translation": "Applicatio Ollama in hoc computatro utitur. Clave non opus est. Ollama incipe, deinde preme INVENI EXEMPLARIA. Exemplar in hoc computatro currens tabulam graphicam tuam cum ludo dividit."
+  },
+  {
+   "i": 20,
+   "msgid": "Models on Ollama's own servers. Get a key from your account at ollama.com.",
+   "translation": "Exemplaria in servariis ipsius Ollama. Clavem ex ratione tua apud ollama.com pete."
+  },
+  {
+   "i": 21,
+   "msgid": "Any service with an OpenAI-style API. Type its address, your key if it needs one, and the model's name. What you type in the chat goes to that address.",
+   "translation": "Quodlibet ministerium cum API ad modum OpenAI. Scribe locum eius, clavem tuam si clavi opus est, et nomen exemplaris. Quod in colloquio scribis ad eum locum mittitur."
+  },
+  {
+   "i": 22,
+   "msgid": "AI CHAT SERVICE",
+   "translation": "MINISTERIUM COLLOQUII AI"
+  },
+  {
+   "i": 23,
+   "msgid": "The lounge's characters answer through an AI service. With your own they answer on your account. Without one, a host who shares AI chat answers for you on theirs, or the characters fall back to set lines.\nYour key is stored only on this PC (in the game's settings file). It is never sent to other players, never put in bug or crash reports, and you can clear it at any time.",
+   "translation": "Personae Vestibuli per ministerium AI respondent. Cum tuo proprio, in ratione tua respondent. Sine eo, hospes qui colloquium AI communicat pro te in sua respondet, aut personae ad sententias praefinitas redeunt.\nClavis tua solum in hoc computatro servatur (in tabula optionum ludi). Numquam ad alios lusores mittitur, numquam in nuntios de vitiis aut ruinis inseritur, et eam quovis tempore purgare potes."
+  },
+  {
+   "i": 24,
+   "msgid": "SERVICE",
+   "translation": "MINISTERIUM"
+  },
+  {
+   "i": 25,
+   "msgid": "ADDRESS",
+   "translation": "LOCUS"
+  },
+  {
+   "i": 26,
+   "msgid": "KEY",
+   "translation": "CLAVIS"
+  },
+  {
+   "i": 27,
+   "msgid": "PASTE",
+   "translation": "INSERE"
+  },
+  {
+   "i": 28,
+   "msgid": "MODEL",
+   "translation": "EXEMPLAR"
+  },
+  {
+   "i": 29,
+   "msgid": "FIND MODELS",
+   "translation": "INVENI EXEMPLARIA"
+  },
+  {
+   "i": 30,
+   "msgid": "TEST",
+   "translation": "PROBA"
+  },
+  {
+   "i": 31,
+   "msgid": "SAVE",
+   "translation": "SERVA"
+  },
+  {
+   "i": 32,
+   "msgid": "CLEAR",
+   "translation": "PURGA"
+  },
+  {
+   "i": 33,
+   "msgid": "CLOSE",
+   "translation": "CLAUDE"
+  },
+  {
+   "i": 34,
+   "msgid": "the model's name",
+   "translation": "nomen exemplaris"
+  },
+  {
+   "i": 35,
+   "msgid": "paste your OpenRouter key (sk-or-...)",
+   "translation": "insere clavem tuam OpenRouter (sk-or-...)"
+  },
+  {
+   "i": 36,
+   "msgid": "saved: %s  (paste a new key to replace it)",
+   "translation": "servata: %s  (insere clavem novam ut eam substituas)"
+  },
+  {
+   "i": 37,
+   "msgid": "Saved key: %s",
+   "translation": "Clavis servata: %s"
+  },
+  {
+   "i": 38,
+   "msgid": "   (the OPENROUTER_API_KEY environment variable is used)",
+   "translation": "   (variabile ambitus OPENROUTER_API_KEY adhibetur)"
+  },
+  {
+   "i": 39,
+   "msgid": "Now: %s",
+   "translation": "Nunc: %s"
+  },
+  {
+   "i": 40,
+   "msgid": "That doesn't look like a key: copy the whole key (no spaces).",
+   "translation": "Haec clavis esse non videtur: totam clavem exscribe (sine spatiis)."
+  },
+  {
+   "i": 41,
+   "msgid": "Looking for models...",
+   "translation": "Quaero modela..."
+  },
+  {
+   "i": 42,
+   "msgid": "%d model%s found: pick one.",
+   "translation": "%d model%s inventa: selige unum."
+  },
+  {
+   "i": 43,
+   "msgid": "Nothing to save: paste a key, or CLEAR to remove the saved one.",
+   "translation": "Nihil servandum: insere clavem, aut CLEAR ut servatam tollas."
+  },
+  {
+   "i": 44,
+   "msgid": "Saved on this PC.",
+   "translation": "In hoc computatro servatum."
+  },
+  {
+   "i": 45,
+   "msgid": "Key cleared from this PC.",
+   "translation": "Clavis ex hoc computatro sublata est."
+  },
+  {
+   "i": 46,
+   "msgid": "Cleared from this PC.",
+   "translation": "Ex hoc computatro sublatum."
+  },
+  {
+   "i": 47,
+   "msgid": "OPENROUTER",
+   "translation": "OPENROUTER"
+  },
+  {
+   "i": 48,
+   "msgid": "OLLAMA (THIS PC)",
+   "translation": "OLLAMA (HOC COMPUTATRUM)"
+  },
+  {
+   "i": 49,
+   "msgid": "OLLAMA CLOUD",
+   "translation": "OLLAMA NUBES"
+  },
+  {
+   "i": 50,
+   "msgid": "OTHER",
+   "translation": "ALIUD"
+  },
+  {
+   "i": 51,
+   "msgid": "Type the service's address first.",
+   "translation": "Scribe primum inscriptionem ministerii."
+  },
+  {
+   "i": 52,
+   "msgid": "Paste a key first.",
+   "translation": "Insere primum clavem."
+  },
+  {
+   "i": 53,
+   "msgid": "Pick a model first.",
+   "translation": "Selige primum modelum."
+  },
+  {
+   "i": 54,
+   "msgid": "That address doesn't look right. It should be like https://api.example.com/v1",
+   "translation": "Inscriptio illa non recta videtur. Talis esse debet: https://api.example.com/v1"
+  },
+  {
+   "i": 55,
+   "msgid": "That address must start with https:// (http:// is only for your own network).",
+   "translation": "Inscriptio illa incipere debet ab https:// (http:// solum in rete tuo valet)."
+  },
+  {
+   "i": 61,
+   "msgid": "No answer in time. A model on your own PC can be slow the first time: try again.",
+   "translation": "Responsum in tempore nullum. Modelum in computatro tuo primum lentum esse potest: conare iterum."
+  },
+  {
+   "i": 62,
+   "msgid": "Couldn't reach Ollama. Is it running?",
+   "translation": "Ollama attingi non potuit. Curritne?"
+  },
+  {
+   "i": 63,
+   "msgid": "Couldn't reach %s (check the address and your connection).",
+   "translation": "Ad %s perveniri non potuit (inspice inscriptionem et coniunctionem tuam)."
+  },
+  {
+   "i": 64,
+   "msgid": "That address sends the game on to another one. Use the final address.",
+   "translation": "Inscriptio illa ludum ad aliam mittit. Utere inscriptione ultima."
+  },
+  {
+   "i": 65,
+   "msgid": "INVALID: the service refused the key.",
+   "translation": "INVALIDA: ministerium clavem recusavit."
+  },
+  {
+   "i": 66,
+   "msgid": "This service needs a key.",
+   "translation": "Hoc ministerium clave eget."
+  },
+  {
+   "i": 67,
+   "msgid": "Not found: check the model's name%s.  (%s)",
+   "translation": "Non inventum: inspice nomen modeli%s.  (%s)"
+  },
+  {
+   "i": 68,
+   "msgid": "The service says you've reached its limit.  (%s)",
+   "translation": "Ministerium nuntiat te ad limitem pervenisse.  (%s)"
+  },
+  {
+   "i": 69,
+   "msgid": "The service answered HTTP %d.  (%s)",
+   "translation": "Ministerium respondit HTTP %d.  (%s)"
+  },
+  {
+   "i": 70,
+   "msgid": "AI: ",
+   "translation": "AI: "
+  },
+  {
+   "i": 71,
+   "msgid": "Ollama Cloud",
+   "translation": "Ollama Nubes"
+  },
+  {
+   "i": 72,
+   "msgid": "AI: your key",
+   "translation": "AI: clavis tua"
+  },
+  {
+   "i": 73,
+   "msgid": "AI: host's key",
+   "translation": "AI: clavis hospitis"
+  },
+  {
+   "i": 74,
+   "msgid": "AI: offline",
+   "translation": "AI: extra rete"
+  },
+  {
+   "i": 75,
+   "msgid": "a10 test",
+   "translation": "a10 test"
+  },
+  {
+   "i": 76,
+   "msgid": "%s at tick %d (%.1f s): %s",
+   "translation": "%s at tick %d (%.1f s): %s"
+  },
+  {
+   "i": 77,
+   "msgid": "ALLY PARITY %s: compared %s; %d different%s",
+   "translation": "ALLY PARITY %s: compared %s; %d different%s"
+  },
+  {
+   "i": 78,
+   "msgid": "PASS",
+   "translation": "PASS"
+  },
+  {
+   "i": 79,
+   "msgid": "FAIL",
+   "translation": "FAIL"
+  },
+  {
+   "i": 80,
+   "msgid": "ALPHA TANK-CLASS: ",
+   "translation": "ALPHA CLASSIS CARRI: "
+  },
+  {
+   "i": 81,
+   "msgid": "ALPHA TANK-CLASS",
+   "translation": "ALPHA CLASSIS CARRI"
+  },
+  {
+   "i": 82,
+   "msgid": "GLOSS",
+   "translation": "NITOR"
+  },
+  {
+   "i": 83,
+   "msgid": "DEBUG",
+   "translation": "VESTIGATIO"
+  },
+  {
+   "i": 84,
+   "msgid": "YOUR CURRENT SETTINGS (%s)",
+   "translation": "OPTIONES TUAE NUNC (%s)"
+  },
+  {
+   "i": 85,
+   "msgid": "THE NEW SETTINGS (VERIFYING)",
+   "translation": "OPTIONES NOVAE (PROBANTUR)"
+  },
+  {
+   "i": 86,
+   "msgid": "THE NEW SETTINGS (CHECKING)",
+   "translation": "OPTIONES NOVAE (PROBATIO)"
+  },
+  {
+   "i": 87,
+   "msgid": "this window",
+   "translation": "haec fenestra"
+  },
+  {
+   "i": 88,
+   "msgid": "WINDOW MODE %s: the whole screen",
+   "translation": "MODUS FENESTRAE %s: totum scrinium"
+  },
+  {
+   "i": 89,
+   "msgid": "your window, maximized",
+   "translation": "fenestra tua, ad maximum ampliata"
+  },
+  {
+   "i": 90,
+   "msgid": "your window maximized: the most it can be, a smaller window only runs faster",
+   "translation": "fenestra tua ad maximum ampliata: maxima quae esse potest; fenestra minor tantum celerius currit"
+  },
+  {
+   "i": 91,
+   "msgid": "your window",
+   "translation": "fenestra tua"
+  },
+  {
+   "i": 92,
+   "msgid": "LIGHT GPU SETTINGS (MEASURING THE CPU)",
+   "translation": "OPTIONES LEVES GPU (CPU METIENS)"
+  },
+  {
+   "i": 93,
+   "msgid": "HEAVY GPU SETTINGS (MEASURING THE GPU)",
+   "translation": "OPTIONES GRAVES GPU (GPU METIENS)"
+  },
+  {
+   "i": 94,
+   "msgid": "This PC's CPU could hold %d fps, but its GPU can't draw a clear picture that fast: the target is %d fps%s.",
+   "translation": "CPU huius PC %d fps tenere posset, sed GPU eius tam celeriter claram imaginem pingere non potest: propositum est %d fps%s."
+  },
+  {
+   "i": 95,
+   "msgid": "%.0f ms of each frame was spent waiting, on neither the CPU nor the GPU, so the new pick is lighter on the GPU",
+   "translation": "%.0f ms cuiusque imaginis exspectando absumpta sunt, nec a CPU nec a GPU, itaque electio nova GPU levior est."
+  },
+  {
+   "i": 96,
+   "msgid": "the CPU side ran slower than predicted, so the target is lower",
+   "translation": "pars CPU tardius quam praedictum est cucurrit, itaque propositum est inferius."
+  },
+  {
+   "i": 97,
+   "msgid": "CHECKED IN FLIGHT: the first pick (%s) flew at %.0f fps where %.0f was predicted: %s.",
+   "translation": "IN VOLATU PROBATUM: prima electio (%s) ad %.0f fps volavit, cum %.0f praedictum esset: %s."
+  },
+  {
+   "i": 98,
+   "msgid": "The settings picked for this PC (%s) ran at %.0f fps in the check. Your own ran at %.0f, so yours stay.",
+   "translation": "Optiones pro hoc PC electae (%s) ad %.0f fps in probatione cucurrerunt. Tuae ad %.0f cucurrerunt, itaque tuae manent."
+  },
+  {
+   "i": 99,
+   "msgid": "Something held the game up during the check: %.0f ms of each frame was spent waiting, on neither the CPU nor the GPU. Full video memory, another program or a laptop on battery can do that. Close other programs, plug in, and run the test again.",
+   "translation": "Aliquid ludum in probatione retinuit: %.0f ms cuiusque imaginis exspectando absumpta sunt, nec a CPU nec a GPU. Memoria video plena, aliud programma, computatorium portabile in batteria hoc efficere possunt. Claude alia programmata, ad electricitatem adiunge, et probationem iterum age."
+  },
+  {
+   "i": 100,
+   "msgid": "Measured in a %dx%d window, predicted for %dx%d%s: the GPU's work grows with the pixels, the CPU's with the picture's height (more machines animated in full).",
+   "translation": "Mensum in fenestra %dx%d, praedictum pro %dx%d%s: opus GPU cum punctis imaginis crescit, opus CPU cum altitudine imaginis (plures machinae plene animatae)."
+  },
+  {
+   "i": 101,
+   "msgid": "Measured and predicted at %dx%d%s.",
+   "translation": "Mensum et praedictum ad %dx%d%s."
+  },
+  {
+   "i": 102,
+   "msgid": "CPU side of a frame: %.1f ms (a physics tick %.1f ms, %.1f a frame; the rest %.1f ms a frame) at EFFECTS & ANIMATION %s.",
+   "translation": "Pars CPU imaginis: %.1f ms (ictus physicae %.1f ms, %.1f per imaginem; reliquum %.1f ms per imaginem) cum EFFECTUS & ANIMATIO %s."
+  },
+  {
+   "i": 103,
+   "msgid": "Target: a steady %d fps (%s%s).",
+   "translation": "Propositum: %d fps constans (%s%s)."
+  },
+  {
+   "i": 104,
+   "msgid": "monitor refresh unknown: 60 Hz assumed",
+   "translation": "renovatio monitoris incognita: 60 Hz assumpta"
+  },
+  {
+   "i": 105,
+   "msgid": ", your FPS CAP %d",
+   "translation": ", FPS FINIS tuus %d"
+  },
+  {
+   "i": 106,
+   "msgid": "This PC's CPU can't hold 30 fps in the heaviest fight even at the lightest settings: everything set to its lightest.",
+   "translation": "CPU huius PC in pugna gravissima ne levissimis quidem optionibus 30 fps tenere potest: omnia ad levissima redacta."
+  },
+  {
+   "i": 107,
+   "msgid": "EFFECTS & ANIMATION (CPU) POTATO: even LOW can't hold 30 fps here, so the CPU's visual work is cut furthest (animations further apart, fewer sounds, the HUD redrawn less often; the fight itself is identical).",
+   "translation": "EFFECTUS & ANIMATIO (CPU) PATATA: ne HUMILIS quidem hic 30 fps tenere potest, itaque opus visivum CPU maxime minuitur (animationes longius inter se distantes, pauciores soni, HUD rarius renovatum; ipsa pugna eadem est)."
+  },
+  {
+   "i": 108,
+   "msgid": "EFFECTS & ANIMATION (CPU) LOW: fewer close-up animations and sounds at once, to keep the frame rate (the fight itself is identical).",
+   "translation": "EFFECTUS & ANIMATIO (CPU) HUMILIS: pauciores simul animationes propinquae et soni, ut frequentia imaginum servetur (ipsa pugna eadem est)."
+  },
+  {
+   "i": 109,
+   "msgid": "EFFECTS & ANIMATION (CPU) HIGH: the CPU has room to spare.",
+   "translation": "EFFECTUS & ANIMATIO (CPU) ALTUS: CPU spatium superfluum habet."
+  },
+  {
+   "i": 110,
+   "msgid": "The CPU sets the frame rate here, and MODEL DETAIL, SWARM ZOOM, BUILDING DETAIL, VIEW DISTANCE, VEGETATION and COCKPIT SCREENS cost CPU too: they get %.1f ms of it over their lightest (they take %.1f).",
+   "translation": "Hic CPU frequentiam imaginum definit, et EXACTITUDO MODELLI, AMPLIATIO EXAMINIS, EXACTITUDO AEDIFICIORUM, DISTANTIA VISUS, VEGETATIO et SCRINIA GUBERNACULI etiam CPU onerant: %.1f ms eius ultra levissima sua accipiunt (sumunt %.1f)."
+  },
+  {
+   "i": 111,
+   "msgid": "GPU measured %s ms a frame; at %dx%d it may take up to %.1f ms without costing frames -> %s.",
+   "translation": "Pro GPU mensum est %s ms per imaginem; ad %dx%d usque ad %.1f ms sumere potest sine iactura imaginum -> %s."
+  },
+  {
+   "i": 112,
+   "msgid": "%s GPU settings",
+   "translation": "%s optiones GPU"
+  },
+  {
+   "i": 113,
+   "msgid": "the lightest GPU settings (POTATO)",
+   "translation": "optiones GPU levissimae (PATATA)"
+  },
+  {
+   "i": 114,
+   "msgid": "The GPU couldn't be timed here (read off the frame times instead) -> %s GPU settings.",
+   "translation": "Tempus GPU hic metiri non potuit (pro eo tempora imaginum lecta sunt) -> %s optiones GPU."
+  },
+  {
+   "i": 115,
+   "msgid": "Spare time spent on: %s.",
+   "translation": "Tempus superfluum impensum in: %s."
+  },
+  {
+   "i": 116,
+   "msgid": "CONTACT SHADING",
+   "translation": "UMBRATIO CONTACTUS"
+  },
+  {
+   "i": 117,
+   "msgid": "SKY QUALITY",
+   "translation": "QUALITAS CAELI"
+  },
+  {
+   "i": 118,
+   "msgid": "%s off: the GPU can't fit %s's picture with %s on, and off costs less of the picture than the next step down.",
+   "translation": "Cum %s exstinguitur: GPU imaginem %s cum %s accenditur capere non potest, et exstinctio minus imaginis perdit quam gradus proximus inferior."
+  },
+  {
+   "i": 119,
+   "msgid": "SKY / WEATHER FX left as it is (part of your LOOK ORIGINAL).",
+   "translation": "CAELUM / EFFECTUS TEMPESTATIS non mutantur (pars ASPECTUS ORIGINALIS tui)."
+  },
+  {
+   "i": 120,
+   "msgid": "RENDER THREAD SEPARATE: on one thread the CPU side can't reach %d fps; the renderer on its own thread takes the drawing work off it. Applies the next time the game starts.",
+   "translation": "FILUM REDDENDI SEPARATUM: in uno filo pars CPU ad %d fps pervenire non potest; redditor in filo proprio opus pingendi ab eo aufert. Valet proxima vice qua ludus incipit."
+  },
+  {
+   "i": 121,
+   "msgid": "Left alone: LOOK and every style, VSYNC / FPS CAP / WINDOW / FOV, SHADOWS%s.",
+   "translation": "Non mutantur: ASPECTUS et omnis modus, VSYNC / FPS FINIS / FENESTRA / FOV, UMBRAE%s."
+  },
+  {
+   "i": 122,
+   "msgid": ", CROWD DENSITY",
+   "translation": ", DENSITAS TURBAE"
+  },
+  {
+   "i": 123,
+   "msgid": "POTATO all round: CROWD DENSITY %s too (fewer figures drawn for the same refugees).",
+   "translation": "PATATA per omnia: etiam DENSITAS TURBAE %s (pauciores figurae depictae pro eisdem profugis)."
+  },
+  {
+   "i": 124,
+   "msgid": "// AUTO-CONFIGURE GRAPHICS",
+   "translation": "// GRAPHICA AUTOMATICE CONFIGURARE"
+  },
+  {
+   "i": 125,
+   "msgid": "A short test flight, about 3 minutes: your machine flies itself through the heaviest fight in the game (the FPS benchmark's fly-through) while you watch. Then it picks the graphics settings for this PC: the best picture that keeps a steady frame rate.",
+   "translation": "Brevis volatus probationis, circiter 3 minuta: machina tua per gravissimam ludi pugnam (transvolatum probatorii FPS) ipsa volat, dum spectas. Deinde optiones graphicas huic PC seligit: imaginem optimam quae frequentiam imaginum constantem servat."
+  },
+  {
+   "i": 126,
+   "msgid": "PASS 1 flies your current settings (%s). PASS 2 flies a probe: lighter or heavier GPU settings, to tell what your CPU and your graphics card each cost. PASS 3 flies the settings it picked, to check them: if they run slower than predicted, it picks lighter ones. All run uncapped.",
+   "translation": "Cursus 1 volat cum optionibus tuis hodiernis (%s). Cursus 2 explorat: optiones GPU leviores aut graviores, ut pateat quanti CPU et tabula graphica tua constent. Cursus 3 cum optionibus quas delegit volat, ut eas probet: si tardius quam praedictum currunt, leviores delegit. Omnes sine limite currunt."
+  },
+  {
+   "i": 127,
+   "msgid": "It only touches quality settings: resolution, anti-aliasing, detail and range, sky effects, EFFECTS & ANIMATION (CPU), gore and particles. Never your LOOK or styles, VSYNC, FPS CAP, WINDOW or FOV. Nothing is saved until you press APPLY on the results. Esc during a pass cancels.",
+   "translation": "Tantum optiones qualitatis attingit: resolutionem, anti-aliasing, subtilitatem et ambitum, effectus caeli, EFFECTUS ET ANIMATIO (CPU), cruorem et particulas. Numquam ASPECTUM aut stylos tuos, VSYNC, FPS CAP, FENESTRAM aut FOV. Nihil servatur donec APPLY in eventibus premis. Esc in cursu rem abrogat."
+  },
+  {
+   "i": 128,
+   "msgid": "START TEST FLIGHT",
+   "translation": "INCIPE EXCURSIONEM PROBATORIAM"
+  },
+  {
+   "i": 129,
+   "msgid": "CANCEL",
+   "translation": "ABROGA"
+  },
+  {
+   "i": 130,
+   "msgid": "// AUTO-CONFIGURE GRAPHICS: RESULTS",
+   "translation": "// CONFIGURATIO AUTOMATICA GRAPHICORUM: EVENTUS"
+  },
+  {
+   "i": 131,
+   "msgid": "KEEP YOUR CURRENT SETTINGS: they ran faster than the ones picked",
+   "translation": "RETINE OPTIONES TUAS HODIERNAS: celerius quam selectae cucurrerunt"
+  },
+  {
+   "i": 132,
+   "msgid": "TARGET  a steady %d fps",
+   "translation": "SCOPUS  %d fps constanter"
+  },
+  {
+   "i": 133,
+   "msgid": "TARGET  as smooth as this PC goes (it can't hold 30 fps in the heaviest fight)",
+   "translation": "SCOPUS  quam lenissime hoc PC potest (30 fps in gravissima pugna tenere non potest)"
+  },
+  {
+   "i": 134,
+   "msgid": "FPS AVERAGE",
+   "translation": "FPS MEDIUM"
+  },
+  {
+   "i": 135,
+   "msgid": "1% LOW",
+   "translation": "1% MINIMUM"
+  },
+  {
+   "i": 136,
+   "msgid": "BEFORE  your settings (%s), measured",
+   "translation": "ANTE  optiones tuae (%s), mensuratae"
+  },
+  {
+   "i": 137,
+   "msgid": "PICKED (%s)  measured: slower than yours",
+   "translation": "SELECTAE (%s)  mensuratum: tardius quam tuae"
+  },
+  {
+   "i": 138,
+   "msgid": "FIRST PICK (%s)  measured: slower than predicted, so lighter settings below",
+   "translation": "PRIMA SELECTIO (%s)  mensuratum: tardius quam praedictum, itaque optiones leviores infra"
+  },
+  {
+   "i": 139,
+   "msgid": "AFTER  predicted",
+   "translation": "POST  praedictum"
+  },
+  {
+   "i": 140,
+   "msgid": "AFTER  measured",
+   "translation": "POST  mensuratum"
+  },
+  {
+   "i": 141,
+   "msgid": "The heaviest fight in the game, uncapped. With VSYNC on you see at most your monitor's %s.",
+   "translation": "Pugna gravissima in ludo, sine limite. VSYNC activo, non plus quam %s in monitorio tuo vides."
+  },
+  {
+   "i": 142,
+   "msgid": "%d Hz",
+   "translation": "%d Hz"
+  },
+  {
+   "i": 143,
+   "msgid": "refresh rate",
+   "translation": "frequentia renovationis"
+  },
+  {
+   "i": 144,
+   "msgid": "MEASURED  %dx%d   PREDICTED FOR  %dx%d",
+   "translation": "MENSURATUM  %dx%d   PRAEDICTUM PRO  %dx%d"
+  },
+  {
+   "i": 145,
+   "msgid": "MEASURED AND PREDICTED AT  %dx%d",
+   "translation": "MENSURATUM ET PRAEDICTUM AD  %dx%d"
+  },
+  {
+   "i": 146,
+   "msgid": "RESOLUTION  ",
+   "translation": "RESOLUTIO  "
+  },
+  {
+   "i": 147,
+   "msgid": "CHANGES  (%d)",
+   "translation": "MUTATIONES  (%d)"
+  },
+  {
+   "i": 148,
+   "msgid": "NO CHANGES",
+   "translation": "NULLAE MUTATIONES"
+  },
+  {
+   "i": 149,
+   "msgid": "NO CHANGES: your settings already fit this PC",
+   "translation": "NULLAE MUTATIONES: optiones tuae huic PC iam conveniunt"
+  },
+  {
+   "i": 150,
+   "msgid": "RUN THE TEST AGAIN",
+   "translation": "PROBATIONEM ITERUM AGE"
+  },
+  {
+   "i": 151,
+   "msgid": "APPLY",
+   "translation": "APPLICA"
+  },
+  {
+   "i": 152,
+   "msgid": "RUN AGAIN TO VERIFY",
+   "translation": "ITERUM AGE AD PROBANDUM"
+  },
+  {
+   "i": 153,
+   "msgid": "One more pass (under a minute) at the new settings, to measure the AFTER. Still nothing saved.",
+   "translation": "Cursus unus alius (intra minutum) cum optionibus novis, ut POST mensuretur. Adhuc nihil servatum."
+  },
+  {
+   "i": 154,
+   "msgid": "KEEP MY CURRENT SETTINGS",
+   "translation": "RETINE OPTIONES MEAS HODIERNAS"
+  },
+  {
+   "i": 155,
+   "msgid": "CUSTOM",
+   "translation": "PERSONALIS"
+  },
+  {
+   "i": 156,
+   "msgid": "OPERATION: ",
+   "translation": "OPERATIO: "
+  },
+  {
+   "i": 157,
+   "msgid": "%s Ribbon",
+   "translation": "Vitta %s"
+  },
+  {
+   "i": 158,
+   "msgid": "Took part in %s.",
+   "translation": "Interfuit %s."
+  },
+  {
+   "i": 159,
+   "msgid": "Took part in %d sorties of %s.",
+   "translation": "Interfuit %d excursionibus %s."
+  },
+  {
+   "i": 160,
+   "msgid": "2ND LT.",
+   "translation": "OPT."
+  },
+  {
+   "i": 161,
+   "msgid": "KAGARI",
+   "translation": "KAGARI"
+  },
+  {
+   "i": 162,
+   "msgid": "TSUKIKAGE",
+   "translation": "TSUKIKAGE"
+  },
+  {
+   "i": 163,
+   "msgid": "HAYABUSA",
+   "translation": "HAYABUSA"
+  },
+  {
+   "i": 164,
+   "msgid": "%d Laser-class",
+   "translation": "%d Classis Laseris"
+  },
+  {
+   "i": 165,
+   "msgid": "%d Destroyer-class",
+   "translation": "%d Classis Destructoris"
+  },
+  {
+   "i": 166,
+   "msgid": "AWARDED: %s  (%s)  -  the captain will present it in the hangar corridor",
+   "translation": "DONATUM: %s  (%s)  -  Centurio id in ambulacro hangar tradet"
+  },
+  {
+   "i": 167,
+   "msgid": "RIBBONS:  ",
+   "translation": "TAENIOLAE:  "
+  },
+  {
+   "i": 168,
+   "msgid": "BADGES:  ",
+   "translation": "INSIGNIA:  "
+  },
+  {
+   "i": 169,
+   "msgid": "AOI SAEKI",
+   "translation": "AOI SAEKI"
+  },
+  {
+   "i": 170,
+   "msgid": "REAPER",
+   "translation": "REAPER"
+  },
+  {
+   "i": 171,
+   "msgid": "Second Lieutenant",
+   "translation": "Optio"
+  },
+  {
+   "i": 172,
+   "msgid": "First Lieutenant",
+   "translation": "Optio Prior"
+  },
+  {
+   "i": 173,
+   "msgid": "CAPT. KURENAI",
+   "translation": "CENT. KURENAI"
+  },
+  {
+   "i": 174,
+   "msgid": "UNIT CITATION",
+   "translation": "CITATIO UNITATIS"
+  },
+  {
+   "i": 175,
+   "msgid": "COMMENDATION",
+   "translation": "COMMENDATIO"
+  },
+  {
+   "i": 176,
+   "msgid": "Space: skip",
+   "translation": "Space: transilire"
+  },
+  {
+   "i": 177,
+   "msgid": "DRESS UNIFORM  /  礼装   -   %s",
+   "translation": "UNIFORMIS SOLEMNIS  /  礼装   -   %s"
+  },
+  {
+   "i": 178,
+   "msgid": "Nothing on it yet. Ribbons, badges and commendations are earned on sorties and shown here.",
+   "translation": "Nihil adhuc in eo. Taeniolae, insignia et commendationes in excursionibus merentur et hic monstrantur."
+  },
+  {
+   "i": 179,
+   "msgid": "COMMENDATIONS  /  賞詞",
+   "translation": "COMMENDATIONES  /  賞詞"
+  },
+  {
+   "i": 180,
+   "msgid": "RIBBONS  /  記章",
+   "translation": "TAENIOLAE  /  記章"
+  },
+  {
+   "i": 181,
+   "msgid": "BADGES  /  徽章",
+   "translation": "INSIGNIA  /  徽章"
+  },
+  {
+   "i": 182,
+   "msgid": "CLOSE  (Esc)",
+   "translation": "CLAUDE  (Esc)"
+  },
+  {
+   "i": 183,
+   "msgid": "NEVER DIED",
+   "translation": "NUMQUAM CECIDIT"
+  },
+  {
+   "i": 184,
+   "msgid": "GIDS: %d EPISODE%s",
+   "translation": "GIDS: %d EPISODIUM%s"
+  },
+  {
+   "i": 185,
+   "msgid": "Remembers dying: %s, %s",
+   "translation": "Meminit moriendi: %s, %s"
+  },
+  {
+   "i": 186,
+   "msgid": "Killed in action",
+   "translation": "In pugna cecidit"
+  },
+  {
+   "i": 187,
+   "msgid": "Awarded: ;  ",
+   "translation": "Donatum: ;  "
+  },
+  {
+   "i": 188,
+   "msgid": "DATALINK  BEACH FEED",
+   "translation": "DATALINK  FLUXUS LITORIS"
+  },
+  {
+   "i": 189,
+   "msgid": "LIVE",
+   "translation": "IN DIRECTO"
+  },
+  {
+   "i": 190,
+   "msgid": "EDIT MODE  -  click a piece to move it, R turn, Del store, click a frame to change its poster, Tab done",
+   "translation": "MODUS EDENDI  -  preme partem ut eam moveas, R verte, Del repone, preme tabulam ut imaginem eius mutes, Tab confice"
+  },
+  {
+   "i": 191,
+   "msgid": "MY QUARTERS  -  WASD walk, Shift run, F sit, Tab edit the room, N light: ",
+   "translation": "CUBICULUM MEUM  -  WASD ambula, Shift curre, F sede, Tab cubiculum muta, N lumen: "
+  },
+  {
+   "i": 192,
+   "msgid": ", Esc quit",
+   "translation": ", Esc exi"
+  },
+  {
+   "i": 193,
+   "msgid": "\n[E] the computer: TSF-NET",
+   "translation": "\n[E] computatorium: TSF-NET"
+  },
+  {
+   "i": 194,
+   "msgid": "\n[E] the wardrobe",
+   "translation": "\n[E] armarium"
+  },
+  {
+   "i": 195,
+   "msgid": "\n[E] your BETA-BASH cards",
+   "translation": "\n[E] chartae tuae BETA-BASH"
+  },
+  {
+   "i": 196,
+   "msgid": "\n[F] get up",
+   "translation": "\n[F] surge"
+  },
+  {
+   "i": 197,
+   "msgid": "    [L] lie down",
+   "translation": "    [L] cuba"
+  },
+  {
+   "i": 198,
+   "msgid": "    [E] the computer",
+   "translation": "    [E] computatorium"
+  },
+  {
+   "i": 199,
+   "msgid": "\n[F] sit ",
+   "translation": "\n[F] sede "
+  },
+  {
+   "i": 200,
+   "msgid": "[L] lie on the bed",
+   "translation": "[L] in lecto cuba"
+  },
+  {
+   "i": 201,
+   "msgid": "\nCOMMISSARY CREDITS  %d",
+   "translation": "\nCREDITA COMMISSARIA  %d"
+  },
+  {
+   "i": 202,
+   "msgid": "It won't go there.",
+   "translation": "Illuc locari non potest."
+  },
+  {
+   "i": 203,
+   "msgid": "STORAGE:",
+   "translation": "PROMPTUARIUM:"
+  },
+  {
+   "i": 204,
+   "msgid": "  (empty - buy more at the COMMISSARY on your computer)",
+   "translation": "  (vacuum - plura eme in COMMISSARIO in computatorio tuo)"
+  },
+  {
+   "i": 205,
+   "msgid": "(empty frame)",
+   "translation": "(tabula vacua)"
+  },
+  {
+   "i": 206,
+   "msgid": "Your BETA-BASH collection: the box opens the card collection in the game.",
+   "translation": "Collectio BETA-BASH tua: arca collectionem chartarum in ludo aperit."
+  },
+  {
+   "i": 207,
+   "msgid": "Changed into: ",
+   "translation": "Mutatum in: "
+  },
+  {
+   "i": 208,
+   "msgid": "POSTERS",
+   "translation": "TABULAE"
+  },
+  {
+   "i": 209,
+   "msgid": "FURNITURE",
+   "translation": "SUPELLEX"
+  },
+  {
+   "i": 210,
+   "msgid": "RUGS",
+   "translation": "STRAGULA"
+  },
+  {
+   "i": 211,
+   "msgid": "Bought: %s. %s",
+   "translation": "Emptum: %s. %s"
+  },
+  {
+   "i": 212,
+   "msgid": "Hang it in EDIT MODE (Tab).",
+   "translation": "Suspende id in MODO EDITIONIS (Tab)."
+  },
+  {
+   "i": 213,
+   "msgid": "It's in storage: place it in EDIT MODE (Tab).",
+   "translation": "In promptuario est: pone id in MODO EDITIONIS (Tab)."
+  },
+  {
+   "i": 214,
+   "msgid": "%s waits.",
+   "translation": "%s exspectat."
+  },
+  {
+   "i": 215,
+   "msgid": "OVERTIME! The PEEPMASTER is out of COFEFE: every hit +%d.",
+   "translation": "TEMPUS ADDITUM! PEEPMASTER COFEFE caret: omnis ictus +%d."
+  },
+  {
+   "i": 216,
+   "msgid": "CHARGED",
+   "translation": "ONERATUS"
+  },
+  {
+   "i": 217,
+   "msgid": "LATCHED",
+   "translation": "IUNCTUS"
+  },
+  {
+   "i": 218,
+   "msgid": "DODGE",
+   "translation": "EVITA"
+  },
+  {
+   "i": 219,
+   "msgid": "GUARD %d",
+   "translation": "TUTELA %d"
+  },
+  {
+   "i": 220,
+   "msgid": "-%d NEXT",
+   "translation": "-%d DEINCEPS"
+  },
+  {
+   "i": 221,
+   "msgid": "BLIND",
+   "translation": "CAECUS"
+  },
+  {
+   "i": 222,
+   "msgid": "BURN",
+   "translation": "URITUR"
+  },
+  {
+   "i": 223,
+   "msgid": "STUN",
+   "translation": "STUPOR"
+  },
+  {
+   "i": 224,
+   "msgid": "too puffed to dodge",
+   "translation": "nimis anhelans ut evitet"
+  },
+  {
+   "i": 225,
+   "msgid": "guard %d",
+   "translation": "tutela %d"
+  },
+  {
+   "i": 226,
+   "msgid": "Snatched a +%d boost!",
+   "translation": "Arripuit +%d augmentum!"
+  },
+  {
+   "i": 227,
+   "msgid": "%s goes off. K, K.",
+   "translation": "%s explodit. K, K."
+  },
+  {
+   "i": 228,
+   "msgid": "-%d next attack",
+   "translation": "-%d ad proximum ictum"
+  },
+  {
+   "i": 229,
+   "msgid": "latched: can't swap",
+   "translation": "iunctum: mutari non potest"
+  },
+  {
+   "i": 230,
+   "msgid": "Lights out! Most HP left on the table wins.",
+   "translation": "Lumina exstincta! Qui plura HP in mensa relinquit vincit."
+  },
+  {
+   "i": 231,
+   "msgid": "%s folds.",
+   "translation": "%s cedit."
+  },
+  {
+   "i": 232,
+   "msgid": "%d HP",
+   "translation": "%d HP"
+  },
+  {
+   "i": 233,
+   "msgid": "LOCKED",
+   "translation": "CLAUSUM"
+  },
+  {
+   "i": 234,
+   "msgid": "LOCKED  /  a grade %s sortie reward",
+   "translation": "CLAUSUM  /  praemium excursus gradus %s"
+  },
+  {
+   "i": 235,
+   "msgid": "FOLD",
+   "translation": "CEDE"
+  },
+  {
+   "i": 236,
+   "msgid": "%s %s %s out, %s in.",
+   "translation": "%s %s %s foras, %s intus."
+  },
+  {
+   "i": 237,
+   "msgid": "is shoved:",
+   "translation": "truditur:"
+  },
+  {
+   "i": 238,
+   "msgid": "%s's %s is knocked out!",
+   "translation": "%s %s deicitur!"
+  },
+  {
+   "i": 239,
+   "msgid": "KNOCKED OUT!",
+   "translation": "DEIECTUM EST!"
+  },
+  {
+   "i": 240,
+   "msgid": "%s sends out %s.",
+   "translation": "%s emittit %s."
+  },
+  {
+   "i": 241,
+   "msgid": "BOOST +%d",
+   "translation": "AUGMENTUM +%d"
+  },
+  {
+   "i": 242,
+   "msgid": "%s's %s burns.",
+   "translation": "%s %s ardet."
+  },
+  {
+   "i": 243,
+   "msgid": "%s's %s is stunned and loses the turn!",
+   "translation": "%s %s stupefit et vicem amittit!"
+  },
+  {
+   "i": 244,
+   "msgid": "STUNNED!",
+   "translation": "STUPEFACTUM!"
+  },
+  {
+   "i": 245,
+   "msgid": "%s WINS!",
+   "translation": "%s VINCIT!"
+  },
+  {
+   "i": 246,
+   "msgid": "%s wins the match.",
+   "translation": "%s certamen vincit."
+  },
+  {
+   "i": 247,
+   "msgid": "MISS",
+   "translation": "FALLIT"
+  },
+  {
+   "i": 248,
+   "msgid": "DODGED",
+   "translation": "EVASIT"
+  },
+  {
+   "i": 249,
+   "msgid": "WEAK SPOT! x2",
+   "translation": "LOCUS DEBILIS! x2"
+  },
+  {
+   "i": 250,
+   "msgid": "GUARDED",
+   "translation": "TUTATUM"
+  },
+  {
+   "i": 251,
+   "msgid": "%d  SWAP: %s",
+   "translation": "%d  PERMUTA: %s"
+  },
+  {
+   "i": 252,
+   "msgid": "Swap your active with this bench monster (uses your turn).",
+   "translation": "Monstrum tuum activum cum hoc monstro subselli permuta (vicem tuam consumit)."
+  },
+  {
+   "i": 253,
+   "msgid": "YOU WIN!  Esc / FOLD to leave the table",
+   "translation": "VINCIS!  Esc / FOLD ut mensam relinquas"
+  },
+  {
+   "i": 254,
+   "msgid": "YOU LOSE.  Esc / FOLD to leave the table",
+   "translation": "PERDIS.  Esc / FOLD ut mensam relinquas"
+  },
+  {
+   "i": 255,
+   "msgid": "MATCH OVER",
+   "translation": "CERTAMEN FINITUM"
+  },
+  {
+   "i": 256,
+   "msgid": "YOUR TURN:  1 / 2 attack    3 / 4 swap",
+   "translation": "VICES TUAE:  1 / 2 oppugna    3 / 4 permuta"
+  },
+  {
+   "i": 257,
+   "msgid": "BETA-BASH  /  ベータバッシュ",
+   "translation": "BETA-BASH  /  ベータバッシュ"
+  },
+  {
+   "i": 258,
+   "msgid": "deck %d",
+   "translation": "manipulus %d"
+  },
+  {
+   "i": 259,
+   "msgid": "%d / %d HP   %s   weak: %s",
+   "translation": "%d / %d HP   %s   debile: %s"
+  },
+  {
+   "i": 265,
+   "msgid": "RECRUITMENT  /  補充",
+   "translation": "DELECTUS  /  補充"
+  },
+  {
+   "i": 266,
+   "msgid": "FLIGHT 2  /  第2小隊",
+   "translation": "TURMA 2  /  第2小隊"
+  },
+  {
+   "i": 267,
+   "msgid": "THE WING: %d OF %d AI PILOTS   FLIGHT 1: %d / %d  +  YOU   FLIGHT 2 (%s): %d / %d   VACANCIES: %d",
+   "translation": "ALA: %d EX %d AVIATORIBUS AI   TURMA 1: %d / %d  +  TU   TURMA 2 (%s): %d / %d   LOCA VACUA: %d"
+  },
+  {
+   "i": 268,
+   "msgid": "Captain Kurenai's wing: two flights of four, you the fourth of flight 1. Command keeps at least %d generated pilots on the roster and assigns a flight lead when nobody is fit to lead; every other vacancy is yours to fill from the candidates below. The list changes after every sortie: the ones you pass over are posted to other units.",
+   "translation": "Ala Centurionis Kurenai: duae turmae quaternum, tu quartum locum turmae 1 obtines. Imperium saltem %d aviatores generatos in albo retinet et ducem turmae assignat cum nemo ad ducendum idoneus est; cetera omnia loca vacua tua sunt, ex candidatis infra complenda. Index post quamque excursionem mutatur: qui praetermittuntur ad alias unitates mittuntur."
+  },
+  {
+   "i": 269,
+   "msgid": "ASSIGNED BY COMMAND",
+   "translation": "IMPERIO ASSIGNATUM"
+  },
+  {
+   "i": 270,
+   "msgid": "ASSIGNED BY COMMAND: FLIGHT LEAD",
+   "translation": "IMPERIO ASSIGNATUM: DUX TURMAE"
+  },
+  {
+   "i": 271,
+   "msgid": "A replacement: the wing fell below its floor.",
+   "translation": "Supplementum: ala infra numerum minimum cecidit."
+  },
+  {
+   "i": 272,
+   "msgid": "CANDIDATES",
+   "translation": "CANDIDATI"
+  },
+  {
+   "i": 273,
+   "msgid": "No candidates listed: the wing is at full strength.",
+   "translation": "Nulli candidati: ala pleno numero est."
+  },
+  {
+   "i": 274,
+   "msgid": "No candidates yet: the list is drawn when the host opens this board.",
+   "translation": "Nondum candidati: index ducitur cum hospes hanc tabulam aperit."
+  },
+  {
+   "i": 275,
+   "msgid": "THE HOST RECRUITS",
+   "translation": "HOSPES DELEGIT"
+  },
+  {
+   "i": 276,
+   "msgid": "   (TRANSFER)",
+   "translation": "   (TRANSLATIO)"
+  },
+  {
+   "i": 277,
+   "msgid": "%s   %s   %s   AGE %d   FROM %s%s",
+   "translation": "%s   %s   %s   AETAS %d   EX %s%s"
+  },
+  {
+   "i": 278,
+   "msgid": "   %d SORTIES  %d KILLS",
+   "translation": "   %d EXCURSIONES  %d INTERFECTI"
+  },
+  {
+   "i": 279,
+   "msgid": "RECRUIT",
+   "translation": "DELEGE"
+  },
+  {
+   "i": 280,
+   "msgid": "NO VACANCY",
+   "translation": "NULLA VACATIO"
+  },
+  {
+   "i": 281,
+   "msgid": "RECRUIT  (%s)",
+   "translation": "DELEGE  (%s)"
+  },
+  {
+   "i": 282,
+   "msgid": "VOICE SAMPLE",
+   "translation": "EXEMPLUM VOCIS"
+  },
+  {
+   "i": 283,
+   "msgid": "THE ROSTER",
+   "translation": "ALBUM"
+  },
+  {
+   "i": 284,
+   "msgid": " (NEW)",
+   "translation": " (RECENS)"
+  },
+  {
+   "i": 285,
+   "msgid": "FLIGHT 1 (YOURS)",
+   "translation": "TURMA 1 (TUA)"
+  },
+  {
+   "i": 286,
+   "msgid": "FLIGHT 2 (%s)",
+   "translation": "TURMA 2 (%s)"
+  },
+  {
+   "i": 287,
+   "msgid": "Asked the host to recruit them.",
+   "translation": "Hospitem rogavit ut delegarentur."
+  },
+  {
+   "i": 288,
+   "msgid": "FLIGHT 2: %s  /  第2小隊",
+   "translation": "TURMA 2: %s  /  第2小隊"
+  },
+  {
+   "i": 289,
+   "msgid": "The other flight of Captain Kurenai's wing. It flies its own sorties when it's its turn: after yours, never on top of each other.",
+   "translation": "Altera turma alae Centurionis Kurenai. Suas excursiones volat, cum vices eius sunt: post tuas, numquam simul."
+  },
+  {
+   "i": 290,
+   "msgid": "  LEAD",
+   "translation": "  DUX"
+  },
+  {
+   "i": 291,
+   "msgid": "Nobody: RECRUITMENT has candidates.",
+   "translation": "Nemo: DILECTUS candidatos habet."
+  },
+  {
+   "i": 292,
+   "msgid": "SEND THEM",
+   "translation": "MITTE EOS"
+  },
+  {
+   "i": 293,
+   "msgid": "NOT THIS TIME",
+   "translation": "NON HAC VICE"
+  },
+  {
+   "i": 294,
+   "msgid": "SEND THEM NOW",
+   "translation": "MITTE EOS NUNC"
+  },
+  {
+   "i": 295,
+   "msgid": "DEBRIEFS",
+   "translation": "POSTLOCUTIONES"
+  },
+  {
+   "i": 296,
+   "msgid": "%s hasn't flown a sortie of its own yet.",
+   "translation": "%s nondum suam excursionem fecit."
+  },
+  {
+   "i": 298,
+   "msgid": "everyone came home",
+   "translation": "omnes domum redierunt"
+  },
+  {
+   "i": 299,
+   "msgid": "   %d KILLS",
+   "translation": "   %d INTERFECTI"
+  },
+  {
+   "i": 300,
+   "msgid": "SCHEDULE",
+   "translation": "ORDO"
+  },
+  {
+   "i": 301,
+   "msgid": "FLIGHT 2 SORTIES   ",
+   "translation": "TURMA 2 EXCURSIONES   "
+  },
+  {
+   "i": 302,
+   "msgid": "     ASK ME FIRST   ",
+   "translation": "     ME PRIUS ROGATE   "
+  },
+  {
+   "i": 303,
+   "msgid": "OFF",
+   "translation": "INACTIVUM"
+  },
+  {
+   "i": 304,
+   "msgid": "OFF: flight 2 stays at base.",
+   "translation": "INACTIVUM: turma 2 in basi manet."
+  },
+  {
+   "i": 305,
+   "msgid": "Their turn comes after every %s; due %d min after you're back, at least %d min after their last landing; out %d-%d min.",
+   "translation": "Vices eorum semper post %s veniunt; %d min post reditum tuum debentur, saltem %d min post ultimam eorum appulsionem; exeunt %d-%d min."
+  },
+  {
+   "i": 306,
+   "msgid": "sortie of yours",
+   "translation": "excursionem tuam"
+  },
+  {
+   "i": 307,
+   "msgid": "%d sorties of yours",
+   "translation": "%d excursiones tuas"
+  },
+  {
+   "i": 308,
+   "msgid": "  (the host's setting)",
+   "translation": "  (optio hospitis)"
+  },
+  {
+   "i": 309,
+   "msgid": "STATUS: AT BASE.   ",
+   "translation": "STATUS: IN BASI.   "
+  },
+  {
+   "i": 310,
+   "msgid": "Stood down until the flight is back to strength: RECRUITMENT has candidates.",
+   "translation": "In otio donec turma ad vires plenas redeat: DILECTUS candidatos habet."
+  },
+  {
+   "i": 311,
+   "msgid": "ON SORTIE:  %s   [%s TIER]   MAP: %s",
+   "translation": "IN EXCURSIONE:  %s   [%s GRADUS]   TABULA: %s"
+  },
+  {
+   "i": 312,
+   "msgid": "FLYING: %s",
+   "translation": "IN VOLATU: %s"
+  },
+  {
+   "i": 313,
+   "msgid": "LAUNCHED %d MIN AGO   ETA %s",
+   "translation": "IMMISSA %d MIN ABHINC   ETA %s"
+  },
+  {
+   "i": 314,
+   "msgid": "%d MIN",
+   "translation": "%d MIN"
+  },
+  {
+   "i": 315,
+   "msgid": "NOW",
+   "translation": "NUNC"
+  },
+  {
+   "i": 316,
+   "msgid": "STATUS:  ",
+   "translation": "STATUS:  "
+  },
+  {
+   "i": 317,
+   "msgid": "RADIO LOG",
+   "translation": "ACTA RADIO"
+  },
+  {
+   "i": 318,
+   "msgid": "FLEET BOMBARDMENT  camera: %s%s   %s   t %.1f   salvos %d  landed %d  shot down %d  BETA %d\n0 director  1 fleet  2 broadside  3 barrels  4 overhead  5 shore  6 lasers  7 carrier  8 orbit   R restart  T time of day  Esc menu",
+   "translation": "BOMBARDAMENTUM CLASSIS  camera: %s%s   %s   t %.1f   salvae %d  ictus %d  deiecta %d  BETA %d\n0 rector  1 classis  2 latus  3 tormenta  4 desuper  5 litus  6 laser  7 navis  8 orbita   R restitue  T hora diei  Esc index"
+  },
+  {
+   "i": 319,
+   "msgid": "CARPET BOMBING",
+   "translation": "BOMBARDAMENTUM DENSUM"
+  },
+  {
+   "i": 320,
+   "msgid": "ZERO",
+   "translation": "ZERO"
+  },
+  {
+   "i": 321,
+   "msgid": ", +%.0f dB",
+   "translation": ", +%.0f dB"
+  },
+  {
+   "i": 322,
+   "msgid": "MUTED",
+   "translation": "SILENTIUM"
+  },
+  {
+   "i": 323,
+   "msgid": "VISUAL first bite (%s, jaw snaps)",
+   "translation": "VISIO primum morsum (%s, mandibula concrepat)"
+  },
+  {
+   "i": 324,
+   "msgid": "VISUAL eaten: the figure gone, %s",
+   "translation": "VISIO devoratum: figura abest, %s"
+  },
+  {
+   "i": 325,
+   "msgid": "black (HatchCam)",
+   "translation": "niger (HatchCam)"
+  },
+  {
+   "i": 326,
+   "msgid": "DATALINK - %s",
+   "translation": "DATALINK - %s"
+  },
+  {
+   "i": 327,
+   "msgid": "REC",
+   "translation": "REC"
+  },
+  {
+   "i": 330,
+   "msgid": "HATCH BREACHED",
+   "translation": "OSTIOLUM PERFOSSUM"
+  },
+  {
+   "i": 331,
+   "msgid": "PILOT EXTRACTED BY BETA",
+   "translation": "BETA AVIATOREM EXTRAXIT"
+  },
+  {
+   "i": 332,
+   "msgid": "FLIGHT LEAD",
+   "translation": "DUX TURMAE"
+  },
+  {
+   "i": 333,
+   "msgid": "TACTICAL BRIEFING  作戦説明",
+   "translation": "PRAELOCUTIO TACTICA  作戦説明"
+  },
+  {
+   "i": 334,
+   "msgid": "SIMULATOR  演習",
+   "translation": "SIMULATOR  演習"
+  },
+  {
+   "i": 335,
+   "msgid": "STEP %02d/%02d",
+   "translation": "GRADUS %02d/%02d"
+  },
+  {
+   "i": 337,
+   "msgid": "SORTIE PHASES  作戦段階",
+   "translation": "PHASES EXCURSIONIS  作戦段階"
+  },
+  {
+   "i": 338,
+   "msgid": "OVERVIEW",
+   "translation": "CONSPECTUS"
+  },
+  {
+   "i": 339,
+   "msgid": "PHASE  ",
+   "translation": "PHASIS  "
+  },
+  {
+   "i": 340,
+   "msgid": "SHIRANUI",
+   "translation": "SHIRANUI"
+  },
+  {
+   "i": 341,
+   "msgid": "WING: %s",
+   "translation": "ALA: %s"
+  },
+  {
+   "i": 342,
+   "msgid": "%d KM",
+   "translation": "%d KM"
+  },
+  {
+   "i": 343,
+   "msgid": "%s  %+.1fE %+.1fN  %.1f KM",
+   "translation": "%s  %+.1fE %+.1fN  %.1f KM"
+  },
+  {
+   "i": 344,
+   "msgid": "CORRIDOR SECTOR",
+   "translation": "SECTOR CORRIDORIS"
+  },
+  {
+   "i": 345,
+   "msgid": "DATALINK ............ OK",
+   "translation": "NEXUS DATORUM ............ OK"
+  },
+  {
+   "i": 346,
+   "msgid": "TERRAIN %s ...... OK",
+   "translation": "TERRA %s ...... OK"
+  },
+  {
+   "i": 347,
+   "msgid": "THREAT DATABASE ..... OK",
+   "translation": "ARCHIVUM MINARUM ..... OK"
+  },
+  {
+   "i": 348,
+   "msgid": "DECRYPT ............. OK",
+   "translation": "DECRYPTUM ............. OK"
+  },
+  {
+   "i": 349,
+   "msgid": "VOICE LINK  音声回線",
+   "translation": "NEXUS VOCIS  音声回線"
+  },
+  {
+   "i": 350,
+   "msgid": "TRANSMITTING",
+   "translation": "EMITTENS"
+  },
+  {
+   "i": 351,
+   "msgid": "STANDING BY",
+   "translation": "PRAESTO"
+  },
+  {
+   "i": 352,
+   "msgid": "BRIEFING  作戦説明",
+   "translation": "PRAELOCUTIO  作戦説明"
+  },
+  {
+   "i": 353,
+   "msgid": "◀ BACK  (←)",
+   "translation": "◀ RETRO  (←)"
+  },
+  {
+   "i": 354,
+   "msgid": "NEXT ▶ (SPACE)",
+   "translation": "PROXIMUM ▶ (SPACE)"
+  },
+  {
+   "i": 355,
+   "msgid": "SKIP BRIEFING  (ESC)",
+   "translation": "OMITTE PRAELOCUTIONEM  (ESC)"
+  },
+  {
+   "i": 357,
+   "msgid": "YES",
+   "translation": "ITA"
+  },
+  {
+   "i": 358,
+   "msgid": "X  CANCEL SORTIE",
+   "translation": "X  EXCURSIONEM ABROGA"
+  },
+  {
+   "i": 359,
+   "msgid": "STEP %d / %d",
+   "translation": "GRADUS %d / %d"
+  },
+  {
+   "i": 360,
+   "msgid": "BETA ~%s",
+   "translation": "BETA ~%s"
+  },
+  {
+   "i": 361,
+   "msgid": "OBJECTIVE",
+   "translation": "PROPOSITUM"
+  },
+  {
+   "i": 362,
+   "msgid": "LASER-CLASS (EST.)",
+   "translation": "CLASSIS LASERIS (AEST.)"
+  },
+  {
+   "i": 363,
+   "msgid": "SAT PASS %d/%d  0%d:%02d  RES LOW",
+   "translation": "TRANSITUS SAT %d/%d  0%d:%02d  RES INFIMA"
+  },
+  {
+   "i": 364,
+   "msgid": "RECON: SATELLITE",
+   "translation": "EXPLORATIO: SATELLES"
+  },
+  {
+   "i": 383,
+   "msgid": "OPEN FOLDER",
+   "translation": "APERI SCRINIUM"
+  },
+  {
+   "i": 384,
+   "msgid": "DONE",
+   "translation": "FACTUM"
+  },
+  {
+   "i": 423,
+   "msgid": "PLAYER",
+   "translation": "LUSOR"
+  },
+  {
+   "i": 424,
+   "msgid": "VIEW",
+   "translation": "ASPECTUS"
+  },
+  {
+   "i": 428,
+   "msgid": "BETA",
+   "translation": "BETA"
+  },
+  {
+   "i": 431,
+   "msgid": "LOUNGE",
+   "translation": "DIVERSORIUM"
+  },
+  {
+   "i": 446,
+   "msgid": "HOLD",
+   "translation": "RETINE"
+  },
+  {
+   "i": 447,
+   "msgid": "FREE",
+   "translation": "LIBERA"
+  },
+  {
+   "i": 459,
+   "msgid": "DEAD (%s)",
+   "translation": "PERIIT (%s)"
+  },
+  {
+   "i": 477,
+   "msgid": "HIDDEN",
+   "translation": "OCCULTUM"
+  },
+  {
+   "i": 486,
+   "msgid": "ALL",
+   "translation": "OMNES"
+  },
+  {
+   "i": 542,
+   "msgid": "QUIT",
+   "translation": "EXI"
+  },
+  {
+   "i": 557,
+   "msgid": "SEND",
+   "translation": "MITTE"
+  },
+  {
+   "i": 562,
+   "msgid": "NDBC",
+   "translation": "NDBC"
+  },
+  {
+   "i": 563,
+   "msgid": "MILITARY",
+   "translation": "MILITARIS"
+  },
+  {
+   "i": 564,
+   "msgid": "GRIM",
+   "translation": "ATROX"
+  },
+  {
+   "i": 565,
+   "msgid": "JAPANESE",
+   "translation": "IAPONICA"
+  },
+  {
+   "i": 566,
+   "msgid": "ANIMAL",
+   "translation": "ANIMALIA"
+  },
+  {
+   "i": 567,
+   "msgid": "FOOD",
+   "translation": "CIBUS"
+  },
+  {
+   "i": 568,
+   "msgid": "MEME",
+   "translation": "MEME"
+  },
+  {
+   "i": 569,
+   "msgid": "CALLSIGN",
+   "translation": "SIGNUM"
+  },
+  {
+   "i": 570,
+   "msgid": "RANDOM",
+   "translation": "FORTUITO"
+  },
+  {
+   "i": 571,
+   "msgid": "OR TYPE YOUR OWN",
+   "translation": "AUT SCRIBE TUUM"
+  },
+  {
+   "i": 572,
+   "msgid": "12 letters max",
+   "translation": "12 litterae ad summum"
+  },
+  {
+   "i": 573,
+   "msgid": "Another pilot already flies as %s.",
+   "translation": "Aviator alius iam signo %s utitur."
+  },
+  {
+   "i": 574,
+   "msgid": "On the list: your wingmates will call you %s on the radio.",
+   "translation": "In indice: qui tecum volant in radiophonia te %s appellabunt."
+  },
+  {
+   "i": 575,
+   "msgid": "Custom callsign: on your tag and records; on the radio you're called by your slot (\"Zero-4\").",
+   "translation": "Signum electum: in tessera et actis tuis; in radiophonia nomine loci tui appellaris (\"Zero-4\")."
+  },
+  {
+   "i": 576,
+   "msgid": "Taken by another pilot",
+   "translation": "Ab alio aviatore occupatum"
+  },
+  {
+   "i": 577,
+   "msgid": "Kurenai not leading",
+   "translation": "Kurenai non ducit"
+  },
+  {
+   "i": 579,
+   "msgid": "%d BETA through the line, %.0f m behind it",
+   "translation": "%d BETA trans lineam, %.0f m post eam"
+  },
+  {
+   "i": 580,
+   "msgid": "%d Grappler-class, the nearest %.0f m off the post",
+   "translation": "%d Classis Comprehensoris, proxima %.0f m a statione"
+  },
+  {
+   "i": 581,
+   "msgid": "%.0f s on it",
+   "translation": "%.0f s in eo"
+  },
+  {
+   "i": 582,
+   "msgid": "the second element back on Kurenai",
+   "translation": "elementum secundum ad Kurenai rediit"
+  },
+  {
+   "i": 583,
+   "msgid": "TSF CARRIER  camera: %s%s   %s   t %.1f\n0 director  1 hangar  2 elevator  3 deck  4 island  5 lift-off  6 chase  9 orbit   R restart  T time of day  Esc menu",
+   "translation": "TSF CARRIER  camera: %s%s   %s   t %.1f\n0 rector  1 hangar  2 elevator  3 constratum  4 insula  5 ascensus  6 secutio  9 orbita   R instaura  T hora diei  Esc index"
+  },
+  {
+   "i": 584,
+   "msgid": "SPACE / I : SKIP",
+   "translation": "SPACE / I : TRANSI"
+  },
+  {
+   "i": 585,
+   "msgid": "I : POWER UP",
+   "translation": "I : ACCENDE"
+  },
+  {
+   "i": 586,
+   "msgid": "STAND BY OFF THE SHIP - TAKA FLIGHT IS LAUNCHING",
+   "translation": "EXSPECTA EXTRA NAVEM - TURMA TAKA EVOLAT"
+  },
+  {
+   "i": 587,
+   "msgid": "YOUR TSF - LAUNCH WHEN YOU'RE READY - STAY LOW OVER THE WATER",
+   "translation": "TSF TUUM - EVOLA CUM VOLES - SUPER AQUAM NON ALTIUS VOLA"
+  },
+  {
+   "i": 588,
+   "msgid": "YOU ONLY",
+   "translation": "TANTUM TU"
+  },
+  {
+   "i": 589,
+   "msgid": "WINGMATES ONLY",
+   "translation": "TANTUM QUI TECUM VOLANT"
+  },
+  {
+   "i": 590,
+   "msgid": "EVERYONE",
+   "translation": "OMNES"
+  },
+  {
+   "i": 591,
+   "msgid": "GIDS (facts about your state of mind, not instructions to recite). The flight surgeon wrote it up as a mild case of GIDS, G-Element Induced Dissociative Syndrome: false memories, lost time. To everyone on the base it is a medical matter and nothing else. Nobody knows why it happens; never explain it, never call it anything but that.\n\n",
+   "translation": "GIDS (facta de statu mentis tuae, non praecepta recitanda). Chirurgus turmae id ut levem casum GIDS, Syndroma Dissociativum ab Elemento G Inductum, conscripsit: falsae memoriae, tempus amissum. Omnibus in statione res medica est et nihil aliud. Nemo scit cur eveniat; numquam explica, numquam aliter quam hoc nomina.\n\n"
+  },
+  {
+   "i": 592,
+   "msgid": "OPTIONS",
+   "translation": "OPTIONES"
+  },
+  {
+   "i": 593,
+   "msgid": "LOG",
+   "translation": "COMMENTARII"
+  },
+  {
+   "i": 594,
+   "msgid": "PROFILE",
+   "translation": "DESCRIPTIO"
+  },
+  {
+   "i": 595,
+   "msgid": "[COMMS] The host's AI relay is closed: they've stopped sharing. Canned lines only (or add your own key: SETTINGS > AI CHAT).",
+   "translation": "[COMMS] Transmissor AI hospitis clausus est: iam nihil communicant. Tantum lineae praeparatae (vel adde clavem tuam: OPTIONES > COLLOQUIUM AI)."
+  },
+  {
+   "i": 596,
+   "msgid": "[COMMS] Your allowance on the host's AI relay is spent for this session. Canned lines only (or add your own key: SETTINGS > AI CHAT).",
+   "translation": "[COMMS] Quantum tuum in transmissore AI hospitis hac sessione absumptum est. Tantum lineae praeparatae (vel adde clavem tuam: OPTIONES > COLLOQUIUM AI)."
+  },
+  {
+   "i": 597,
+   "msgid": "[COMMS] The host's AI relay is throttling you. Give it a minute, then try again.",
+   "translation": "[COMMS] Transmissor AI hospitis te retardat. Da ei momentum, deinde conare iterum."
+  },
+  {
+   "i": 598,
+   "msgid": "[COMMS] The host's AI relay is still on your last message. Try again in a moment.",
+   "translation": "[COMMS] Transmissor AI hospitis adhuc in nuntio tuo ultimo haeret. Conare iterum post momentum."
+  },
+  {
+   "i": 599,
+   "msgid": "[COMMS] The host's AI relay couldn't take that message (too long?). Try something shorter.",
+   "translation": "[COMMS] Transmissor AI hospitis nuntium illum recipere non potuit (nimis longus?). Conare aliquid brevius."
+  },
+  {
+   "i": 600,
+   "msgid": "How are you holding up?",
+   "translation": "Quomodo te sustines?"
+  },
+  {
+   "i": 601,
+   "msgid": "Tell me about yourself.",
+   "translation": "Narra mihi de te."
+  },
+  {
+   "i": 602,
+   "msgid": "Any advice for the next sortie?",
+   "translation": "Habesne consilium ad proximam excursionem?"
+  },
+  {
+   "i": 603,
+   "msgid": "NONE PICKED",
+   "translation": "NIHIL ELECTUM"
+  },
+  {
+   "i": 605,
+   "msgid": "Say something...   (Enter sends · 1-9 picks from the menu · Space goes on · Esc closes)",
+   "translation": "Dic aliquid...   (Enter mittit · 1-9 e indice eligunt · Space pergit · Esc claudit)"
+  },
+  {
+   "i": 606,
+   "msgid": "TALK",
+   "translation": "LOQUI"
+  },
+  {
+   "i": 607,
+   "msgid": "ASK ABOUT",
+   "translation": "ROGA DE"
+  },
+  {
+   "i": 608,
+   "msgid": "ROMANCE",
+   "translation": "AMOR"
+  },
+  {
+   "i": 609,
+   "msgid": "Ask her to promise",
+   "translation": "Roga eam ut promittat"
+  },
+  {
+   "i": 610,
+   "msgid": "We need to talk",
+   "translation": "Colloqui debemus"
+  },
+  {
+   "i": 611,
+   "msgid": "TOGETHER",
+   "translation": "SIMUL"
+  },
+  {
+   "i": 612,
+   "msgid": "You can head back",
+   "translation": "Potes redire"
+  },
+  {
+   "i": 613,
+   "msgid": "Come with me",
+   "translation": "Veni mecum"
+  },
+  {
+   "i": 614,
+   "msgid": "LEAVE",
+   "translation": "EXI"
+  },
+  {
+   "i": 615,
+   "msgid": "Talk later",
+   "translation": "Postea loquemur"
+  },
+  {
+   "i": 616,
+   "msgid": "NEW",
+   "translation": "NOVUM"
+  },
+  {
+   "i": 617,
+   "msgid": "OPTIONS (%d)",
+   "translation": "OPTIONES (%d)"
+  },
+  {
+   "i": 618,
+   "msgid": "Your family in %s?",
+   "translation": "Familia tua in %s?"
+  },
+  {
+   "i": 619,
+   "msgid": "Your family? Any word?",
+   "translation": "Familia tua? Quid nuntii?"
+  },
+  {
+   "i": 620,
+   "msgid": "How's your family in %s? Any word?",
+   "translation": "Quomodo valet familia tua in %s? Quid nuntii?"
+  },
+  {
+   "i": 621,
+   "msgid": "How's your family? Heard anything from home?",
+   "translation": "Quomodo valet familia tua? Audivistine quicquam domo?"
+  },
+  {
+   "i": 622,
+   "msgid": "[sad] Last I heard? %s. The letters come when they come.",
+   "translation": "[sad] Quod postremo audivi? %s. Litterae veniunt cum veniunt."
+  },
+  {
+   "i": 623,
+   "msgid": "About %s...",
+   "translation": "De %s..."
+  },
+  {
+   "i": 624,
+   "msgid": "About %s. How are you with it?",
+   "translation": "De %s. Quomodo id fers?"
+  },
+  {
+   "i": 625,
+   "msgid": "[serious] %s. I keep going over it.",
+   "translation": "[serious] %s. Semper id animo revolvo."
+  },
+  {
+   "i": 626,
+   "msgid": "We came back",
+   "translation": "Redivimus"
+  },
+  {
+   "i": 627,
+   "msgid": "I keep thinking about %s. You knew them.",
+   "translation": "Semper de %s cogito. Tu eos novisti."
+  },
+  {
+   "i": 628,
+   "msgid": "[sad] %s... Yeah. Not today. Ask me another time.",
+   "translation": "[sad] %s... Ita. Non hodie. Roga me alio tempore."
+  },
+  {
+   "i": 629,
+   "msgid": "Heard the news?",
+   "translation": "Audivistine nuntium?"
+  },
+  {
+   "i": 630,
+   "msgid": "Heard anything on the radio? The war news, I mean.",
+   "translation": "Audivistine quicquam ex radio? De bello, inquam."
+  },
+  {
+   "i": 631,
+   "msgid": "How's your machine?",
+   "translation": "Quomodo valet machina tua?"
+  },
+  {
+   "i": 632,
+   "msgid": "How's your machine holding up?",
+   "translation": "Quomodo machina tua se tenet?"
+  }
+ ]
+}

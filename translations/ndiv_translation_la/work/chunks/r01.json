@@ -1,0 +1,6529 @@
+{
+ "chunk": "r01",
+ "count": 430,
+ "chars": 18081,
+ "main": "radio",
+ "note": "radio dialogue",
+ "entries": [
+  {
+   "i": 7014,
+   "msgid": "HALBERD-1",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.OD.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7015,
+   "msgid": "DUTY OFFICER",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.BD.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7016,
+   "msgid": "1LT. YASHIRO",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.YA.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7017,
+   "msgid": "MAJ. GEN. ARIMA",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.GN.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7018,
+   "msgid": "3RD MECH",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.AR1.name",
+    "data/radio_lines.json:speakers.AR2.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7019,
+   "msgid": "NAKAMURA LINE",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.LN.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7020,
+   "msgid": "HILL 512",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.PT.name",
+    "data/sorties/zones/kitayama.json:names.post_name"
+   ],
+   "comment": "radio, place name"
+  },
+  {
+   "i": 7021,
+   "msgid": "FARP KAMIYAMA",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.FP.name",
+    "data/sorties/zones/kitayama.json:names.farp_name",
+    "data/sorties/zones/kitayama.json:start.farp.name",
+    "data/sorties/zones/kitayama.json:snd.targets.4.name"
+   ],
+   "comment": "radio, place name\nJapanese in the game: 上山前進補給点"
+  },
+  {
+   "i": 7022,
+   "msgid": "ARTILLERY",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.FD.name",
+    "data/sorties/laserjagd/arty_al.json:briefing.0.params.0",
+    "data/sorties/laserjagd/arty_al.json:params.0.0",
+    "data/sorties/laserjagd/arty_al_refused.json:briefing.0.params.0",
+    "data/sorties/laserjagd/arty_al_refused.json:params.0.0",
+    "data/sorties/laserjagd/arty_conventional.json:briefing.0.params.0"
+   ],
+   "comment": "radio, mission"
+  },
+  {
+   "i": 7023,
+   "msgid": "GROUND UNIT",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.GU.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7024,
+   "msgid": "VALKYRIE-1",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.V1.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7025,
+   "msgid": "KIJI-1",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.K1.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7026,
+   "msgid": "KIJI-2",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.K2.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7027,
+   "msgid": "SHIDEN-1",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.SH1.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7028,
+   "msgid": "SHIDEN-2",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.SH2.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7029,
+   "msgid": "SHIDEN-3",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.SH3.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7030,
+   "msgid": "MAJ. OBA",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.OB.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7031,
+   "msgid": "SECTOR 3",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.AS.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7032,
+   "msgid": "OUTPOST 2",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.AT.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7033,
+   "msgid": "HONOUR GUARD",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.SG.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7034,
+   "msgid": "OKUYAMA LINE",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.FL1.name",
+    "data/radio_lines.json:speakers.FL2.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7035,
+   "msgid": "ARMY NET",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.N1.name",
+    "data/radio_lines.json:speakers.N2.name",
+    "data/radio_lines.json:speakers.N3.name",
+    "data/radio_lines.json:speakers.N4.name",
+    "data/radio_lines.json:speakers.NF1.name",
+    "data/radio_lines.json:speakers.NF2.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7036,
+   "msgid": "FLEET NET",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.NV1.name",
+    "data/radio_lines.json:speakers.NV2.name",
+    "data/radio_lines.json:speakers.NV3.name",
+    "data/radio_lines.json:speakers.NV4.name",
+    "data/radio_lines.json:speakers.NV5.name",
+    "data/radio_lines.json:speakers.NV6.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7037,
+   "msgid": "EVAC CONTROL",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.EV.name",
+    "data/radio_lines.json:speakers.SWE.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7038,
+   "msgid": "CARRIER CAPTAIN",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.SC.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7039,
+   "msgid": "WADATSUMI-1",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.W1.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7040,
+   "msgid": "CIVILIANS",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.CV1.name",
+    "data/radio_lines.json:speakers.CV2.name",
+    "data/radio_lines.json:speakers.CV3.name",
+    "data/radio_lines.json:speakers.CV4.name",
+    "data/sorties/refugee/town_large.json:briefing.0.params.0",
+    "data/sorties/refugee/town_large.json:params.0.0"
+   ],
+   "comment": "radio, mission"
+  },
+  {
+   "i": 7041,
+   "msgid": "STRIKE LEAD",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.BL.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7042,
+   "msgid": "MEDIC",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.MD.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7043,
+   "msgid": "LINE INFANTRY",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.PV.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7044,
+   "msgid": "PREFECTURAL POLICE",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.PO.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7045,
+   "msgid": "OBSERVATION POST",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.AW.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7046,
+   "msgid": "SUPPLY DEPOT",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.DE.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7047,
+   "msgid": "CONVOY - A CHILD",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.KD.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7048,
+   "msgid": "CONVOY - A MOTHER",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.MO.name"
+   ],
+   "comment": "radio"
+  },
+  {
+   "i": 7049,
+   "msgid": "FARP SUNADA",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.FS.name",
+    "data/sorties/zones/dustbowl.json:names.farp_name",
+    "data/sorties/zones/dustbowl.json:start.farp.name"
+   ],
+   "comment": "radio, place name\nJapanese in the game: 砂田前進補給点"
+  },
+  {
+   "i": 7050,
+   "msgid": "THE RIM POST",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.RP.name",
+    "data/sorties/zones/dustbowl.json:names.post_name",
+    "data/sorties/zones/dustbowl.json:names.alt_name",
+    "data/sorties/zones/dustbowl.json:start.post.name",
+    "data/sorties/zones/dustbowl.json:exit.extract_alt_name"
+   ],
+   "comment": "radio, place name\nJapanese in the game: 外縁補給所"
+  },
+  {
+   "i": 7051,
+   "msgid": "FIREBASE HAGANE",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:speakers.FB.name",
+    "data/sorties/zones/dustbowl.json:cull.firebase.name"
+   ],
+   "comment": "radio, place name\nJapanese in the game: 鋼火力基地"
+  },
+  {
+   "i": 7052,
+   "msgid": "Zero",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.ZERO.en"
+   ],
+   "comment": "radio\nJapanese in the game: ゼロ"
+  },
+  {
+   "i": 7053,
+   "msgid": "Taka",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.TAKA.en"
+   ],
+   "comment": "radio\nJapanese in the game: タカ"
+  },
+  {
+   "i": 7054,
+   "msgid": "Hotaru",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.HOTARU.en"
+   ],
+   "comment": "radio\nJapanese in the game: ホタル"
+  },
+  {
+   "i": 7055,
+   "msgid": "Hayate",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.HAYATE.en"
+   ],
+   "comment": "radio\nJapanese in the game: ハヤテ"
+  },
+  {
+   "i": 7056,
+   "msgid": "Shiden",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.SHIDEN.en"
+   ],
+   "comment": "radio\nJapanese in the game: シデン"
+  },
+  {
+   "i": 7057,
+   "msgid": "Shigure",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.SHIGURE.en"
+   ],
+   "comment": "radio\nJapanese in the game: シグレ"
+  },
+  {
+   "i": 7058,
+   "msgid": "Oboro",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.OBORO.en"
+   ],
+   "comment": "radio\nJapanese in the game: オボロ"
+  },
+  {
+   "i": 7059,
+   "msgid": "Homura",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.HOMURA.en"
+   ],
+   "comment": "radio\nJapanese in the game: ホムラ"
+  },
+  {
+   "i": 7060,
+   "msgid": "Tsurugi",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.TSURUGI.en"
+   ],
+   "comment": "radio\nJapanese in the game: ツルギ"
+  },
+  {
+   "i": 7061,
+   "msgid": "Mozu",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.MOZU.en"
+   ],
+   "comment": "radio\nJapanese in the game: モズ"
+  },
+  {
+   "i": 7062,
+   "msgid": "Fukuro",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.FUKURO.en"
+   ],
+   "comment": "radio\nJapanese in the game: フクロウ"
+  },
+  {
+   "i": 7063,
+   "msgid": "Viper",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.VIPER.en"
+   ],
+   "comment": "radio\nJapanese in the game: バイパー"
+  },
+  {
+   "i": 7064,
+   "msgid": "Wraith",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.WRAITH.en"
+   ],
+   "comment": "radio\nJapanese in the game: レイス"
+  },
+  {
+   "i": 7065,
+   "msgid": "Banshee",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.BANSHEE.en"
+   ],
+   "comment": "radio\nJapanese in the game: バンシー"
+  },
+  {
+   "i": 7066,
+   "msgid": "Halberd",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.wings.HALBERD.en"
+   ],
+   "comment": "radio\nJapanese in the game: ハルバード"
+  },
+  {
+   "i": 7067,
+   "msgid": "Kurenai",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.names.ku.en"
+   ],
+   "comment": "radio\nJapanese in the game: クレナイ"
+  },
+  {
+   "i": 7068,
+   "msgid": "all units",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.names.all.en"
+   ],
+   "comment": "radio\nJapanese in the game: 各機"
+  },
+  {
+   "i": 7069,
+   "msgid": "Ishigaki",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.names.ishigaki.en"
+   ],
+   "comment": "radio\nJapanese in the game: イシガキ"
+  },
+  {
+   "i": 7070,
+   "msgid": "{to}, this is {from}. {body}",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.templates.to_from.en"
+   ],
+   "comment": "radio\nJapanese in the game: {to}、こちら{from}。{body}"
+  },
+  {
+   "i": 7071,
+   "msgid": "This is {from}. {body}",
+   "main": "radio",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:callsigns.templates.from.en"
+   ],
+   "comment": "radio\nJapanese in the game: こちら{from}。{body}"
+  },
+  {
+   "i": 7072,
+   "msgid": "All Shiranui units, CP. Launch confirmed. Your target: four Laser-class, buried deep in the BETA herd.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.cp1.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: シラヌイ各機、こちらCP。発進を確認。目標は、BETA群の奥深くに潜む、レーザー級四体。"
+  },
+  {
+   "i": 7073,
+   "msgid": "All units, form on me. Fly low. Stay out of the lasers' line of fire.",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.a1.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 全機、私に続け。低く飛べ。レーザーの射線に入るな。"
+  },
+  {
+   "i": 7074,
+   "msgid": "Cut the chatter, Three.",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.a3.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 黙って、スリー。"
+  },
+  {
+   "i": 7075,
+   "msgid": "There are advance waves ahead of you. Keep the engagement to a minimum: punch through and keep moving.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.cp2.en",
+    "data/radio_lines_sortie.json:lines.st_sj_cp_push.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 前方に先行するBETA群。交戦は最小限に。突破して、前進せよ。\nJapanese in the game: 前方に先行するBETA群。交戦は最小限に。突破して前進せよ。"
+  },
+  {
+   "i": 7076,
+   "msgid": "Three... if I don't come back, my locker's yours.",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.a6.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: スリー…もし私が戻らなかったら、ロッカーはあげる。"
+  },
+  {
+   "i": 7077,
+   "msgid": "Stop it, Tsukikage.",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.a7.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: やめてよ、ツキカゲ。"
+  },
+  {
+   "i": 7078,
+   "msgid": "Laser-class confirmed at the centre of the main herd. Weapons free.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.cp3.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 主力群の中心に、レーザー級を確認。兵器使用自由。"
+  },
+  {
+   "i": 7079,
+   "msgid": "Contact! BETA swarm, twelve o'clock, eight thousand!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.contact.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 接敵！BETA群、十二時方向、距離八千！"
+  },
+  {
+   "i": 7080,
+   "msgid": "Here they come! Keep your speed up!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.close.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 来るよ！速度を落とさないで！"
+  },
+  {
+   "i": 7081,
+   "msgid": "Destroyer line ahead! Jump them! Don't touch the ground!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.destroyers.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 前方に突撃級！飛び越えて！地面に触れないで！"
+  },
+  {
+   "i": 7082,
+   "msgid": "We're in them! Don't stop, don't stop!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.inside.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: 突っ込んだ！止まらないで、止まらないで！"
+  },
+  {
+   "i": 7083,
+   "msgid": "We're through! Sound off!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.through.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 抜けた！各機、報告！"
+  },
+  {
+   "i": 7084,
+   "msgid": "Closing on the main herd. Lasers at the centre. Switch to jump mode and fight through on the ground.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.main_herd.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 主力群に接近。レーザー級は中心部。跳躍モードに移行し、地上で突破せよ。"
+  },
+  {
+   "i": 7085,
+   "msgid": "Down! Down! Down!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.warning.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: さがって！さがって！さがってぇっ！"
+  },
+  {
+   "i": 7086,
+   "msgid": "Got them off!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.latched_clear.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 取れた！"
+  },
+  {
+   "i": 7087,
+   "msgid": "Laser-class kill confirmed. Three remaining.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.laser_down_3.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: レーザー級、一体撃破を確認。残り三体。"
+  },
+  {
+   "i": 7088,
+   "msgid": "Second one down. Two remaining.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.laser_down_2.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 二体目、撃破。残り二体。"
+  },
+  {
+   "i": 7089,
+   "msgid": "One left. Finish it, Shiranui.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.laser_down_1.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 残り一体。やれ、シラヌイ。"
+  },
+  {
+   "i": 7090,
+   "msgid": "All Laser-class destroyed. Well done, Shiranui. Return to base.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.laser_down_0.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: レーザー級、全滅を確認。よくやった、シラヌイ。帰還せよ。"
+  },
+  {
+   "i": 7091,
+   "msgid": "FOUR'S HIT! FOUR IS DOWN!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.one_down.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: フォーがやられた！フォーッ！"
+  },
+  {
+   "i": 7092,
+   "msgid": "Four went into the ground!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.crash.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: フォーが地面に突っ込んだ！"
+  },
+  {
+   "i": 7093,
+   "msgid": "Four got run down by a Destroyer!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.dc.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: フォーが突撃級に潰された！"
+  },
+  {
+   "i": 7094,
+   "msgid": "Four's been... swallowed by the swarm...!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.torn_apart.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: フォーが…群れに飲まれた…！"
+  },
+  {
+   "i": 7095,
+   "msgid": "Chaff out! Push through while it lasts!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.chaff.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: チャフ展開！今のうちに抜けろ！"
+  },
+  {
+   "i": 7096,
+   "msgid": "Chaff out! On me, we push through now!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.chaff_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: チャフ展開！続いて、今のうちに抜ける！"
+  },
+  {
+   "i": 7097,
+   "msgid": "Chaff's out! Get through while the cloud holds!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.chaff_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: チャフ散布！雲が持つうちに抜けて！"
+  },
+  {
+   "i": 7098,
+   "msgid": "Chaff's out! Go on, try and burn me now!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.chaff_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: チャフ撒いたぞ！ほら、撃ってみなよ！"
+  },
+  {
+   "i": 7099,
+   "msgid": "Chaff out! Close in while their beams are dulled!",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.chaff_KU.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: チャフ展開！光線が鈍るうちに詰めろ！"
+  },
+  {
+   "i": 7100,
+   "msgid": "Mind your wingtips!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bump_01_b.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 翼端に気をつけろ！"
+  },
+  {
+   "i": 7101,
+   "msgid": "Hey — watch your spacing!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bump_02_a.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: ちょっと、間隔！"
+  },
+  {
+   "i": 7102,
+   "msgid": "Hey — watch where you're flying!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bump_03_a.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: おいっ！どこ見て飛んでんだよ！"
+  },
+  {
+   "i": 7103,
+   "msgid": "Too close! Mind your wingtips!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bump_03_b.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: 近いって！翼端！"
+  },
+  {
+   "i": 7104,
+   "msgid": "Thanks, that was close!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02",
+    "03",
+    "01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.thanks_02.en",
+    "data/radio_lines.json:lines.thanks_03.en",
+    "data/radio_lines.json:lines.thanks_01.en"
+   ],
+   "comment": "radio. Speaker: 02, 03, 01\nJapanese in the game: 助かった、ありがとう！"
+  },
+  {
+   "i": 7105,
+   "msgid": "Tsukikage... signal lost.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.down_02.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: ツキカゲ、シグナルロスト。"
+  },
+  {
+   "i": 7106,
+   "msgid": "Hayabusa... signal lost.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.down_03.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: ハヤブサ、シグナルロスト。"
+  },
+  {
+   "i": 7107,
+   "msgid": "CP to all units. Bomber wing inbound, thirty seconds out. Climb to safe altitude, now!",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bombers_inbound.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: CPより全機。爆撃機編隊が接近中、到着まで三十秒。直ちに安全高度まで上昇せよ！"
+  },
+  {
+   "i": 7108,
+   "msgid": "Bombs away.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bombs_away.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 爆撃開始。"
+  },
+  {
+   "i": 7109,
+   "msgid": "BETA swarm eliminated. Good hunting, wings. Return to base.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bombing_done.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: BETA群の殲滅を確認。見事な狩りだった、各機。帰還せよ。"
+  },
+  {
+   "i": 7110,
+   "msgid": "Laser-class down!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_laser.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: レーザー級、撃破！"
+  },
+  {
+   "i": 7111,
+   "msgid": "Going in!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_through.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 突入する！"
+  },
+  {
+   "i": 7112,
+   "msgid": "Kagari... signal lost.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.down_01.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: カガリ、シグナルロスト。"
+  },
+  {
+   "i": 7113,
+   "msgid": "Copy. On your wing.",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_copy.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 了解。翼につく。"
+  },
+  {
+   "i": 7114,
+   "msgid": "Weapons hot!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_close.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 兵装、使用自由！"
+  },
+  {
+   "i": 7115,
+   "msgid": "Took a whole pack of them!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_kill_a.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: まとめて落とした！"
+  },
+  {
+   "i": 7116,
+   "msgid": "Die, you monsters!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_kill_b.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: くたばれ、化け物ども！"
+  },
+  {
+   "i": 7117,
+   "msgid": "There's still more coming!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_kill_c.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: まだまだ来るぞ！"
+  },
+  {
+   "i": 7118,
+   "msgid": "Not done yet! Come on, then!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_fury_d.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: まだまだぁっ！かかってこい！"
+  },
+  {
+   "i": 7119,
+   "msgid": "Back off... I SAID BACK OFF!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_fury_e.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 来るな…来るなって言ってんだろぉっ！"
+  },
+  {
+   "i": 7120,
+   "msgid": "Push them back! Not one of them gets through!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.fury_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 押し返せ！一体たりとも通すな！"
+  },
+  {
+   "i": 7121,
+   "msgid": "I'll send the whole lot of you to hell!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.fury_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 全部まとめて、地獄に送ってやる！"
+  },
+  {
+   "i": 7122,
+   "msgid": "Get BACK! I'll shoot every one of you through!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.fury_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: 近寄るなぁっ！全部、撃ち抜いてやるっ！"
+  },
+  {
+   "i": 7123,
+   "msgid": "Don't flinch! Keep firing! We stop them HERE!",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.fury_KU.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 臆するな！撃ち続けろ！ここで止めるんだ！"
+  },
+  {
+   "i": 7124,
+   "msgid": "Destroyer down!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_destroyer.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 突撃級、撃破！"
+  },
+  {
+   "i": 7125,
+   "msgid": "Ngh... I'm hit! I can still fight!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_hit.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: くっ…被弾した！まだやれる！"
+  },
+  {
+   "i": 7126,
+   "msgid": "They're on me! I can't shake them!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_latched.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 取り付かれた！振り落とせない！"
+  },
+  {
+   "i": 7127,
+   "msgid": "Thanks... I owe you one.",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_clear.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 助かった…借りができたな。"
+  },
+  {
+   "i": 7128,
+   "msgid": "I'm running dry!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_ammo.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 弾が残り少ない！"
+  },
+  {
+   "i": 7129,
+   "msgid": "Ha! You're on! Just make it back first!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_bt_on.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: はっ！乗った！まずは生きて帰れよ！"
+  },
+  {
+   "i": 7130,
+   "msgid": "Alive! I'm still alive!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_bt_alive.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 生きてる！まだ生きてるぞ！"
+  },
+  {
+   "i": 7131,
+   "msgid": "Don't you dare say that! You're coming home with us!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_bt_jinx.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 縁起でもないこと言うな！一緒に帰るんだ！"
+  },
+  {
+   "i": 7132,
+   "msgid": "Yeah... all of us, home alive. That's a promise!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_bt_promise.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: ああ…全員で生きて帰る。約束だ！"
+  },
+  {
+   "i": 7133,
+   "msgid": "Of course I'm scared! So stay close!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_bt_scared.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 怖いさ！だから離れるな！"
+  },
+  {
+   "i": 7134,
+   "msgid": "Holding! Enough to get home... somehow!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_bt_fuel.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: まだ持つ！なんとか帰れる！"
+  },
+  {
+   "i": 7135,
+   "msgid": "Ha... save the jokes for when we're home!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_bt_laugh.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: はっ…冗談は帰ってからにしろ！"
+  },
+  {
+   "i": 7136,
+   "msgid": "Way too quiet! Keep your eyes open!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_bt_quiet.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 静かすぎる！目を離すな！"
+  },
+  {
+   "i": 7137,
+   "msgid": "Alright, you two! Eyes on the sector!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_bt_cut.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: そこまでだ、二人とも！周囲を警戒しろ！"
+  },
+  {
+   "i": 7138,
+   "msgid": "Yeah...! All of us, together!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_bt_agree.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: ああ…！みんな一緒にな！"
+  },
+  {
+   "i": 7139,
+   "msgid": "Damn it...! I'll make them pay!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_wingdown.en",
+    "data/radio_lines_wheel.json:lines.me_rw_grief_a.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: くそっ…！仇は取る！\nJapanese in the game: くそっ…！仇は絶対に討つ！"
+  },
+  {
+   "i": 7140,
+   "msgid": "Grappler! Get off me!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_grappler.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 要撃級！離れろ！"
+  },
+  {
+   "i": 7141,
+   "msgid": "Climbing!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_climb.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 上昇する！"
+  },
+  {
+   "i": 7142,
+   "msgid": "RTB... I'm still alive.",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_rtb.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 帰投する…生きてるぞ。"
+  },
+  {
+   "i": 7143,
+   "msgid": "Simulator's live. Today it's the basics of TSF flight.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_intro.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: シミュレーター起動。今日は戦術機操縦の基本よ。"
+  },
+  {
+   "i": 7144,
+   "msgid": "First, look around: the mouse turns you. The whole machine turns with you, so it lags a little.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_look.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: まずは周りを見て。マウスで旋回。機体ごと回るから、少し遅れるわよ。"
+  },
+  {
+   "i": 7145,
+   "msgid": "Now walk. W forward, S back, A and D to sidestep.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_walk.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 次は歩行。Wで前進、Sで後退、AとDで横移動。"
+  },
+  {
+   "i": 7146,
+   "msgid": "Space to jump. The jump units will throw you up hard.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_jump.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: スペースで跳躍。跳躍ユニットが一気に押し上げるわよ。"
+  },
+  {
+   "i": 7147,
+   "msgid": "X for the terrain assist. Hold W to drive, Space and C set your height. Watch your propellant.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_hover.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: Xで地形追従アシスト！Wで前進、スペースとCで高度調整。推進剤の残量に注意！"
+  },
+  {
+   "i": 7148,
+   "msgid": "Shift to boost. Fast, but it heats the jump units. Overheat, and it locks out until they cool.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_boost.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: シフトでブースト。速いけど熱を持つ。オーバーヒートしたら、冷えるまで使えないわ。"
+  },
+  {
+   "i": 7149,
+   "msgid": "Now the real thing. Ctrl for NOE flight: right down on the deck. That's where pilots stay alive.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_noe.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: ここからが本番。コントロールでNOE飛行。地面すれすれ、衛士が生き残る高度よ。"
+  },
+  {
+   "i": 7150,
+   "msgid": "Fly to the waypoint. Mouse wheel sets your throttle.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_noe2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: ウェイポイントまで飛びなさい。マウスホイールで推力調整。"
+  },
+  {
+   "i": 7151,
+   "msgid": "Q and E to roll. Half a roll and you're inverted: that's how the shoulder cannons reach below you.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_roll.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: QとEでロール。半回転で背面飛行。肩の砲を下に向けるときに使うわ。"
+  },
+  {
+   "i": 7152,
+   "msgid": "X is terrain-follow: it holds your height. Switch it off, fly by hand a moment, then back on.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_assist.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: Xは地形追従。一度切って、自分の手で飛んでみて。それから戻すこと。"
+  },
+  {
+   "i": 7153,
+   "msgid": "Listen carefully. Laser-class shoot down anything that rises over their horizon. The sky is theirs.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_ceiling.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: よく聞きなさい。レーザー級は、地平線の上に出たものを必ず撃ち落とす。空はあいつらのものよ。"
+  },
+  {
+   "i": 7154,
+   "msgid": "In this sim the ceiling is eighty metres. Climb above it. I want you to see what happens.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_ceiling2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: この演習では照射高度は八十メートル。上がってみなさい。どうなるか、見ておくのよ。"
+  },
+  {
+   "i": 7155,
+   "msgid": "That's irradiation! In combat you'd have two seconds! Descend, now!",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_irradiated.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: それが照射警報！実戦なら二秒で蒸発よ！降下、今すぐ！"
+  },
+  {
+   "i": 7156,
+   "msgid": "...And you're dead. Lucky this is a sim. Get down.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_vaporised.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: ……はい、あなたは死んだわ。演習でよかったわね。降りなさい。"
+  },
+  {
+   "i": 7157,
+   "msgid": "That's it. Low. Always low.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_low.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: そう、それでいい。低く。いつでも、低く。"
+  },
+  {
+   "i": 7158,
+   "msgid": "Putting up targets. Ctrl back to jump stance and get your feet on the ground.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_rifle.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 標的を出すわ。コントロールで跳躍姿勢に戻って、着地しなさい。"
+  },
+  {
+   "i": 7159,
+   "msgid": "Left and right click fire the thirty-six millimetre rifles. Clear them all.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_rifle2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 左右クリックで三十六ミリ。全部片付けなさい。"
+  },
+  {
+   "i": 7160,
+   "msgid": "Next, Grappler-class. T switches to the hundred-and-twenty millimetre shoulder cannons.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_cannon.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 次は要撃級。Tで肩の百二十ミリに切り替えて。"
+  },
+  {
+   "i": 7161,
+   "msgid": "Big targets, big rounds. Put them down.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_cannon2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: でかい相手には、でかい弾。叩き込みなさい。"
+  },
+  {
+   "i": 7162,
+   "msgid": "Good.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_good_a.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: よし。"
+  },
+  {
+   "i": 7163,
+   "msgid": "Well done.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_good_b.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 上出来よ。"
+  },
+  {
+   "i": 7164,
+   "msgid": "Nice. Keep it up.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_good_c.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: いいわね、その調子。"
+  },
+  {
+   "i": 7165,
+   "msgid": "Machine lost, so I'm resetting it. There's no rush: try again.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_reset.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 機体喪失。リセットするわ。焦らなくていい、もう一度。"
+  },
+  {
+   "i": 7166,
+   "msgid": "Simulation complete. ...Not bad, rookie.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_done.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: シミュレーション終了。……悪くないわ、新人。"
+  },
+  {
+   "i": 7167,
+   "msgid": "Fly like that when it's real. Come on home.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_done2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 実戦でも、その調子で飛びなさい。帰還して。"
+  },
+  {
+   "i": 7168,
+   "msgid": "Still waiting. Move the mouse and look around you.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_look_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: まだ? マウスを動かして、周りを見回しなさい。"
+  },
+  {
+   "i": 7169,
+   "msgid": "Frozen up? Mouse turns the machine. All the way round.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_look_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 固まってるの? マウスで機体を回して。ぐるっと一周よ。"
+  },
+  {
+   "i": 7170,
+   "msgid": "Check your surroundings! Mouse, look left and right. Now.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_look_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 周囲確認! マウスで左右を見なさい、今すぐ。"
+  },
+  {
+   "i": 7171,
+   "msgid": "Walk. W to go forward.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_walk_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 歩いて。Wで前進よ。"
+  },
+  {
+   "i": 7172,
+   "msgid": "It does have legs, you know. W forward, A and D sideways.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_walk_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 脚はついてるわよ? Wで前へ、AとDで横。"
+  },
+  {
+   "i": 7173,
+   "msgid": "Move out. Hold W and walk.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_walk_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 前進しなさい。Wを押して、歩くの。"
+  },
+  {
+   "i": 7174,
+   "msgid": "Space to jump. Give it one tap.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_jump_0_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: スペースで跳躍。一回押してみて。"
+  },
+  {
+   "i": 7175,
+   "msgid": "Jump. Space.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_jump_0_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 跳びなさい。スペースよ。"
+  },
+  {
+   "i": 7176,
+   "msgid": "Don't be shy. Space, and up you go.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_jump_0_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 怖がらないで。スペースで跳ぶだけ。"
+  },
+  {
+   "i": 7177,
+   "msgid": "Mid-jump, Space again. Light the jump units.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_jump_1_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 跳んでる途中で、もう一度スペース。跳躍ユニットに火を入れて。"
+  },
+  {
+   "i": 7178,
+   "msgid": "Space a second time, in the air. Light them up.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_jump_1_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 空中でスペース、二回目よ。ユニットを点火しなさい。"
+  },
+  {
+   "i": 7179,
+   "msgid": "Come down. Hold C, all the way to the ground.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_jump_2_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 降りて！Cを押しっぱなし、地面までよ！"
+  },
+  {
+   "i": 7180,
+   "msgid": "Land it. C, down onto your legs.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_jump_2_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 着地しなさい！Cで脚まで降ろして！"
+  },
+  {
+   "i": 7181,
+   "msgid": "X for the terrain assist, then W to drive forward.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_hover_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: Xで地形追従アシスト、それからWで前へ！"
+  },
+  {
+   "i": 7182,
+   "msgid": "Stay up and move. X, then W.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_hover_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 浮いたまま前進よ。X、それからW。"
+  },
+  {
+   "i": 7183,
+   "msgid": "Floating isn't going anywhere. W, move.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_hover_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 浮くだけじゃ散歩にもならないわ。Wで進みなさい。"
+  },
+  {
+   "i": 7184,
+   "msgid": "Hold Shift down. Keep an eye on the heat gauge.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_boost_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: シフトを押しっぱなし。熱計を見ながらね。"
+  },
+  {
+   "i": 7185,
+   "msgid": "Boost. Hold Shift till the heat climbs.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_boost_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: ブーストよ。シフトを長押し、熱が上がるまで。"
+  },
+  {
+   "i": 7186,
+   "msgid": "Don't be polite about it. Lean on Shift.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_boost_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 遠慮しないで。シフトを踏み込みなさい。"
+  },
+  {
+   "i": 7187,
+   "msgid": "Ctrl to go into NOE flight.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_noe_0_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: コントロールでNOE飛行に入って。"
+  },
+  {
+   "i": 7188,
+   "msgid": "NOE is Ctrl. Get right down, just off the ground.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_noe_0_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: NOE、コントロールよ。地面すれすれに。"
+  },
+  {
+   "i": 7189,
+   "msgid": "Still on the ground? Press Ctrl.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_noe_0_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: まだ地上? コントロールを押しなさい。"
+  },
+  {
+   "i": 7190,
+   "msgid": "To the waypoint. Put your nose on the HUD marker.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_noe_1_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: ウェイポイントへ。HUDのマーカーに機首を向けて。"
+  },
+  {
+   "i": 7191,
+   "msgid": "Follow the marker. W for thrust, Shift to boost.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_noe_1_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: マーカーを追って。Wで推力、シフトでブースト。"
+  },
+  {
+   "i": 7192,
+   "msgid": "This isn't sightseeing. Head for the waypoint.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_noe_1_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 観光じゃないわよ。ウェイポイントへ向かいなさい。"
+  },
+  {
+   "i": 7193,
+   "msgid": "Q or E to roll. All the way over.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_roll_0_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: QかEでロール。一回転、最後まで回って。"
+  },
+  {
+   "i": 7194,
+   "msgid": "Roll. Q or E, and keep it going.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_roll_0_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: ロールしなさい。QかE、止めないで。"
+  },
+  {
+   "i": 7195,
+   "msgid": "Scared of being upside down? You'll live. Press Q.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_roll_0_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 背面飛行が怖い? 大丈夫、Qを押して。"
+  },
+  {
+   "i": 7196,
+   "msgid": "Level out. Q or E to bring it upright.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_roll_1_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 水平に戻して。QかEで機体を起こすの。"
+  },
+  {
+   "i": 7197,
+   "msgid": "You're still inverted. Roll it back.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_roll_1_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 逆さのままよ。戻しなさい。"
+  },
+  {
+   "i": 7198,
+   "msgid": "X to switch terrain-follow off. Fly it by hand.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_assist_0_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: Xで地形追従を切って。自分の手で飛ぶの。"
+  },
+  {
+   "i": 7199,
+   "msgid": "Terrain-follow off. X.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_assist_0_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 地形追従、オフ。Xよ。"
+  },
+  {
+   "i": 7200,
+   "msgid": "Stop leaning on the assist. X, switch it off.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_assist_0_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 補助に頼らないで。Xで切りなさい。"
+  },
+  {
+   "i": 7201,
+   "msgid": "Good. Now X to switch it back on.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_assist_1_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: よし、Xでもう一度入れて。"
+  },
+  {
+   "i": 7202,
+   "msgid": "Terrain-follow back on. X.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_assist_1_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 地形追従を戻しなさい。Xよ。"
+  },
+  {
+   "i": 7203,
+   "msgid": "Climb. Space, take it over eighty metres.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_ceiling_0_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 上がって。スペースで八十メートルを越えなさい。"
+  },
+  {
+   "i": 7204,
+   "msgid": "Up. Hold Space, above the ceiling.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_ceiling_0_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 上昇よ。スペースを押して、天井の上へ。"
+  },
+  {
+   "i": 7205,
+   "msgid": "I know. But you need to see this. Climb.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_ceiling_0_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 怖いのはわかる。でも見ておくのよ。上がりなさい。"
+  },
+  {
+   "i": 7206,
+   "msgid": "Get down! C, below fifty metres!",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_ceiling_1_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 降りて! Cで五十メートル以下まで!"
+  },
+  {
+   "i": 7207,
+   "msgid": "Still too high! Descend, now!",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_ceiling_1_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: まだ高い! 降下しなさい、今すぐ!"
+  },
+  {
+   "i": 7208,
+   "msgid": "Ctrl for jump stance, S to brake, and land.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_rifle_0_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: コントロールで跳躍姿勢、Sで止まって着地。"
+  },
+  {
+   "i": 7209,
+   "msgid": "Get down and stop. Then we shoot.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_rifle_0_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 地面に降りて止まりなさい。それから撃つの。"
+  },
+  {
+   "i": 7210,
+   "msgid": "Still flying. Ctrl, then S.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_rifle_0_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: まだ飛んでる。コントロール、それからS。"
+  },
+  {
+   "i": 7211,
+   "msgid": "Shoot the targets with the left and right click, all of them.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_rifle_1_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 標的を撃って。左右クリック、全部よ。"
+  },
+  {
+   "i": 7212,
+   "msgid": "They're plywood. What are you waiting for? Fire.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_rifle_1_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 板切れ相手に何を遠慮してるの? 撃ちなさい。"
+  },
+  {
+   "i": 7213,
+   "msgid": "Get them in the reticle and fire! R to reload if you run dry.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_rifle_1_3.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 照準を合わせて、撃て! 弾が切れたらRで再装填。"
+  },
+  {
+   "i": 7214,
+   "msgid": "T to switch to the hundred-and-twenty millimetre.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_cannon_0_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: Tで百二十ミリに切り替えて。"
+  },
+  {
+   "i": 7215,
+   "msgid": "Shoulder cannons. Press T.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_cannon_0_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 肩の砲よ。Tを押しなさい。"
+  },
+  {
+   "i": 7216,
+   "msgid": "Shoot the Grapplers. Put the big rounds into them.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_cannon_1_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 要撃級を撃ちなさい。でかい弾を叩き込むの。"
+  },
+  {
+   "i": 7217,
+   "msgid": "The targets are huge. You can hardly miss, can you? Fire.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_cannon_1_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 的は大きいわよ。外しようがないでしょう? 撃って。"
+  },
+  {
+   "i": 7218,
+   "msgid": "Back into NOE. Ctrl.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_noe_back_1.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: NOEに戻って。コントロールよ。"
+  },
+  {
+   "i": 7219,
+   "msgid": "You can't do this on your feet. Ctrl, NOE flight.",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.ku_r_noe_back_2.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 地上じゃできないわ。コントロールでNOE飛行に。"
+  },
+  {
+   "i": 7220,
+   "msgid": "No... I can't... I have to get out of here... I HAVE TO GET OUT OF HEREEE!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.panic_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: だめ…もう無理…ここから出なきゃ…出なきゃああっ！"
+  },
+  {
+   "i": 7221,
+   "msgid": "No... no... I have to get out of here... LET ME OUT!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.panic_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: いや…いやだ…ここから出ないと…出してええっ！"
+  },
+  {
+   "i": 7222,
+   "msgid": "I can't do this! I have to get out of here! I HAVE TO GET OUT OF HEREEE!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.panic_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: もう無理！ここから出なきゃ！出なきゃあああっ！"
+  },
+  {
+   "i": 7223,
+   "msgid": "BLEARGHH— (choking, bubbling, gone)",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01",
+    "02",
+    "03",
+    "ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.impaled_01.en",
+    "data/radio_lines.json:lines.impaled_02.en",
+    "data/radio_lines.json:lines.impaled_03.en",
+    "data/radio_lines.json:lines.me_impaled.en"
+   ],
+   "comment": "radio. Speaker: 01, 02, 03, ME\nJapanese in the game: がっ——ごぼっ…ごぼごぼ…"
+  },
+  {
+   "i": 7224,
+   "msgid": "Everyone... this is as far as I go. Self-destruct, armed. ...Make it home. I'm sorry.",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.sd_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: みんな…ここまでよ。自爆装置、作動。…生きて帰って。ごめんね。"
+  },
+  {
+   "i": 7225,
+   "msgid": "Three... my locker's yours now. ...Self-destruct, armed.",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.sd_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: スリー…私のロッカー、あなたにあげる。…自爆装置、作動。"
+  },
+  {
+   "i": 7226,
+   "msgid": "You've gotta be kidding me... here?! Fine — I'm taking every last one of you with me!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.sd_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: ふざけんな…こんなとこで…！いいよ、まとめて道連れにしてやる！"
+  },
+  {
+   "i": 7227,
+   "msgid": "Self-destruct set! Ejecting! EJECTING!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.eject_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: 自爆セット！ベイルアウト！ベイルアウトー！"
+  },
+  {
+   "i": 7228,
+   "msgid": "The machine won't hold, I'm getting out!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bail_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 機体がもう持たない、脱出するぞ！"
+  },
+  {
+   "i": 7229,
+   "msgid": "I can't hold it any more, I'm getting out!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bail_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: もう無理です、脱出します！"
+  },
+  {
+   "i": 7230,
+   "msgid": "No, no, I can't, I'm getting OUT!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bail_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: やだ、もう無理、脱出するーっ！"
+  },
+  {
+   "i": 7231,
+   "msgid": "The machine's finished... I'm getting out!",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.bail_KU.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 機体はもう限界…脱出するわ！"
+  },
+  {
+   "i": 7232,
+   "msgid": "The eject won't work! The block's jammed... damn it, come OUT!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.jam_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 脱出装置が動かない！ブロックが詰まってる…くそっ、抜けろッ！"
+  },
+  {
+   "i": 7233,
+   "msgid": "I can't eject! The block's jammed... it won't move, it won't MOVE!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.jam_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 脱出できません！ブロックが詰まって…動かない、動かないんです！"
+  },
+  {
+   "i": 7234,
+   "msgid": "No, no, no, it won't come out! The escape block's jammed! Somebody, somebody get me OUT!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.jam_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: やだやだやだ、出ない！脱出ブロックが詰まってる！誰か、誰か出してぇッ！"
+  },
+  {
+   "i": 7235,
+   "msgid": "I can't eject! The block's caught in its rails... move... MOVE!",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.jam_KU.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 脱出できない！ブロックがレールに噛んでいる…動きなさい…動いてッ！"
+  },
+  {
+   "i": 7236,
+   "msgid": "They took both my legs! I can't fight in this machine any more, I'm pulling out and heading back to base!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.pullout_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 両脚をやられた！この機体じゃもう戦えない、離脱して基地へ戻る！"
+  },
+  {
+   "i": 7237,
+   "msgid": "Ngh, they took both my legs! I can't land like this, I'm flying straight back to base!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.pullout_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: くっ、足を両方ともやられました！これじゃ着地できない、このまま基地まで飛んで帰りますっ！"
+  },
+  {
+   "i": 7238,
+   "msgid": "No, my legs, my legs are GONE! I can't do this, I'm going back to base, let me go HOME!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.pullout_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: いやっ、足が、足がないよっ！もう無理！基地に帰る、帰らせてよぉっ！"
+  },
+  {
+   "i": 7239,
+   "msgid": "No— stay back— NOOOO—",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.eaten_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: いや、来ないで…いやああああっ"
+  },
+  {
+   "i": 7240,
+   "msgid": "Stop— don't— NOOOO—",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.eaten_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: やめて…来ないで…いやああああっ"
+  },
+  {
+   "i": 7241,
+   "msgid": "Get back— GET BAAACK—",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03",
+    "ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.eaten_03.en",
+    "data/radio_lines.json:lines.me_eaten.en"
+   ],
+   "comment": "radio. Speaker: 03, ME\nJapanese in the game: 来るな、来るなああああっ\nJapanese in the game: 来るな…来るなああああっ"
+  },
+  {
+   "i": 7242,
+   "msgid": "I'm down! I can't move!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01",
+    "ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.downed_01.en",
+    "data/radio_lines.json:lines.me_down.en"
+   ],
+   "comment": "radio. Speaker: 01, ME\nJapanese in the game: やられた…転倒！動けない！\nJapanese in the game: やられた！動けない！"
+  },
+  {
+   "i": 7243,
+   "msgid": "They're in— oh god— help— they're eating me— BLEAAARGH—",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01",
+    "02",
+    "03",
+    "ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.breached_01.en",
+    "data/radio_lines.json:lines.breached_02.en",
+    "data/radio_lines.json:lines.breached_03.en",
+    "data/radio_lines.json:lines.me_breached.en"
+   ],
+   "comment": "radio. Speaker: 01, 02, 03, ME\nJapanese in the game: 入ってきた…！やだ、助けて…食べられ…ぎゃああああっ\nJapanese in the game: 入ってきた…！助けて…食べられる…ぎゃああああっ"
+  },
+  {
+   "i": 7244,
+   "msgid": "NOOOOOOOOOOOOOOOO!!!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.grief_01a.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: いやあああああああああああああああっ！！！"
+  },
+  {
+   "i": 7245,
+   "msgid": "FOURRRR!! NO NO NOOOOOOOOOOOOO!!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.grief_01b.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: フォーーーッ！！だめえええええっ！！いやああああああああああああっ！！"
+  },
+  {
+   "i": 7246,
+   "msgid": "FOUR! NOOOOOO!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.grief_02a.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: フォー！いやああああっ！"
+  },
+  {
+   "i": 7247,
+   "msgid": "No... Four... FOUR!!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.grief_02b.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: やだ…フォー…フォーーッ！"
+  },
+  {
+   "i": 7248,
+   "msgid": "FOUR! NO, NO, NOOOOO!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.grief_03a.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: フォー！やだ、やだああああっ！"
+  },
+  {
+   "i": 7249,
+   "msgid": "FOUUUR!! NO, DAMN IT, NOOO!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.grief_03b.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: フォーーッ！ふざけんなああっ！"
+  },
+  {
+   "i": 7250,
+   "msgid": "No! Get back down!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_panic_01.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: だめです！高度を下げて！"
+  },
+  {
+   "i": 7251,
+   "msgid": "NO! Get back down!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_panic_02.en",
+    "data/radio_lines.json:lines.react_panic_03.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: だめ！降りて！\nJapanese in the game: だめ！降りなさい！"
+  },
+  {
+   "i": 7252,
+   "msgid": "Leader...! No...!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_sd_01.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: リーダー…！いや…！"
+  },
+  {
+   "i": 7253,
+   "msgid": "Tsukikage...? Don't— TSUKIKAGE!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_sd_02.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: ツキカゲ…？やめてよ、ツキカゲ！"
+  },
+  {
+   "i": 7254,
+   "msgid": "Hayabusa, wait...!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_sd_03.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: ハヤブサ、待って…！"
+  },
+  {
+   "i": 7255,
+   "msgid": "One's ejected! Her pod's down in the swarm—!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_eject_01.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: ワンがベイルアウト！ポッドが群れの中に…！"
+  },
+  {
+   "i": 7256,
+   "msgid": "Two's ejected! Her pod's down in the swarm—!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_eject_02.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: ツーがベイルアウト！ポッドが群れの中に…！"
+  },
+  {
+   "i": 7257,
+   "msgid": "Three's ejected! Her pod's down in the swarm—!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_eject_03.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: スリーがベイルアウト！ポッドが群れの中に…！"
+  },
+  {
+   "i": 7258,
+   "msgid": "I'm going in! Everyone, cover me! We are not leaving anyone behind!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.rescue_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 私が行く！全機、援護して！誰一人、置いていかない！"
+  },
+  {
+   "i": 7259,
+   "msgid": "Two, going in for the rescue! Watch my back!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.rescue_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: ツー、救出に入る！背中は任せた！"
+  },
+  {
+   "i": 7260,
+   "msgid": "Oh, damn it, I'm going in! If I get hit, I'm blaming you, so cover me!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.rescue_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: ああもう、私が行く！撃たれたら承知しないからね、ちゃんと援護してよ！"
+  },
+  {
+   "i": 7261,
+   "msgid": "I've got you covered! Go now, hurry!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.cover_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 援護する！今のうちに行って、早く！"
+  },
+  {
+   "i": 7262,
+   "msgid": "I've got you covered, go! I'll hold them on this side!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.cover_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 援護する、行って！こっちは私が食い止める！"
+  },
+  {
+   "i": 7263,
+   "msgid": "Go, hurry! I've got you covered, just come back alive!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.cover_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: 行って、早く！援護してるから、ちゃんと戻ってきてよ！"
+  },
+  {
+   "i": 7264,
+   "msgid": "I can't break through, there's too many! I'm pulling back, everyone cover me!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.rescue_abort_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: だめ、数が多すぎて抜けられない！一度下がる、全機援護して！"
+  },
+  {
+   "i": 7265,
+   "msgid": "Damn it, I can't break through! I'm sorry, I have to pull back!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.rescue_abort_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: くそっ、突破できない！ごめん、一度下がる！"
+  },
+  {
+   "i": 7266,
+   "msgid": "I can't get through, there's too many! I'm sorry, I'm so sorry! I have to pull back!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.rescue_abort_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: だめ、多すぎて行けない！ごめん、本当にごめん！下がる！"
+  },
+  {
+   "i": 7267,
+   "msgid": "I've got the pod! I'm bringing them back, clear me a path!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.podgrab_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: ポッドを掴んだ！このまま連れ帰る、道を開けて！"
+  },
+  {
+   "i": 7268,
+   "msgid": "I've got the pod! I'm pulling out now, cover me!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.podgrab_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: ポッドを掴んだ！ここから離脱する、援護して！"
+  },
+  {
+   "i": 7269,
+   "msgid": "I've got it, the pod's intact! Hold on, I'm getting you home!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.podgrab_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: 掴んだ、ポッドは無事！しっかりつかまってて、連れて帰るから！"
+  },
+  {
+   "i": 7270,
+   "msgid": "The pod's down safe... thank God, they're alive!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.podsafe_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: ポッドは無事に降ろせた……よかった、生きてる……！"
+  },
+  {
+   "i": 7271,
+   "msgid": "They're down safe... they're alive. They really made it!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.podsafe_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 無事に降ろせた……生きてる。ちゃんと生きてる……！"
+  },
+  {
+   "i": 7272,
+   "msgid": "They're down safe, they made it! God, I thought my heart was going to stop!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.podsafe_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: 無事に降ろせた、助かった……！もう、心臓が止まるかと思った！"
+  },
+  {
+   "i": 7273,
+   "msgid": "One's down! Hold on!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_down_01.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: ワンが倒れた！持ちこたえて！"
+  },
+  {
+   "i": 7274,
+   "msgid": "Two's down! Hold on!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_down_02.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: ツーが転倒！持ちこたえて！"
+  },
+  {
+   "i": 7275,
+   "msgid": "Three's down! Hold on!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_down_03.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: スリーが転倒！持ちこたえて！"
+  },
+  {
+   "i": 7276,
+   "msgid": "Four, we're reading a self-destruct sequence...!",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.sd_four.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: フォー、自爆シーケンスを確認…！"
+  },
+  {
+   "i": 7277,
+   "msgid": "Abort, abort! Self-destruct cancelled!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_sdabort.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 中止、中止！自爆シーケンス、解除！"
+  },
+  {
+   "i": 7278,
+   "msgid": "self-destruct cancelled, confirmed...! Don't scare us like that...!",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.sd_four_abort.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 自爆シーケンスの解除を確認…！心臓に悪いわ…！"
+  },
+  {
+   "i": 7279,
+   "msgid": "Idiot! Don't scare me like that...!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.react_sdabort_four.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: バカ！脅かさないでよ…！"
+  },
+  {
+   "i": 7280,
+   "msgid": "they're off...! Aborting, aborting! Thank you!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.sd_abort_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: 取れた…！自爆中止、中止！ありがとう！"
+  },
+  {
+   "i": 7281,
+   "msgid": "they're off...! Aborting, aborting! ...Thank you!",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.sd_abort_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 離れた…！自爆、中止します！中止！…ありがとう！"
+  },
+  {
+   "i": 7282,
+   "msgid": "they're off! They're OFF! Aborting, aborting! Thank you, seriously!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.sd_abort_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: 取れた！取れたぁ！自爆中止、中止！マジでありがと！"
+  },
+  {
+   "i": 7283,
+   "msgid": "they're off...! Aborting, aborting! ...I owe you one. Thank you!",
+   "main": "radio",
+   "speaker": "KU",
+   "speaker_name": "Captain Kurenai (female)",
+   "cats": [
+    "radio. Speaker: KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.sd_abort_KU.en"
+   ],
+   "comment": "radio. Speaker: KU\nJapanese in the game: 振り払えた…！自爆中止、中止！…助かったわ、ありがとう！"
+  },
+  {
+   "i": 7284,
+   "msgid": "Four's ejected! Cover the pod!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.eject_four.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: フォーがベイルアウト！ポッドを援護して！"
+  },
+  {
+   "i": 7285,
+   "msgid": "Four's jump units... both dead...!",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.jumplost_four.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: フォーの跳躍ユニット、両方とも反応なし…！"
+  },
+  {
+   "i": 7286,
+   "msgid": "Four's down! Hold on!",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.down_four_a.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: フォーが倒れた！持ちこたえて！"
+  },
+  {
+   "i": 7287,
+   "msgid": "...Zero-Four is down. Confirmed.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.cp_down_four.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: …ゼロフォー、転倒を確認。"
+  },
+  {
+   "i": 7288,
+   "msgid": "Fort-class is down, confirmed! It can't get back up, we're confirming the kill!",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.fort_down_cp.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 要塞級の転倒を確認。もう立ち上がれません。撃破と判定します！"
+  },
+  {
+   "i": 7289,
+   "msgid": "Shiranui Zero-Four... signal lost.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.signal_lost_04.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: シラヌイ・ゼロフォー…シグナルロスト。"
+  },
+  {
+   "i": 7290,
+   "msgid": "...Taka-4 is down. Confirmed.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.cp_down_four_taka.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: …タカフォー、転倒を確認。"
+  },
+  {
+   "i": 7291,
+   "msgid": "Taka-4... signal lost.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.signal_lost_04_taka.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: タカフォー…シグナルロスト。"
+  },
+  {
+   "i": 7292,
+   "msgid": "Self-destruct... armed. Sorry, everyone.",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_sd.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 自爆装置、作動…みんな、ごめん。"
+  },
+  {
+   "i": 7293,
+   "msgid": "Ejecting!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_eject.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: ベイルアウト！"
+  },
+  {
+   "i": 7294,
+   "msgid": "I can't eject! The block's jammed... move, MOVE!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_eject_jam.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 脱出できない！ブロックが詰まってる…動け、動けぇッ！"
+  },
+  {
+   "i": 7295,
+   "msgid": "AAAAAAAH—",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_lasered.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: あああああああっ——"
+  },
+  {
+   "i": 7296,
+   "msgid": "I'm out... on foot... somewhere, anywhere to hide...",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_onfoot.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 脱出した…生身だ…どこか、隠れる場所…"
+  },
+  {
+   "i": 7297,
+   "msgid": "Jump units gone— I'm going down!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_jumplost.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 跳躍ユニット大破！落ちる！"
+  },
+  {
+   "i": 7298,
+   "msgid": "Damn it— they tore it off!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_limb.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: くそっ、持っていかれた！"
+  },
+  {
+   "i": 7299,
+   "msgid": "They're getting in— the armour won't hold!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_breach.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 入ってくる…装甲が持たない！"
+  },
+  {
+   "i": 7300,
+   "msgid": "Come get some, you MONSTERS!!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_melee.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: かかって来いよ、化け物どもォッ！！"
+  },
+  {
+   "i": 7301,
+   "msgid": "Come on, monsters! I'll carve you to PIECES!!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_melee2.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 来やがれ化け物ども！ぶった斬ってやるァッ！！"
+  },
+  {
+   "i": 7302,
+   "msgid": "Get them off me— GET OFF!",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.me_getoff.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 離れろ…離れろおおっ！"
+  },
+  {
+   "i": 7303,
+   "msgid": "All Shiranui units, CP. The operation is go. Your targets: three Laser-class nests along the northern route, eight in each. Take them down one at a time.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_cp1.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: シラヌイ各機、こちらCP。作戦開始。目標は、北のルート上にあるレーザー級の巣、三か所。各巣に八体。一つずつ、確実に潰せ。"
+  },
+  {
+   "i": 7304,
+   "msgid": "Approaching Nest One. Eight Laser-class confirmed. Jump mode in, and crush them.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_nest1.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 第一の巣に接近。レーザー級八体を確認。跳躍モードで突入し、叩き潰せ。"
+  },
+  {
+   "i": 7305,
+   "msgid": "Nest One neutralised. Next: Nest Two, five kilometres north-east. Move out.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_nest1_clear.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 第一の巣、制圧を確認。次は第二の巣、北東五キロ。前進せよ。"
+  },
+  {
+   "i": 7306,
+   "msgid": "Closing on Nest Two. Eight more Laser-class. Same drill, Shiranui.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_nest2.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 第二の巣に接近。レーザー級、さらに八体。同じ要領でやれ、シラヌイ。"
+  },
+  {
+   "i": 7307,
+   "msgid": "Nest Two neutralised. One left: Nest Three, up on the plateau to the north. Stay under the rim.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_nest2_clear.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 第二の巣、制圧。残るは第三の巣、北の台地の上だ。崖の下を進め。"
+  },
+  {
+   "i": 7308,
+   "msgid": "Nest Three. They hold the high ground. Get in close, and finish this.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_nest3.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 第三の巣。奴らは高台にいる。懐に飛び込んで、これで終わらせろ。"
+  },
+  {
+   "i": 7309,
+   "msgid": "All Laser-class destroyed! The bombers are on their way. Fall back to the rally point, south-east. Now!",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_nest3_clear.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 全レーザー級の撃破を確認！爆撃隊が発進した。南東の集結地点まで後退せよ。今すぐだ！"
+  },
+  {
+   "i": 7310,
+   "msgid": "Rally point reached. Hold there. ...Watch this, Shiranui.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_rally.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 集結地点に到達を確認。そこで待機。……よく見ておけ、シラヌイ。"
+  },
+  {
+   "i": 7311,
+   "msgid": "Rally point designated on your map. Clear the drop zone, move!",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_rally_mark_a.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 集結地点をマップに指定。投下区域から離脱、急げ！"
+  },
+  {
+   "i": 7312,
+   "msgid": "Rally point's on your map! Fall back to it, now!",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_rally_mark_b.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 集結地点、送った！マップを見ろ、そこまで後退せよ！"
+  },
+  {
+   "i": 7313,
+   "msgid": "Four, your post's marked on your map! Hold it, don't give a single step!",
+   "main": "radio",
+   "speaker": "S5",
+   "speaker_name": "KUROSAWA — Kurosawa (female)",
+   "cats": [
+    "radio. Speaker: S5"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s5_mark_post.en"
+   ],
+   "comment": "radio. Speaker: S5\nJapanese in the game: フォー、持ち場をマップに指定した！そこを守って、一歩も動かないで！"
+  },
+  {
+   "i": 7314,
+   "msgid": "Four down. Four to go.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_lz_half.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 四体撃破。残り四体。"
+  },
+  {
+   "i": 7315,
+   "msgid": "Good work. Check your propellant and ammo. One more to go.",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_lull_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: よくやったわ。推進剤と弾薬を確認して。あと一つよ。"
+  },
+  {
+   "i": 7316,
+   "msgid": "...We lost one. But we don't stop. We finish this for her.",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_loss_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: ……一人、失った。でも止まらない。あの子の分まで、終わらせるわよ。"
+  },
+  {
+   "i": 7317,
+   "msgid": "Shiranui, sound off. ...Good. Everyone's alive. Let's go home.",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_watch_01.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: シラヌイ、点呼。……よし。全員、生きてる。帰ろう。"
+  },
+  {
+   "i": 7318,
+   "msgid": "...Sound off. ...Let's go home. We're taking them home with us.",
+   "main": "radio",
+   "speaker": "01",
+   "speaker_name": "Kagari (female, flight lead)",
+   "cats": [
+    "radio. Speaker: 01"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_watch_01b.en"
+   ],
+   "comment": "radio. Speaker: 01\nJapanese in the game: ……点呼。……帰ろう。あの子たちも、一緒に連れて帰るの。"
+  },
+  {
+   "i": 7319,
+   "msgid": "Pace yourselves. It's a long way to the third nest.",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_a3.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: ペースを守って。第三の巣まで、長いよ。"
+  },
+  {
+   "i": 7320,
+   "msgid": "One down... Breathe, everyone. Two to go.",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_relief_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 一つ、落ちた……。みんな、息をして。あと二つ。"
+  },
+  {
+   "i": 7321,
+   "msgid": "Short bursts. We've still got a long way to go.",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_ammo_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 短く撃って。まだ先は長いよ。"
+  },
+  {
+   "i": 7322,
+   "msgid": "You said that last time, Three.",
+   "main": "radio",
+   "speaker": "02",
+   "speaker_name": "Tsukikage (female)",
+   "cats": [
+    "radio. Speaker: 02"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_humour_02.en"
+   ],
+   "comment": "radio. Speaker: 02\nJapanese in the game: 前回もそう言ってたよね、スリー。"
+  },
+  {
+   "i": 7323,
+   "msgid": "Three nests? Who planned this, a Laser-class?",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_a2.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: 巣が三つ？これ考えたの誰よ、レーザー級？"
+  },
+  {
+   "i": 7324,
+   "msgid": "We did it... we actually did it? ...Wait, there's TWO more?!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_relief_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: やった……やったの？……待って、まだ二つあるの！？"
+  },
+  {
+   "i": 7325,
+   "msgid": "More Laser-class?! I'm getting low on fuel here!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_more_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: またレーザー級！？こっちは推進剤がもうヤバいんだけど！"
+  },
+  {
+   "i": 7326,
+   "msgid": "There's MORE of them?! How many of those things are there?!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_long_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: まだいるの！？あいつら何体いるのよ！"
+  },
+  {
+   "i": 7327,
+   "msgid": "She should be here... damn it...!",
+   "main": "radio",
+   "speaker": "03",
+   "speaker_name": "Hayabusa (female)",
+   "cats": [
+    "radio. Speaker: 03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_loss_03.en"
+   ],
+   "comment": "radio. Speaker: 03\nJapanese in the game: あの子がいるはずだったのに……くそっ……！"
+  },
+  {
+   "i": 7328,
+   "msgid": "More Laser-class...? I'm running on fumes here...",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_more_me.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: まだレーザー級……？推進剤、もうギリギリなのに……"
+  },
+  {
+   "i": 7329,
+   "msgid": "Propellant's under thirty percent... I have to save it.",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_fuel_me.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 推進剤、三十パーセントを切った……節約しないと。"
+  },
+  {
+   "i": 7330,
+   "msgid": "Ammo's getting thin... short bursts from here.",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_ammo_me.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: 弾が心もとない……短く撃つ。"
+  },
+  {
+   "i": 7331,
+   "msgid": "How long have we been out here...?",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_tired_me.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: どれくらい飛んでるんだろう……"
+  },
+  {
+   "i": 7332,
+   "msgid": "...I won't let it be for nothing. This one's for her.",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_loss_me.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: ……無駄にはしない。あいつの分まで。"
+  },
+  {
+   "i": 7333,
+   "msgid": "...Whoa. So that's what it looks like from out here...",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.op_bombers_me.en"
+   ],
+   "comment": "radio. Speaker: ME\nJapanese in the game: ……すごい。ここから見ると、こんな風なんだ……"
+  },
+  {
+   "i": 7334,
+   "msgid": "Patrol route Asahi, Midori. You are cleared for launch.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_cp_green.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 哨戒ルート、アサヒ、ミドリ。発進を許可する。"
+  },
+  {
+   "i": 7335,
+   "msgid": "Copy.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1",
+    "S5"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_copy.en",
+    "data/radio_lines.json:lines.st_s5_copy.en"
+   ],
+   "comment": "radio. Speaker: S1, S5\nJapanese in the game: 了解。"
+  },
+  {
+   "i": 7336,
+   "msgid": "Alright, fireflies. Loosen up. It's just a walk today.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_easy.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: さあ、ホタルたち。肩の力を抜いて。今日はただの散歩よ。"
+  },
+  {
+   "i": 7337,
+   "msgid": "A walk? I was hoping to rack up some points today.",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_points.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: 散歩かよ。せっかくなら、少しは点数稼ぎたかったなあ。"
+  },
+  {
+   "i": 7338,
+   "msgid": "Um... my hands are shaking. Is that normal?",
+   "main": "radio",
+   "speaker": "S6",
+   "speaker_name": "IWASAKI — Iwasaki (male)",
+   "cats": [
+    "radio. Speaker: S6"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s6_shake.en"
+   ],
+   "comment": "radio. Speaker: S6\nJapanese in the game: あ、あの…手が震えてるんですけど、これって普通ですか？"
+  },
+  {
+   "i": 7339,
+   "msgid": "Everyone's are. Hotaru Flight, launch. Form on me.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_launch.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: みんな同じよ。ホタル小隊、発進。私に続け。"
+  },
+  {
+   "i": 7340,
+   "msgid": "Launching.",
+   "main": "radio",
+   "speaker": "ME",
+   "speaker_name": "the player's own pilot callout (first person, do not gender the player)",
+   "cats": [
+    "radio. Speaker: ME",
+    "KU"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_me_launch.en",
+    "data/radio_lines_story02.json:lines.st_ml_ku_go.en"
+   ],
+   "comment": "radio. Speaker: ME, KU\nJapanese in the game: 発進します。\nJapanese in the game: 発進する。"
+  },
+  {
+   "i": 7341,
+   "msgid": "What's the hold-up? Get up here in NOE.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_nag.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: どうしたの、遅れてるわよ。NOEで上がってきなさい。"
+  },
+  {
+   "i": 7342,
+   "msgid": "Long time ago. Keep your eyes on your instruments, Iwasaki.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_kyushu.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 昔の話よ。計器から目を離さないで、岩崎。"
+  },
+  {
+   "i": 7343,
+   "msgid": "Bet she's got a hundred kills.",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_kills.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: 絶対、百体は落としてるって。"
+  },
+  {
+   "i": 7344,
+   "msgid": "I've got a hundred reasons to make you lot be quiet. Radio discipline.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_discipline.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: あなたたちを黙らせる理由なら、百個あるわ。無線規律。"
+  },
+  {
+   "i": 7345,
+   "msgid": "You're drifting. Tuck back into formation.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_drift.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 離れすぎよ。隊列に戻って。"
+  },
+  {
+   "i": 7346,
+   "msgid": "Four's down! Everyone on Four, cover him! Keep them off him!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_fourdown.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: フォーが倒れた！全機、フォーを囲んで援護！近づけさせるな！"
+  },
+  {
+   "i": 7347,
+   "msgid": "Four's down! Cover Four, form on him!",
+   "main": "radio",
+   "speaker": "S5",
+   "speaker_name": "KUROSAWA — Kurosawa (female)",
+   "cats": [
+    "radio. Speaker: S5"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s5_fourdown.en"
+   ],
+   "comment": "radio. Speaker: S5\nJapanese in the game: フォーがやられた！フォーを守れ、囲め！"
+  },
+  {
+   "i": 7348,
+   "msgid": "Yuma?! Yuma, get up, please get UP!",
+   "main": "radio",
+   "speaker": "S2",
+   "speaker_name": "MORISHITA — Morishita (female)",
+   "cats": [
+    "radio. Speaker: S2"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s2_four.en"
+   ],
+   "comment": "radio. Speaker: S2\nJapanese in the game: 悠真！？悠真、立って、お願い立って！"
+  },
+  {
+   "i": 7349,
+   "msgid": "Kirishima, eject! Bail out! I'm coming to get you!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_eject.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 霧島、脱出しろ！ベイルアウト！今行く！"
+  },
+  {
+   "i": 7350,
+   "msgid": "Kirishima, eject! Now! I'll get you out, I swear!",
+   "main": "radio",
+   "speaker": "S5",
+   "speaker_name": "KUROSAWA — Kurosawa (female)",
+   "cats": [
+    "radio. Speaker: S5"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s5_eject.en"
+   ],
+   "comment": "radio. Speaker: S5\nJapanese in the game: 霧島、脱出して！今すぐ！必ず助ける！"
+  },
+  {
+   "i": 7351,
+   "msgid": "I see you! I've got you, Four! Hold on tight!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_pickup.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 見つけた！フォー、確保する！しっかり掴まってなさい！"
+  },
+  {
+   "i": 7352,
+   "msgid": "I've got you...! Hold on, Four! I won't let go!",
+   "main": "radio",
+   "speaker": "S5",
+   "speaker_name": "KUROSAWA — Kurosawa (female)",
+   "cats": [
+    "radio. Speaker: S5"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s5_pickup.en"
+   ],
+   "comment": "radio. Speaker: S5\nJapanese in the game: 確保した…！フォー、掴まって！離さないから！"
+  },
+  {
+   "i": 7353,
+   "msgid": "Last warning! Fall in, or I take your machine!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_slave_warn.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 最後の警告よ！編隊に戻りなさい、さもないと機体を乗っ取る！"
+  },
+  {
+   "i": 7354,
+   "msgid": "That's it! I'm slaving your machine to mine. Remote override, now!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_slave.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: もういい！あなたの機体を私の機にスレーブさせる。遠隔操縦、今すぐ！"
+  },
+  {
+   "i": 7355,
+   "msgid": "Control's yours. Stay on my wing. There won't be a next time.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_slave_off.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 操縦を返すわ。私の翼から離れないで。次は無いわよ。"
+  },
+  {
+   "i": 7356,
+   "msgid": "Checkpoint Asahi. Turning for Midori.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_asahi.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: チェックポイント・アサヒ通過。ミドリへ向かう。"
+  },
+  {
+   "i": 7357,
+   "msgid": "Rice paddies down there. ...Looks like my village.",
+   "main": "radio",
+   "speaker": "S7",
+   "speaker_name": "FUJIMURA — Fujimura (male)",
+   "cats": [
+    "radio. Speaker: S7"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s7_paddies.en"
+   ],
+   "comment": "radio. Speaker: S7\nJapanese in the game: 下、田んぼだ。…うちの村みたいだな。"
+  },
+  {
+   "i": 7358,
+   "msgid": "When this is all over, show us around Akita, Fujimura.",
+   "main": "radio",
+   "speaker": "S2",
+   "speaker_name": "MORISHITA — Morishita (female)",
+   "cats": [
+    "radio. Speaker: S2"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s2_akita.en"
+   ],
+   "comment": "radio. Speaker: S2\nJapanese in the game: 全部終わったら、秋田を案内してね、藤村くん。"
+  },
+  {
+   "i": 7359,
+   "msgid": "...Yeah. I'll feed you all the rice you can eat.",
+   "main": "radio",
+   "speaker": "S7",
+   "speaker_name": "FUJIMURA — Fujimura (male)",
+   "cats": [
+    "radio. Speaker: S7"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s7_yeah.en"
+   ],
+   "comment": "radio. Speaker: S7\nJapanese in the game: …ああ。米なら、いくらでも食わせてやる。"
+  },
+  {
+   "i": 7360,
+   "msgid": "Save the chatter for later.",
+   "main": "radio",
+   "speaker": "S5",
+   "speaker_name": "KUROSAWA — Kurosawa (female)",
+   "cats": [
+    "radio. Speaker: S5"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s5_quiet.en"
+   ],
+   "comment": "radio. Speaker: S5\nJapanese in the game: 無駄口は後にして。"
+  },
+  {
+   "i": 7361,
+   "msgid": "Hey Shun, you bet dinner, so did you bring your wallet?",
+   "main": "radio",
+   "speaker": "S8",
+   "speaker_name": "ASAKURA — Asakura (female)",
+   "cats": [
+    "radio. Speaker: S8"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_a1_01.en"
+   ],
+   "comment": "radio. Speaker: S8\nJapanese in the game: ねえシュン、晩ご飯賭けたんだから、ちゃんと財布持ってきた？"
+  },
+  {
+   "i": 7362,
+   "msgid": "Kirishima's the one bringing a wallet! I'm just here to eat!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_a1_02.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: 財布持ってくるのは霧島だろ！俺は食う専門だ！"
+  },
+  {
+   "i": 7363,
+   "msgid": "U-um... do I have to pay too? I don't have much money...",
+   "main": "radio",
+   "speaker": "S6",
+   "speaker_name": "IWASAKI — Iwasaki (male)",
+   "cats": [
+    "radio. Speaker: S6"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_a1_03.en"
+   ],
+   "comment": "radio. Speaker: S6\nJapanese in the game: あ、あの…僕も払うんですか？お金、あんまりなくて…"
+  },
+  {
+   "i": 7364,
+   "msgid": "You don't have to pay, Iwasaki! Ogata's just making it up as he goes!",
+   "main": "radio",
+   "speaker": "S2",
+   "speaker_name": "MORISHITA — Morishita (female)",
+   "cats": [
+    "radio. Speaker: S2"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_a1_04.en"
+   ],
+   "comment": "radio. Speaker: S2\nJapanese in the game: 岩崎くんは払わなくていいの！緒方くんが勝手に言ってるだけだから！"
+  },
+  {
+   "i": 7365,
+   "msgid": "Whoever's paying, I'm ordering the most expensive thing on the menu.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_a1_05.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 誰が払うにしても、私は一番高いのを頼むから。"
+  },
+  {
+   "i": 7366,
+   "msgid": "Yes! The Lieutenant's in! No backing out now, Shun!",
+   "main": "radio",
+   "speaker": "S8",
+   "speaker_name": "ASAKURA — Asakura (female)",
+   "cats": [
+    "radio. Speaker: S8"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_a1_06.en"
+   ],
+   "comment": "radio. Speaker: S8\nJapanese in the game: やった、中尉も参戦！シュン、もう逃げられないよー！"
+  },
+  {
+   "i": 7367,
+   "msgid": "...It's not a drill this time.",
+   "main": "radio",
+   "speaker": "S7",
+   "speaker_name": "FUJIMURA — Fujimura (male)",
+   "cats": [
+    "radio. Speaker: S7"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_a2_01.en"
+   ],
+   "comment": "radio. Speaker: S7\nJapanese in the game: …今度は、訓練じゃないんだな。"
+  },
+  {
+   "i": 7368,
+   "msgid": "Deep breaths, everyone! Nobody goes in alone, stay in pairs!",
+   "main": "radio",
+   "speaker": "S2",
+   "speaker_name": "MORISHITA — Morishita (female)",
+   "cats": [
+    "radio. Speaker: S2"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_a2_02.en"
+   ],
+   "comment": "radio. Speaker: S2\nJapanese in the game: みんな、深呼吸！一人で突っ込まないで、二機一組よ！"
+  },
+  {
+   "i": 7369,
+   "msgid": "My heart's pounding! ...But I'm kind of looking forward to it!",
+   "main": "radio",
+   "speaker": "S8",
+   "speaker_name": "ASAKURA — Asakura (female)",
+   "cats": [
+    "radio. Speaker: S8"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_a2_03.en"
+   ],
+   "comment": "radio. Speaker: S8\nJapanese in the game: 心臓バクバクしてる！…でも、ちょっと楽しみかも！"
+  },
+  {
+   "i": 7370,
+   "msgid": "Ogata. Break formation and I'll shoot you myself.",
+   "main": "radio",
+   "speaker": "S5",
+   "speaker_name": "KUROSAWA — Kurosawa (female)",
+   "cats": [
+    "radio. Speaker: S5"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_a2_04.en"
+   ],
+   "comment": "radio. Speaker: S5\nJapanese in the game: 緒方。編隊を崩したら、私が撃つわよ。"
+  },
+  {
+   "i": 7371,
+   "msgid": "Seismic contact at Kamiyama village, behind the Okuyama line. Small: a few Tank-class that slipped past the forward line, we don't know how. You're the nearest unit. Intercept.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_cp_contact1.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: カミヤマ村に震動反応、奥山線の後方だ。小規模、前線をすり抜けた戦車級が数体。経路は不明。最寄りは貴隊だ。迎撃せよ。"
+  },
+  {
+   "i": 7372,
+   "msgid": "Copy. Intercepting.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_copy2.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 了解、迎撃する。"
+  },
+  {
+   "i": 7373,
+   "msgid": "We do it like training. Tank-class only. Land in jump mode, keep your spacing, watch each other's backs. Nobody fires till I call it.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_brief1.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 訓練通りにやるわよ。相手は戦車級だけ。着地したら跳躍モード、間隔を保って、互いの背中を守ること。私の合図まで撃たないこと。"
+  },
+  {
+   "i": 7374,
+   "msgid": "Finally!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3",
+    "03"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_finally.en",
+    "data/radio_lines_story02.json:lines.st_ml_03_now.en"
+   ],
+   "comment": "radio. Speaker: S3, 03\nJapanese in the game: 待ってましたぁ！\nJapanese in the game: やっとだ！"
+  },
+  {
+   "i": 7375,
+   "msgid": "I-it's okay... it's okay... just like training...",
+   "main": "radio",
+   "speaker": "S6",
+   "speaker_name": "IWASAKI — Iwasaki (male)",
+   "cats": [
+    "radio. Speaker: S6"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s6_okay.en"
+   ],
+   "comment": "radio. Speaker: S6\nJapanese in the game: だ、大丈夫…大丈夫…訓練通り…"
+  },
+  {
+   "i": 7376,
+   "msgid": "First one! That's a point!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_point.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: 一匹目！一点いただき！"
+  },
+  {
+   "i": 7377,
+   "msgid": "They're fast— they're way too fast!",
+   "main": "radio",
+   "speaker": "S6",
+   "speaker_name": "IWASAKI — Iwasaki (male)",
+   "cats": [
+    "radio. Speaker: S6"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s6_fast.en"
+   ],
+   "comment": "radio. Speaker: S6\nJapanese in the game: 速い、こいつら速すぎる！"
+  },
+  {
+   "i": 7378,
+   "msgid": "Breathe. Short bursts.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_breathe.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 落ち着いて。短く撃ちなさい。"
+  },
+  {
+   "i": 7379,
+   "msgid": "...That's the last of them. Well done, all of you. Sound off.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_good.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: …片付いたわね。よくやった、みんな。報告して。"
+  },
+  {
+   "i": 7380,
+   "msgid": "Unhurt.",
+   "main": "radio",
+   "speaker": "S2",
+   "speaker_name": "MORISHITA — Morishita (female)",
+   "cats": [
+    "radio. Speaker: S2"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s2_sound.en"
+   ],
+   "comment": "radio. Speaker: S2\nJapanese in the game: 無事です。"
+  },
+  {
+   "i": 7381,
+   "msgid": "Still flying! Racking up the points!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_sound.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: 健在！点数稼ぎ中！"
+  },
+  {
+   "i": 7382,
+   "msgid": "No damage.",
+   "main": "radio",
+   "speaker": "S5",
+   "speaker_name": "KUROSAWA — Kurosawa (female)",
+   "cats": [
+    "radio. Speaker: S5"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s5_sound.en"
+   ],
+   "comment": "radio. Speaker: S5\nJapanese in the game: 損傷なし。"
+  },
+  {
+   "i": 7383,
+   "msgid": "I-I'm okay... I think.",
+   "main": "radio",
+   "speaker": "S6",
+   "speaker_name": "IWASAKI — Iwasaki (male)",
+   "cats": [
+    "radio. Speaker: S6"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s6_sound.en"
+   ],
+   "comment": "radio. Speaker: S6\nJapanese in the game: だ、大丈夫です…たぶん。"
+  },
+  {
+   "i": 7384,
+   "msgid": "Fine.",
+   "main": "radio",
+   "speaker": "S7",
+   "speaker_name": "FUJIMURA — Fujimura (male)",
+   "cats": [
+    "radio. Speaker: S7"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s7_sound.en"
+   ],
+   "comment": "radio. Speaker: S7\nJapanese in the game: 無事だ。"
+  },
+  {
+   "i": 7385,
+   "msgid": "BETA group eliminated. No losses.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_report.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: BETA群の殲滅を確認。損害なし。"
+  },
+  {
+   "i": 7386,
+   "msgid": "Second seismic contact. Nakamura is overrun: a large group heading west, up the Oku-gawa for the Kamiyama depot, Grappler-class among them. You're the only unit near. Hold the depot until 3rd Battalion arrives.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_cp_contact2.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 第二の震動反応。中村は突破された。大規模な群れが西へ、奥川を遡って上山デポに向かっている。要撃級を含む。最寄りは貴隊だけだ。第三大隊の到着まで、デポを守れ。"
+  },
+  {
+   "i": 7387,
+   "msgid": "...Copy. Moving to the depot.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_look.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: …了解。デポへ向かう。"
+  },
+  {
+   "i": 7388,
+   "msgid": "On me. Stay low.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_onme.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 私に続いて。低く飛んで。"
+  },
+  {
+   "i": 7389,
+   "msgid": "Seconds, then.",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_more.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: おかわりってわけだ。"
+  },
+  {
+   "i": 7390,
+   "msgid": "Ogata, please, don't do anything stupid! Okay?!",
+   "main": "radio",
+   "speaker": "S2",
+   "speaker_name": "MORISHITA — Morishita (female)",
+   "cats": [
+    "radio. Speaker: S2"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s2_shun.en"
+   ],
+   "comment": "radio. Speaker: S2\nJapanese in the game: 緒方くん、お願いだから無茶しないで！ね！？"
+  },
+  {
+   "i": 7391,
+   "msgid": "Did you see that? Did you SEE that?! Nothing could stop me out there!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_01.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: 見たか今の！見たかよ！俺、止められなかったろ！"
+  },
+  {
+   "i": 7392,
+   "msgid": "Four! Fujimura got two of those before you did!",
+   "main": "radio",
+   "speaker": "S8",
+   "speaker_name": "ASAKURA — Asakura (female)",
+   "cats": [
+    "radio. Speaker: S8"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_02.en"
+   ],
+   "comment": "radio. Speaker: S8\nJapanese in the game: 四体でしょ！二体は藤村が先に落としてたじゃん！"
+  },
+  {
+   "i": 7393,
+   "msgid": "...Doesn't matter. I wasn't counting.",
+   "main": "radio",
+   "speaker": "S7",
+   "speaker_name": "FUJIMURA — Fujimura (male)",
+   "cats": [
+    "radio. Speaker: S7"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_03.en"
+   ],
+   "comment": "radio. Speaker: S7\nJapanese in the game: …別に、いいよ。数えてないし。"
+  },
+  {
+   "i": 7394,
+   "msgid": "Hey, Kirishima! I'm in the lead!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_04.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: おい霧島！俺がリードだぞ！"
+  },
+  {
+   "i": 7395,
+   "msgid": "Iwasaki, are you okay? You've gone quiet!",
+   "main": "radio",
+   "speaker": "S2",
+   "speaker_name": "MORISHITA — Morishita (female)",
+   "cats": [
+    "radio. Speaker: S2"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_05.en"
+   ],
+   "comment": "radio. Speaker: S2\nJapanese in the game: 岩崎くん、大丈夫？さっきから返事がないよ！"
+  },
+  {
+   "i": 7396,
+   "msgid": "I-I'm fine! ...I hit one... I actually hit one...",
+   "main": "radio",
+   "speaker": "S6",
+   "speaker_name": "IWASAKI — Iwasaki (male)",
+   "cats": [
+    "radio. Speaker: S6"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_06.en"
+   ],
+   "comment": "radio. Speaker: S6\nJapanese in the game: だ、大丈夫です！…当たった…僕、本当に当てたんだ…"
+  },
+  {
+   "i": 7397,
+   "msgid": "You sure did! You looked great out there, Iwasaki!",
+   "main": "radio",
+   "speaker": "S8",
+   "speaker_name": "ASAKURA — Asakura (female)",
+   "cats": [
+    "radio. Speaker: S8"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_07.en"
+   ],
+   "comment": "radio. Speaker: S8\nJapanese in the game: 当てた当てた！かっこよかったよ、岩崎！"
+  },
+  {
+   "i": 7398,
+   "msgid": "Grapplers, whatever: they're all points to me!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_08.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: 要撃級だろうが何だろうが、まとめて点数にしてやるよ！"
+  },
+  {
+   "i": 7399,
+   "msgid": "Grapplers aren't Tank-class. Watch the forearms.",
+   "main": "radio",
+   "speaker": "S5",
+   "speaker_name": "KUROSAWA — Kurosawa (female)",
+   "cats": [
+    "radio. Speaker: S5"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_09.en"
+   ],
+   "comment": "radio. Speaker: S5\nJapanese in the game: 要撃級は戦車級とは違う。前腕に気をつけて。"
+  },
+  {
+   "i": 7400,
+   "msgid": "Grapplers? I've only ever seen them in textbook photos!",
+   "main": "radio",
+   "speaker": "S6",
+   "speaker_name": "IWASAKI — Iwasaki (male)",
+   "cats": [
+    "radio. Speaker: S6"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_10.en"
+   ],
+   "comment": "radio. Speaker: S6\nJapanese in the game: 要撃級なんて、教本の写真でしか見たことないですよ！"
+  },
+  {
+   "i": 7401,
+   "msgid": "Good work back there, all of you. ...But that's enough chatter. Depot in sight.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_bt_b_11.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: さっきはよくやったわ、全員。…でも、おしゃべりはここまで。デポが見えた。"
+  },
+  {
+   "i": 7402,
+   "msgid": "What is that... it's huge... it's way too big!",
+   "main": "radio",
+   "speaker": "S6",
+   "speaker_name": "IWASAKI — Iwasaki (male)",
+   "cats": [
+    "radio. Speaker: S6"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s6_big.en"
+   ],
+   "comment": "radio. Speaker: S6\nJapanese in the game: なに、あれ…でかい…でかすぎる！"
+  },
+  {
+   "i": 7403,
+   "msgid": "...Oh, no. They're all Grapplers... What are we supposed to do against that many...",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_grappler.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: …うそ。全部、要撃級…こんな数、どうしろって…"
+  },
+  {
+   "i": 7404,
+   "msgid": "Circle up! All-round defence, face outward! Hold your spots!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_ring1.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 円陣を組め！全周警戒、外を向け！持ち場を離れるな！"
+  },
+  {
+   "i": 7405,
+   "msgid": "Spread out round the village! Two, Three, north side. Four, Five, east. Six, Seven, south. Eight, west, with me. Nobody fires till I say!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_posts.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 村を囲んで散開！2番、3番は北。4番、5番は東。6番、7番は南。8番は私と西。私が言うまで撃たないこと！"
+  },
+  {
+   "i": 7406,
+   "msgid": "Four! Get down on your post, east side!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_post_a.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 4番！東の持ち場に降りなさい！"
+  },
+  {
+   "i": 7407,
+   "msgid": "Kirishima! The east side is open! Get on your post, now!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_post_b.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 霧島！東が空いてる！今すぐ持ち場について！"
+  },
+  {
+   "i": 7408,
+   "msgid": "North side, contact! Two, Three, they're yours!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_c_north.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 北側、接敵！2番、3番、任せたわよ！"
+  },
+  {
+   "i": 7409,
+   "msgid": "Contacts north! Two, Three, hold them!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_c_north2.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 北に敵！2番、3番、食い止めて！"
+  },
+  {
+   "i": 7410,
+   "msgid": "East side, contact! Four, Five, that's you!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_c_east.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 東側、接敵！4番、5番、あなたたちよ！"
+  },
+  {
+   "i": 7411,
+   "msgid": "East side! Four, Five, watch your front!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_c_east2.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 東側！4番、5番、正面に注意！"
+  },
+  {
+   "i": 7412,
+   "msgid": "South side! Six, Seven, they're coming up the road!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_c_south.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 南側！6番、7番、道を上がってくるわよ！"
+  },
+  {
+   "i": 7413,
+   "msgid": "Contacts south! Six, Seven, don't let them through!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_c_south2.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 南に敵！6番、7番、通さないで！"
+  },
+  {
+   "i": 7414,
+   "msgid": "West side, contact! Eight, with me!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_c_west.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 西側、接敵！8番、私に続いて！"
+  },
+  {
+   "i": 7415,
+   "msgid": "West side! Eight, keep them off the houses!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_c_west2.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 西側！8番、家に近づけないで！"
+  },
+  {
+   "i": 7416,
+   "msgid": "Here comes their main body! Hold your sectors, nobody chases!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_mainbody.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 本隊が来るわよ！持ち場を守って、深追いはしないこと！"
+  },
+  {
+   "i": 7417,
+   "msgid": "Circle! Four in the middle, face out! Don't break the ring!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_ring2.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 円陣！フォーを真ん中に、外を向け！輪を崩すな！"
+  },
+  {
+   "i": 7418,
+   "msgid": "Back in the ring! Don't go charging off alone!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_ringback.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 輪に戻れ！一人で突っ込むな！"
+  },
+  {
+   "i": 7419,
+   "msgid": "Come on, you freaks! Over here, over here!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_taunt.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: ほら来いよ、化け物ども！こっちだ、こっち！"
+  },
+  {
+   "i": 7420,
+   "msgid": "Hey— watch your crossfire! You're hitting me!",
+   "main": "radio",
+   "speaker": "S2",
+   "speaker_name": "MORISHITA — Morishita (female)",
+   "cats": [
+    "radio. Speaker: S2"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s2_crossfire.en"
+   ],
+   "comment": "radio. Speaker: S2\nJapanese in the game: ちょっ、射線！射線に気をつけて！当たってる！"
+  },
+  {
+   "i": 7421,
+   "msgid": "S-sorry! Sorry, Morishita-san!",
+   "main": "radio",
+   "speaker": "S6",
+   "speaker_name": "IWASAKI — Iwasaki (male)",
+   "cats": [
+    "radio. Speaker: S6"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s6_sorry.en"
+   ],
+   "comment": "radio. Speaker: S6\nJapanese in the game: す、すみません！すみません森下さん！"
+  },
+  {
+   "i": 7422,
+   "msgid": "They just keep coming! Where are they all coming from?!",
+   "main": "radio",
+   "speaker": "S7",
+   "speaker_name": "FUJIMURA — Fujimura (male)",
+   "cats": [
+    "radio. Speaker: S7"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s7_keepcoming.en"
+   ],
+   "comment": "radio. Speaker: S7\nJapanese in the game: きりがない！どこから湧いてくるんだよ！？"
+  },
+  {
+   "i": 7423,
+   "msgid": "N-nothing's firing!? I'm jammed! Main weapon offline!",
+   "main": "radio",
+   "speaker": "S7",
+   "speaker_name": "FUJIMURA — Fujimura (male)",
+   "cats": [
+    "radio. Speaker: S7"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s7_jammed.en"
+   ],
+   "comment": "radio. Speaker: S7\nJapanese in the game: た、弾が出ない！？ジャムった！主兵装、沈黙！"
+  },
+  {
+   "i": 7424,
+   "msgid": "You're OUT, idiot! Just RELOAD!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_reload.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: 弾切れだよ、バカ！リロードしろ！"
+  },
+  {
+   "i": 7425,
+   "msgid": "Come on, more! More points for me!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_morepoints.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: もっと来いよ！俺の点数が増えるだけだ！"
+  },
+  {
+   "i": 7426,
+   "msgid": "Lieutenant, he'll court-martial you—!",
+   "main": "radio",
+   "speaker": "S2",
+   "speaker_name": "MORISHITA — Morishita (female)",
+   "cats": [
+    "radio. Speaker: S2"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s2_court.en"
+   ],
+   "comment": "radio. Speaker: S2\nJapanese in the game: 中尉、そんなことしたら軍法会議に——！"
+  },
+  {
+   "i": 7427,
+   "msgid": "Weapons free. Cannons on the big ones. Stay out of reach of those arms.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_engage.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 兵器使用自由。大物には砲を。あの腕の届く距離に入らないで。"
+  },
+  {
+   "i": 7428,
+   "msgid": "Twenty-plus Grappler-class confirmed. A rookie flight can't handle this. Request permission to withdraw.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_req1.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 要撃級、二十体以上を確認。新兵の小隊では対処できない。撤退の許可を求む。"
+  },
+  {
+   "i": 7429,
+   "msgid": "...Stand by. Passing it up to HQ.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_cp_wait.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: …待て。HQに上げる。"
+  },
+  {
+   "i": 7430,
+   "msgid": "Yes! One down! That Grappler's Ogata's!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_kill1.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: よっしゃ、一匹！要撃級は緒方がいただき！"
+  },
+  {
+   "i": 7431,
+   "msgid": "Colonel Kuze. Withdrawal denied. Hold the depot.",
+   "main": "radio",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "radio. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_hq_deny1.en"
+   ],
+   "comment": "radio. Speaker: HQ\nJapanese in the game: 久世だ。撤退は認めん。デポを守れ。"
+  },
+  {
+   "i": 7432,
+   "msgid": "It hit me—! N-no, I'm okay, I can still move!",
+   "main": "radio",
+   "speaker": "S7",
+   "speaker_name": "FUJIMURA — Fujimura (male)",
+   "cats": [
+    "radio. Speaker: S7"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s7_hit.en"
+   ],
+   "comment": "radio. Speaker: S7\nJapanese in the game: 当たった…！い、いや、大丈夫、まだ動ける！"
+  },
+  {
+   "i": 7433,
+   "msgid": "New seismic contact to the east. A second group, heading your way.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_cp_more.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 東に新たな震動反応。第二群がそちらへ向かっている。"
+  },
+  {
+   "i": 7434,
+   "msgid": "A second group is coming in. My pilots are fresh out of training, it's their first sortie. Request permission to withdraw.",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_req2.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 第二群が来ます。部下は訓練校を出たばかり、これが初陣です。撤退を許可してください。"
+  },
+  {
+   "i": 7435,
+   "msgid": "Your concern is noted. Denied. Third Battalion is committed elsewhere. Hold them at the depot.",
+   "main": "radio",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "radio. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_hq_deny2.en"
+   ],
+   "comment": "radio. Speaker: HQ\nJapanese in the game: 懸念は聞いた。却下だ。第三大隊は他で手一杯だ。デポで食い止めろ。"
+  },
+  {
+   "i": 7436,
+   "msgid": "Another one! ...And another! Keep 'em coming!",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_kill2.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: また一匹！…もう一匹！どんどん来いよ！"
+  },
+  {
+   "i": 7437,
+   "msgid": "Ogata, stop counting. Your left is open.",
+   "main": "radio",
+   "speaker": "S5",
+   "speaker_name": "KUROSAWA — Kurosawa (female)",
+   "cats": [
+    "radio. Speaker: S5"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s5_flank.en"
+   ],
+   "comment": "radio. Speaker: S5\nJapanese in the game: 緒方、数えるのはやめて。左が空いてる。"
+  },
+  {
+   "i": 7438,
+   "msgid": "Lieutenant, can we go back...? Please, can we just go...!",
+   "main": "radio",
+   "speaker": "S6",
+   "speaker_name": "IWASAKI — Iwasaki (male)",
+   "cats": [
+    "radio. Speaker: S6"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s6_please.en"
+   ],
+   "comment": "radio. Speaker: S6\nJapanese in the game: 中尉、帰りましょうよ…お願いです、帰りましょう…！"
+  },
+  {
+   "i": 7439,
+   "msgid": "Colonel, we are completely surrounded! My cadets are going down one after another! Seven rookies cannot hold this, request immediate withdrawal!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_req3.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 大佐、完全に包囲されています！候補生が次々にやられている！新兵七機では持ちません、即時撤退の許可を！"
+  },
+  {
+   "i": 7440,
+   "msgid": "Rookies can be replaced, Lieutenant. The valley can't. Hold.",
+   "main": "radio",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "radio. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_hq_expend.en"
+   ],
+   "comment": "radio. Speaker: HQ\nJapanese in the game: 新兵の代わりはいくらでもいる、中尉。谷の代わりはない。持たせろ。"
+  },
+  {
+   "i": 7441,
+   "msgid": "They're too close...! Iwasaki, fall back to me!",
+   "main": "radio",
+   "speaker": "S2",
+   "speaker_name": "MORISHITA — Morishita (female)",
+   "cats": [
+    "radio. Speaker: S2"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s2_close.en"
+   ],
+   "comment": "radio. Speaker: S2\nJapanese in the game: 近すぎる…！岩崎くん、私のところまで下がって！"
+  },
+  {
+   "i": 7442,
+   "msgid": "...Hey. How many of them ARE there...?",
+   "main": "radio",
+   "speaker": "S3",
+   "speaker_name": "OGATA — Ogata (male)",
+   "cats": [
+    "radio. Speaker: S3"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s3_howmany.en"
+   ],
+   "comment": "radio. Speaker: S3\nJapanese in the game: …おい。こいつら、何匹いるんだよ…"
+  },
+  {
+   "i": 7443,
+   "msgid": "Colonel, Ogata is dead! The depot is gone! I will not feed them the rest of my people for five more minutes on a map!",
+   "main": "radio",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "radio. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines.json:lines.st_s1_req4.en"
+   ],
+   "comment": "radio. Speaker: S1\nJapanese in the game: 大佐、緒方が戦死しました！デポはもう落ちています！地図の上の五分のために、残りの子たちまで食わせるつもりはありません！"
+  }
+ ]
+}
