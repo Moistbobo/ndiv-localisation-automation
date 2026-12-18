@@ -71,7 +71,9 @@ See the repository `README.md` for the pipeline; this folder holds everything th
 - Scaffolded with the `ndiv-add-language` skill. `work/glossary.md`, `work/profile.json` and the
   language-specific parts of `work/config.json` are **draft** and must be completed for {name} before the first
   bulk translation. The workspace starts with `"enabled": false` in `work/config.json`, so `plan` reports it but
-  the workflow's translate matrix skips it; set `"enabled": true` once the documents are ready.
+  the workflow's translate matrix skips it; set `"enabled": true` once the documents are ready. A new language
+  also needs one manual start: run **Actions → Localise → Run workflow** with `languages={lang}`; after the first
+  translated PR merges, later POT pushes update it automatically.
 
 ## Contents
 
@@ -193,7 +195,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"Created {ws.relative_to(repo)} ({name}, {lang})")
     print(f"  POT snapshot: data/source.pot <- {pot.relative_to(repo) if pot.is_relative_to(repo) else pot}")
     print(f"  deliverable:  dist/{cfg['install_filename']} (version becomes a plain integer on each run)")
-    print(f"  workflow:     {'ENABLED (will be scheduled on the next POT push)' if cfg['enabled'] else 'disabled (draft); set enabled: true in work/config.json when ready'}")
+    print(f"  workflow:     {'ENABLED (new language: start it manually with workflow_dispatch languages=' + lang + ')' if cfg['enabled'] else 'disabled (draft); set enabled: true in work/config.json when ready, then start it manually with workflow_dispatch languages=' + lang}")
     print("Next:")
     print("  1. Fill work/glossary.md (terminology, ranks, names policy, tone).")
     print("  2. Fill work/profile.json and work/config.json (names, terms, keep_latin).")

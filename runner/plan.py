@@ -32,6 +32,8 @@ class LanguagePlan:
     translation_version: str = ""
     validation_errors: int = 0
     enabled: bool = True
+    is_new: bool = False
+    allow_new: bool = False
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -44,10 +46,27 @@ def _copy_workspace_for_scratch(src: Path, dst: Path) -> None:
     shutil.copytree(src, dst, ignore=ignore)
 
 
-def plan_language(repo: Path, lang: str, pot_path: Path) -> LanguagePlan:
+def _has_existing_translations(ws: Workspace) -> bool:
+    """True when the real workspace already holds at least one translated player entry.
+
+    A completely new language workspace has no `work/units.json` yet, or only untranslated
+    entries, so it needs an explicit manual start before it enters the automatic matrix.
+    """
+    units_file = ws.work / "units.json"
+    if not units_file.is_file():
+        return False
+    try:
+        units = ws.units
+    except (OSError, ValueError):
+        return False
+    return any((u.get("msgstr") or "").strip() for u in units if u.get("layer") == "player")
+
+
+def plan_language(repo: Path, lang: str, pot_path: Path, *, allow_new: bool = False) -> LanguagePlan:
     """Count pending player entries if `pot_path` replaced the workspace POT."""
     real = load_workspace(repo, lang)
     cfg = real.config
+    is_new = not _has_existing_translations(real)
     with tempfile.TemporaryDirectory(prefix=f"loc-plan-{lang}-") as tmp:
         scratch_root = Path(tmp) / workspace_root(repo, lang).name
         _copy_workspace_for_scratch(workspace_root(repo, lang), scratch_root)
@@ -82,10 +101,23 @@ def plan_language(repo: Path, lang: str, pot_path: Path) -> LanguagePlan:
         translation_version=cfg.get("translation_version", ""),
         validation_errors=validation_errors,
         enabled=cfg.get("enabled", True) is not False,
+        is_new=is_new,
+        allow_new=bool(allow_new and is_new),
     )
 
 
-def plan_all(repo: Path, pot_path: Path, languages: list[str] | None = None) -> list[LanguagePlan]:
+def plan_all(
+    repo: Path,
+    pot_path: Path,
+    languages: list[str] | None = None,
+    *,
+    allow_new: bool = False,
+) -> list[LanguagePlan]:
+    """Plan the selected languages.
+
+    `allow_new` only takes effect together with an explicit `languages` selection: naming a
+    brand-new language is the manual start that lets it past the new-language gate.
+    """
     available = discover_languages(repo)
     if not available:
         raise ValueError(f"no {WORKSPACES_DIR}/{WORKSPACE_PREFIX}*/work/config.json workspaces under {repo}")
@@ -96,19 +128,23 @@ def plan_all(repo: Path, pot_path: Path, languages: list[str] | None = None) -> 
         selected = [lang for lang in available if lang in languages]
     else:
         selected = available
+    explicit = set(languages or [])
     pot_path = Path(pot_path)
     if not pot_path.is_file():
         raise FileNotFoundError(f"POT not found: {pot_path}")
-    return [plan_language(repo, lang, pot_path) for lang in selected]
+    return [
+        plan_language(repo, lang, pot_path, allow_new=allow_new and lang in explicit)
+        for lang in selected
+    ]
 
 
 def github_matrix(plans: list[LanguagePlan]) -> dict:
-    """Matrix payload for GitHub Actions: enabled languages with pending entries or validation errors."""
+    """Matrix payload: enabled languages with work; new languages only after a manual start."""
     return {
         "include": [
             {"lang": p.lang, "language_name": p.language_name, "pending": p.pending}
             for p in plans
-            if p.enabled and (p.pending > 0 or p.validation_errors > 0)
+            if p.enabled and (not p.is_new or p.allow_new) and (p.pending > 0 or p.validation_errors > 0)
         ]
     }
 
@@ -124,6 +160,8 @@ def render_plan(plans: list[LanguagePlan], pot_path: Path, pot_version: str) -> 
     for p in plans:
         if not p.enabled:
             action = "skip (disabled: set enabled true in work/config.json when ready)"
+        elif p.is_new and not p.allow_new:
+            action = "skip (new language: manual start required; dispatch with languages=" + p.lang + ")"
         elif p.pending > 0:
             action = "translate"
         elif p.validation_errors > 0:

@@ -64,10 +64,16 @@ def cmd_plan(args) -> int:
     pot = Path(args.pot)
     if not pot.is_absolute():
         pot = repo / pot
-    plans = plan_all(repo, pot, _split_languages(args.languages))
+    plans = plan_all(repo, pot, _split_languages(args.languages), allow_new=args.start_new)
     for p in plans:
+        flags = []
+        if p.is_new:
+            flags.append("new" + (", manual start" if p.allow_new else ", manual start required"))
+        if not p.enabled:
+            flags.append("disabled")
+        suffix = f" [{'; '.join(flags)}]" if flags else ""
         _log(f"plan: {p.lang} ({p.language_name}): pending={p.pending} "
-             f"translated={p.translated}/{p.player_total} version={p.translation_version}")
+             f"translated={p.translated}/{p.player_total} version={p.translation_version}{suffix}")
     matrix = github_matrix(plans)
     payload = {"pot": str(pot), "plans": [p.to_dict() for p in plans], "matrix": matrix}
     if args.out:
@@ -144,6 +150,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--repo", required=True, help="localisation repo checkout (holds translations/ndiv_translation_*)")
     p.add_argument("--pot", required=True, help="new POT file (absolute or relative to --repo)")
     p.add_argument("--languages", help="comma/space separated language filter")
+    p.add_argument("--start-new", action="store_true",
+                   help="manually start brand-new languages named in --languages (ignored without an explicit selection)")
     p.add_argument("--out", help="write the plan JSON here")
     p.add_argument("--summary", help="write a markdown plan table here (for the job summary)")
     p.add_argument("--pot-version", help="game version label shown in the summary (optional)")

@@ -9,6 +9,8 @@ See the repository `README.md` for the pipeline; this folder holds everything th
   language-specific parts of `work/config.json` are **draft** and must be completed for Latin before the first
   bulk translation. The workspace starts with `"enabled": false` in `work/config.json`, so `plan` reports it but
   the workflow's translate matrix skips it; set `"enabled": true` once the documents are ready.
+  A new language is never started by a POT push: run **Actions → Localise → Run workflow** with
+  `languages=la` once to start it; later POT updates run automatically.
 
 ## Contents
 

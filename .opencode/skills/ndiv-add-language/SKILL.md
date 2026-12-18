@@ -6,8 +6,10 @@ description: Use whenever the user wants to add, onboard or scaffold a new trans
 # Add a new language workspace
 
 A language exists in this repository when `translations/ndiv_translation_<lang>/work/config.json`
-exists. The workflow's plan job discovers it automatically and the next `pot/*.pot` push (or a
-manual **Localise** run) translates it and opens a PR `loc/<lang>/<game-version>`. Adding a
+exists. The workflow's plan job discovers it, but a brand-new language (no translated entries yet)
+is **not** translated by a `pot/*.pot` push: it must be started manually once via **Actions →
+Localise → Run workflow** with `languages=<lang>` and `enabled: true`. That first run opens a PR
+`loc/<lang>/<game-version>`; after it merges, later POT updates run automatically. Adding a
 language is therefore a workspace-scaffolding task: no workflow, runner or test edits are needed.
 
 Use the bundled scripts (paths below are relative to this skill directory):
@@ -136,9 +138,11 @@ git -c commit.gpgSign=false -c user.name="Moistbobo" -c user.email="moistbobo@gm
 ```
 
 Pushing this commit does **not** trigger translation: `Localise` only runs on pushes that touch
-`pot/*.pot` (or manual dispatch). If the workspace is `enabled: true`, the next POT push (or a
-manual **Localise** run with empty `languages`) picks the language up automatically; a disabled
-draft stays out of the workflow matrix until someone flips the flag.
+`pot/*.pot` (or manual dispatch). A brand-new language has no translated entries yet, so even with
+`enabled: true` a POT push skips it (`is_new` gate in `runner/plan.py`). Start it manually once:
+**Actions → Localise → Run workflow** with `languages=<lang>`. After the first translated commit
+merges, later POT pushes schedule it automatically; a disabled draft stays out of the matrix
+until someone flips `enabled`.
 
 ## Things to know about the first translation run
 

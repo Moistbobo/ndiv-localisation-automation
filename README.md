@@ -8,8 +8,8 @@ Everything lives here: the runner, the language workspaces (`translations/ndiv_t
 
 1. Drop the new template as `pot/ndiv-<game-version>.pot` (e.g. `pot/ndiv-0.7.7.pot`) on `main`.
 2. The **Localise** workflow runs:
-   - **plan** — runs `build` in a scratch copy of every workspace, counts pending player entries per language; a language with 0 pending is validated in the scratch copy so old validator errors still schedule a repair run. Skips only languages with 0 pending and 0 validation errors.
-   - **translate** — one job per language with pending entries or validation errors (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja` and `zh_TW`; `la` is scaffolded but not yet ready):
+   - **plan** — runs `build` in a scratch copy of every workspace, counts pending player entries per language; a language with 0 pending is validated in the scratch copy so old validator errors still schedule a repair run. A language with pending entries or validation errors is scheduled when it already has existing translations and is enabled. A **completely new language** (no translated player entries yet) is never scheduled automatically on a POT push — it requires a manual start (see [New languages require a manual start](#new-languages-require-a-manual-start)).
+   - **translate** — one job per scheduled language (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja` and `zh_TW`; `la` is scaffolded but not yet ready):
      1. archive the outgoing `data/source.pot` to `data/archive/ndiv-<sha12>.pot`, install the new POT
      2. `build` → `chunks` (only new/changed msgids are pending; unchanged ones keep their translations)
      3. per chunk: LLM batch → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds, with the rejected translation and error message)
@@ -65,7 +65,7 @@ Actions → **Localise** → Run workflow:
 |---|---|---|
 | `pot_path` | `""` | POT under `pot/`; empty = latest changed `pot/*.pot` |
 | `pot_version` | `""` | game version; empty = derived from the file name |
-| `languages` | `""` | e.g. `ja`; empty = every `translations/ndiv_translation_*` workspace in this repo |
+| `languages` | `""` | e.g. `ja`; empty = automatic (every existing language with work). On a manual **Run workflow**, naming a brand-new language here starts it. |
 | `limit` | `0` | smoke test: only whole first chunks up to N entries |
 | `translation_version` | `""` | output label; a strictly increasing integer (empty = next integer in this workspace) |
 | `provider` | `openai_compat` | `fake` for a free offline run |
@@ -89,7 +89,26 @@ templates; `work/profile.json`, `work/glossary.md` and the language-specific par
 then be completed (see its `SKILL.md` and `references/`); `scripts/verify_language.py` checks the scaffold with
 `runner plan` plus an offline fake-provider run on a temporary copy. New scaffolds start with `"enabled": false`
 in `work/config.json`: `plan` still reports them, but the workflow's translate matrix skips them until the flag is
-flipped to `true`, so a POT push never translates a language with draft documents. A finished workspace needs `work/config.json`,
+flipped to `true`, so a POT push never translates a language with draft documents.
+
+### New languages require a manual start
+
+`runner/plan.py` marks a workspace as `is_new` when its real `work/units.json` has no translated
+player entry yet. New languages are kept out of the automatic matrix even after `enabled: true`:
+a `pot/*.pot` push translates only languages that already have existing translations. To start a
+new language:
+
+1. Finish its documents and set `"enabled": true` in `work/config.json`; merge to `main`.
+2. Run **Actions ↁELocalise ↁERun workflow**, set `languages` to that language code (e.g. `la`) and
+   run it. Only a `workflow_dispatch` with an explicit `languages` value passes `--start-new`
+   to `plan`, so a manual dispatch with empty `languages` never starts new languages either.
+3. Once its first translated commit is merged (so `work/units.json` contains translations), later
+   `pot/*.pot` pushes schedule it automatically like every other existing language.
+
+`plan` still reports new languages in its summary table with
+`skip (new language: manual start required; dispatch with languages=<code>)`.
+
+A finished workspace needs `work/config.json`,
 `profile.json`, `glossary.md`, `TRANSLATOR_BRIEF.md`, `speaker_map.md` and `data/source.pot`;
 `units.json` is built by the first run. The CLI (`tools/ndiv_loc.py`) is shared at the repository root and runs
 against any workspace with `--root translations/ndiv_translation_<lang>`; workspaces do not carry their own copy.

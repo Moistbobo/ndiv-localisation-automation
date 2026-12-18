@@ -81,13 +81,27 @@ def test_plan_cli_writes_outputs(repo, pot_v1, tmp_path, capsys):
                "--out", str(out), "--summary", str(summary), "--github-output", str(gh_out)])
     assert rc == 0
     payload = json.loads(out.read_text(encoding="utf-8"))
-    assert payload["matrix"] == {"include": [{"lang": "zh_CN", "language_name": "Simplified Chinese", "pending": 24}]}
+    # a brand-new language is not scheduled automatically
+    assert payload["matrix"] == {"include": []}
+    assert payload["plans"][0]["is_new"] is True and payload["plans"][0]["allow_new"] is False
     table = summary.read_text(encoding="utf-8")
     assert "mini.pot" in table and "0.7.6" in table and "| `zh_CN` | Simplified Chinese | 24 | 0 | 24 |" in table
+    assert "manual start required" in table
     gh = dict(line.split("=", 1) for line in gh_out.read_text(encoding="utf-8").splitlines())
     assert json.loads(gh["matrix"]) == payload["matrix"]
-    assert gh["any_pending"] == "true"
+    assert gh["any_pending"] == "false"
     assert "pending=24" in capsys.readouterr().err
+
+    # a manual start naming the language schedules it
+    gh_manual = tmp_path / "gh_manual.txt"
+    rc = main(["plan", "--repo", str(repo), "--pot", str(pot_v1), "--languages", "zh_CN",
+               "--start-new", "--out", str(out), "--summary", str(summary), "--github-output", str(gh_manual)])
+    assert rc == 0
+    expected = {"include": [{"lang": "zh_CN", "language_name": "Simplified Chinese", "pending": 24}]}
+    assert json.loads(out.read_text(encoding="utf-8"))["matrix"] == expected
+    gh = dict(line.split("=", 1) for line in gh_manual.read_text(encoding="utf-8").splitlines())
+    assert json.loads(gh["matrix"]) == expected
+    assert gh["any_pending"] == "true"
 
 
 def test_plan_cli_empty_matrix_when_up_to_date(repo, pot_v1, tmp_path):

@@ -15,8 +15,10 @@ name: Localise
 #   LLM_MODEL    - model name
 #   LLM_BASE_URL - base URL for openai_compat (default https://api.openai.com/v1)
 #
-# Only languages that have a workspace folder here are processed. Japanese (ja) is the
-# only workspace at the moment.
+# Every translations/ndiv_translation_* workspace is planned. Languages that already have
+# existing translations are scheduled automatically when a POT changes; a completely new
+# language (no translated entries yet) is skipped until it is started manually with
+# workflow_dispatch and a non-empty `languages` input naming it (and enabled: true).
 
 on:
   push:
@@ -35,7 +37,7 @@ on:
         type: string
         default: ""
       languages:
-        description: "Languages to run, e.g. 'ja' (empty = every workspace in this repo)"
+        description: "Languages to run, e.g. 'ja' (empty = automatic: all existing languages; name a new language to start it manually)"
         type: string
         default: ""
       limit:
@@ -122,6 +124,7 @@ jobs:
         id: plan
         shell: bash
         env:
+          EVENT_NAME: ${{ github.event_name }}
           INPUT_LANGUAGES: ${{ inputs.languages }}
           POT_PATH: ${{ steps.pot.outputs.pot_path }}
           POT_VERSION: ${{ steps.pot.outputs.pot_version }}
@@ -131,6 +134,10 @@ jobs:
                 --out .loc-auto/plan.json --summary .loc-auto/plan.md --github-output "$GITHUB_OUTPUT")
           if [ -n "$INPUT_LANGUAGES" ]; then
             args+=(--languages "$INPUT_LANGUAGES")
+            # A manual dispatch that explicitly names languages is the manual start for brand-new languages.
+            if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+              args+=(--start-new)
+            fi
           fi
           python -m runner "${args[@]}"
           cat .loc-auto/plan.md >> "$GITHUB_STEP_SUMMARY"
