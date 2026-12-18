@@ -64,10 +64,14 @@ Repository settings in `ndiv_localisations`:
 | Kind | Name | Value |
 |---|---|---|
 | Secret | `LLM_API_KEY` | API key for the OpenAI-compatible endpoint |
+| Secret | `AUTOMATION_TOKEN` | only if this automation repo is **private**: a fine-grained token with read-only Contents access to `Moistbobo/ndiv-localisation-automation`. Not needed when it is public |
 | Variable | `LLM_MODEL` | model name, e.g. `anthropic/claude-sonnet-4.5` |
 | Variable | `LLM_BASE_URL` | base URL, e.g. `https://openrouter.ai/api/v1` |
 
 The caller's workflow needs `contents: write`, `pull-requests: write` and `issues: write`; the reusable workflow cannot exceed those.
+
+The **Run workflow** button lives in `ndiv_localisations` (the caller has `workflow_dispatch`). The reusable
+`Localise (reusable)` workflow in this repo is `workflow_call`-only and has no button of its own.
 
 ### 3. Smoke test before spending money
 

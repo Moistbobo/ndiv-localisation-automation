@@ -70,6 +70,9 @@ on:
       LLM_API_KEY:
         description: "API key for the OpenAI-compatible provider (not needed for provider: fake)."
         required: false
+      automation_token:
+        description: "Token with read access to automation_repo. Only needed when automation_repo is private."
+        required: false
 
 jobs:
   plan:
@@ -93,6 +96,7 @@ jobs:
           repository: ${{ inputs.automation_repo }}
           ref: ${{ inputs.automation_ref }}
           path: .loc-auto
+          token: ${{ secrets.automation_token || github.token }}
 
       - uses: actions/setup-python@v5
         with:
@@ -190,6 +194,7 @@ jobs:
           repository: ${{ inputs.automation_repo }}
           ref: ${{ inputs.automation_ref }}
           path: .loc-auto
+          token: ${{ secrets.automation_token || github.token }}
 
       - uses: actions/setup-python@v5
         with:

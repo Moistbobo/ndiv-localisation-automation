@@ -6,6 +6,8 @@
 #
 # Repository settings in ndiv_localisations:
 #   Secrets:   LLM_API_KEY
+#              AUTOMATION_TOKEN (only if Moistbobo/ndiv-localisation-automation is private:
+#              a fine-grained token with read-only Contents access to that repo)
 #   Variables: LLM_MODEL, LLM_BASE_URL
 name: Localise
 
@@ -64,3 +66,4 @@ jobs:
       base_url: ${{ vars.LLM_BASE_URL }}
     secrets:
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      automation_token: ${{ secrets.AUTOMATION_TOKEN }}
