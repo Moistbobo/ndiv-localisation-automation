@@ -119,6 +119,28 @@ queue only** — a human reviews every request, then asks an agent to process it
 `.opencode/skills/ndiv-fix-issue/` (which locates the string from the screenshot/text and submits it via one of
 the two capture methods above). Issues are never passed to the translation workflow automatically.
 
+## Releases
+
+Merging to the `release` branch (normally by merging `main` into `release`) runs the **Release**
+workflow (`.github/workflows/release.yml`). It publishes one GitHub release containing every
+available language — an enabled workspace with a translated catalogue:
+
+- **Tag and title:** the current unix timestamp, e.g. tag `1766123456` and title
+  `NDIV 0.7.7 translations 1766123456`. There is no shared `vN` because each language advances
+  its own `translation_version` independently.
+- **Assets:** one `<lang>_<translation_version>.zip` per language (e.g. `ja_2.zip`,
+  `zh_TW_2.zip`), each containing that language's in-game `.po` file named by `install_filename`
+  (`日本語_2.po`, `繁體中文_2.po`).
+- **Notes:** English notice and installation steps, followed by the translated notice and
+  installation steps from `.github/release_notes/<lang>.md` for every included language, then the
+  file list. The notes use `{game_version}` for the newest `pot/ndiv-*.pot`.
+
+`runner/release.py` builds the notes, title and assets (dry run:
+`python -m runner.release prepare --repo . --tag 1700000000 --out-dir .release`), and the workflow
+passes them to `gh release create`. A new language needs `.github/release_notes/<lang>.md` before
+its first release. Note that `la` is enabled but has no translated catalogue yet, so it is skipped
+until its first translated run is merged.
+
 ## Languages
 
 A language exists if `translations/ndiv_translation_<lang>/work/config.json` exists in this repo. Present workspaces:
@@ -209,6 +231,8 @@ translations/
   ndiv_translation_la/    Latin workspace (scaffold; glossary/profile/terms still draft)
 .github/ISSUE_TEMPLATE/
   localisation-fix.yml    user fix-request issue form (screenshot + optional correction; human-reviewed intake)
+.github/release_notes/
+  <lang>.md               translated release notice + installation steps per language ({game_version} placeholder)
 .opencode/skills/
   ndiv-add-language/      project skill for onboarding a new language (scaffold + verify scripts, templates, guides)
   ndiv-fix-string/        project skill: submit a fix request (fix_requests.json or inline dispatch)
@@ -226,7 +250,8 @@ runner/
   models.py           result dataclasses
   report.py           markdown / JSON reports for PR body and job summary
   publish.py          git branch/commit/push, gh PR create/edit, draft on non-updated status
-.github/workflows/    localise.yml (push POT -> plan -> translate -> PR), ci.yml (tests)
+  release.py          release branch helper: per-language .po zips, timestamp tag/title, multilingual notes
+.github/workflows/    localise.yml (push POT -> plan -> translate -> PR), release.yml (push to release -> GitHub release), ci.yml (tests)
 tests/                pytest suite: fixture POTs, fixture workspace, fake provider, real tools/ndiv_loc.py
 ```
 
