@@ -1075,6 +1075,29 @@ msgstr ""
 
 #. interface
 #: scripts/awards_display.gd
+msgid "NEVER DIED"
+msgstr ""
+
+#. interface
+#: scripts/awards_display.gd
+#, c-format
+msgid "GIDS: %d EPISODE%s"
+msgstr ""
+
+#. interface
+#: scripts/awards_display.gd
+#, c-format
+msgid "Remembers dying: %s, %s"
+msgstr ""
+
+#. interface
+#: scripts/awards_display.gd
+#: scripts/pilot_gen.gd
+msgid "Killed in action"
+msgstr ""
+
+#. interface
+#: scripts/awards_display.gd
 msgid "Awarded: ;  "
 msgstr ""
 
@@ -1351,7 +1374,6 @@ msgstr ""
 #. interface
 #: scripts/beta_bash_card.gd
 #: scripts/mission_board.gd
-#: scripts/wardrobe.gd
 msgid "LOCKED"
 msgstr ""
 
@@ -2211,6 +2233,7 @@ msgstr ""
 #: scripts/bug_note.gd
 #: scripts/custom_background.gd
 #: scripts/menu.gd
+#: scripts/quick_setup.gd
 #: scripts/room3d.gd
 #: scripts/tsf_builder.gd
 msgid "DONE"
@@ -4275,6 +4298,7 @@ msgstr ""
 #. interface
 #: scripts/chibi_lobby.gd
 #: scripts/iso_quarters.gd
+#: scripts/tsf_net.gd
 msgid "QUARTERS"
 msgstr ""
 
@@ -5155,21 +5179,18 @@ msgstr ""
 msgid "SOLDIER IN (you): pulled into its mouth, the scream"
 msgstr ""
 
-#. interface, archive
+#. interface
 #: scripts/cockpit_dress.gd
-#: data/terminal_lore.json:entries.11.illus.spec.name
 msgid "TYPE-94  SHIRANUI"
 msgstr ""
 
-#. interface, archive
+#. interface
 #: scripts/cockpit_dress.gd
-#: data/terminal_lore.json:entries.10.illus.spec.name
 msgid "TYPE-89  KAGEROU"
 msgstr ""
 
-#. interface, archive
+#. interface
 #: scripts/cockpit_dress.gd
-#: data/terminal_lore.json:entries.9.illus.spec.name
 msgid "TYPE-77  GEKISHIN"
 msgstr ""
 
@@ -5256,10 +5277,8 @@ msgstr ""
 msgid "FOLLOW"
 msgstr ""
 
-#. interface, archive
+#. interface
 #: scripts/cockpit_dress.gd
-#: data/terminal_lore.json:entries.9.illus.spec.rows.4.0
-#: data/terminal_lore.json:entries.10.illus.spec.rows.4.0
 msgid "UNIT"
 msgstr ""
 
@@ -5602,6 +5621,7 @@ msgstr ""
 
 #. interface
 #: scripts/cosmetics.gd
+#: scripts/wardrobe.gd
 msgid "ISSUE"
 msgstr ""
 
@@ -5641,6 +5661,12 @@ msgstr ""
 
 #. interface
 #: scripts/cosmetics.gd
+#, c-format
+msgid "On sale at the COMMISSARY, on the computer in your room: %d credits."
+msgstr ""
+
+#. interface
+#: scripts/cosmetics.gd
 msgid "Standard issue."
 msgstr ""
 
@@ -5652,14 +5678,7 @@ msgstr ""
 
 #. interface
 #: scripts/cosmetics.gd
-#, c-format
-msgid "A reward from %s TIER sorties (VICTORY or PYRRHIC VICTORY)%s."
-msgstr ""
-
-#. interface
-#: scripts/cosmetics.gd
-#, c-format
-msgid "; now and then from %s TIER"
+msgid "Not on sale yet."
 msgstr ""
 
 #. interface
@@ -8371,18 +8390,6 @@ msgid "%s -> %s: GDScript %s, native %s"
 msgstr ""
 
 #. interface
-#. Part of a longer text: joined to other words in the game.
-#: scripts/fort_class.gd
-msgid "FORT-CLASS DOWN"
-msgstr ""
-
-#. interface
-#: scripts/fort_class.gd
-#, c-format
-msgid "  +%d KILLS"
-msgstr ""
-
-#. interface
 #: scripts/fps_counter.gd
 msgid "-- FPS"
 msgstr ""
@@ -8800,6 +8807,7 @@ msgstr ""
 #: scripts/game.gd
 #: scripts/main.gd
 #: scripts/quick_menu.gd
+#: scripts/quick_setup.gd
 #: scripts/settings_rows.gd
 msgid "STANDARD"
 msgstr ""
@@ -9196,6 +9204,7 @@ msgstr ""
 
 #. interface
 #: scripts/game.gd
+#: scripts/quick_setup.gd
 msgid "CLASSIC"
 msgstr ""
 
@@ -9211,6 +9220,7 @@ msgstr ""
 
 #. interface
 #: scripts/game.gd
+#: scripts/quick_setup.gd
 msgid "LORE"
 msgstr ""
 
@@ -10113,12 +10123,17 @@ msgstr ""
 
 #. interface
 #: scripts/host_settings.gd
-msgid "List this game publicly: it shows in everyone's server list, with your IP (needs a password if you want only friends)"
+msgid "List this game publicly: its name shows in everyone's server list (set a password if you want only friends)"
 msgstr ""
 
 #. interface
 #: scripts/host_settings.gd
 msgid "This build has no public server list."
+msgstr ""
+
+#. interface
+#: scripts/host_settings.gd
+msgid "Players connect straight to your PC, so anyone who presses JOIN is given your internet address, even if you set a password."
 msgstr ""
 
 #. interface
@@ -10393,7 +10408,7 @@ msgstr ""
 
 #. interface
 #: scripts/hosting.gd
-msgid "Public list: listed - anyone with the game can see this game and your IP"
+msgid "Public list: listed - anyone with the game can see this game"
 msgstr ""
 
 #. interface
@@ -10690,6 +10705,21 @@ msgstr ""
 
 #. interface
 #: scripts/hud.gd
+msgid "LASER-CLASS DESTROYED"
+msgstr ""
+
+#. interface
+#: scripts/hud.gd
+msgid "R: fly it again"
+msgstr ""
+
+#. interface
+#: scripts/hud.gd
+msgid "MACHINE CRIPPLED - J EJECT"
+msgstr ""
+
+#. interface
+#: scripts/hud.gd
 msgid "BETA ON HULL x%d - SHAKE OFF"
 msgstr ""
 
@@ -10729,16 +10759,6 @@ msgstr ""
 #: scripts/hud.gd
 #, c-format
 msgid "WADING - DEPTH %d M"
-msgstr ""
-
-#. interface
-#: scripts/hud.gd
-msgid "LASER-CLASS DESTROYED"
-msgstr ""
-
-#. interface
-#: scripts/hud.gd
-msgid "R: fly it again"
 msgstr ""
 
 #. interface
@@ -11277,6 +11297,18 @@ msgid "COUNTER!   %.1f"
 msgstr ""
 
 #. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/hud.gd
+msgid "   (NO PYLON)"
+msgstr ""
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/hud.gd
+msgid "   [5] SHEATHE"
+msgstr ""
+
+#. interface
 #: scripts/hud.gd
 msgid "TYPE-79 CQB BLADE   [5] SHEATHE"
 msgstr ""
@@ -11484,12 +11516,6 @@ msgstr ""
 #: scripts/hud.gd
 #, c-format
 msgid "%s HAND %s"
-msgstr ""
-
-#. interface
-#. Part of a longer text: joined to other words in the game.
-#: scripts/hud.gd
-msgid "   (NO PYLON)"
 msgstr ""
 
 #. interface
@@ -11704,11 +11730,6 @@ msgstr ""
 #. interface
 #: scripts/hud.gd
 msgid "J  EJECT"
-msgstr ""
-
-#. interface
-#: scripts/hud.gd
-msgid "MACHINE CRIPPLED - J EJECT"
 msgstr ""
 
 #. interface
@@ -12109,7 +12130,7 @@ msgstr ""
 msgid "SUB"
 msgstr ""
 
-#. interface, radio, mission, archive
+#. interface, radio, mission
 #: scripts/hud_lore.gd
 #: scripts/loadout_editor.gd
 #: scripts/lore_graphic.gd
@@ -13199,6 +13220,14 @@ msgstr ""
 #. interface
 #: scripts/iso_quarters.gd
 msgid "It's in storage: B in your room to place it."
+msgstr ""
+
+#. interface
+#: scripts/iso_quarters.gd
+#, c-format
+msgid ""
+"Bought: %s.\n"
+"It's in the wardrobe in your room."
 msgstr ""
 
 #. interface
@@ -14556,6 +14585,7 @@ msgstr ""
 #. interface
 #: scripts/loadout_editor.gd
 #: scripts/quick_menu.gd
+#: scripts/quick_setup.gd
 #: scripts/settings_rows.gd
 msgid "COCKPIT"
 msgstr ""
@@ -15136,6 +15166,7 @@ msgstr ""
 
 #. interface
 #: scripts/lobby_music.gd
+#: scripts/quick_setup.gd
 #: scripts/tac_map.gd
 #: data/controls_card.json:caps.music_next.0
 msgid "NEXT"
@@ -15619,7 +15650,7 @@ msgstr ""
 
 #. interface
 #: scripts/lore_graphic.gd
-msgid "T: 120 mm PINTLES out / in"
+msgid "T: PINTLES out / in"
 msgstr ""
 
 #. interface
@@ -18497,6 +18528,7 @@ msgstr ""
 
 #. interface
 #: scripts/menu.gd
+#: scripts/quick_setup.gd
 #: scripts/welcome_page.gd
 msgid "PLAYTESTING"
 msgstr ""
@@ -18514,6 +18546,7 @@ msgstr ""
 
 #. interface
 #: scripts/menu.gd
+#: scripts/quick_setup.gd
 msgid "AUTO-CONFIGURE GRAPHICS"
 msgstr ""
 
@@ -20916,6 +20949,7 @@ msgstr ""
 
 #. interface
 #: scripts/pause_menu.gd
+#: scripts/quick_setup.gd
 #: scripts/welcome_page.gd
 msgid "MAIN MENU"
 msgstr ""
@@ -21329,11 +21363,6 @@ msgstr ""
 #: scripts/pilot_gen.gd
 #, c-format
 msgid "NEW PILOT%s  新任紹介"
-msgstr ""
-
-#. interface
-#: scripts/pilot_gen.gd
-msgid "Killed in action"
 msgstr ""
 
 #. interface
@@ -22745,6 +22774,101 @@ msgid "%s: DO IT     %s: CLOSE"
 msgstr ""
 
 #. interface
+#: scripts/quick_setup.gd
+#: data/controls_card.json:caps.screen_look.0
+msgid "SCREEN"
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+#: scripts/settings_rows.gd
+#: data/controls_card.json:caps.hud_style.0
+msgid "HUD"
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "COMFORT"
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "How should the game fill your screen?"
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "Which cockpit do you want?"
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "Which HUD do you want?"
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "Turn these down if fast movement makes you feel sick."
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "You can change all of this later in SETTINGS."
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+#, c-format
+msgid "// QUICK SETUP  %d / %d"
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "A mech cockpit with a frame and screens."
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "The Muv-Luv one. Nothing blocks your view."
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "The game's own HUD."
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "Laid out like a TSF's display."
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+#: scripts/settings_rows.gd
+msgid "HUD SIZE"
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "100% suits most monitors. Try 125% on a laptop, 150% on a TV."
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "A 3 minute test flight that picks the best settings for your PC."
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "SKIP"
+msgstr ""
+
+#. interface
+#: scripts/quick_setup.gd
+msgid "A small window may have no room for a bigger one."
+msgstr ""
+
+#. interface
 #: scripts/radio.gd
 #, c-format
 msgid "RADIO COLD %s %.1f ms (a take not preloaded: loaded from disk mid-mission)"
@@ -23718,7 +23842,7 @@ msgstr ""
 #. interface
 #: scripts/server_browser.gd
 #, c-format
-msgid "%s/list?proto=%d"
+msgid "%s/list?proto=%d&names=1"
 msgstr ""
 
 #. interface
@@ -23783,12 +23907,6 @@ msgstr ""
 #. interface
 #: scripts/server_browser.gd
 #, c-format
-msgid "%s's wing is out on a sortie: you can join when they're back in the lounge. REFRESH to check."
-msgstr ""
-
-#. interface
-#: scripts/server_browser.gd
-#, c-format
 msgid "That host runs version %s; you have %s. You both need the same version."
 msgstr ""
 
@@ -23801,6 +23919,12 @@ msgstr ""
 #. interface
 #: scripts/server_browser.gd
 msgid " (leave empty if none)"
+msgstr ""
+
+#. interface
+#: scripts/server_browser.gd
+#, c-format
+msgid "%s's wing is out on a sortie: you can join when they're back in the lounge. REFRESH to check."
 msgstr ""
 
 #. interface
@@ -23940,12 +24064,6 @@ msgstr ""
 #. interface
 #: scripts/settings_rows.gd
 msgid "LANGUAGE"
-msgstr ""
-
-#. interface
-#: scripts/settings_rows.gd
-#: data/controls_card.json:caps.hud_style.0
-msgid "HUD"
 msgstr ""
 
 #. interface
@@ -24224,11 +24342,6 @@ msgstr ""
 #. interface
 #: scripts/settings_rows.gd
 msgid "The language the voice lines are written in on screen."
-msgstr ""
-
-#. interface
-#: scripts/settings_rows.gd
-msgid "HUD SIZE"
 msgstr ""
 
 #. interface
@@ -26976,11 +27089,8 @@ msgstr ""
 msgid "OVERALL"
 msgstr ""
 
-#. interface, archive
+#. interface
 #: scripts/tsf_builder.gd
-#: data/terminal_lore.json:entries.9.illus.spec.rows.2.0
-#: data/terminal_lore.json:entries.10.illus.spec.rows.2.0
-#: data/terminal_lore.json:entries.11.illus.spec.rows.2.0
 msgid "HEIGHT"
 msgstr ""
 
@@ -27517,12 +27627,12 @@ msgstr ""
 
 #. interface
 #: scripts/tsf_net.gd
-msgid "Pilot, Capt. Kurenai's wing (the fourth seat). This is your own file: the terminal shows it read only."
+msgid "Pilot, Capt. Kurenai's wing, fourth seat. This is your own file. You can read it here but not change it."
 msgstr ""
 
 #. interface
 #: scripts/tsf_net.gd
-msgid "Posted to Kitayama Forward Base, generated sortie roster. Flies the Type-77 Gekishin on the base's repeatable operations; picked for a sortie's wing at the MISSION BOARD."
+msgid "Posted to Kitayama Forward Base. Flies the Type-77 Gekishin and can be picked for a sortie at the mission board."
 msgstr ""
 
 #. interface, archive
@@ -27571,7 +27681,7 @@ msgstr ""
 msgid ""
 "\n"
 "\n"
-"This file is generated from the base's live roster and is updated after every sortie."
+"This file is updated after every sortie."
 msgstr ""
 
 #. interface
@@ -27631,16 +27741,6 @@ msgstr ""
 #: scripts/tsf_net.gd
 #, c-format
 msgid "DRG. %d-0417   GEN %d   NOT TO SCALE"
-msgstr ""
-
-#. interface
-#: scripts/tsf_net.gd
-msgid "CONTACT 1967"
-msgstr ""
-
-#. interface
-#: scripts/tsf_net.gd
-msgid "EARTH"
 msgstr ""
 
 #. interface
@@ -27733,7 +27833,7 @@ msgstr ""
 #. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/tsf_net.gd
-msgid "Quarters fittings, posters and refreshments. Credits are earned on sorties."
+msgid "Fittings, posters, refreshments and clothing. Credits are earned on sorties."
 msgstr ""
 
 #. interface
@@ -27969,24 +28069,12 @@ msgstr ""
 
 #. interface
 #: scripts/wardrobe.gd
-msgid "Nothing here yet. New gear for this slot comes in later updates, earned on sorties."
-msgstr ""
-
-#. interface
-#. Part of a longer text: joined to other words in the game.
-#: scripts/wardrobe.gd
-msgid "LOCKED. "
+msgid "Nothing here yet. New gear for this slot comes in later updates."
 msgstr ""
 
 #. interface
 #: scripts/wardrobe.gd
 msgid "Applied. You look sharp, pilot."
-msgstr ""
-
-#. interface
-#: scripts/wardrobe.gd
-#, c-format
-msgid "%s TIER: %s"
 msgstr ""
 
 #. interface
@@ -28270,6 +28358,11 @@ msgstr ""
 #. Part of a longer text: joined to other words in the game.
 #: scripts/welcome_page.gd
 msgid "// PRE-ALPHA BUILD "
+msgstr ""
+
+#. interface
+#: scripts/welcome_page.gd
+msgid "QUICK SETUP"
 msgstr ""
 
 #. interface
@@ -28664,11 +28757,6 @@ msgstr ""
 #. interface
 #: data/controls_card.json:caps.controls.1
 msgid "CARD"
-msgstr ""
-
-#. interface
-#: data/controls_card.json:caps.screen_look.0
-msgid "SCREEN"
 msgstr ""
 
 #. interface
@@ -63602,8 +63690,9 @@ msgstr ""
 msgid "Hayabusa's been at the COFEFE again. Brace yourself."
 msgstr ""
 
-#. character
+#. character, archive
 #: data/characters.json:characters.tsukikage.sheet.unit
+#: data/terminal_lore.json:entries.10.fields.1.1
 msgid "Second"
 msgstr ""
 
@@ -68393,6 +68482,11 @@ msgid "Asaka TSF training school"
 msgstr ""
 
 #. character
+#: data/two_flight_wing.json:recruitment.origins.jp
+msgid "Japan"
+msgstr ""
+
+#. character
 #: data/two_flight_wing.json:recruitment.origins.kr
 msgid "Korea"
 msgstr ""
@@ -71523,7 +71617,7 @@ msgstr ""
 #: data/lore.json:categories.1.pages.7.body
 msgid ""
 "LEFT / RIGHT CLICK fire the left and right guns: 36 mm assault rifles in each hand, 2000-round magazines, one spare on each hip (one gun in hand takes both hips' two). An empty rifle reloads itself (about 3 s); R reloads the emptier one early, and whatever was left in that magazine is gone.\n"
-"T deploys or stows the shoulder PINTLES: 120 mm cannons that fire with the rifles while deployed.\n"
+"T brings out or puts away the PINTLES, the guns on your back pylons, usually a pair of Type 87-Ps. They fire along with the ones in your hands.\n"
 "\n"
 "The SAFETIES are on keys 1 and 2: 1 arms the hand weapons, 2 arms the pintles. With the arms safe and the pintles out, only the pintles fire. Watch the HUD before you squeeze: a safe gun is a silent gun."
 msgstr ""
@@ -71732,17 +71826,17 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.0.caption
-msgid "FIG. 1  The castes to scale, against a TSF (18.4 m) and a man (1.8 m)."
+msgid "FIG. 1  The BETA to scale, with a TSF and a man. The Fort-class (66 m) is left out."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.0.body
 msgid ""
-"BETA is the collective military designation for the extraterrestrial organisms now at war with humanity. No reliable evidence shows politics, negotiation or self-preservation in the human sense, or any recognition of mankind as a civilisation. Their activity resembles a vast biological extraction system: terrain is consumed, useful matter is processed, and resistance is removed.\n"
+"BETA is the service name for the aliens that have been stripping this planet since 1973. They dig up the ground, carry off whatever they can use and kill anything that gets in the way. Nobody has ever managed to talk to them, and as far as anyone can tell they don't know what we are.\n"
 "\n"
-"BETA appear in specialised castes. Smaller forms overwhelm infantry and immobilised vehicles; larger forms breach defensive lines and destroy armour. The Laser-class castes deny the air, engaging aircraft, missiles and high-trajectory shells alike. A mixed formation must therefore be treated as one system rather than a crowd of independent animals.\n"
+"They come in several castes, each built for one job. The small ones swarm trenches and anything that has stopped moving. The big ones break the line open, and the Laser-class make sure nothing can fly overhead while they do it.\n"
 "\n"
-"They show no concern for casualties and will advance through artillery fire that would break any human force. Do not mistake this for stupidity: their numbers make brutal solutions effective. Identify the composition of the wave, kill the castes that prevent manoeuvre, and stay with your unit. A pilot who stops inside the mass seldom starts again."
+"You will nearly always meet them mixed together and in very large numbers. They don't slow down when they take losses. Work out which castes you're facing, stay with your wing and keep moving."
 msgstr ""
 
 #. archive
@@ -71752,107 +71846,107 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.1.caption
-msgid "FIG. 2  Soldier- and Warrior-class (2.8 m) beside a man (1.8 m)."
+msgid "FIG. 2  Soldier-class, 2.8 m, next to a man."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.1.body
 msgid ""
-"Soldier- and Warrior-class are the smallest BETA met in surface fighting. They are not anti-TSF castes, which is little comfort to infantry, civilians or a pilot on foot. Both attack in dense groups, enter buildings and fieldworks, and pour through any opening the larger forms create.\n"
+"These are the smallest BETA you will meet. Soldier-class stand about 2.8 metres tall and the Warrior-class are much the same size. From the cockpit they hardly seem worth noticing, but the infantry and any pilot on foot see them very differently.\n"
 "\n"
-"A single specimen dies to an ordinary infantry weapon. The difficulty is quantity: a position can kill dozens and still be overrun while it changes magazines. Warrior-class are the more dangerous at close quarters; Soldier-class masses flood trenches, shelters and damaged vehicles. Neither is harmless because a TSF can crush one underfoot.\n"
+"A rifle will kill one. The trouble is that they come in hundreds, and they get in everywhere: trenches, shelters, buildings, the hatch of a damaged vehicle. Whole sections have been overrun while they were changing magazines. Of the two, the Warrior-class are worse at close quarters.\n"
 "\n"
-"Pilots are not to spend assault-cannon ammunition on scattered small forms unless they threaten friendly personnel or block movement. If forced to eject, move at once towards a defended position and keep radio contact. A fortified suit delays injury; it does not make its wearer infantry. Recovery parties will attempt extraction when conditions permit. The phrase is to be understood exactly as written."
+"Don't waste assault cannon rounds on them unless they are among our own people or in your way. If you have had to eject, get on the radio and head for the nearest defended position straight away. The suit will slow them down for a little while."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.2.caption
-msgid "FIG. 3  Tank-class (4.3 m). Red, fast, and never alone."
+msgid "FIG. 3  Tank-class, 4.5 m, next to a man."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.2.body
 msgid ""
-"Tank-class are small, fast, red-bodied anti-armour BETA. They run beneath the larger castes, using the mass as cover, then leap or climb onto vehicles and TSFs. Their jaws tear armour, sever exposed lines and destroy joints with alarming speed.\n"
+"Tank-class are red, about four and a half metres tall, and run at around 80 km/h. They usually come in underneath the bigger castes, so you often don't see them until they jump. Once one is on your machine it starts chewing on the joints and anything else it can get its teeth into.\n"
 "\n"
-"One Tank-class on a TSF is an urgent fault; several are usually fatal. Violent manoeuvre may throw one off, but a careless roll or jump can lift the machine into Laser-class sight or into a Destroyer-class charge. Wingmates are to shoot attached specimens away with controlled fire whenever a safe angle exists. Call where it is, clearly, and hold the machine as steady as you can.\n"
+"One on the hull is an emergency and several will finish you. Tell your wing where it is and hold as still as you can while somebody shoots it off. You can also throw it off with a hard roll or a spin, but watch your height, because plenty of pilots have shaken off a Tank-class and climbed straight into a laser.\n"
 "\n"
-"Do not descend into a dense Tank-class group to help another pilot. Clear a route first, keep moving and work in pairs. Pilots report scratching and impacts through the frame before the cockpit shows any damage: take such reports seriously. If leg response turns uneven, withdraw before the machine falls. Grounded in a Tank-class mass, recovery time is measured in seconds."
+"If a wingmate goes down in a pack of them, clear the ground with gunfire before you go in, and take somebody with you."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.3.caption
-msgid "FIG. 4  Grappler-class (15.9 m), beside a TSF. Note the reach of the forelimbs."
+msgid "FIG. 4  Grappler-class, 15.9 m, beside a man and a Type-77."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.3.body
 msgid ""
-"Grappler-class are large close-combat BETA, marked by massive forelimbs and crushing claws. They can tear away a TSF's limb, break its torso, or simply hold it in place while the smaller castes close in. Their reach is longer than inexperienced pilots judge from simulator silhouettes.\n"
+"The Grappler-class stands nearly as tall as a TSF and kills with its two forelimbs, which end in heavy claws. One good hit takes an arm off or goes through the chest. It can also hold you where you are until the Tank-class arrive.\n"
 "\n"
-"Never stay directly in front of a Grappler-class. Its forward striking arc is lethal even when the body looks slow or off balance. Engage from the flank, keep moving sideways, and put concentrated 36 mm fire into the soft tissue. A blade attack can work, but only when the approach is clear and you have the momentum to pass through rather than stop beside it.\n"
+"They reach a good deal further than you expect from the simulator, and at a little over 100 km/h they close the distance quickly. Don't stay in front of them. Move across their path, get round the side and put 36 mm into the soft parts of the body. If you use the sword, cut on the way past and keep going.\n"
 "\n"
-"Grappler-class often come behind Destroyer-class in a mixed wave. Do not fixate on the armoured lead and miss the claws following it. If a wingmate is seized, fire only with a clean line: a careless rescue burst finishes what the BETA began. Report damaged manipulators at once. A TSF that cannot hold its weapon withdraws while it still has the legs to."
+"Look for them behind the Destroyer-class. Most people who get caught were still watching the shields."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.4.caption
-msgid "FIG. 5  Destroyer-class (20 m), beside a TSF. The shield faces you; the legs do not."
+msgid "FIG. 5  Destroyer-class, 20 m, beside a man and a Type-77."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.4.body
 msgid ""
-"Destroyer-class are breakthrough organisms built for speed. A curved frontal shield of armour defeats most direct fire, and they charge in comparatively straight lines, smashing fieldworks, vehicles and TSFs by mass and momentum alone.\n"
+"Destroyer-class lead most attacks. They charge in a straight line at up to 200 km/h, and whatever is in the way gets flattened, including bunkers, vehicles and TSFs that stood still.\n"
 "\n"
-"Do not fire into the centre of the shield. The pale legs splay out low and wide beneath its edges and bleed even in a head-on approach. Aim low, break one side, and move before the body arrives. Where the laser ceiling allows, a short jump can clear the charge and expose the soft back; climbing blindly is no substitute for timing.\n"
+"The whole front of the animal is one curved shield and your guns will do nothing to it. Shoot low instead. The pale legs stick out under the edge and they bleed even when it is coming straight at you. You can also jump over the charge and shoot it in the back, which is soft, but keep the jump short if there are lasers about.\n"
 "\n"
-"Destroyer-class are dangerous partly because they force predictable reactions. A pilot watching the shield dodges into the next charge, rises into Laser-class sight, or stops among the small castes. Keep formation spacing and call every charging line. Ground troops are to abandon a penetrated trench section rather than try to hold it against the impact. Concrete can be rebuilt; trained personnel cannot."
+"They can't turn well at speed, so call the direction of every charge and the rest of the wing can get clear. Infantry in the path of one should leave the trench."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.5.caption
-msgid "FIG. 6  Laser-class (5.5 m). The reason nobody flies."
+msgid "FIG. 6  Laser-class, 5.5 m, next to a man."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.5.body
 msgid ""
-"Laser-class stand about five and a half metres tall and give the BETA highly accurate anti-air fire. They see airborne targets at long range, track them quickly and fire a destructive beam after a short charge. Aircraft, hovering TSFs, missiles and artillery shells are all targets.\n"
+"This is why nobody flies any more. Laser-class are only five and a half metres tall, but they can hit aircraft, missiles, artillery shells and any TSF that climbs too high, and they very rarely miss.\n"
 "\n"
-"They do not fire through other BETA. Terrain and the BETA mass itself therefore break their line of sight. Assault doctrine exploits this through Nap-Of-the-Earth approach and the Laserjagd: TSFs go in under the laser ceiling, through the formation, and kill the Laser-class groups at close range. Until that work is done, air support stays on the ground.\n"
+"They never fire through other BETA, and they ignore anything within about ten metres of the ground. That is how a laser hunt works: you go in low, use the herd itself as cover, and kill them up close. They are always the first target.\n"
 "\n"
-"Laser-class are the priority target, always. That is not a reason to climb for the shot. Stay low, use every fold in the ground, and share targets across the wing. The warning tone means the beam is charging, not that you are safe: break at once. Chaff diffuses their beams while the cloud holds, and each machine carries one load. Spend it to cross danger, not to put off a decision."
+"When the warning tone sounds you have about two and a half seconds to get down or behind something. You carry one load of chaff, and the cloud will block the beam for about a minute. Most people use it to cross open ground."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.6.caption
-msgid "FIG. 7  Heavy Laser-class (21 m), with the Laser-class and a TSF for scale."
+msgid "FIG. 7  Heavy Laser-class, 21 m, with a Laser-class, a man and a Type-77."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.6.body
 msgid ""
-"Heavy Laser-class stand about twenty-one metres tall and fill the long-range anti-air role. Their beams are far stronger than the smaller Laser-class, and their presence pushes the denied airspace well beyond the BETA formation itself. Treat high flight anywhere in the operating area as impossible until their suppression is confirmed.\n"
+"The Heavy Laser-class does the same job as the smaller one with a much stronger beam. At twenty-one metres it can also see over most of the herd around it, so it closes the sky for a very long way in every direction.\n"
 "\n"
-"The size that makes one visible at range does not make it easy to reach. Heavy Laser-class are screened by other castes and can see over much of that screen. Terrain remains the best protection: approach along valleys, reverse slopes and prepared low routes. Never assume haze, darkness or weather will hide an airborne machine.\n"
+"There are usually other castes packed round it. Come in along a valley or behind a ridge and stay down until you are close. Haze, rain and darkness make no difference to it. It won't fire through other BETA either.\n"
 "\n"
-"Killing a Heavy Laser-class can open a whole sector to artillery and aviation: it is an operational target, not merely a tactical one. Report coordinates promptly, confirmed by a second observer where possible. Remember that the beam arrives faster than any warning on the radio. If the tactical display and the ridgeline disagree, trust the ridgeline and stay below it."
+"If you see one, report where it is, even if you are busy. The artillery and the bombers can't do anything in that sector until it is dead, so headquarters will want to know."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.7.caption
-msgid "FIG. 8  Fort-class (66 m), against a TSF and a man."
+msgid "FIG. 8  Fort-class, 66 m, beside a man and a Type-77."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.7.body
 msgid ""
-"Fort-class are the largest mobile BETA met in surface fighting: some sixty-six metres tall. They walk across or through prepared obstacles, and their limbs threaten TSFs over a wide area. Smaller castes shelter beneath and around them, making an already difficult target the centre of a moving defensive formation.\n"
+"The Fort-class is the biggest thing that walks: sixty-six metres high, on legs that carry it straight over most defences. Smaller BETA travel underneath it, so when one arrives it brings a crowd.\n"
 "\n"
-"A single flight is not to engage a Fort-class casually. Concentrated heavy weapons, artillery and repeated attacks on vulnerable anatomy are normally needed. The Type-87's 120 mm can damage exposed areas, but frontal fire without a plan only leaves the wing short of ammunition. Keep clear of the limbs and never hover over the body while lasers are active.\n"
+"Keep away from the legs, and watch for the stinger. It sits under the body on a long cord, shoots out at anything within reach and drips acid. People who were sure they were far enough away have been hit by it.\n"
 "\n"
-"Report a Fort-class sighting at once, as a command-level matter. Its movement can mean a major assault and the evacuation of positions that cannot survive contact. That is not permission for a disorderly withdrawal: mark the routes, keep communications and keep the roads clear. A large target makes everyone look at the same thing. Keep scanning for the small castes already arriving in its shadow."
+"One flight can't do much on its own. It takes heavy weapons and a lot of fire on the exposed parts to bring a Fort-class down, so report it and wait until there are enough of you. Keep an eye on the ground in the meantime, because the small ones will already be on their way."
 msgstr ""
 
 #. archive
@@ -71862,179 +71956,157 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.8.caption
-msgid "FIG. 1  Three generations: armour, then speed, then speed with better eyes."
+msgid "FIG. 1  The three types in our hangar: Type-77, Type-89 and Type-94."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.8.body
 msgid ""
-"A Tactical Surface Fighter is a walking war machine about eighteen metres tall, developed once Laser-class fire made conventional air operations over the front too costly to continue. A TSF runs and fights on articulated legs, uses its jump units for short low flight and sudden manoeuvre, and carries scaled-up infantry guns and blades in its hands or on pylons.\n"
+"A TSF, or tactical surface fighter, is an eighteen-metre walking fighting machine. It runs and jumps on its legs, and flies short distances, very low, on a pair of jump units at the hips. The limbs are moved by carbon actuators, which pull like muscles. The armour has a coating that buys you a moment against a laser, and no more than that.\n"
 "\n"
-"First-generation machines put armour and robustness first, to survive being hit. Experience showed that not being hit was better protection than any added weight, so the second generation traded armour for acceleration and agility. The third adds further mobility, advanced avionics, data links and finer close-combat control. Generation is a design category, not a promise that the newer machine survives poor tactics.\n"
+"It came out of the war on the Moon, where people fought the BETA in powered suits. McDaell, an American firm that built some of those suits, used the work to make something much bigger for fighting on Earth, and that became the F-4 Phantom. It went into service in 1974, after the Laser-class had made ordinary aircraft useless over the front. Most of the first pilots came from the air force. In those days a new pilot lasted about eight minutes on average.\n"
 "\n"
-"Pilots wear fortified suits: pressure support, light armour, life support and the visual interface. The suit lets a pilot fight through severe acceleration and may keep an ejected pilot alive long enough to be recovered. It does not make ejecting a good idea. TSFs fight as wings, share targets and cover their damaged. Alone, even an excellent machine is an expensive way to die."
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.9.illus.spec.rows.0.0
-#: data/terminal_lore.json:entries.10.illus.spec.rows.0.0
-#: data/terminal_lore.json:entries.11.illus.spec.rows.0.0
-msgid "GENERATION"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.9.illus.spec.rows.0.1
-msgid "1st (upgraded)"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.9.illus.spec.rows.1.0
-#: data/terminal_lore.json:entries.10.illus.spec.rows.1.0
-#: data/terminal_lore.json:entries.11.illus.spec.rows.1.0
-msgid "ORIGIN"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.9.illus.spec.rows.1.1
-msgid "F-4J (licence)"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.9.illus.spec.rows.2.1
-#: data/terminal_lore.json:entries.10.illus.spec.rows.2.1
-#: data/terminal_lore.json:entries.11.illus.spec.rows.2.1
-msgid "approx. 18 m"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.9.illus.spec.rows.3.1
-msgid "Heavy"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.9.illus.spec.rows.4.1
-msgid "Kurenai's wing"
+"People talk about three generations. The first was meant as a walking tank and was built to take a hit. The second gave up armour for speed, and is deliberately a little off balance so that it turns quickly, with a computer keeping it upright. The third is lighter again and has much better electronics. The first of those to enter service anywhere was our own Type-94.\n"
+"\n"
+"You fly in a fortified suit, which keeps you conscious in hard turns and puts the display in front of your eyes. You also fly in a wing of four, mostly so there's somebody to shoot the Tank-class off your back."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.9.caption
-msgid "FIG. 1  Type-77: the machine on our pads. Heavy, honest, and slow to turn."
+msgid "FIG. 1  Type-77 Gekishin: front, side and rear."
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.9.fields.0.0
+#: data/terminal_lore.json:entries.10.fields.0.0
+msgid "ALSO CALLED"
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.9.fields.1.0
+#: data/terminal_lore.json:entries.10.fields.1.0
+#: data/terminal_lore.json:entries.11.fields.0.0
+msgid "GENERATION"
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.9.fields.1.1
+msgid "First"
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.9.fields.2.0
+#: data/terminal_lore.json:entries.10.fields.2.0
+msgid "DESIGNED BY"
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.9.fields.2.1
+#: data/terminal_lore.json:entries.10.fields.2.1
+msgid "McDaell, USA"
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.9.fields.3.0
+#: data/terminal_lore.json:entries.10.fields.4.0
+#: data/terminal_lore.json:entries.11.fields.2.0
+msgid "IN SERVICE"
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.9.body
 msgid ""
-"The Type-77 Gekishin is the Imperial designation for Japan's F-4J, the first-generation Tactical Surface Fighter. Descended from the original F-4 Phantom of 1974, it is heavily built, comparatively simple to maintain, and familiar to several generations of pilots and ground crews.\n"
+"The Gekishin is the F-4J, the Japanese version of the American F-4 Phantom, and it was the Imperial Army's first TSF. The Army chose it in 1972. The first machines went to the Fuji training group for trials in 1976, and the 8th Division, in the west, was the first to be given it when it entered service the year after.\n"
 "\n"
-"The Gekishin lacks the acceleration and agility of later machines. Its armour and structural strength remain useful in defensive work, training, local security and wherever maintenance support is thin. Do not romanticise this: armour may save a machine from a glancing blow, but it will not save one stopped inside a BETA mass.\n"
+"The Army wanted something that could fight with a sword, so the Japanese version has stronger arm joints and hands than the American one, and its back pylons were redesigned to carry a blade. It has been upgraded in numbered blocks ever since. On paper it's still a first-generation machine, but it handles a good deal more like a second-generation one. The Royal Guard's Type-82 Zuikaku was developed from it.\n"
 "\n"
-"Many surviving airframes carry replacement avionics, revised cockpits and locally made parts, so no two long-serving machines are quite alike. The late upgrade lines go further still: on paper first generation, in practice not far short of the second. Kitayama's wing flies these. Pilots changing units must read the technical log. Gekishin units still carry essential duties while newer types gather at the threatened sectors. Speak of them with respect, service them carefully, and do not ask one to fly like a Kagerou."
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.10.illus.spec.rows.0.1
-msgid "2nd"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.10.illus.spec.rows.1.1
-msgid "F-15J (licence)"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.10.illus.spec.rows.3.0
-msgid "ARMAMENT"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.10.illus.spec.rows.3.1
-msgid "Type-87, blade"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.10.illus.spec.rows.4.1
-msgid "Line units elsewhere"
+"It has fought on the continent, at Dalian in 1993 and in Korea earlier this year, and it is what Captain Kurenai's wing normally flies. It is heavier than the other types and slower to turn. Against that, it starts in the morning, it puts up with being landed badly, and every crew on this base can fix one in the dark.\n"
+"\n"
+"No two are quite the same any more, so read the technical log for the machine you've been given before you take it out."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.10.caption
-msgid "FIG. 1  Type-89: the second generation, not yet on our pads."
+msgid "FIG. 1  Type-89 Kagerou: front, side and rear."
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.10.fields.3.0
+msgid "BUILT BY"
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.10.fields.3.1
+msgid "Mitsuhishi"
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.10.body
 msgid ""
-"The Type-89 Kagerou is the licence-built F-15J and a principal second-generation TSF of the Imperial forces. It trades the mass and passive protection of the first generation for speed, responsiveness, and the chance to avoid the blow entirely.\n"
+"The Kagerou is the F-15J. The Americans started on the F-15 after Operation Palaiologos in 1978, when they went through the records and found that lasers had destroyed nearly two thirds of the TSFs sent to the Minsk Hive. Armour hadn't saved them, so the new machine was made light and quick instead.\n"
 "\n"
-"Its jump units give strong acceleration for low approach, sideways evasion and quick disengagement. The airframe takes the standard Imperial assault cannon and blade, and its cockpit is familiar across every established Kagerou unit. It lives on momentum: a stationary Kagerou has given up the one advantage it was built for.\n"
+"Japan had no second-generation TSF of its own, and its own design was still years away. The Army bought twelve F-15s to study, then a licence. Mitsuhishi has built it since 1989, with a stronger frame and joints, Japanese electronics and pylons for a sword. Orders were cut in 1992 because the Type-94 was coming, so there aren't as many as people would like.\n"
 "\n"
-"Kitayama Forward Base does not have them: Captain Kurenai's wing flies the upgraded Type-77. Where the type is flown, the valleys suit its low-level performance but punish carelessness: turns are tight, a ridge can show you to a Laser-class group, and propellant goes quickly when every correction is made on boost. Ground crews inspect the jump-unit intakes after every valley sortie. Pilots report vibration rather than deciding it will probably last one more flight."
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.11.illus.spec.rows.0.1
-msgid "3rd"
-msgstr ""
-
-#. archive, character
-#: data/terminal_lore.json:entries.11.illus.spec.rows.1.1
-#: data/two_flight_wing.json:recruitment.origins.jp
-msgid "Japan"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.11.illus.spec.rows.3.0
-msgid "AVIONICS"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.11.illus.spec.rows.3.1
-msgid "Data link, sensor fusion"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.11.illus.spec.rows.4.0
-msgid "ALLOCATION"
-msgstr ""
-
-#. archive
-#: data/terminal_lore.json:entries.11.illus.spec.rows.4.1
-msgid "Above base level"
+"It is now available in our hangar. It is quicker than the Type-77 in every direction, and pilots coming off the older type usually overcorrect for the first few sorties. There's less armour, so it needs to keep moving. Take it easy on the jump units, because it is very easy to burn half your propellant on small corrections without noticing.\n"
+"\n"
+"If you feel a vibration that wasn't there before, report it when you land and let the ground crew look."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.11.caption
-msgid "FIG. 1  Type-94: Japan's own third generation."
+msgid "FIG. 1  Type-94 Shiranui: front, side and rear."
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.11.fields.0.1
+msgid "Third"
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.11.fields.1.0
+msgid "DESIGNED AND BUILT BY"
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.11.fields.1.1
+msgid "Mitsuhishi, Fugaku, Kawazaki"
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.11.fields.2.1
+msgid "February 1994"
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.11.body
 msgid ""
-"The Type-94 Shiranui is a third-generation Tactical Surface Fighter developed in Japan for Imperial doctrine. It combines high mobility with advanced controls, sensor fusion and data sharing, meant to lighten the pilot's load in fast, close fighting through broken terrain.\n"
+"The Shiranui was designed and built in Japan, and in February 1994 it became the first third-generation TSF in service anywhere. Mitsuhishi, Fugaku and Kawazaki had been working on it since 1983. None of them had designed a second-generation machine first, so they learned what they could from the F-15, and got through at least six prototypes on the way.\n"
 "\n"
-"Compared with the Kagerou, the Shiranui answers more precisely in the change between running, jumping and low flight, and its avionics pass targets and threats across a unit at once. None of this removes the limits of the pilot, the airframe or the jump units. Hard inputs still burn propellant, build heat and punish the body.\n"
+"It was made for fighting inside a Hive, a long way from the nearest resupply, so it is light and very strong in the arms and hands. The controls are sensitive. The blade sheaths on the forearms and the sensor masts on the head help to steer it in the air, so if you move an arm in flight, you'll feel it turn. It also shares what it sees with the rest of the wing without the pilot doing anything.\n"
 "\n"
-"There are not many, and who gets them is decided above base level. Do not assume a Shiranui will replace every older type, and never put off maintenance on the machine you have in hope of a new one. This war is fought with the airframes on hand. Flying beside a Shiranui unit, use standard data-link procedure, and do not try to match manoeuvres outside your own machine's envelope."
+"The trouble is that the airframe has almost nothing to spare. There is very little room left to improve it, and most of the upgrades so far have been to the software.\n"
+"\n"
+"There are a few in the hangar now. They were very difficult to get, and the crew chief would like them back in one piece."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.12.title
-msgid "TYPE-87 ASSAULT CANNON AND THE BLADE"
+msgid "TSF WEAPONS"
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.12.caption
-msgid "FIG. 1  The weapons and their safeties."
+msgid "FIG. 1  Type 87, Type 87 Support, Type-92 shield and Type-79 sword."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.12.body
 msgid ""
-"The Type-87 assault cannon is the standard weapon of Imperial TSF units. Its 36 mm automatic gun gives sustained fire against most surface castes; the 120 mm cannon under the barrel gives a few heavy shots for hardened or very large targets. Neither calibre is plentiful once the wing leaves the perimeter.\n"
+"The Type 87 is the Army's standard gun, and all three types in our hangar carry it. It's really two guns. Most of it is a 36 mm chaingun with a 2,000-round magazine, and there's a spare magazine on each hip. Under the barrel is a 120 mm, which fires a high-explosive shot for when that isn't enough. The Support version is the same gun rebuilt with a longer barrel, and it needs both hands. The pylons on your back can carry two more guns, called the 87-P.\n"
 "\n"
-"Fire the 36 mm in controlled bursts, aimed at the vulnerable anatomy rather than at the centre of mass out of habit. The 120 mm is not artillery: do not spend it on what the smaller gun can kill. Anticipate magazine changes before you enter the mass, where three seconds without fire can decide everything.\n"
+"2,000 rounds goes faster than you'd think. Fire in bursts, and change magazines before you're in the middle of them, because it takes about three seconds.\n"
 "\n"
-"A long blade rides on a pylon for close combat, emergency clearing, and attacks where gunfire would endanger a friendly machine. The blade is effective, silent and unforgiving. Use your momentum, cut through, and leave the target's reach. Do not stay to admire the result. The blade lets you survive when the range has collapsed; it is no reason to give the range up willingly."
+"Most countries' TSFs carry a knife. Ours carry a long sword as well, because the Army expects to end up at arm's length. The Type-79 rides on a pylon and never runs out. The Type-92 shield is covered in reactive plates, and a blow that would have broken your guard sets one off instead."
 msgstr ""
 
 #. archive
@@ -72044,17 +72116,17 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.13.caption
-msgid "FIG. 1  1967: first contact, on the Moon."
+msgid "FIG. 1  The survey party at Sacrobosco crater, 1967, shortly before contact."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.13.body
 msgid ""
-"Humanity's war with the BETA began away from Earth. Contact on the Moon in 1967 turned into sustained combat as scientific and military expeditions met an organised alien force. Equipment designed for vacuum work and for human enemies proved inadequate against massed biological castes.\n"
+"We first met the BETA on the Moon in 1967, six years before they reached Earth. The people up there were scientific and military expeditions with equipment made for working in a vacuum. It turned into a war they weren't equipped for, and it was lost.\n"
 "\n"
-"The lunar campaign established the facts still at the centre of doctrine: the BETA do not surrender, absorb casualties at an extraordinary rate, and use specialised forms for distinct tasks. The powered machinery of that campaign fed into later humanoid combat vehicles, though the modern TSF only appeared once the war had come to Earth.\n"
+"Most of what we teach about the BETA was learned there: they don't surrender, losses don't slow them down, and each caste has its own job. The powered machinery used on the Moon also led, later on, to the TSF.\n"
 "\n"
-"For most civilians the Lunar War was distant newsreel until 1973. For the armed forces it was the warning that was not understood quickly enough. The Moon is a reminder that this war did not begin at Japan's shores, nor even on this planet. Training establishments keep the lunar records because every generation repeats the same error on first meeting the BETA: assuming that something familiar in their shape implies something familiar in their motives."
+"At home it was something in the newsreels, a long way off, until 1973."
 msgstr ""
 
 #. archive
@@ -72070,11 +72142,11 @@ msgstr ""
 #. archive
 #: data/terminal_lore.json:entries.14.body
 msgid ""
-"In 1973 a BETA landing unit came down at Kashgar in western China. It built the first Hive on Earth, designated H1, and began mining on a vast scale above and below ground. Every attempt to destroy it with the air and ground doctrine of the day failed.\n"
+"In 1973 a BETA landing unit came down at Kashgar, in western China, and built the first Hive on Earth. It is listed as H1. Aircraft were sent in to destroy it and were expected to manage it.\n"
 "\n"
-"The appearance of the Laser-class changed the campaign. The aircraft that were expected to win it were seen and burned down at ranges that made ordinary attack profiles impossible. With the Kashgar Hive left standing, the BETA spread across the continent while humanity struggled to build weapons and doctrine for the new conditions.\n"
+"Then the Laser-class appeared. Aircraft were shot down from further away than anybody had thought possible, and without them the attack on the Hive failed. The BETA have been spreading from there ever since.\n"
 "\n"
-"Kashgar is the point at which the alien war became an immediate one. The F-4 Phantom, the first TSF, entered service in 1974 as the direct answer to the loss of the sky. Every TSF since, every low-level route and every laser-suppression drill descends from that emergency. Staff papers refer to H1 clinically. Veterans of the western campaigns tend to use fewer words."
+"The first TSF, the F-4 Phantom, went into service the following year. Flying low, hiding behind hills and hunting the Laser-class first all come from what was learned at Kashgar."
 msgstr ""
 
 #. archive
@@ -72084,17 +72156,17 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.15.caption
-msgid "FIG. 1  The laser ceiling: below the line of sight you live."
+msgid "FIG. 1  An aircraft shot down by a Laser-class behind the ridge, seen from the road."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.15.body
 msgid ""
-"The Laser-class did not make aircraft obsolete everywhere. It made them unable to fly freely over the battlefield, which was enough. Bombers, strike aircraft, helicopters, missiles and shells all became targets the moment they rose into observed airspace. Losses in the early operations were catastrophic.\n"
+"Aircraft still exist. They carry supplies behind the lines, and they will bomb a target if somebody can clear the sky for them first. What they can't do is fly over a front where there are Laser-class, because anything that climbs into view gets shot down, shells and rockets included.\n"
 "\n"
-"The surviving forces adapted: Nap-Of-the-Earth flight, terrain masking, and strict coordination with laser suppression. Aircraft still carry supplies and strike where a corridor can be opened, but the sky over an active front belongs to the Laser-class until proven otherwise. Even a distant group sets the ceiling, wherever it can see.\n"
+"One group is enough to close the sky for as far as it can see, and from high ground that can be a very long way.\n"
 "\n"
-"The TSF was built to fight beneath that limit. It runs behind cover, skims the valleys, and uses the BETA mass itself to hide its final approach. The Laserjagd remains the opening move of any major attack: TSFs go in low, kill the anti-air castes, and let the heavier arms work. Pilots must unlearn the airman's instinct for height. Under the laser ceiling, altitude is not an advantage. It is exposure."
+"So the first job in any large attack goes to the TSFs. They go in low through the valleys and the herd, and kill the Laser-class. After that the artillery and the bombers can work. If you trained on aircraft, the habit of climbing away from trouble is the first thing you will have to lose."
 msgstr ""
 
 #. archive
@@ -72104,17 +72176,17 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.16.caption
-msgid "FIG. 1  A Hive in section: the Monument above, the shafts and halls below."
+msgid "FIG. 1  A Hive in section: the Monument on top, the shafts and halls below."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.16.body
 msgid ""
-"From Kashgar the BETA spread across Asia and into Europe, building Hive after Hive and pushing each defensive line east and west. Every Hive is marked on the surface by its Monument and runs deep below through shafts and chambers. The older a Hive, the larger it grows and the harder it presses the fronts around it.\n"
+"From Kashgar the BETA went west into Europe and east across Asia, and built more Hives as they went. Each one has a tower above ground called the Monument, with shafts and halls going down a very long way beneath it. The older ones are the largest and send out the most BETA.\n"
 "\n"
-"The staff map shows lost ground in colours and symbols. The human cost is counted in displaced populations, families separated and governments working from foreign soil. European forces fight on from Britain; the Soviet Union fights from its far east, its homeland largely lost. Refugee movements have reshaped every surviving state's economy, housing and conscription.\n"
+"Almost all of the continent has gone. The Europeans are fighting from Britain, and the Soviets from their far east. Whole countries are now run from offices in somebody else's capital.\n"
 "\n"
-"Japan has received personnel, technical knowledge and warnings bought at immense cost. Foreign units may use different equipment and doctrine, but they are not abstractions on a chart: many have no home station left to return to. Careless remarks about retreat or national resolve travel fast between allied units. Eurasia did not fall in one battle, and those who survived it have heard every easy judgement already."
+"Some of the foreign crews you'll meet here have no home to be posted back to. Please think about that before you offer an opinion on how the war was fought over there."
 msgstr ""
 
 #. archive
@@ -72124,17 +72196,17 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.17.caption
-msgid "FIG. 1  Who fights, and from where."
+msgid "FIG. 1  UN relief workers unloading supplies."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.17.body
 msgid ""
-"The United Nations coordinates the war's strategy, intelligence and logistics, and fields international forces of its own. It gives displaced governments and surviving national armies a frame in which to keep fighting together. In practice, authority is divided between national commands, coalition agreements and urgent local necessity.\n"
+"The United Nations runs the overall war effort. It shares intelligence, moves supplies and has forces of its own, and it gives governments that have lost their countries somewhere to work from. Decisions still have to be agreed between a lot of national commands, so they take a while.\n"
 "\n"
-"The United States supplies great industrial capacity, money and TSF strength, while the oceans spare it the direct pressure that Eurasia, and now Japan, must bear. The difference breeds both dependence and resentment. Neither changes the need for American production, shipping and technical support. Political argument has no place on operational channels.\n"
+"The Americans supply more money, machines and shipping than anyone else. They also have an ocean on either side of them, which people here have strong feelings about. Keep those off the operational channels, because we depend on American shipping and parts.\n"
 "\n"
-"Rumours of classified United Nations programmes, called the Alternative plans, circulate widely. No verified detail is held on this terminal, and speculation is not to be repeated as briefing material. The UN is neither a single mind nor a distant saviour: it is the machinery by which nations that disagree go on fighting the same enemy. Judge information by its classification, not by the confidence of whoever is repeating it."
+"You will hear rumours about secret UN projects called the Alternative plans. There is nothing about them on this system."
 msgstr ""
 
 #. archive
@@ -72144,17 +72216,17 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.18.caption
-msgid "FIG. 1  Situation, western Japan (broadcast map, 1998)."
+msgid "FIG. 1  Western Japan, summer 1998 (broadcast map)."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.18.body
 msgid ""
-"BETA forces have landed in Kyushu and broken through into western Japan. Fighting continues across several sectors while military and civil authorities carry out evacuations under severe pressure. Roads, railways and ports carry reinforcements and civilians together, and the line between rear area and front moves by the hour.\n"
+"The BETA have landed in Kyushu and are moving up through western Japan. The army is fighting in several places at once while the towns are being evacuated. Reinforcements and civilians are using the same roads, railways and ports in opposite directions, so expect delays and changes of route.\n"
 "\n"
-"Kyoto remains in Imperial hands. Defensive lines are being organised across its approaches while the surviving formations withdraw, re-form and return to the fight. Reports from overrun districts are incomplete. Units are not to turn an absence of information into either reassurance or panic: seismic warnings, confirmed sightings and command traffic are the basis for action.\n"
+"Kyoto is still ours. New lines are being prepared on the approaches, and units that have been pulled back are being put together again and sent forward.\n"
 "\n"
-"Kitayama Forward Base supports the defence of its valley sector and the routes through it. Its task is local, but it is not small: keep the depots, keep the evacuation roads open, strike any breakthrough, and deny the BETA an unopposed road through the villages. The situation is grave. It is served neither by rumour, nor by defeatism, nor by theatrical optimism. Fuel the machines, clear the roads, and hold the ground assigned."
+"Kitayama's part is to hold this valley, protect the depots and keep the evacuation road open. Reports from the overrun districts are patchy. If you haven't heard it from command or seen it yourself, don't pass it on."
 msgstr ""
 
 #. archive
@@ -72164,17 +72236,17 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.19.caption
-msgid "FIG. 1  The valley sector (schematic, not to scale)."
+msgid "FIG. 1  The hangar."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.19.body
 msgid ""
-"Kitayama Forward Base is an Imperial Army TSF installation in the Kitayama valley. It supports the local defensive positions, reconnaissance, and rapid response across the approaches to Minamida, Kamiyama and Nakamura. The ridges around it hide the base from distant Laser-class sight, and also cut radio range and room to manoeuvre.\n"
+"Kitayama is an Imperial Army TSF base in the Kitayama valley. It covers the approaches to Minamida, Kamiyama and Nakamura, sends out patrols, and is the nearest help for the positions along the valley. The ridges hide us from distant Laser-class. They also ruin the radio.\n"
 "\n"
-"The base keeps launch pads, hardened shelters, maintenance bays, fuel and ammunition stores, a simulator, a briefing room, a pilots' lounge and limited quarters. Space is shared closely. Synthetic rations, broken sleep and machinery noise are normal conditions, not temporary inconveniences. Civilian traffic passes through the valley during evacuations and has priority where the military police direct.\n"
+"There is a hangar, launch pads, shelters, a simulator, a briefing room, a lounge and not enough bedrooms. The machinery runs all night and you do get used to it. Learn the way to the shelters well enough to do it in the dark.\n"
 "\n"
-"All personnel must know the alarm routes without signs or lighting. Secure loose articles, keep corridors clear, and keep personal baggage to the authorised locker. Minamida, Kamiyama and Nakamura are living communities, not labels on a map: log any damage to wells, roads or farm buildings. A forward base survives partly because the people around it know where every track leads."
+"People live in these villages. Evacuation traffic always has right of way, and if you step on somebody's well or barn, log it so that it can be repaired."
 msgstr ""
 
 #. archive
@@ -72184,17 +72256,17 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.20.caption
-msgid "FIG. 1  Imperial Army, Kitayama Forward Base."
+msgid "FIG. 1  An Imperial Army training class and their instructor, with a Type-77."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.20.body
 msgid ""
-"Japan is governed by the Shogun under the Emperor. Its armed services are the Imperial Army, the Imperial Navy and the Imperial Royal Guard. All serve the defence of the realm, but each has its own command, traditions, equipment priorities and duties.\n"
+"Japan is governed by the Shogun on behalf of the Emperor. There are three services. The Imperial Army does most of the fighting on land, with infantry, armour, artillery, engineers and TSFs. The Imperial Navy keeps the sea lanes open and supports the coast. The Imperial Royal Guard protects the Shogun and the Imperial family and has its own chain of command.\n"
 "\n"
-"The Imperial Army carries the main weight of the land war. Its infantry, armour, artillery, engineers and TSF units hold the lines, defend the transport routes and answer breakthroughs. The Imperial Navy protects the sea lanes and supports the coast. The Royal Guard serves the protection of the Imperial institution, under its own chain of command.\n"
+"You may find yourself next to any of them. Salute properly, use the liaison channel and pass on targets as soon as you have them.\n"
 "\n"
-"Different uniforms and customs excuse no obstruction. Observe salutes and forms of address, follow liaison procedure, and pass shared targeting data without delay. Do not repeat barracks tales of who gets the better supplies unless you are prepared to put them in writing. The BETA have shown no interest in service rivalry. Where formations meet at a collapsing line, the right ammunition and a clear channel matter more than the colour of the machine."
+"Everybody believes the other services get better supplies. The quartermaster has asked not to be told about it again."
 msgstr ""
 
 #. archive
@@ -72210,11 +72282,11 @@ msgstr ""
 #. archive
 #: data/terminal_lore.json:entries.21.body
 msgid ""
-"Captain Kurenai's wing is the resident Type-77 Gekishin TSF unit at Kitayama Forward Base. It has no officially approved name. Until one is entered in orders it is to be called Captain Kurenai's wing, and nobody is to paint an unofficial name on anything.\n"
+"Captain Kurenai commands the TSF wing based here. First Lieutenant Kagari leads it in the air, with Second Lieutenants Tsukikage and Hayabusa. The fourth seat goes to the newest pilot, who is probably the person reading this.\n"
 "\n"
-"The wing serves under Captain Kurenai. First Lieutenant Kagari leads it in the air, with Second Lieutenants Tsukikage and Hayabusa; the fourth seat belongs to the wing's newest pilot. Its duties: reconnaissance of the valley, interception of breakthroughs, escort of evacuation columns, and reinforcing ground positions that can no longer hold without TSF support.\n"
+"The wing patrols the valley, goes after anything that breaks through, escorts evacuation columns and helps out ground positions in trouble. It normally flies the Type-77. You'll often have very little warning before a launch, so keep your kit ready.\n"
 "\n"
-"The upgraded Gekishin is no sprinter, but it is reliable in the valley; the wing's endurance is bounded by propellant, ammunition and the maintenance bay. Launch orders come with little warning. Pilots make no promises before a sortie, a custom old enough that even those who call it superstition keep it. Ground crew record faults plainly. There is no kindness in sending a doubtful machine back out because its pilot looks tired."
+"It has no official name. Until it has one, nobody is to paint an unofficial one on a machine, however good it is. The pilots also have a custom of never promising to come back. Please respect it."
 msgstr ""
 
 #. archive
@@ -72224,34 +72296,39 @@ msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.22.caption
-msgid "FIG. 1  Kamiyama depot: Hotaru Flight's last action."
+msgid "FIG. 1  From left: Kurosawa, Kirishima, Fujimura, Morishita, Iwasaki, Ogata, Asakura and Lieutenant Tachibana."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.22.body
 msgid ""
-"Hotaru Flight, the 'Fireflies', consisted of First Lieutenant Ayane Tachibana, aged twenty-five, and the cadets of her instructional flight. Lieutenant Tachibana was a veteran of the Kyushu fighting, posted to training duty before the flight's final patrol. Her cadets were between eighteen and nineteen years of age.\n"
+"Hotaru Flight, known as the Fireflies, was First Lieutenant Ayane Tachibana and the seven cadets of her training flight. Lieutenant Tachibana was twenty-five and had fought in Kyushu before she was posted to training duty. The cadets were eighteen and nineteen.\n"
 "\n"
-"On a patrol recorded as routine, Colonel Kuze ordered Hotaru Flight to hold the Kamiyama depot without further TSF support. The position was overrun and the depot destroyed. Lieutenant Tachibana withdrew the cadets contrary to the standing order; her machine was then destroyed by Laser-class fire. The remaining cadets went up the Nishi-sawa and made their last stand at a farmhouse there. The relief wing found no survivors.\n"
+"On what was recorded as a routine patrol, Colonel Kuze ordered the flight to hold the Kamiyama depot without further TSF support. The position was overrun and the depot was destroyed. Lieutenant Tachibana withdrew the cadets against the standing order, and was then killed by Laser-class fire. The remaining cadets went up the Nishi-sawa and made their last stand at a farmhouse there. The relief wing found no survivors.\n"
 "\n"
-"Every member of Hotaru Flight is entered on the Hall of Heroes wall. This notice makes no finding on the order or on the withdrawal, and is not to be used to settle either.\n"
+"All eight names are on the wall in the Hall of Heroes. This notice makes no finding on the order or on the withdrawal.\n"
 "\n"
-"They were young, they were frightened, and they stayed together."
+"They were young and they were frightened, and they stayed together."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.23.caption
-msgid "FIG. 1  Entered on the wall: rank, name, unit, date."
+msgid "FIG. 1  The wall of names."
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.23.before.caption
+msgid "FIG. 1  The Hall of Heroes."
 msgstr ""
 
 #. archive
 #: data/terminal_lore.json:entries.23.body
 msgid ""
-"The Hall of Heroes records the personnel of Kitayama Forward Base and its attached units killed in service. Names are entered once the casualty process confirms them. Where recovery is impossible, the entry rests on mission logs, witness reports and a command determination.\n"
+"The wall in the Hall of Heroes has the name of every pilot from this base and its attached units who has been killed in service. A name goes up once the death has been confirmed. Where nobody could be recovered, that is done from the mission logs and from what the others saw.\n"
 "\n"
-"The wall holds the names of Hotaru Flight and of every other pilot lost in the defence of the valley and in the duties around it. It is not a victory tally. Rank, unit and date are given without decorations and without the manner of death. Personal effects are processed separately, and quarters are sealed until the inventory is complete.\n"
+"Each plate gives their rank and callsign, their sorties and kills, and when and how they were lost. Their room stays sealed until their things have been listed.\n"
 "\n"
-"Personnel may visit off duty, provided they do not disturb ceremonies or casualty work. Food, drink and loud conversation are prohibited. Combat crews keep many superstitions; the base does not regulate private rituals unless they affect readiness. Many pilots will not promise to come back before a launch. The wall is the reason. If you know a name, stand as long as you need. If the alert sounds, leave by the marked route and do your duty."
+"You can go in whenever you're off duty. Please don't take food or drink in, and keep your voice down. If the alarm goes, use the marked route."
 msgstr ""
 
 #. archive
@@ -72282,11 +72359,11 @@ msgstr ""
 #. archive
 #: data/terminal_lore.json:entries.24.body
 msgid ""
-"Captain Kurenai commands the resident Type-77 Gekishin wing at Kitayama Forward Base. Her responsibilities include tactical command of the wing's sorties, pilot readiness and the simulator programme, coordination with base operations, and the execution of orders received from regional headquarters.\n"
+"Captain Kurenai commands the TSF wing at Kitayama. She gives the briefings and runs the simulator, and she answers to regional headquarters for what the wing does.\n"
 "\n"
-"Captain Kurenai may change formation, route and method of engagement when conditions require, within the mission's intent and Imperial Army regulations. The appointment carries no authority to release classified intelligence, to move depot stocks outside emergency procedure, or to approve unofficial unit names.\n"
+"On a sortie she can change the route, the formation or the plan if she thinks it's necessary. Every decision goes in the mission record, including the withdrawals and the losses.\n"
 "\n"
-"Pilots of the wing raise operational concerns through the chain of command. Immediate safety defects may be reported to her directly and are never to wait on etiquette. Her sortie decisions are entered in the mission record, withdrawals and losses included. The commanding officer is responsible for taking the wing into battle. Every member is responsible for bringing her accurate information."
+"If there is something wrong with your machine, tell her directly and straight away. Anything else should go through Lieutenant Kagari first."
 msgstr ""
 
 #. archive
@@ -72297,6 +72374,14 @@ msgstr ""
 #. archive
 #: data/terminal_lore.json:entries.25.caption
 msgid "Regional headquarters."
+msgstr ""
+
+#. archive
+#: data/terminal_lore.json:entries.25.before.body
+msgid ""
+"Colonel Seiichiro Kuze commands operations in the Kitayama sector from regional headquarters. He decides where TSFs and ground forces are sent, and is responsible for the depots, the transport routes and the sector's defensive plan.\n"
+"\n"
+"Anything else on this officer is held at a higher access level than this terminal."
 msgstr ""
 
 #. archive
@@ -72312,11 +72397,11 @@ msgstr ""
 #. archive
 #: data/terminal_lore.json:entries.25.body
 msgid ""
-"Colonel Seiichiro Kuze holds headquarters authority over operations in the Kitayama sector. His duties include the allocation of TSF and ground forces, the protection of depots and transport routes, coordination with higher Imperial Army command, and the sector's defensive plan during the present invasion.\n"
+"Colonel Seiichiro Kuze commands operations in the Kitayama sector from regional headquarters. He decides where TSFs and ground forces are sent, and is responsible for the depots, the transport routes and the sector's defensive plan.\n"
 "\n"
-"The operational record shows that Colonel Kuze ordered Hotaru Flight, under First Lieutenant Ayane Tachibana, to hold the Kamiyama depot during its final patrol, without accompanying TSF support. Lieutenant Tachibana later withdrew the flight after the position was overrun. Every member of Hotaru Flight was killed before the relief wing reached the Nishi-sawa.\n"
+"The record shows that Colonel Kuze ordered Hotaru Flight, under First Lieutenant Ayane Tachibana, to hold the Kamiyama depot during its final patrol, without accompanying TSF support. Lieutenant Tachibana withdrew the flight after the position was overrun. Everyone in the flight was killed before the relief wing reached the Nishi-sawa.\n"
 "\n"
-"The statement above reproduces the established record and contains no finding beyond it. Questions of command review or disciplinary status are outside this terminal's access level. Personnel will carry out current orders, preserve original logs, and alter no timestamps, voice records or sortie telemetry. Historical judgement is not a function of field headquarters. Accurate records are."
+"This file makes no finding beyond that. Any review of command decisions is held at a higher access level than this terminal. The original logs, voice recordings and telemetry are to be kept as they are."
 msgstr ""
 
 #. street voices
