@@ -67,7 +67,7 @@ Actions → **Localise** → Run workflow:
 | `pot_version` | `""` | game version; empty = derived from the file name |
 | `languages` | `""` | e.g. `ja`; empty = automatic (every existing language with work). On a manual **Run workflow**, naming a brand-new language here starts it. |
 | `limit` | `0` | smoke test: only whole first chunks up to N entries |
-| `translation_version` | `""` | output label; a strictly increasing integer (empty = next integer in this workspace) |
+| `translation_version` | `""` | output label; optional plain integer that must be strictly greater than every existing version in the workspace (empty = next integer). Legacy `vX.Y.Z` or lower values are rejected with an error. |
 | `provider` | `openai_compat` | `fake` for a free offline run |
 | `dry_run` | `false` | translate but never push or open PRs |
 | `fix_msgid` | `""` | inline fix request: exact English `msgid`; set `languages` to exactly one language code |

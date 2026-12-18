@@ -86,6 +86,28 @@ def read_manifest_names(manifest: Path) -> list[str]:
     return [line.split("\t")[0] for line in lines if line.strip()]
 
 
+def validate_requested_version(ws: Workspace, previous_version: str, requested: str) -> str:
+    """Validate a manual translation_version override and return its canonical integer form.
+
+    Overrides must be plain integers and strictly greater than every version already
+    recorded in the config, dist/*.po or releases/*.po. Legacy X.Y.Z labels and lower or
+    equal integers are rejected instead of silently breaking the version sequence.
+    """
+    next_version = int(next_translation_version(ws, previous_version))
+    text = str(requested).strip()
+    if not re.fullmatch(r"(?:0|[1-9]\d*)", text):
+        raise ValueError(
+            f"translation_version {requested!r} must be a plain integer; next free integer is {next_version}"
+        )
+    value = int(text)
+    if value < next_version:
+        raise ValueError(
+            f"translation_version {requested!r} is not strictly increasing: "
+            f"next free integer is {next_version}"
+        )
+    return str(value)
+
+
 def next_translation_version(ws: Workspace, previous_version: str) -> str:
     """Next strictly increasing integer version, looking at existing deliverables too.
 
@@ -633,6 +655,11 @@ def run_language(
     ws = load_workspace(repo, lang)
     cfg = ws.config
     previous_version = cfg.get("translation_version", "v1.0.0")
+    requested_version = (
+        validate_requested_version(ws, previous_version, options.translation_version)
+        if options.translation_version
+        else None
+    )
     run = LanguageRun(
         lang=lang,
         language_name=cfg.get("language_name", lang),
@@ -744,7 +771,7 @@ def run_language(
         run.status = "updated"
 
     if run.pending_before > run.pending_after or content_repaired or run.fixes_applied:
-        version = options.translation_version or next_translation_version(ws, previous_version)
+        version = requested_version or next_translation_version(ws, previous_version)
         run.translation_version = version
         cfg = ws.config  # reload: the repair pass may have added placeholder_exceptions
         cfg["translation_version"] = version

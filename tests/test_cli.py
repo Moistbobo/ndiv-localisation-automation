@@ -43,6 +43,46 @@ def test_next_translation_version_is_strictly_increasing(repo):
     assert next_translation_version(ws, "v1.0.1") == "8"  # legacy deliverable is respected too
 
 
+def test_validate_requested_version_enforces_strictly_increasing_integer(repo):
+    from runner.translate import validate_requested_version
+    from runner.workspace import load_workspace
+
+    ws = load_workspace(repo, "zh_CN")
+    # legacy baseline v1.0.1 -> next free integer is 2
+    assert validate_requested_version(ws, "v1.0.1", "2") == "2"
+    assert validate_requested_version(ws, "v1.0.1", "9") == "9"
+    assert validate_requested_version(ws, "v1.0.1", " 9 ") == "9"
+    for bad in ("1", "0", "-2", "v2.0.0", "2.0", "latest", "02"):
+        with pytest.raises(ValueError):
+            validate_requested_version(ws, "v1.0.1", bad)
+    # a delivered integer raises the floor even when the config is stale
+    dist = ws.root / "dist"
+    dist.mkdir(exist_ok=True)
+    (dist / "简体中文_7.po").write_text("x", encoding="utf-8")
+    with pytest.raises(ValueError):
+        validate_requested_version(ws, "v1.0.1", "2")
+    assert validate_requested_version(ws, "v1.0.1", "8") == "8"
+
+
+def test_run_cli_rejects_non_increasing_translation_version(repo, pot_v1, tmp_path, capsys):
+    from runner.workspace import load_workspace
+
+    reports = tmp_path / "reports"
+    base = ["run", "--repo", str(repo), "--pot", str(pot_v1), "--lang", "zh_CN", "--pot-version", "0.7.6",
+            "--provider", "fake", "--dry-run", "--report-dir", str(reports)]
+    assert main(base + ["--translation-version", "1"]) == 2
+    assert "strictly increasing" in capsys.readouterr().err
+    assert main(base + ["--translation-version", "v2.0.0"]) == 2
+    assert "plain integer" in capsys.readouterr().err
+    ws = load_workspace(repo, "zh_CN")
+    assert ws.config["translation_version"] == "v1.0.1"   # untouched by rejected runs
+    assert main(base + ["--translation-version", "5"]) == 0
+    data = json.loads((reports / "zh_CN.json").read_text(encoding="utf-8"))
+    assert data["translation_version"] == "5"
+    assert data["dist_file"].endswith("_5.po")
+    assert ws.config["translation_version"] == "5"
+
+
 def test_workspace_cli_uses_shared_tool(repo):
     from runner.workspace import CLI_SCRIPT, load_workspace
 
