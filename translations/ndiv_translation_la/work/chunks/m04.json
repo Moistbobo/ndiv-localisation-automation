@@ -1,0 +1,3387 @@
+{
+ "chunk": "m04",
+ "count": 221,
+ "chars": 6172,
+ "main": "mission",
+ "note": "missions, sorties, objectives and place labels",
+ "entries": [
+  {
+   "i": 6312,
+   "msgid": "The pad or the FARP, the guns. One huge wall of BETA marching on the line, Laser-class through it, topped up as you kill. Make the count with SHIDEN flight, then come home.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/line_cull/sortie.json:grades.B.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6313,
+   "msgid": "Dangerous: the long run in, a bigger wall, faster Laser-class. Make the count, then come home.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/line_cull/sortie.json:grades.A.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6314,
+   "msgid": "Aces only: the biggest wall, the fast-recharging Laser-class through it. Make the count, then come home.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/line_cull/sortie.json:grades.S.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6315,
+   "msgid": "TARGET: THE WAVE: 2,000 KILLS BEFORE IT REACHES THE LINE; LASER-CLASS STILL IN IT; IT KEEPS BEING TOPPED UP",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/line_cull/sortie.json:nest_groups.8.facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 目標：大群が防衛線に達する前に2000体撃破。群れの中にレーザー級あり。後続が絶えず補充される"
+  },
+  {
+   "i": 6316,
+   "msgid": "lc_b_open",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/line_cull/sortie.json:briefing_open.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6317,
+   "msgid": "CULLING OPERATION: THE SAKAIGAWA LINE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/line_cull/sortie.json:briefing_open.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6318,
+   "msgid": "THE WAVE (TRACKED)",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/line_cull/sortie.json:briefing_open.0.do.1.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6319,
+   "msgid": "A CONVOY BREAKS DOWN",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_breakdown.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6320,
+   "msgid": "A CONVOY BROKEN DOWN ON THE ROAD",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_breakdown.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 車列が路上で故障"
+  },
+  {
+   "i": 6321,
+   "msgid": "A CONVOY'S IN TROUBLE - GUARD IT",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_breakdown.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6322,
+   "msgid": "THEY NEED TIME TO FIX IT - KEEP THE BETA OFF",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_breakdown.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6323,
+   "msgid": "THEY'RE MOVING AGAIN",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_breakdown.json:beats.1.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6324,
+   "msgid": "BACK TO THE TOWN",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_breakdown.json:beats.1.key",
+    "data/sorties/refugee/comp_lasers.json:beats.1.objective",
+    "data/sorties/refugee/comp_trapped.json:beats.1.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6325,
+   "msgid": "THE BRIDGE GOES",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_bridge.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6326,
+   "msgid": "DESTROYER-CLASS CHARGE ON THE BRIDGE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_bridge.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 突撃級、橋梁へ突進"
+  },
+  {
+   "i": 6327,
+   "msgid": "DESTROYER-CLASS ON THE BRIDGE - COVER THE CONVOYS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_bridge.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6328,
+   "msgid": "THE CONVOYS MAY HAVE TO TAKE THE FIELD ROAD",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_bridge.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6329,
+   "msgid": "DETOUR",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_bridge.json:beats.0.marker_label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6330,
+   "msgid": "A GRAPPLER PACK IN THE STREETS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_grapplers.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6331,
+   "msgid": "GRAPPLER-CLASS IN THE STREETS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_grapplers.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 要撃級、市街地に侵入"
+  },
+  {
+   "i": 6332,
+   "msgid": "GRAPPLER-CLASS IN THE STREETS - STOP THEM",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_grapplers.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6333,
+   "msgid": "CLOSE QUARTERS - WATCH FOR THE REAR-UP",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_grapplers.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6334,
+   "msgid": "LASER-CLASS ON THE HIGH GROUND",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_lasers.json:name",
+    "data/sorties/refugee/comp_lasers.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 高地にレーザー級"
+  },
+  {
+   "i": 6335,
+   "msgid": "LASER-CLASS ON THE HIGH GROUND - KILL THEM",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_lasers.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6336,
+   "msgid": "STAY LOW - USE THE GROUND AND THE BUILDINGS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_lasers.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6337,
+   "msgid": "NO COMPLICATION",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_none.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6338,
+   "msgid": "RELOAD WHILE YOU CAN",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_none.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6339,
+   "msgid": "CIVILIANS TRAPPED IN A STREET",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_trapped.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 市街地に避難民が孤立"
+  },
+  {
+   "i": 6340,
+   "msgid": "CIVILIANS TRAPPED - CLEAR THEIR STREET",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_trapped.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6341,
+   "msgid": "TRAPPED",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/comp_trapped.json:beats.0.marker_label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6342,
+   "msgid": "HOLD, THEN FALL BACK",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_fallback.json:name",
+    "data/sorties/seawall/exit_fallback.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6343,
+   "msgid": "EXIT: HOLD, THEN FALL BACK TO THE LINE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_fallback.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 撤収：時間まで死守し後退"
+  },
+  {
+   "i": 6344,
+   "msgid": "rf_b_fallback",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_fallback.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6345,
+   "msgid": "THE WITHDRAWAL",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_fallback.json:briefing.0.title",
+    "data/sorties/seawall/sortie.json:stages.2.name",
+    "data/sorties/seawall/sortie.json:mission.steps.4"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6346,
+   "msgid": "FALL BACK ON THE ORDER",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_fallback.json:briefing.0.do.0.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6347,
+   "msgid": "HOLD UNTIL THE TOWN IS EMPTY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_fallback.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6348,
+   "msgid": "THE LAST CONVOYS ARE LOADING",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_fallback.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6349,
+   "msgid": "FOLLOW TAKA-1 - THE TOWN IS LOST",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_fallback.json:beats.1.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6350,
+   "msgid": "ESCORT THE LAST CONVOY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_last.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6351,
+   "msgid": "EXIT: ESCORT THE LAST CONVOY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_last.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 撤収：最終車列を護衛"
+  },
+  {
+   "i": 6352,
+   "msgid": "rf_b_last",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_last.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6353,
+   "msgid": "ESCORT IT OUT",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_last.json:briefing.0.do.0.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6354,
+   "msgid": "THE LAST CONVOY - HOLD THE LOT WHILE THEY BOARD",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_last.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6355,
+   "msgid": "EVERYONE LEFT IS GETTING ON - KEEP THE BETA OFF THE BUSES",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_last.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6356,
+   "msgid": "LAST CONVOY - BOARDING",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_last.json:beats.0.marker_label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6357,
+   "msgid": "ESCORT THE LAST CONVOY OUT",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_last.json:beats.1.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6358,
+   "msgid": "STAY WITH IT - KILL WHAT GOES FOR IT",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_last.json:beats.1.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6359,
+   "msgid": "LAST CONVOY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_last.json:beats.1.marker_label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6360,
+   "msgid": "HOLD UNTIL THE LAST SHIPS SAIL",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_ships.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6361,
+   "msgid": "EXIT: HOLD THE QUAY TILL THE SHIPS SAIL",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_ships.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 撤収：出港まで岸壁を死守"
+  },
+  {
+   "i": 6362,
+   "msgid": "rf_b_ships",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_ships.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6363,
+   "msgid": "THE SHIPS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_ships.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6364,
+   "msgid": "THE WAY OUT TO SEA",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_ships.json:briefing.0.do.0.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6365,
+   "msgid": "HOLD THE QUAY - THE LAST SHIPS ARE LOADING",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_ships.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6366,
+   "msgid": "EVERYONE LEFT IS RUNNING FOR THE QUAY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_ships.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6367,
+   "msgid": "THE LAST SHIPS ARE SAILING - COVER THEM",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_ships.json:beats.1.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6368,
+   "msgid": "KEEP THEM OFF THE QUAY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_ships.json:beats.1.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6369,
+   "msgid": "FALL BACK",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/exit_ships.json:beats.2.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6370,
+   "msgid": "RTB - {home_name}",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/rtb_home.json:beats.0.objective",
+    "data/sorties/refugee/rtb_home.json:beats.1.objective",
+    "data/sorties/refugee/rtb_home.json:beats.2.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6371,
+   "msgid": "WITHDRAW - THE TOWN IS ABANDONED",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/rtb_home.json:beats.3.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6372,
+   "msgid": "FALL BACK - THE CONVOYS ARE GONE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/rtb_home.json:beats.4.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6373,
+   "msgid": "THREAT",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:stages.2.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6374,
+   "msgid": "SUPPORT",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:stages.3.name",
+    "data/sorties/refugee/support_army.json:params.0.0",
+    "data/sorties/refugee/support_army.json:briefing.0.params.0",
+    "data/sorties/refugee/support_both.json:params.0.0",
+    "data/sorties/refugee/support_both.json:briefing.0.params.0",
+    "data/sorties/refugee/support_guns.json:params.0.0"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6375,
+   "msgid": "COMPLICATION",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:stages.4.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6376,
+   "msgid": "The gentle one: a small town, one axis, the army and the guns with you, little going wrong. Smaller herds. Still a fight.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:grades.D.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6377,
+   "msgid": "Support likely, one axis most of the time, a complication now and then.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:grades.C.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6378,
+   "msgid": "Anything can come up: two axes or the sea, thin support, something going wrong.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:grades.B.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6379,
+   "msgid": "The bad roll: the big towns, two axes or the sea, little or no help, Laser-class or Grappler-class in it. Bigger herds.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:grades.A.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6380,
+   "msgid": "No help, the worst town, the worst way in, the worst thing going wrong, the biggest herds. A massacre waiting to happen.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:grades.S.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6381,
+   "msgid": "THE WAY OUT",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:mission.steps.3"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6382,
+   "msgid": "Taka Flight: four TSF",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:mission.params.0.1",
+    "data/sorties/seawall/sortie.json:mission.params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6383,
+   "msgid": "One tank, no resupply. Bingo is called on the flight's lowest tank: recalled means leaving the town",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:mission.params.1.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6384,
+   "msgid": "rf_b_open",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:briefing_open.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6385,
+   "msgid": "REFUGEE EXTRACTION - {town_name}",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:briefing_open.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6386,
+   "msgid": "EVACUATING",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:briefing_open.0.do.1.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6387,
+   "msgid": "rf_b_fuel",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:briefing_close.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6388,
+   "msgid": "PROPELLANT - AND WHAT BINGO MEANS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:briefing_close.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6389,
+   "msgid": "rf_b_close",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/sortie.json:briefing_close.1.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6390,
+   "msgid": "rf_b_farp",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/start_farp.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6391,
+   "msgid": "DEPLOY - FROM THE FARP",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/start_farp.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6392,
+   "msgid": "TRANSIT - TO {town_name}",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/start_farp.json:beats.2.objective",
+    "data/sorties/refugee/start_pad.json:beats.2.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6393,
+   "msgid": "rf_b_pad",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/start_pad.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6394,
+   "msgid": "ALREADY ON STATION",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/start_station.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6395,
+   "msgid": "ON STATION",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/start_station.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 現地待機中"
+  },
+  {
+   "i": 6396,
+   "msgid": "rf_b_station",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/start_station.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6397,
+   "msgid": "ON STATION OVER {town_name}",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/start_station.json:briefing.0.title",
+    "data/sorties/refugee/start_station.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6398,
+   "msgid": "TAKA FLIGHT - ON STATION",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/start_station.json:briefing.0.do.0.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6399,
+   "msgid": "UP - FORM ON TAKA-1",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/start_station.json:beats.1.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6400,
+   "msgid": "ARMY ON THE OUTSKIRTS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_army.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6401,
+   "msgid": "SUPPORT: ARMY ON THE OUTSKIRTS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_army.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 支援：陸軍部隊"
+  },
+  {
+   "i": 6402,
+   "msgid": "army_1",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_army.json:allies.0.name",
+    "data/sorties/refugee/support_both.json:allies.0.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6403,
+   "msgid": "army_2",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_army.json:allies.1.name",
+    "data/sorties/refugee/support_both.json:allies.1.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6404,
+   "msgid": "army_3",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_army.json:allies.2.name",
+    "data/sorties/refugee/support_both.json:allies.2.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6405,
+   "msgid": "checkpoint",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_army.json:allies.3.name",
+    "data/sorties/refugee/support_both.json:allies.4.name",
+    "data/sorties/refugee/support_guns.json:allies.1.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6406,
+   "msgid": "checkpoint_mp",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_army.json:allies.4.name",
+    "data/sorties/refugee/support_both.json:allies.5.name",
+    "data/sorties/refugee/support_guns.json:allies.2.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6407,
+   "msgid": "An armoured company on the outskirts; no artillery",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_army.json:params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6408,
+   "msgid": "rf_b_army",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_army.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6409,
+   "msgid": "SUPPORT - ARMY ON THE OUTSKIRTS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_army.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6410,
+   "msgid": "ARMY AND GUNS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_both.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6411,
+   "msgid": "SUPPORT: ARMY + ARTILLERY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_both.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 支援：陸軍・砲兵"
+  },
+  {
+   "i": 6412,
+   "msgid": "battery",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_both.json:allies.3.name",
+    "data/sorties/refugee/support_guns.json:allies.0.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6413,
+   "msgid": "An armoured company on the outskirts; a 155 mm battery on call",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_both.json:params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6414,
+   "msgid": "rf_b_both",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_both.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6415,
+   "msgid": "SUPPORT - ARMY AND GUNS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_both.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6416,
+   "msgid": "155 MM ON CALL",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_both.json:briefing.0.do.2.text",
+    "data/sorties/refugee/support_guns.json:briefing.0.do.0.text"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6417,
+   "msgid": "GUNS ONLY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_guns.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6418,
+   "msgid": "SUPPORT: ARTILLERY ONLY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_guns.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 支援：砲兵のみ"
+  },
+  {
+   "i": 6419,
+   "msgid": "No troops in the town; a 155 mm battery on call",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_guns.json:params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6420,
+   "msgid": "rf_b_guns",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_guns.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6421,
+   "msgid": "SUPPORT - GUNS ONLY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_guns.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6422,
+   "msgid": "NOTHING",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_none.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6423,
+   "msgid": "SUPPORT: NONE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_none.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 支援：なし"
+  },
+  {
+   "i": 6424,
+   "msgid": "None. You're all they've got",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_none.json:params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6425,
+   "msgid": "rf_b_none",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_none.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6426,
+   "msgid": "SUPPORT - NOTHING",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/support_none.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6427,
+   "msgid": "ONE AXIS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_one.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6428,
+   "msgid": "THREAT: {axis_main}",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_one.json:facts.0.en",
+    "data/sorties/refugee/threat_sea.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 脅威：{axis_main_ja}"
+  },
+  {
+   "i": 6429,
+   "msgid": "rf_b_one",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_one.json:briefing.0.line",
+    "data/sorties/refugee/threat_sea.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6430,
+   "msgid": "THE THREAT - {axis_main}",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_one.json:briefing.0.title",
+    "data/sorties/refugee/threat_sea.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6431,
+   "msgid": "Waves of ~300 down one axis, then a tide that won't stop; Destroyer-class charges go for the road",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_one.json:params.0.1",
+    "data/sorties/refugee/threat_sea.json:params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6432,
+   "msgid": "BREAKING IN",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_one.json:beats.1.marker_label",
+    "data/sorties/refugee/threat_sea.json:beats.1.marker_label",
+    "data/sorties/refugee/threat_two.json:beats.1.marker_label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6433,
+   "msgid": "ONE AXIS + FROM THE SEA",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_sea.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6434,
+   "msgid": "SONAR: A WAVE COMING OUT OF THE SEA",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_sea.json:facts.1.en"
+   ],
+   "comment": "mission\nJapanese in the game: ソナー：海中から上陸群"
+  },
+  {
+   "i": 6435,
+   "msgid": "TWO AXES",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_two.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6436,
+   "msgid": "THREAT: {axis_main} AND {axis_flank}",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_two.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 脅威：{axis_main_ja}・{axis_flank_ja}"
+  },
+  {
+   "i": 6437,
+   "msgid": "rf_b_two",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_two.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6438,
+   "msgid": "THE THREAT - TWO AXES",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_two.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6439,
+   "msgid": "Two axes: waves of ~250 from each, then the tide from both; Destroyer-class charges go for the road",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/threat_two.json:params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6440,
+   "msgid": "THE BIG TOWN",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:name",
+    "data/sorties/seawall/town_large.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6441,
+   "msgid": "TOWN: {town_name}",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:facts.0.en",
+    "data/sorties/refugee/town_port.json:facts.0.en",
+    "data/sorties/refugee/town_small.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 対象：{town_name_ja}"
+  },
+  {
+   "i": 6442,
+   "msgid": "CIVILIANS: ~1,800",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:facts.1.en"
+   ],
+   "comment": "mission\nJapanese in the game: 避難民：約1800名"
+  },
+  {
+   "i": 6443,
+   "msgid": "rf_b_town_large",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6444,
+   "msgid": "{town_name} - ~1,800 CIVILIANS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6445,
+   "msgid": "{town_name}: EVACUATION",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:briefing.0.do.0.label",
+    "data/sorties/refugee/town_small.json:briefing.0.do.0.label",
+    "data/sorties/seawall/town_large.json:briefing.0.do.0.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6446,
+   "msgid": "SAFE BEHIND THE LINE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:briefing.0.do.2.label",
+    "data/sorties/refugee/town_small.json:briefing.0.do.2.label",
+    "data/sorties/seawall/town_large.json:briefing.0.do.2.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6447,
+   "msgid": "~1,800 civilians, the buses and army trucks loading in the square; every one counts",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6448,
+   "msgid": "ARRIVE OVER {town_name}",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:beats.0.objective",
+    "data/sorties/refugee/town_port.json:beats.0.objective",
+    "data/sorties/refugee/town_small.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6449,
+   "msgid": "FOLLOW TAKA-1 - OVER THE TOWN",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:beats.0.key",
+    "data/sorties/refugee/town_port.json:beats.0.key",
+    "data/sorties/refugee/town_small.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6450,
+   "msgid": "TAKE POSITION - {axis_main}",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:beats.1.objective",
+    "data/sorties/refugee/town_port.json:beats.1.objective",
+    "data/sorties/refugee/town_small.json:beats.1.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6451,
+   "msgid": "JUMP MODE - COVER THE TOWN'S EDGE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_large.json:beats.1.key",
+    "data/sorties/refugee/town_small.json:beats.1.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6452,
+   "msgid": "THE PORT",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_port.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6453,
+   "msgid": "CIVILIANS: ~2,400",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_port.json:facts.1.en"
+   ],
+   "comment": "mission\nJapanese in the game: 避難民：約2400名"
+  },
+  {
+   "i": 6454,
+   "msgid": "EVACUATION: BY SEA - SHIPS FROM THE QUAY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_port.json:facts.2.en"
+   ],
+   "comment": "mission\nJapanese in the game: 避難：海路 - 岸壁から船で"
+  },
+  {
+   "i": 6455,
+   "msgid": "rf_b_town_port",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_port.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6456,
+   "msgid": "{town_name} - ~2,400 CIVILIANS - BY SEA",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_port.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6457,
+   "msgid": "{town_name}: THE PEOPLE COME OUT",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_port.json:briefing.0.do.0.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6458,
+   "msgid": "DOWN TO THE QUAY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_port.json:briefing.0.do.1.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6459,
+   "msgid": "THE SHIPS' WAY OUT",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_port.json:briefing.0.do.3.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6460,
+   "msgid": "~2,400 civilians walking down to the quay; ship after ship takes them off. No buses: the sea is the only way out. Every one counts",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_port.json:params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6461,
+   "msgid": "JUMP MODE - COVER THE WAY TO THE QUAY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_port.json:beats.1.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6462,
+   "msgid": "THE VILLAGE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_small.json:name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6463,
+   "msgid": "CIVILIANS: ~1,000",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_small.json:facts.1.en"
+   ],
+   "comment": "mission\nJapanese in the game: 避難民：約1000名"
+  },
+  {
+   "i": 6464,
+   "msgid": "rf_b_town_small",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_small.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6465,
+   "msgid": "{town_name} - ~1,000 CIVILIANS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_small.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6466,
+   "msgid": "~1,000 civilians, the buses and army trucks loading in the square; every one counts",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/refugee/town_small.json:params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6467,
+   "msgid": "EXIT: THE WALL FALLS. WITHDRAW SOUTH",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/exit_fallback.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 撤収：防潮壁陥落、南へ撤退"
+  },
+  {
+   "i": 6468,
+   "msgid": "THE CITY IS FALLING - ONE MORE MINUTE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/exit_fallback.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6469,
+   "msgid": "THE LAST CONVOYS ARE ON THE ROAD",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/exit_fallback.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6470,
+   "msgid": "WITHDRAW SOUTH",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/exit_fallback.json:beats.1.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6471,
+   "msgid": "FOLLOW TAKA-1 - DOWN THE EXPRESSWAY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/exit_fallback.json:beats.1.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6472,
+   "msgid": "RTB - THE REAR FARP",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/rtb_home.json:beats.0.objective",
+    "data/sorties/seawall/rtb_home.json:beats.1.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6473,
+   "msgid": "WITHDRAW - SHIOMI IS ABANDONED",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/rtb_home.json:beats.2.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6474,
+   "msgid": "FALL BACK - SHIOMI IS LOST",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/rtb_home.json:beats.3.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6475,
+   "msgid": "THE LAUNCH",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:stages.0.name",
+    "data/sorties/seawall/sortie.json:mission.steps.0"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6476,
+   "msgid": "SHIOMI",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:story.plan_labels.sw_city",
+    "data/sorties/zones/seawall.json:evac.large.name"
+   ],
+   "comment": "mission, place name\nJapanese in the game: 潮見"
+  },
+  {
+   "i": 6477,
+   "msgid": "THE BREACH",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:story.plan_labels.sw_breach",
+    "data/sorties/seawall/sortie.json:mission.steps.3",
+    "data/sorties/seawall/town_large.json:beats.3.marker_label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6478,
+   "msgid": "THE SEAWALL: hold the wall while Shiomi empties down the expressway.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:grades.C.desc",
+    "data/sorties/seawall/sortie.json:grades.B.desc",
+    "data/sorties/seawall/sortie.json:grades.A.desc",
+    "data/sorties/seawall/sortie.json:grades.S.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6479,
+   "msgid": "THE SURGE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.steps.2"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6480,
+   "msgid": "Rig trucks on the wall road behind the wall's east stretch: magazines, pintle rounds and propellant while the stock lasts. It won't last",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.params.2.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6481,
+   "msgid": "wall_0",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.0.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6482,
+   "msgid": "wall_0_ifv",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.1.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6483,
+   "msgid": "wall_1",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.2.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6484,
+   "msgid": "wall_1_ifv",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.3.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6485,
+   "msgid": "wall_2",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.4.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6486,
+   "msgid": "wall_2_ifv",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.5.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6487,
+   "msgid": "wall_3",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.6.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6488,
+   "msgid": "wall_3_ifv",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.7.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6489,
+   "msgid": "wall_4",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.8.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6490,
+   "msgid": "wall_4_ifv",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.9.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6491,
+   "msgid": "wall_5",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.10.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6492,
+   "msgid": "wall_5_ifv",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.11.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6493,
+   "msgid": "wall_6",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.12.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6494,
+   "msgid": "wall_6_ifv",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.13.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6495,
+   "msgid": "wall_7",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.14.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6496,
+   "msgid": "wall_7_ifv",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.15.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6497,
+   "msgid": "wall_8",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.16.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6498,
+   "msgid": "wall_8_ifv",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.17.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6499,
+   "msgid": "police_0",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.18.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6500,
+   "msgid": "police_1",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.19.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6501,
+   "msgid": "police_2",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.20.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6502,
+   "msgid": "police_3",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.21.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6503,
+   "msgid": "muster_jeeps",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:mission.allies.22.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6504,
+   "msgid": "role:town.wall",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/sortie.json:director.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6505,
+   "msgid": "THE LAUNCH TUBES",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/start_farp.json:name",
+    "data/sorties/zones/seawall.json:start.farp.name"
+   ],
+   "comment": "mission, place name"
+  },
+  {
+   "i": 6506,
+   "msgid": "START: THE EAST MOUNTAIN'S LAUNCH TUBES",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/start_farp.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 出撃：東山の射出口"
+  },
+  {
+   "i": 6507,
+   "msgid": "STAND BY IN THE TUBES",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/start_farp.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6508,
+   "msgid": "TO THE WALL",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/start_farp.json:beats.1.objective",
+    "data/sorties/seawall/start_hangar.json:beats.2.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6509,
+   "msgid": "FOLLOW TAKA-1 - NOE, FULL BOOST",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/start_farp.json:beats.1.key",
+    "data/sorties/seawall/start_hangar.json:beats.2.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6510,
+   "msgid": "START: THE EAST MOUNTAIN'S LAUNCH HANGAR",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/start_hangar.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 出撃：東山の発進格納庫"
+  },
+  {
+   "i": 6511,
+   "msgid": "STAND BY IN THE HANGAR",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/start_hangar.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6512,
+   "msgid": "WALK ONTO YOUR CATAPULT PLATES",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/start_hangar.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6513,
+   "msgid": "ON THE CATAPULT - STAND BY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/start_hangar.json:beats.1.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6514,
+   "msgid": "TOWN: SHIOMI",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:facts.0.en"
+   ],
+   "comment": "mission\nJapanese in the game: 対象：潮見"
+  },
+  {
+   "i": 6515,
+   "msgid": "CIVILIANS: ~15,000 IN TOWN",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:facts.1.en"
+   ],
+   "comment": "mission\nJapanese in the game: 市民：約15000名"
+  },
+  {
+   "i": 6516,
+   "msgid": "THE WALL HAS HELD EVERY LANDING SO FAR",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:facts.2.en"
+   ],
+   "comment": "mission\nJapanese in the game: 防潮壁はこれまで全ての上陸を退けた"
+  },
+  {
+   "i": 6517,
+   "msgid": "sw_b_town",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:briefing.0.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6518,
+   "msgid": "SHIOMI - ~15,000 CIVILIANS BEHIND THE WALL",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:briefing.0.title"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6519,
+   "msgid": "~15,000 civilians in Shiomi's underground shelters behind the wall; the buses and the expressway south are the way out if it ever comes to that",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6520,
+   "msgid": "ON TO THE WALL",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:beats.0.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6521,
+   "msgid": "FOLLOW TAKA-1 - LAND ON THE WALKWAY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6522,
+   "msgid": "HOLD THE WALL",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:beats.1.objective",
+    "data/sorties/seawall/town_large.json:beats.2.objective",
+    "data/sorties/zones/seawall.json:evac.large.names.hold_obj"
+   ],
+   "comment": "mission, place name"
+  },
+  {
+   "i": 6523,
+   "msgid": "GET BEHIND THE DESTROYER-CLASS",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:beats.1.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6524,
+   "msgid": "THEY'RE ALL COMING - HOLD",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:beats.2.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6525,
+   "msgid": "THEY'RE THROUGH - INTO THE CITY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:beats.3.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6526,
+   "msgid": "KEEP THEM OFF THE PEOPLE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/town_large.json:beats.3.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6527,
+   "msgid": "HEAVY LASER SIGNATURE REPORTED",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/strains.json:facts.heavy.en",
+    "data/sorties/strains.json:briefing.heavy.title"
+   ],
+   "comment": "mission\nJapanese in the game: 重光線級の反応あり"
+  },
+  {
+   "i": 6528,
+   "msgid": "FORT-CLASS SIGHTED",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/strains.json:facts.fort.en",
+    "data/sorties/strains.json:briefing.fort.title"
+   ],
+   "comment": "mission\nJapanese in the game: 要塞級の目撃情報"
+  },
+  {
+   "i": 6529,
+   "msgid": "sx_b_heavy",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/strains.json:briefing.heavy.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6530,
+   "msgid": "HEAVY LASER-CLASS (REPORTED)",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/strains.json:briefing.heavy.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6531,
+   "msgid": "sx_b_fort",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/strains.json:briefing.fort.line"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6532,
+   "msgid": "FORT-CLASS (SIGHTED)",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/strains.json:briefing.fort.label"
+   ],
+   "comment": "mission"
+  }
+ ]
+}

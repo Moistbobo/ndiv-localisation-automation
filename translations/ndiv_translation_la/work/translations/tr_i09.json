@@ -1,0 +1,2100 @@
+{
+ "batch": "i09",
+ "entries": [
+  {
+   "i": 4329,
+   "msgid": "The user-dropbox folder. Put MP3, OGG or WAV files in it; the game finds them while it runs.",
+   "translation": "Capsa usoris (dropbox). Pone in eam fasciculos MP3, OGG vel WAV; ludus eos invenit dum currit."
+  },
+  {
+   "i": 4330,
+   "msgid": "VOICE ACTING",
+   "translation": "VOCES"
+  },
+  {
+   "i": 4331,
+   "msgid": "Every voice line: the radio, the briefings, the story, the base, the PA. OFF: no voices at all, only their text.",
+   "translation": "Omnia quae voce dicuntur: radiophonia, praelocutiones, fabula, basis, PA. INACTIVUM: nullae voces omnino, solum textus eorum."
+  },
+  {
+   "i": 4332,
+   "msgid": "OFF (TEXT ONLY)",
+   "translation": "INACTIVUM (SOLUM TEXTUS)"
+  },
+  {
+   "i": 4333,
+   "msgid": "RADIO VOICES",
+   "translation": "VOCES RADIOPHONICAE"
+  },
+  {
+   "i": 4334,
+   "msgid": "Your wing and the other flights talking on the radio in a sortie. OFF: you read it instead; briefings, story scenes and the base keep their voices.",
+   "translation": "Ala tua et aliae turmae quae in excursione per radiophoniam loquuntur. INACTIVUM: pro eis tu legis; praelocutiones, scaenae fabulae et basis voces suas retinent."
+  },
+  {
+   "i": 4335,
+   "msgid": "OFF (NO VOICE ACTING)",
+   "translation": "INACTIVUM (SINE VOCIBUS)"
+  },
+  {
+   "i": 4336,
+   "msgid": "WINGMATE RADIO",
+   "translation": "VOCES CONTURMALIUM"
+  },
+  {
+   "i": 4337,
+   "msgid": "SILENT: the AI pilots in your own flight say nothing on the radio in a sortie, no voice and no text. They fly and fight as ever. Not in story missions or the simulator.",
+   "translation": "TACITUM: aviatores AI in turma tua per radiophoniam in excursione nihil dicunt, nec voce nec textu. Volant et pugnant ut semper. Non in missionibus fabulae neque in simulatore."
+  },
+  {
+   "i": 4338,
+   "msgid": "SILENT",
+   "translation": "TACITUM"
+  },
+  {
+   "i": 4339,
+   "msgid": "CP & OTHERS RADIO",
+   "translation": "VOCES CP ET ALIORUM"
+  },
+  {
+   "i": 4340,
+   "msgid": "SILENT: CP, the other flights and everyone else outside your own flight say nothing on the radio in a sortie, no voice and no text. Your orders still show on the objective. Not in story missions or the simulator.",
+   "translation": "TACITUM: CP, aliae turmae et omnes ceteri extra turmam tuam per radiophoniam in excursione nihil dicunt, nec voce nec textu. Iussa tua tamen apud propositum apparent. Non in missionibus fabulae neque in simulatore."
+  },
+  {
+   "i": 4341,
+   "msgid": "Your TSF's own computer calling out flight modes, warnings and damage. [%s] switches it in a sortie.",
+   "translation": "Computatrum proprium TSF tui modos volatus, monitus et damna nuntiat. [%s] id in excursione mutat."
+  },
+  {
+   "i": 4342,
+   "msgid": "MODE CALLOUTS IN 3RD PERSON",
+   "translation": "NUNTIATIONES MODORUM IN PERSONA TERTIA"
+  },
+  {
+   "i": 4343,
+   "msgid": "The system voice calling NOE, jump, walk and HAF mode in the third-person views too. The cockpit always has them.",
+   "translation": "Vox systematis quae NOE, saltum, gradum et modum HAF etiam in aspectibus personae tertiae nuntiat. Gubernaculum ea semper habet."
+  },
+  {
+   "i": 4344,
+   "msgid": "The language of the game's text; the voices stay as they are. A translation (a .po file) put in the user-dropbox folder beside the game shows up here.",
+   "translation": "Lingua textus ludi; voces sicut sunt manent. Versio (fasciculus .po) in capsam usoris iuxta ludum posita hic apparet."
+  },
+  {
+   "i": 4345,
+   "msgid": "SUBTITLES",
+   "translation": "SUBSCRIPTIONES"
+  },
+  {
+   "i": 4346,
+   "msgid": "The language the voice lines are written in on screen.",
+   "translation": "Lingua qua ea quae voce dicuntur in scaena scripta sunt."
+  },
+  {
+   "i": 4347,
+   "msgid": "The size of the HUD, the menus and the base's text. At 100% it grows with the window above 1080p, so it looks the same size at 4K. A small window may have no room for a bigger one.",
+   "translation": "Magnitudo HUD, mensarum et textus basis. Ad 100% cum fenestra supra 1080p crescit, ita ad 4K eadem magnitudine videtur. Fenestra parva locum magnitudini maiori non habere potest."
+  },
+  {
+   "i": 4348,
+   "msgid": "TSF MODEL",
+   "translation": "TYPUS TSF"
+  },
+  {
+   "i": 4349,
+   "msgid": "The machine you fly. The hangar's LOADOUT has it too, with its paint and weapons.",
+   "translation": "Machina in qua volas. SARCINA in hangar eam quoque continet, cum pictura et armis suis."
+  },
+  {
+   "i": 4350,
+   "msgid": "FLIGHT PLAN",
+   "translation": "PLANUM VOLATUS"
+  },
+  {
+   "i": 4351,
+   "msgid": "The briefed route: a green trail of chevrons in the world and a line on the minimap.",
+   "translation": "Cursus in praelocutione indicatus: series viridis chevronum in mundo et linea in tabula minuta."
+  },
+  {
+   "i": 4352,
+   "msgid": "Near your flight, the TSF can hold its place in the formation for you. [%s] locks on and off in a sortie.",
+   "translation": "Iuxta turmam tuam, TSF locum suum in formatione pro te tenere potest. [%s] id in excursione accendit et exstinguit."
+  },
+  {
+   "i": 4353,
+   "msgid": "STANDARD: let go of the keys and the TSF brakes itself. FOREFRONT: it coasts on and leans into its thrust. [%s] switches it in a sortie.",
+   "translation": "SOLITUM: claves dimitte et TSF se ipsum frenat. PRORSUM: porro vehitur et in propulsorium suum inclinatur. [%s] id in excursione mutat."
+  },
+  {
+   "i": 4354,
+   "msgid": "SWORD EXT CAMERA",
+   "translation": "CAMERA EXTERNA GLADII"
+  },
+  {
+   "i": 4355,
+   "msgid": "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [%s] takes EXT CAMERA ON and EXT CAMERA OFF.  Applies at once.",
+   "translation": "ACTIVUM: parva imago externa in ima parte scaenae, dum gladius promptus est. INACTIVUM (praetermissum): solum gubernaculum. In excursione, console TSF [%s] accipit EXT CAMERA ON et EXT CAMERA OFF.  Statim valet."
+  },
+  {
+   "i": 4356,
+   "msgid": "SWORD SOFT LOCK",
+   "translation": "CLAUSURA MOLLIS GLADII"
+  },
+  {
+   "i": 4357,
+   "msgid": "With the cut button held and the blade ready, the nearest BETA to your aim inside an Alt dash's reach is locked: the aim eases onto it and Alt + W dashes at it. OFF: no lock, the dash goes where the TSF faces.  Applies at once.",
+   "translation": "Tento punctorio caedendi et lamina parata, BETA proximum scopi tui quod intra ictum impetus Alt est clauditur: scopus sensim in id flectitur et Alt + W impetum in id facit. INACTIVUM: nulla clausura; impetus eo tendit quo TSF spectat.  Statim valet."
+  },
+  {
+   "i": 4358,
+   "msgid": "LOCK DASH CUT",
+   "translation": "CLAUSURA IMPETUS CAEDIS"
+  },
+  {
+   "i": 4359,
+   "msgid": "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes into the blade's reach. MANUAL: the dash takes you there and you let the button go yourself.  Applies at once.",
+   "translation": "AUTOMATICUM: post Alt + W in BETA clausum, caedes ipsa fit cum in ictum laminae pervenit. MANUALE: impetus te eo fert et tu deinde punctorium dimittis.  Statim valet."
+  },
+  {
+   "i": 4360,
+   "msgid": "MANUAL",
+   "translation": "MANUALE"
+  },
+  {
+   "i": 4361,
+   "msgid": "AIM ASSIST",
+   "translation": "AUXILIUM SCOPI"
+  },
+  {
+   "i": 4362,
+   "msgid": "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [%s] takes AIM ASSIST ON and AIM ASSIST OFF.  Applies at once.",
+   "translation": "Reticulo prope iuxta BETA posito, tormenta in id conveniunt. LEVE: aberratio minima adhuc ferit. MEDIUM: aberratio clara adhuc ferit. LARGUM: aberratio ampla, pro manubrio moderaminis lusorii. Globi tamen ut semper sparguntur. In excursione, console TSF [%s] accipit AUXILIUM SCOPI ON et AUXILIUM SCOPI OFF.  Statim valet."
+  },
+  {
+   "i": 4363,
+   "msgid": "CAUSALITY GLITCH",
+   "translation": "VITIUM CAUSALITATIS"
+  },
+  {
+   "i": 4364,
+   "msgid": "OFF: permadeath. A pilot who dies is gone, yours and your wingmates'. YOU ONLY, WINGMATES ONLY or EVERYONE: those who die in a mission are back alive at the base afterwards, and nobody can quite explain it. In multiplayer the host's setting counts, as it stood when the session was made.",
+   "translation": "INACTIVUM: mors permanens. Aviator qui moritur periit, sive tu sive aliquis e conturmalibus tuis. SOLUM TU, SOLUM CONTURMALES vel OMNES: qui in missione moriuntur postea in basi vivi redeunt, nec quisquam rem satis explicare potest. In lusoribus pluribus ratio hospitis valet, qualis erat cum sessio facta est."
+  },
+  {
+   "i": 4365,
+   "msgid": "%s (HOST)",
+   "translation": "%s (HOSPES)"
+  },
+  {
+   "i": 4366,
+   "msgid": "FLIGHT 2 SORTIES",
+   "translation": "EXCURSIONES TURMAE 2"
+  },
+  {
+   "i": 4367,
+   "msgid": "How often the other flight of your wing goes out on sorties of its own, after yours. The MISSION BOARD's FLIGHT 2 tab shows how they did. In multiplayer the host's setting counts.",
+   "translation": "Quam saepe altera turma alae tuae, post tuam, in suas excursiones exeat. In tabula missionum, scheda TURMAE 2 ostendit quomodo egerint. In lusoribus pluribus ratio hospitis valet."
+  },
+  {
+   "i": 4368,
+   "msgid": "FLIGHT 2: ASK ME FIRST",
+   "translation": "TURMA 2: PRIUS ME INTERROGA"
+  },
+  {
+   "i": 4369,
+   "msgid": "ON: you're asked before they go (SEND THEM / NOT THIS TIME on the FLIGHT 2 tab).",
+   "translation": "ON: antequam proficiscuntur rogaris (MITTE EOS / NON HOC TEMPORE in tabula TURMA 2)."
+  },
+  {
+   "i": 4370,
+   "msgid": "OTHER PLAYERS' DECALS",
+   "translation": "INSIGNIA ALIORUM LUSORUM"
+  },
+  {
+   "i": 4371,
+   "msgid": "The images other players have made for their TSFs. PRIVATE GAMES: shown in private and LAN games, hidden in games on the public server list. The built-in decals always show.",
+   "translation": "Imagines quas alii lusores suis TSF fecerunt. LUDI PRIVATI: monstrantur in ludis privatis et LAN, celantur in ludis qui in publica servitorum tabula sunt. Insignia insita semper monstrantur."
+  },
+  {
+   "i": 4372,
+   "msgid": "S RETRO POSE",
+   "translation": "S FORMA RETRO"
+  },
+  {
+   "i": 4373,
+   "msgid": "ON: thrusting backwards, the jump units swing round and brake with their main nozzles. OFF: the original pose, with small jets out of their tops. F-4, F-15 and Type-94.  Applies at once.",
+   "translation": "ON: retro propellens, unitates saltus convertuntur et fistulis principalibus frenant. OFF: forma originalis, cum parvis propulsoribus e summis earum emanantibus. F-4, F-15 et Type-94.  Statim valet."
+  },
+  {
+   "i": 4374,
+   "msgid": "OFF (ORIGINAL)",
+   "translation": "OFF (ORIGINALE)"
+  },
+  {
+   "i": 4375,
+   "msgid": "36 MM CASINGS",
+   "translation": "CAPSULAE 36 MM"
+  },
+  {
+   "i": 4376,
+   "msgid": "Spent cases flying from the 36 mm guns. The rounds are caseless in the lore, so it's OFF to start with. The 57 mm always throws its cases.  Applies at once.",
+   "translation": "Capsulae exhaustae e tormentis 36 mm volantes. In historia glandes capsulis carent, itaque initio OFF est. Tormentum 57 mm semper capsulas suas eicit.  Statim valet."
+  },
+  {
+   "i": 4377,
+   "msgid": "TSF TEXTURES",
+   "translation": "TEXTURAE TSF"
+  },
+  {
+   "i": 4378,
+   "msgid": "The wear, panel lines and grime on every TSF. OFF: flat paint.  Applies at once.",
+   "translation": "Detrimenta, lineae tabularum et sordes in omni TSF. OFF: color planus.  Statim valet."
+  },
+  {
+   "i": 4379,
+   "msgid": "Plug one in and it works: Xbox, PlayStation, Switch and most others. Found: %s.",
+   "translation": "Iunge unum et fungitur: Xbox, PlayStation, Switch et plerique alii. Inventum: %s."
+  },
+  {
+   "i": 4380,
+   "msgid": "AIM SPEED",
+   "translation": "CELERITAS SCOPI"
+  },
+  {
+   "i": 4381,
+   "msgid": "How fast the aiming stick turns you, 1 to 10. It slows by itself when you zoom in.",
+   "translation": "Quam celeriter clava scopandi te vertit, ab 1 ad 10. Sponte sua retardat cum propius aspicis."
+  },
+  {
+   "i": 4382,
+   "msgid": "INVERT AIM UP / DOWN",
+   "translation": "INVERTE SCOPI SURSUM / DEORSUM"
+  },
+  {
+   "i": 4383,
+   "msgid": "ON: pull the stick back to look up, as in an aircraft.",
+   "translation": "ON: clavum retrahe ut sursum spectes, sicut in aeroplano."
+  },
+  {
+   "i": 4384,
+   "msgid": "Which stick moves the TSF and which one aims.",
+   "translation": "Uter clava TSF moveat et uter scopet."
+  },
+  {
+   "i": 4385,
+   "msgid": "LEFT AIMS",
+   "translation": "SINISTER SCOPAT"
+  },
+  {
+   "i": 4386,
+   "msgid": "RIGHT AIMS",
+   "translation": "DEXTER SCOPAT"
+  },
+  {
+   "i": 4387,
+   "msgid": "STICK DEAD ZONE",
+   "translation": "ZONA MORTA CLAVI"
+  },
+  {
+   "i": 4388,
+   "msgid": "How far a stick moves before it counts. LARGE if yours drifts when you let go.",
+   "translation": "Quousque clava movetur antequam numeretur. MAGNA si tua sponte labitur cum eam dimittis."
+  },
+  {
+   "i": 4389,
+   "msgid": "Which button does what. The quick menu (%s) has every lesser switch, so they don't need one.",
+   "translation": "Quis bulla quid faciat. In indice celeri (%s) omnes minores functiones sunt, itaque iis bulla non opus est."
+  },
+  {
+   "i": 4390,
+   "msgid": "CHANGE",
+   "translation": "MUTA"
+  },
+  {
+   "i": 4391,
+   "msgid": "Set up OpenRouter, Ollama or another service and the characters in the base answer whatever you type. Without one they use their written lines. Kept on this PC only.",
+   "translation": "OpenRouter, Ollama aut alium servitium constitue, et personae in basi ad quodcumque scribis respondent. Sine eo lineis suis scriptis utuntur. In hoc PC solum servatur."
+  },
+  {
+   "i": 4392,
+   "msgid": "AI CHAT MODEL",
+   "translation": "EXEMPLAR COLLOQUII AI"
+  },
+  {
+   "i": 4393,
+   "msgid": "Which model plays the characters on your service (and for your guests, if you share it).",
+   "translation": "Quod exemplar personas agit in servitio tuo (et pro hospitibus tuis, si id communicas)."
+  },
+  {
+   "i": 4394,
+   "msgid": "SHARE AI CHAT",
+   "translation": "COMMUNICA COLLOQUIUM AI"
+  },
+  {
+   "i": 4395,
+   "msgid": "Guests without a key talk to the characters through yours. The key itself never leaves this PC.%s",
+   "translation": "Hospites clavi expertes cum personis per tuam clavem loquuntur. Ipsa clavis hoc PC numquam relinquit.%s"
+  },
+  {
+   "i": 4396,
+   "msgid": "  You have no key yet, so there's nothing to share.",
+   "translation": "  Nondum clavem habes, itaque nihil est quod communicetur."
+  },
+  {
+   "i": 4397,
+   "msgid": "SHIELD TORN AWAY - IT TOOK A FORT-CLASS STINGER",
+   "translation": "SCUTUM AVULSUM - ACULEUM CLASSIS CASTELLI ACCEPIT"
+  },
+  {
+   "i": 4398,
+   "msgid": "SHIELD RAM",
+   "translation": "SCUTI IMPULSUS"
+  },
+  {
+   "i": 4399,
+   "msgid": "SHIELD MELTED - IT TOOK A LASER STRIKE",
+   "translation": "SCUTUM LIQUEFACTUM - ICTUM LASERIS ACCEPIT"
+  },
+  {
+   "i": 4400,
+   "msgid": "PERFECT BLOCK",
+   "translation": "PARATA PERFECTA"
+  },
+  {
+   "i": 4401,
+   "msgid": "ROUND %d",
+   "translation": "CIRCULUS %d"
+  },
+  {
+   "i": 4402,
+   "msgid": "SIM: ARMS ONLY",
+   "translation": "SIM: ARMA TANTUM"
+  },
+  {
+   "i": 4403,
+   "msgid": "SIM HOLD",
+   "translation": "SIM TENET"
+  },
+  {
+   "i": 4404,
+   "msgid": "YOUR TEAM WINS",
+   "translation": "GREX TUUS VINCIT"
+  },
+  {
+   "i": 4405,
+   "msgid": "THE RED TEAM WINS",
+   "translation": "GREX RUBER VINCIT"
+  },
+  {
+   "i": 4406,
+   "msgid": "GLANCED OFF",
+   "translation": "DEFLEXIT"
+  },
+  {
+   "i": 4407,
+   "msgid": "HIT  %s  %s  %d %%",
+   "translation": "ICTUS  %s  %s  %d %%"
+  },
+  {
+   "i": 4408,
+   "msgid": "%s'S SHIELD  %d %%",
+   "translation": "%s SCUTUM  %d %%"
+  },
+  {
+   "i": 4409,
+   "msgid": "%s IS OUT",
+   "translation": "%s EXCIDIT"
+  },
+  {
+   "i": 4410,
+   "msgid": "SIM: YOU'RE OUT",
+   "translation": "SIM: EXCIDISTI"
+  },
+  {
+   "i": 4411,
+   "msgid": "MACHINE DISABLED",
+   "translation": "MACHINA DIRUTA"
+  },
+  {
+   "i": 4412,
+   "msgid": "LASER CEILING",
+   "translation": "LIMEN LASERIS"
+  },
+  {
+   "i": 4413,
+   "msgid": "LASERED",
+   "translation": "LASERE ICTUS"
+  },
+  {
+   "i": 4414,
+   "msgid": "YOUR CALL\n[8]  STAY AT KAGARI'S SHOULDER\n[9]  EAST SIDE WITH HAYABUSA",
+   "translation": "TUUM IUDICIUM\n[8]  AD LATUS KAGARI MANE\n[9]  IN PARTE ORIENTALI CUM HAYABUSA"
+  },
+  {
+   "i": 4415,
+   "msgid": "YOUR CALL\n[8]  COVER KAGARI\n[9]  COVER HAYABUSA ON THE EAST SIDE",
+   "translation": "TUUM IUDICIUM\n[8]  KAGARI TUERE\n[9]  HAYABUSA IN PARTE ORIENTALI TUERE"
+  },
+  {
+   "i": 4416,
+   "msgid": "EAST SIDE",
+   "translation": "PARS ORIENTALIS"
+  },
+  {
+   "i": 4417,
+   "msgid": "HOLD THE START LINE",
+   "translation": "LINEAM INITII TENE"
+  },
+  {
+   "i": 4418,
+   "msgid": "ROUND %d OF 2",
+   "translation": "CIRCULUS %d EX 2"
+  },
+  {
+   "i": 4419,
+   "msgid": "STILL STANDING:  YOUR TEAM %d   -   RED TEAM %d",
+   "translation": "ADHUC STANT:  TURMA TUA %d   -   TURMA RUBRA %d"
+  },
+  {
+   "i": 4420,
+   "msgid": "YOUR KILLS: %d",
+   "translation": "INTERFECTI TUI: %d"
+  },
+  {
+   "i": 4421,
+   "msgid": "ROUNDS:  YOU %d  -  %d  THEM",
+   "translation": "CIRCULI:  TU %d  -  %d  ILLI"
+  },
+  {
+   "i": 4422,
+   "msgid": "%s WINS THE ROUND",
+   "translation": "%s CIRCULUM VINCIT"
+  },
+  {
+   "i": 4423,
+   "msgid": "SIMULATOR ROUND %d  -  STAND BY",
+   "translation": "SIMULATOR CIRCULUS %d  -  PRAESTOLARE"
+  },
+  {
+   "i": 4424,
+   "msgid": "YOU'RE OUT",
+   "translation": "EXCIDISTI"
+  },
+  {
+   "i": 4425,
+   "msgid": "TORSO  %d %%%s%s",
+   "translation": "TRUNCUS  %d %%%s%s"
+  },
+  {
+   "i": 4426,
+   "msgid": "   SHIELD %d %%",
+   "translation": "   SCUTUM %d %%"
+  },
+  {
+   "i": 4427,
+   "msgid": "SOLDIER IN: %s's scream cut dead",
+   "translation": "MILES IN: clamor %s subito praecisus"
+  },
+  {
+   "i": 4428,
+   "msgid": "SOLDIER IN: %s pulled into its mouth, scream sent: %s",
+   "translation": "MILES IN: %s in os eius rapitur, clamor transmissus: %s"
+  },
+  {
+   "i": 4429,
+   "msgid": "DATALINK - %s  CKPT CAM",
+   "translation": "DATALINK - %s  CKPT CAM"
+  },
+  {
+   "i": 4430,
+   "msgid": "CAM2 INT  %02d:%05.2f",
+   "translation": "CAM2 INT  %02d:%05.2f"
+  },
+  {
+   "i": 4431,
+   "msgid": "HATCH OPEN - COCKPIT BREACH",
+   "translation": "OPERACULUM APERTUM - GUBERNACULUM RUPTUM"
+  },
+  {
+   "i": 4432,
+   "msgid": "CAPT. KURENAI'S TSF DAMAGED - %d%%",
+   "translation": "CENT. KURENAI TSF LAESUM - %d%%"
+  },
+  {
+   "i": 4433,
+   "msgid": "RECALLED BY CAPT. KURENAI",
+   "translation": "REVOCATIO A CENT. KURENAI"
+  },
+  {
+   "i": 4434,
+   "msgid": "RECALLED: CAPT. KURENAI'S TSF DAMAGED",
+   "translation": "REVOCATIO: TSF CENT. KURENAI LAESUM"
+  },
+  {
+   "i": 4435,
+   "msgid": "EARLY RTB: CAPT. KURENAI'S TSF DAMAGED",
+   "translation": "RTB MATURUM: TSF CENT. KURENAI LAESUM"
+  },
+  {
+   "i": 4436,
+   "msgid": "CAPT. KURENAI ORDERS THE RECALL - RTB",
+   "translation": "CENT. KURENAI REVOCATIONEM IMPERAT - RTB"
+  },
+  {
+   "i": 4437,
+   "msgid": "RECALLED",
+   "translation": "REVOCATIO"
+  },
+  {
+   "i": 4438,
+   "msgid": " (early RTB)",
+   "translation": " (RTB maturum)"
+  },
+  {
+   "i": 4439,
+   "msgid": "BENDING",
+   "translation": "FLECTENS"
+  },
+  {
+   "i": 4440,
+   "msgid": ", KU hurt",
+   "translation": ", KU laesa"
+  },
+  {
+   "i": 4441,
+   "msgid": "%d chatter lines said; fight silences of 10 s+: %d, the longest %.1f s",
+   "translation": "%d lineae garrulitatis dictae; silentia pugnae 10 s+: %d, longissimum %.1f s"
+  },
+  {
+   "i": 4442,
+   "msgid": "Only the sortie leader can cancel.\n出撃の中止は編隊長のみ可能。",
+   "translation": "Solus dux excursionis abrogare potest.\n出撃の中止は編隊長のみ可能。"
+  },
+  {
+   "i": 4443,
+   "msgid": "Only the sortie leader (%s) or the host can cancel.",
+   "translation": "Solus dux excursionis (%s) aut hospes abrogare potest."
+  },
+  {
+   "i": 4444,
+   "msgid": "Story missions are host only: you stay in the lobby for this one.\nストーリーはホスト専用。",
+   "translation": "Missiones fabulae soli hospiti sunt: in hac in vestibulo manes.\nストーリーはホスト専用。"
+  },
+  {
+   "i": 4445,
+   "msgid": "(Co-op sorties need the host aboard: I'm flying this one alone.)",
+   "translation": "(Excursiones consociatae praesentiam hospitis requirunt: hanc sine comitibus ago.)"
+  },
+  {
+   "i": 4446,
+   "msgid": "This sortie isn't set up for this map yet",
+   "translation": "Haec excursio ad hanc tabulam nondum parata est"
+  },
+  {
+   "i": 4447,
+   "msgid": "No CULLING OPERATION places on this map yet",
+   "translation": "Nondum sunt loca CULLING OPERATION in hac tabula"
+  },
+  {
+   "i": 4448,
+   "msgid": "No SEARCH AND DESTROY places on this map yet",
+   "translation": "Nondum sunt loca SEARCH AND DESTROY in hac tabula"
+  },
+  {
+   "i": 4449,
+   "msgid": "THE ALTERNATE",
+   "translation": "ITER ALTERNUM"
+  },
+  {
+   "i": 4450,
+   "msgid": "THE LINE",
+   "translation": "LINEA"
+  },
+  {
+   "i": 4451,
+   "msgid": "%s POST",
+   "translation": "%s STATIO"
+  },
+  {
+   "i": 4452,
+   "msgid": "THE POST",
+   "translation": "STATIO"
+  },
+  {
+   "i": 4453,
+   "msgid": "THE FARP",
+   "translation": "FARP"
+  },
+  {
+   "i": 4454,
+   "msgid": "ROUTE A",
+   "translation": "ITER A"
+  },
+  {
+   "i": 4455,
+   "msgid": "ROUTE B",
+   "translation": "ITER B"
+  },
+  {
+   "i": 4456,
+   "msgid": "ROUTE C",
+   "translation": "ITER C"
+  },
+  {
+   "i": 4457,
+   "msgid": "THE FLANK",
+   "translation": "LATUS"
+  },
+  {
+   "i": 4458,
+   "msgid": "THREAT ESTIMATE",
+   "translation": "AESTIMATIO PERICULI"
+  },
+  {
+   "i": 4459,
+   "msgid": "BETA GROUP %d",
+   "translation": "GREX BETA %d"
+  },
+  {
+   "i": 4460,
+   "msgid": "LASER-CLASS GROUP",
+   "translation": "GREX CLASSIS LASERIS"
+  },
+  {
+   "i": 4461,
+   "msgid": "THE CUT-OFF UNIT",
+   "translation": "UNITAS INTERCLUSA"
+  },
+  {
+   "i": 4462,
+   "msgid": "THE POSITION",
+   "translation": "POSITIO"
+  },
+  {
+   "i": 4463,
+   "msgid": "BREACH: %s",
+   "translation": "RUPTURA: %s"
+  },
+  {
+   "i": 4464,
+   "msgid": "SECTOR %s",
+   "translation": "SECTOR %s"
+  },
+  {
+   "i": 4465,
+   "msgid": "PACK %d%s",
+   "translation": "CATERVA %d%s"
+  },
+  {
+   "i": 4466,
+   "msgid": " (LARGE)",
+   "translation": " (MAGNA)"
+  },
+  {
+   "i": 4467,
+   "msgid": "LASER-CLASS CLUSTER",
+   "translation": "CUMULUS CLASSIS LASERIS"
+  },
+  {
+   "i": 4468,
+   "msgid": "DROPPED LASER-CLASS",
+   "translation": "CLASSIS LASERIS DEMISSA"
+  },
+  {
+   "i": 4469,
+   "msgid": "THE HORDE",
+   "translation": "MULTITUDO"
+  },
+  {
+   "i": 4470,
+   "msgid": "HORDE'S LASER-CLASS",
+   "translation": "CLASSIS LASERIS MULTITUDINIS"
+  },
+  {
+   "i": 4471,
+   "msgid": "BETA HERD",
+   "translation": "GREX BETA"
+  },
+  {
+   "i": 4472,
+   "msgid": "THE FIREBASE",
+   "translation": "BASIS TORMENTORUM"
+  },
+  {
+   "i": 4473,
+   "msgid": "DESTROYER-CLASS WALL",
+   "translation": "MURUS CLASSIS DESTRUCTORIS"
+  },
+  {
+   "i": 4474,
+   "msgid": "THE HERD ON THE PLATOON",
+   "translation": "GREX IN MANIPULUM"
+  },
+  {
+   "i": 4475,
+   "msgid": "THE PLATOON",
+   "translation": "MANIPULUS"
+  },
+  {
+   "i": 4476,
+   "msgid": "role:nest.",
+   "translation": "role:nest."
+  },
+  {
+   "i": 4477,
+   "msgid": "%s: the marker (%s) isn't where the SL goes (%s)",
+   "translation": "%s: the marker (%s) isn't where the SL goes (%s)"
+  },
+  {
+   "i": 4478,
+   "msgid": "%s -> %s: the flight's taken to %s, then held at %s (the SL turns back)",
+   "translation": "%s -> %s: the flight's taken to %s, then held at %s (the SL turns back)"
+  },
+  {
+   "i": 4479,
+   "msgid": "%s -> %s: the route doubles back %.0f° at %s (in from %s, out to %s)",
+   "translation": "%s -> %s: the route doubles back %.0f° at %s (in from %s, out to %s)"
+  },
+  {
+   "i": 4480,
+   "msgid": "%s (no guns) but the mission has a supply drop (resupply.drop)",
+   "translation": "%s (no guns) but the mission has a supply drop (resupply.drop)"
+  },
+  {
+   "i": 4481,
+   "msgid": "%s (no guns) but %s mentions %ss: ...%s...",
+   "translation": "%s (no guns) but %s mentions %ss: ...%s..."
+  },
+  {
+   "i": 4482,
+   "msgid": "a place name not filled in ({...})",
+   "translation": "a place name not filled in ({...})"
+  },
+  {
+   "i": 4483,
+   "msgid": "fire plan: no approach / battery for the ETA",
+   "translation": "fire plan: no approach / battery for the ETA"
+  },
+  {
+   "i": 4484,
+   "msgid": "CP's window call (st_sj_cp_window) is in play: the window is the SL's",
+   "translation": "CP's window call (st_sj_cp_window) is in play: the window is the SL's"
+  },
+  {
+   "i": 4485,
+   "msgid": "no RTB wind-down (the 'winddown' cue)",
+   "translation": "no RTB wind-down (the 'winddown' cue)"
+  },
+  {
+   "i": 4486,
+   "msgid": "BETA GROUP",
+   "translation": "GREX BETA"
+  },
+  {
+   "i": 4487,
+   "msgid": "%s FOUND",
+   "translation": "%s REPERTUM"
+  },
+  {
+   "i": 4488,
+   "msgid": "%s HIT",
+   "translation": "%s ICTUM"
+  },
+  {
+   "i": 4489,
+   "msgid": "SEARCH",
+   "translation": "INDAGATIO"
+  },
+  {
+   "i": 4490,
+   "msgid": "SEARCH AND DESTROY - %d GROUP%s LOOSE",
+   "translation": "SEARCH AND DESTROY - %d GREX%s PASSIM"
+  },
+  {
+   "i": 4491,
+   "msgid": "CULLING OPERATION - %d PACK%s LEFT",
+   "translation": "OPERATIO CAEDIS - %d GREX%s SUPERSUNT"
+  },
+  {
+   "i": 4492,
+   "msgid": "%s - %d LASER-CLASS GROUP%s LEFT",
+   "translation": "%s - %d CATERVA%s CLASSIS LASERIS SUPERSUNT"
+  },
+  {
+   "i": 4493,
+   "msgid": "THE HORDE'S LASER-CLASS",
+   "translation": "CLASSIS LASERIS MULTITUDINIS"
+  },
+  {
+   "i": 4494,
+   "msgid": "THE SCREEN",
+   "translation": "VELUM"
+  },
+  {
+   "i": 4495,
+   "msgid": "FOLLOW THE LEAD - OR SPLIT OFF AND SEARCH ON YOUR OWN",
+   "translation": "SEQUERE DUCEM TURMAE - AUT DISCEDE ET QUAERE PER TE"
+  },
+  {
+   "i": 4496,
+   "msgid": "DESTROY %s - IT'S HEADING FOR %s",
+   "translation": "DELE %s - PETIT %s"
+  },
+  {
+   "i": 4497,
+   "msgid": "JUMP MODE IN - KILL IT BEFORE IT GETS THERE",
+   "translation": "MODO SALTUS INGREDERE - INTERFICE ID ANTEQUAM ADVENIAT"
+  },
+  {
+   "i": 4498,
+   "msgid": "CULL %s - %d LEFT",
+   "translation": "EXSTIRPA %s - %d SUPERSUNT"
+  },
+  {
+   "i": 4499,
+   "msgid": "LASER-CLASS - STAY LOW",
+   "translation": "CLASSIS LASERIS - MANE INFRA"
+  },
+  {
+   "i": 4500,
+   "msgid": "FIGHT ON FOOT - SAVE PROPELLANT",
+   "translation": "PUGNA PEDIBUS - SERVA PROPULSORIUM"
+  },
+  {
+   "i": 4501,
+   "msgid": "AN ARMY UNIT IS CUT OFF - THIS HERD FIRST, THEN BACK TO THE REST",
+   "translation": "UNITAS EXERCITUS INTERCLUSA EST - HUNC GREGEM PRIUS, DEINDE AD CETEROS REDI"
+  },
+  {
+   "i": 4502,
+   "msgid": "SHIDEN FLIGHT IS IN TROUBLE ON THIS HERD - HELP THEM",
+   "translation": "TURMA SHIDEN IN HOC GREGE LABORAT - ILLIS SUCCURRE"
+  },
+  {
+   "i": 4503,
+   "msgid": "THE WALL IS MARCHING ON %s - HIT IT FROM BEHIND",
+   "translation": "MURUS %s PETIT - A TERGO EUM FERI"
+  },
+  {
+   "i": 4504,
+   "msgid": "KILL THE %s - %d LEFT",
+   "translation": "INTERFICE %s - %d SUPERSUNT"
+  },
+  {
+   "i": 4505,
+   "msgid": "INSIDE THE HORDE - IN, KILL THEM, OUT",
+   "translation": "IN MULTITUDINE - INTRA, EA INTERFICE, EXI"
+  },
+  {
+   "i": 4506,
+   "msgid": "STAY LOW - GO IN UNDER THEIR LINE",
+   "translation": "MANE INFRA - SUB LINEAM INGREDERE"
+  },
+  {
+   "i": 4507,
+   "msgid": "THE CONVOY",
+   "translation": "COMMEATUS"
+  },
+  {
+   "i": 4508,
+   "msgid": "ESCORT THE CONVOY OFF THE ROAD",
+   "translation": "COMITARE COMMEATUM EXTRA VIAM"
+  },
+  {
+   "i": 4509,
+   "msgid": "FOLLOW THE LEAD - STAY WITH THE BUSES",
+   "translation": "SEQUERE DUCEM TURMAE - MANE CUM VEHICULIS"
+  },
+  {
+   "i": 4510,
+   "msgid": "REPORTED CONTACT",
+   "translation": "CONTACTUS NUNTIATUS"
+  },
+  {
+   "i": 4511,
+   "msgid": "RECON REPORT",
+   "translation": "NUNTIUS EXPLORATORIUS"
+  },
+  {
+   "i": 4512,
+   "msgid": "SEISMIC CONTACT",
+   "translation": "CONTACTUS SEISMICUS"
+  },
+  {
+   "i": 4513,
+   "msgid": "SWEEP %s",
+   "translation": "PERLUSTRA %s"
+  },
+  {
+   "i": 4514,
+   "msgid": "ON FOOT - GET TO %s",
+   "translation": "PEDIBUS - AD %s PERVENI"
+  },
+  {
+   "i": 4515,
+   "msgid": "KEEP OUT OF THE HERDS' SIGHT - THE ARMY'S VEHICLES THERE WILL PICK YOU UP",
+   "translation": "VITA NE IN CONSPECTUM GREGUM VENIAS - VEHICULA EXERCITUS IBI TE EXCIPIENT"
+  },
+  {
+   "i": 4516,
+   "msgid": "THE FLIGHT FIGHTS ON WITHOUT YOU",
+   "translation": "TURMA SINE TE PORRO PUGNAT"
+  },
+  {
+   "i": 4517,
+   "msgid": "FUEL TANK",
+   "translation": "CISTA FOMENTI"
+  },
+  {
+   "i": 4518,
+   "msgid": "SUPPLY DROP",
+   "translation": "DEMISSIO COPIARUM"
+  },
+  {
+   "i": 4519,
+   "msgid": "RESUPPLY STOP - REFUEL AND REARM",
+   "translation": "STATIO NOVAE COPIAE - FOMENTUM ET ARMA REFICE"
+  },
+  {
+   "i": 4520,
+   "msgid": "LAND BY THE FUEL TANK AND STAND STILL - ITS ARM COUPLES ON",
+   "translation": "AD CISTAM FOMENTI DESCENDE ET SINE MOTU MANE - BRACHIUM EIUS CONIUNGITUR"
+  },
+  {
+   "i": 4521,
+   "msgid": "THE DROP'S ON ITS WAY - FORM ON THE LEAD",
+   "translation": "DEMISSIO IN VIA EST - AD DUCEM TURMAE TE CONGREGA"
+  },
+  {
+   "i": 4522,
+   "msgid": "CANISTERS: STAND BY ONE, IT OPENS FOR YOU",
+   "translation": "CANISTRA: UNUM PRAESTOLARE, TIBI APERITUR"
+  },
+  {
+   "i": 4523,
+   "msgid": "%s - HIT",
+   "translation": "%s - ICTUS"
+  },
+  {
+   "i": 4524,
+   "msgid": "CONTACT REPORT",
+   "translation": "RELATIO CONTACTUS"
+  },
+  {
+   "i": 4525,
+   "msgid": "%d TARGET%s HIT",
+   "translation": "%d SCOPUS%s ICTUS"
+  },
+  {
+   "i": 4526,
+   "msgid": "RECALLED - %d PACK%s LEFT",
+   "translation": "REVOCATIO - %d GREX%s SUPERSUNT"
+  },
+  {
+   "i": 4527,
+   "msgid": "RECALLED - %d GROUP%s STILL LOOSE",
+   "translation": "REVOCATIO - %d CATERVA%s ADHUC PASSIM"
+  },
+  {
+   "i": 4528,
+   "msgid": "BETA GROUPS DESTROYED: %d OF %d",
+   "translation": "BETA CATERVAE DELETAE: %d EX %d"
+  },
+  {
+   "i": 4529,
+   "msgid": "HELD",
+   "translation": "TENTUM"
+  },
+  {
+   "i": 4530,
+   "msgid": "HERDS CULLED: %d OF %d - BETA KILLED: %d%s",
+   "translation": "GREGES CAESI: %d EX %d - BETA INTERFECTA: %d%s"
+  },
+  {
+   "i": 4531,
+   "msgid": "PACKS CULLED: %d OF %d",
+   "translation": "AGMINA CAESA: %d EX %d"
+  },
+  {
+   "i": 4532,
+   "msgid": " - HIT: %s",
+   "translation": " - ICTUS: %s"
+  },
+  {
+   "i": 4533,
+   "msgid": " (~%d CIVILIANS AND SOLDIERS KILLED)",
+   "translation": " (~%d CIVES ET MILITES CAESI)"
+  },
+  {
+   "i": 4534,
+   "msgid": " - NOTHING BEHIND THE LINE WAS HIT",
+   "translation": " - NIHIL POST LINEAM ICTUM EST"
+  },
+  {
+   "i": 4535,
+   "msgid": "+%d COMMISSARY CREDITS: base %d",
+   "translation": "+%d CREDITA ANNONARIA: fundamentum %d"
+  },
+  {
+   "i": 4536,
+   "msgid": "HGRID z %6.0f:",
+   "translation": "HGRID z %6.0f:"
+  },
+  {
+   "i": 4537,
+   "msgid": "%s  -  OBJECTIVE",
+   "translation": "%s  -  PROPOSITUM"
+  },
+  {
+   "i": 4538,
+   "msgid": "MISSION OVER",
+   "translation": "MISSIO FINITA"
+  },
+  {
+   "i": 4539,
+   "msgid": "  %s %.0f m/s agl %.0f",
+   "translation": "  %s %.0f m/s agl %.0f"
+  },
+  {
+   "i": 4540,
+   "msgid": "  %s %.0f m/s yaw %.0f travel %s post %s",
+   "translation": "  %s %.0f m/s yaw %.0f travel %s post %s"
+  },
+  {
+   "i": 4541,
+   "msgid": "TIME  %d:%02d",
+   "translation": "TEMPUS  %d:%02d"
+  },
+  {
+   "i": 4542,
+   "msgid": "HOLD FIRE",
+   "translation": "IGNEM TENE"
+  },
+  {
+   "i": 4543,
+   "msgid": "OPEN FIRE",
+   "translation": "IGNEM APERI"
+  },
+  {
+   "i": 4544,
+   "msgid": "SAFETIES ON  安全装置",
+   "translation": "TUTELAE CLAUSAE  安全装置"
+  },
+  {
+   "i": 4545,
+   "msgid": "SAFETIES OFF - ARMED  安全装置解除",
+   "translation": "TUTELAE SOLUTAE - ARMATA  安全装置解除"
+  },
+  {
+   "i": 4546,
+   "msgid": "%s %.0fm agl %.1f",
+   "translation": "%s %.0fm agl %.1f"
+  },
+  {
+   "i": 4547,
+   "msgid": "SLAVE CONTROL RELEASED - %s AHEAD",
+   "translation": "IMPERIUM SERVUM SOLUTUM - %s ANTE"
+  },
+  {
+   "i": 4548,
+   "msgid": "ORDERS COMING IN",
+   "translation": "IUSSA ADVENIUNT"
+  },
+  {
+   "i": 4549,
+   "msgid": "EASING IN: THE LEG ENDS HERE",
+   "translation": "LENITER ACCEDENS: HAEC PARS HIC FINITUR"
+  },
+  {
+   "i": 4550,
+   "msgid": "TURNING IN",
+   "translation": "IN CURSUM VERTENS"
+  },
+  {
+   "i": 4551,
+   "msgid": "HOLDING OFF THE HERD",
+   "translation": "GREGEM ARCENS"
+  },
+  {
+   "i": 4552,
+   "msgid": "HOLDING SHORT OF THE TARGET",
+   "translation": "CITRA SCOPUM SUBSISTENS"
+  },
+  {
+   "i": 4553,
+   "msgid": "HOLDING SHORT: ORDERS STILL COMING",
+   "translation": "CITRA SUBSISTENS: IUSSA ADHUC VENIUNT"
+  },
+  {
+   "i": 4554,
+   "msgid": "WAITING ON ",
+   "translation": "EXSPECTANS "
+  },
+  {
+   "i": 4555,
+   "msgid": "HOLDING POSITION",
+   "translation": "LOCUM TENENS"
+  },
+  {
+   "i": 4556,
+   "msgid": "ON THE LEGS: INTO THE FIGHT",
+   "translation": "IN CURSIBUS: IN PUGNAM"
+  },
+  {
+   "i": 4557,
+   "msgid": "WAITING FOR YOU TO CATCH UP",
+   "translation": "EXSPECTANS DUM ADSEQUERIS"
+  },
+  {
+   "i": 4558,
+   "msgid": "%s   ALT %d m",
+   "translation": "%s   ALT %d m"
+  },
+  {
+   "i": 4559,
+   "msgid": "LEAD",
+   "translation": "DUX"
+  },
+  {
+   "i": 4560,
+   "msgid": "FOLLOW [A-Z0-9]+-1",
+   "translation": "FOLLOW [A-Z0-9]+-1"
+  },
+  {
+   "i": 4561,
+   "msgid": "HOLD ON [A-Z0-9]+-1",
+   "translation": "HOLD ON [A-Z0-9]+-1"
+  },
+  {
+   "i": 4562,
+   "msgid": "DEPOT DETONATION",
+   "translation": "DETONATIO HORREI"
+  },
+  {
+   "i": 4563,
+   "msgid": "Four's down (no time)",
+   "translation": "Four cecidit (tempus deest)"
+  },
+  {
+   "i": 4564,
+   "msgid": "IN VIEW",
+   "translation": "IN CONSPECTU"
+  },
+  {
+   "i": 4565,
+   "msgid": "Four disabled",
+   "translation": "Four impedita"
+  },
+  {
+   "i": 4566,
+   "msgid": "RECOVERED",
+   "translation": "RECEPTA"
+  },
+  {
+   "i": 4567,
+   "msgid": "PICKED UP BY %s",
+   "translation": "A %s RECEPTA"
+  },
+  {
+   "i": 4568,
+   "msgid": "SLAVE CONTROL - %s",
+   "translation": "IMPERIUM SERVUM - %s"
+  },
+  {
+   "i": 4569,
+   "msgid": "HOTARU 01",
+   "translation": "HOTARU 01"
+  },
+  {
+   "i": 4570,
+   "msgid": "THE WING HOLDS OVER YOU TILL THE RECOVERY TEAM ARRIVES",
+   "translation": "ALA SUPER TE MANET DUM MANUS RECUPERATIONIS ADVENIAT"
+  },
+  {
+   "i": 4571,
+   "msgid": "RED LINE %.1f KM  -  THINNED %d/%d%%",
+   "translation": "LINEA RUBRA %.1f KM  -  ATTENUATA %d/%d%%"
+  },
+  {
+   "i": 4572,
+   "msgid": "CEILMAP z %5d:",
+   "translation": "TABULA TECTI z %5d:"
+  },
+  {
+   "i": 4573,
+   "msgid": "the Laser-class point moved",
+   "translation": "punctum Classis Laseris motum est"
+  },
+  {
+   "i": 4574,
+   "msgid": "ON YOUR POST - %d m TO GO",
+   "translation": "AD STATIONEM TUAM - %d m RESTANT"
+  },
+  {
+   "i": 4575,
+   "msgid": "RTB ALONE - BASE",
+   "translation": "RTB SOLO ITINERE - BASIS"
+  },
+  {
+   "i": 4576,
+   "msgid": "   LASER %d",
+   "translation": "   LASER %d"
+  },
+  {
+   "i": 4577,
+   "msgid": "THE PACKS: the next group, %d Laser-class: the %s",
+   "translation": "GREGES: grex proximus, %d Classis Laseris: %s"
+  },
+  {
+   "i": 4578,
+   "msgid": "KILL ORDER: 6 > 0 > 0, THEN 1 STRIKE / 2 GRIND",
+   "translation": "ORDO NECIS: 6 > 0 > 0, DEINDE 1 PERCUSSIO / 2 TRITURA"
+  },
+  {
+   "i": 4579,
+   "msgid": "%s %s(%+.0f, %+.0f) agl %.0f",
+   "translation": "%s %s(%+.0f, %+.0f) agl %.0f"
+  },
+  {
+   "i": 4580,
+   "msgid": "SHIELD ",
+   "translation": "CLIPEUS "
+  },
+  {
+   "i": 4581,
+   "msgid": "THE PACKS: %d Laser-class in this group, %d BETA round them",
+   "translation": "GREGES: %d Classis Laseris in hoc grege, %d BETA circa ea"
+  },
+  {
+   "i": 4582,
+   "msgid": "THE PACKS: the flight's next is a group of %d",
+   "translation": "GREGES: proximus turmae est grex ex %d"
+  },
+  {
+   "i": 4583,
+   "msgid": "STRIKE: NOE RUNS OVER THEM - SHOOT THE LASER-CLASS ON THE PASS",
+   "translation": "PERCUSSIO: NOE SUPER EOS VOLAT - CLASSEM LASERIS IN TRANSITU DEICE"
+  },
+  {
+   "i": 4584,
+   "msgid": "GRIND: JUMP MODE, LOW - PUSH IN WITH THE FLIGHT, KILL WHAT CLOSES",
+   "translation": "TRITURA: MODUS SALTUS, HUMILI ALTITUDINE - CUM TURMA INGREDE, QUOD APPROPINQUAT INTERFICE"
+  },
+  {
+   "i": 4585,
+   "msgid": "DATALINK - ",
+   "translation": "NEXUS DATORUM - "
+  },
+  {
+   "i": 4586,
+   "msgid": "GRINDING: PUSHING IN",
+   "translation": "TRITURA: INGREDIMUR"
+  },
+  {
+   "i": 4587,
+   "msgid": "ORBITING: BETA AT THE LANDING",
+   "translation": "IN ORBITA: BETA AD DESCENSIONEM"
+  },
+  {
+   "i": 4588,
+   "msgid": "ORBITING: WAITING AT SPEED",
+   "translation": "IN ORBITA: MANEMUS IN VELOCITATE"
+  },
+  {
+   "i": 4589,
+   "msgid": "DEPART",
+   "translation": "PROFICISCERE"
+  },
+  {
+   "i": 4590,
+   "msgid": "ALT LZ",
+   "translation": "LZ ALTERNA"
+  },
+  {
+   "i": 4591,
+   "msgid": "LASERS",
+   "translation": "CLASSES LASERIS"
+  },
+  {
+   "i": 4592,
+   "msgid": "SAFE LINE",
+   "translation": "LINEA TUTA"
+  },
+  {
+   "i": 4593,
+   "msgid": "%s %.0f m off, %.0f m up",
+   "translation": "%s %.0f m ad latus, %.0f m supra"
+  },
+  {
+   "i": 4594,
+   "msgid": "DANGER CLOSE - SOUTH OF THE EXTRACTION POINT, NOW",
+   "translation": "PERICULUM PROPINQUUM - AD MERIDIEM PUNCTI EVACUATIONIS, NUNC"
+  },
+  {
+   "i": 4595,
+   "msgid": "the job's Laser-class down",
+   "translation": "Classis Laseris operis deiecta"
+  },
+  {
+   "i": 4596,
+   "msgid": "the arty beat (no ETA call before it)",
+   "translation": "momentum tormentorum (sine nota ETA antea)"
+  },
+  {
+   "i": 4597,
+   "msgid": "%s %.1f KM OUT",
+   "translation": "%s %.1f KM DISTAT"
+  },
+  {
+   "i": 4598,
+   "msgid": "LASER CEILING DOWN TO %d M",
+   "translation": "TECTUM LASER AD %d M DEMISSUM"
+  },
+  {
+   "i": 4599,
+   "msgid": "%d segments under %.0f %%",
+   "translation": "%d segmenta sub %.0f %%"
+  },
+  {
+   "i": 4600,
+   "msgid": "%.0f s after",
+   "translation": "%.0f s post"
+  },
+  {
+   "i": 4601,
+   "msgid": "  %s %s prop %.0f ammo %.0f%% %.0f m",
+   "translation": "  %s %s propulsorium %.0f munitio %.0f%% %.0f m"
+  },
+  {
+   "i": 4602,
+   "msgid": "LASER-CLASS x%d",
+   "translation": "CLASSIS LASERIS x%d"
+  },
+  {
+   "i": 4603,
+   "msgid": "  %s KIA",
+   "translation": "  %s IN PUGNA CECIDIT"
+  },
+  {
+   "i": 4604,
+   "msgid": "  %s %.0fm %s hp%.0f%%%s",
+   "translation": "  %s %.0fm %s hp%.0f%%%s"
+  },
+  {
+   "i": 4605,
+   "msgid": "LASERS RECHARGING %d/%d",
+   "translation": "CLASSES LASERIS RECARGANTUR %d/%d"
+  },
+  {
+   "i": 4606,
+   "msgid": " - %d SCATTERED BY CHAFF",
+   "translation": " - %d A FURFURE DISPERSA"
+  },
+  {
+   "i": 4607,
+   "msgid": "BATTLE DAMAGE",
+   "translation": "DAMNUM PUGNAE"
+  },
+  {
+   "i": 4608,
+   "msgid": "%s - RTB ALONE",
+   "translation": "%s - RTB SOLO ITINERE"
+  },
+  {
+   "i": 4609,
+   "msgid": "   (6 > CP: REFUSE, %.0f s)",
+   "translation": "   (6 > CP: RECUSA, %.0f s)"
+  },
+  {
+   "i": 4610,
+   "msgid": "WITHDRAWN ALONE: ",
+   "translation": "SEORSUM RECESSIO: "
+  },
+  {
+   "i": 4611,
+   "msgid": "ORDER REFUSED - IT GOES ON YOUR RECORD",
+   "translation": "IUSSUM NEGATUM - IN TABULAS TUAS REFERTUR"
+  },
+  {
+   "i": 4612,
+   "msgid": "REFUSED THE ORDER TO RTB (%s): A STRIKE ON YOUR RECORD%s",
+   "translation": "IUSSUM RTB NEGATUM (%s): MACULA IN TABULAS TUAS%s"
+  },
+  {
+   "i": 4613,
+   "msgid": "; STAYED IN AND THE OBJECTIVE WAS TAKEN: CREDITED",
+   "translation": "; PERSTITIT ET PROPOSITUM CAPTUM: LAUDI ADSIGNATUM"
+  },
+  {
+   "i": 4614,
+   "msgid": "; THE OBJECTIVE WAS NOT TAKEN",
+   "translation": "; PROPOSITUM NON CAPTUM"
+  },
+  {
+   "i": 4615,
+   "msgid": "WITHDREW ALONE: ",
+   "translation": "SEORSUM RECESSIT: "
+  },
+  {
+   "i": 4616,
+   "msgid": "HOME - STANDING BY FOR THE FLIGHT",
+   "translation": "DOMI - TURMAM PRAESTOLANS"
+  },
+  {
+   "i": 4617,
+   "msgid": "HOME ALONE: STANDING BY",
+   "translation": "DOMI SEORSUM: PRAESTOLANS"
+  },
+  {
+   "i": 4618,
+   "msgid": "%s - REARM AT THE BEACH FOB",
+   "translation": "%s - ARMA REFICE AD FOB LITOREUM"
+  },
+  {
+   "i": 4619,
+   "msgid": "OUT OF ROUNDS",
+   "translation": "TELA DEFICIUNT"
+  },
+  {
+   "i": 4620,
+   "msgid": "%s - REARM AT THE TRUCKS ON THE WALL ROAD",
+   "translation": "%s - ARMA REFICE AD VEHICULA IN VIA MURI"
+  },
+  {
+   "i": 4621,
+   "msgid": "ABORTED: %s",
+   "translation": "ABRUPTUM: %s"
+  },
+  {
+   "i": 4622,
+   "msgid": "OUT OF AMMO",
+   "translation": "TELA EXHAUSTA"
+  },
+  {
+   "i": 4623,
+   "msgid": "WITHDRAWN",
+   "translation": "RECESSIO"
+  },
+  {
+   "i": 4624,
+   "msgid": "ABORTED: THE CONVOYS ARE LOST",
+   "translation": "ABRUPTUM: COMMEATUS AMISSI SUNT"
+  },
+  {
+   "i": 4625,
+   "msgid": "LASERS RECHARGING - GO NOW",
+   "translation": "LASER REFICIUNTUR - I NUNC"
+  },
+  {
+   "i": 4626,
+   "msgid": "%s - O / 0: CALL RTB",
+   "translation": "%s - O / 0: RTB NUNTIA"
+  },
+  {
+   "i": 4627,
+   "msgid": "ETA %.0f s to the go point, shells %.0f s in flight + %.0f lay: they land %.0f s %s the flight gets there",
+   "translation": "Tempus ad punctum profectionis %.0f s, conchae %.0f s in volatu + %.0f mora: cadent %.0f s %s turma eo pervenit"
+  },
+  {
+   "i": 4628,
+   "msgid": "THE WAVE HAS REACHED THE LINE",
+   "translation": "UNDA LINEAM ATTIGIT"
+  },
+  {
+   "i": 4629,
+   "msgid": " - BACKSPACE: SKIP TO THE DEBRIEF",
+   "translation": " - BACKSPACE: AD POSTLOCUTIONEM TRANSILI"
+  },
+  {
+   "i": 4630,
+   "msgid": "BACKSPACE: SKIP TO THE DEBRIEF",
+   "translation": "BACKSPACE: AD POSTLOCUTIONEM TRANSILI"
+  },
+  {
+   "i": 4631,
+   "msgid": "skipped (Backspace)",
+   "translation": "omissum (Backspace)"
+  },
+  {
+   "i": 4632,
+   "msgid": "THE BOMBERS CARPETED THE FRONT: %d BETA DESTROYED",
+   "translation": "BOMBARDARII FRONTEM OPERUERUNT: %d BETA DELETA"
+  },
+  {
+   "i": 4633,
+   "msgid": "THE FIRST STRIKE PACKAGE WAS SHOT DOWN; THE SECOND CARPETED THE FRONT: %d BETA DESTROYED",
+   "translation": "PRIMUM AGMEN IMPETUS DEIECTUM EST; SECUNDUM FRONTEM OPERUIT: %d BETA DELETA"
+  },
+  {
+   "i": 4634,
+   "msgid": "THE CONVOYS WERE LOST",
+   "translation": "COMMEATUS AMISSI SUNT"
+  },
+  {
+   "i": 4635,
+   "msgid": "the native swarm (native/swarm/bin) isn't loaded: build it with tools/build_native.sh",
+   "translation": "the native swarm (native/swarm/bin) isn't loaded: build it with tools/build_native.sh"
+  },
+  {
+   "i": 4636,
+   "msgid": " FULL (none may break off)",
+   "translation": " PLENA (nemo discedere potest)"
+  },
+  {
+   "i": 4637,
+   "msgid": "%.1f m, %.0f deg off, agl %.1f",
+   "translation": "%.1f m, %.0f deg off, agl %.1f"
+  },
+  {
+   "i": 4638,
+   "msgid": "%.1f m (reach %.1f, across %.1f m/s), %.0f deg off",
+   "translation": "%.1f m (reach %.1f, across %.1f m/s), %.0f deg off"
+  },
+  {
+   "i": 4639,
+   "msgid": "%s %s -> %s: C++ #%s at %s, GDScript #%s at %s",
+   "translation": "%s %s -> %s: C++ #%s at %s, GDScript #%s at %s"
+  },
+  {
+   "i": 4640,
+   "msgid": "EXPOSED",
+   "translation": "PATENS"
+  },
+  {
+   "i": 4641,
+   "msgid": "FAST",
+   "translation": "VELOX"
+  },
+  {
+   "i": 4642,
+   "msgid": "TYPE-79 IN HAND: NO PYLON TO STOW IT ON",
+   "translation": "TYPE-79 IN MANU: NULLUS PAXILLUS UBI REPONATUR"
+  },
+  {
+   "i": 4643,
+   "msgid": "   [MMB] grip",
+   "translation": "   [MMB] prehende"
+  },
+  {
+   "i": 4644,
+   "msgid": "ONE TYPE-79 FITTED   [5] DRAW",
+   "translation": "UNUM TYPE-79 APTATUM   [5] EDUCE"
+  },
+  {
+   "i": 4645,
+   "msgid": "%s HAND FULL   [H + %s] HOLSTER, THEN [5]",
+   "translation": "MANUS %s PLENA   [H + %s] CONDE, DEINDE [5]"
+  },
+  {
+   "i": 4646,
+   "msgid": "RIGHT HAND FULL   [H + RMB] HOLSTER, THEN [5] + RMB",
+   "translation": "MANUS DEXTERA PLENA   [H + RMB] CONDE, DEINDE [5] + RMB"
+  },
+  {
+   "i": 4647,
+   "msgid": "LEFT HAND FULL   [H + LMB] HOLSTER, THEN [5] + LMB",
+   "translation": "MANUS SINISTRA PLENA   [H + LMB] CONDE, DEINDE [5] + LMB"
+  },
+  {
+   "i": 4648,
+   "msgid": "CQB BLADES UNAVAILABLE",
+   "translation": "GLADII CQB DESUNT"
+  },
+  {
+   "i": 4649,
+   "msgid": "UNARMED   [5] SWORD   TAP PUNCH   HOLD GRAB",
+   "translation": "INERMIS   [5] GLADIUS   TANGE ICTUM   TENE PREHENDE"
+  },
+  {
+   "i": 4650,
+   "msgid": "KNIFE IN HAND   [5] SHEATHE IT FIRST",
+   "translation": "CULTER IN MANU   [5] PRIMUM RECONDE"
+  },
+  {
+   "i": 4651,
+   "msgid": "SHIELD HAND - NOTHING TO HOLSTER",
+   "translation": "MANUS CUM SCUTO - NIHIL RECONDENDUM"
+  },
+  {
+   "i": 4652,
+   "msgid": "SWORD IN HAND - NOTHING TO HOLSTER",
+   "translation": "GLADIUS IN MANU - NIHIL RECONDENDUM"
+  },
+  {
+   "i": 4653,
+   "msgid": "%s RIFLE %s%s",
+   "translation": "%s SCLOPETUM %s%s"
+  },
+  {
+   "i": 4654,
+   "msgid": "HOLSTERED",
+   "translation": "RECONDITUM"
+  },
+  {
+   "i": 4655,
+   "msgid": "DRAWN",
+   "translation": "EDUCTUM"
+  },
+  {
+   "i": 4656,
+   "msgid": "   [MMB] TWO HANDS",
+   "translation": "   [MMB] DUAE MANUS"
+  },
+  {
+   "i": 4657,
+   "msgid": "   SWORD ONE-HANDED",
+   "translation": "   GLADIUS UNA MANU"
+  },
+  {
+   "i": 4658,
+   "msgid": "%s RIFLE %s   SWORD ONE-HANDED",
+   "translation": "%s SCLOPETUM %s   GLADIUS UNA MANU"
+  },
+  {
+   "i": 4659,
+   "msgid": "LEFT RIFLE",
+   "translation": "SCLOPETUM SINISTRUM"
+  },
+  {
+   "i": 4660,
+   "msgid": "RIGHT RIFLE",
+   "translation": "SCLOPETUM DEXTRUM"
+  },
+  {
+   "i": 4661,
+   "msgid": "RIFLES",
+   "translation": "SCLOPETA"
+  },
+  {
+   "i": 4662,
+   "msgid": "%s %s   [H + LMB / RMB] the hands   [5] TYPE-79",
+   "translation": "%s %s   [H + LMB / RMB] MANUS   [5] TYPE-79"
+  },
+  {
+   "i": 4663,
+   "msgid": "%s HAND EMPTY - NO RIFLE ON PYLONS",
+   "translation": "%s MANUS VACUA - NULLUM SCLOPETUM IN PAXILLIS"
+  },
+  {
+   "i": 4664,
+   "msgid": "%s RIFLE %s THE %s PYLON   [H + %s] %s",
+   "translation": "%s SCLOPETUM %s PAXILLUM %s   [H + %s] %s"
+  },
+  {
+   "i": 4665,
+   "msgid": "ONTO",
+   "translation": "IN"
+  },
+  {
+   "i": 4666,
+   "msgid": "TAKEN FROM",
+   "translation": "SUMPTUM EX"
+  },
+  {
+   "i": 4667,
+   "msgid": "take it back",
+   "translation": "recipe"
+  },
+  {
+   "i": 4668,
+   "msgid": "put it back",
+   "translation": "repone"
+  },
+  {
+   "i": 4669,
+   "msgid": "HOLSTER   HOLD H + LMB / RMB / BOTH",
+   "translation": "RECONDE   TENE H + LMB / RMB / AMBO"
+  },
+  {
+   "i": 4670,
+   "msgid": "RIFLES DRAWN",
+   "translation": "SCLOPETA EDUCTA"
+  },
+  {
+   "i": 4671,
+   "msgid": "TYPE-79 ON PYLON   [H + CLICK] RIFLES   LMB GRAB",
+   "translation": "TYPE-79 IN PAXILLO   [H + CLICK] SCLOPETA   LMB PREHENDE"
+  },
+  {
+   "i": 4672,
+   "msgid": "TYPE-79 ONE-HANDED (LEFT)   LMB CUT / COMBO   [5] SHEATHE",
+   "translation": "TYPE-79 UNA MANU (SINISTRA)   LMB SECA / SERIES   [5] RECONDE"
+  },
+  {
+   "i": 4673,
+   "msgid": "TYPE-79 ONE-HANDED   RMB CUT / COMBO   LMB LEFT HAND   [MMB] TWO HANDS   [5] SHEATHE",
+   "translation": "TYPE-79 UNA MANU   RMB SECA / SERIES   LMB MANUS SINISTRA   [MMB] DUAE MANUS   [5] RECONDE"
+  },
+  {
+   "i": 4674,
+   "msgid": "TYPE-79 TWO-HANDED   LMB CUT / COMBO   RMB PARRY, HOLD BLOCK   [MMB] ONE HAND   [5] SHEATHE   [5 + %s] DRAW SECOND",
+   "translation": "TYPE-79 DUABUS MANIBUS   LMB SECA / SERIES   RMB DEFLECTE, TENE PROHIBE   [MMB] UNA MANUS   [5] RECONDE   [5 + %s] EDUCE ALTERUM"
+  },
+  {
+   "i": 4675,
+   "msgid": "TYPE-79 TWO-HANDED   LMB CUT / COMBO   RMB PARRY, HOLD BLOCK   [MMB] ONE HAND   [5] SHEATHE",
+   "translation": "TYPE-79 DUABUS MANIBUS   LMB SECA / SERIES   RMB DEFLECTE, TENE PROHIBE   [MMB] UNA MANUS   [5] RECONDE"
+  },
+  {
+   "i": 4676,
+   "msgid": "DUAL TYPE-79   LMB CUT (DRAG: UP BOTH, DOWN THRUST, SIDE ONE)   RMB BLOCK   [5 + LMB / RMB] SHEATHE ONE   [5] SHEATHE BOTH",
+   "translation": "GEMINI TYPE-79   LMB SECA (TRAHE: SURSUM AMBO, DEORSUM PUNGE, IN LATUS UNUM)   RMB PROHIBE   [5 + LMB / RMB] RECONDE UNUM   [5] RECONDE AMBO"
+  },
+  {
+   "i": 4677,
+   "msgid": "FORWARD thrust",
+   "translation": "ANTRORSUM punge"
+  },
+  {
+   "i": 4678,
+   "msgid": "BACK stab",
+   "translation": "RETRORSUM fode"
+  },
+  {
+   "i": 4679,
+   "msgid": "LEFT slash",
+   "translation": "SINISTRORSUM seca"
+  },
+  {
+   "i": 4680,
+   "msgid": "RIGHT slash",
+   "translation": "DEXTRORSUM seca"
+  },
+  {
+   "i": 4681,
+   "msgid": "PARRIED   COUNTER!",
+   "translation": "REPULSUM   CONTRA!"
+  },
+  {
+   "i": 4682,
+   "msgid": "DEFLECTED!",
+   "translation": "DEFLEXUM!"
+  },
+  {
+   "i": 4683,
+   "msgid": "RIPOSTE!",
+   "translation": "REPLICA!"
+  },
+  {
+   "i": 4684,
+   "msgid": "WRONG",
+   "translation": "FALSUM"
+  },
+  {
+   "i": 4685,
+   "msgid": "the Type-92 blocks (its button held, the sword in the other hand)",
+   "translation": "Type-92 prohibet (clave eius tenta, gladio in altera manu)"
+  },
+  {
+   "i": 4686,
+   "msgid": "MMB: one hand",
+   "translation": "MMB: una manus"
+  },
+  {
+   "i": 4687,
+   "msgid": "MMB again: two hands",
+   "translation": "MMB iterum: duae manus"
+  },
+  {
+   "i": 4688,
+   "msgid": "TYPE-79 LOST",
+   "translation": "TYPE-79 AMISSUM"
+  },
+  {
+   "i": 4689,
+   "msgid": "TYPE-92 DISCARDED",
+   "translation": "TYPE-92 ABICITUR"
+  },
+  {
+   "i": 4690,
+   "msgid": "ARM LOST   ONE-HANDED   [%s] CUT",
+   "translation": "BRACHIUM AMISSUM   MANU UNA   [%s] CAEDE"
+  },
+  {
+   "i": 4691,
+   "msgid": "ARM LOST - ONE-HANDED ONLY",
+   "translation": "BRACHIUM AMISSUM - MANU UNA TANTUM"
+  },
+  {
+   "i": 4692,
+   "msgid": "DUAL TYPE-79 IN HAND",
+   "translation": "DUO TYPE-79 IN MANIBUS"
+  },
+  {
+   "i": 4693,
+   "msgid": "DUAL TYPE-79   [5] SHEATHE BOTH",
+   "translation": "DUO TYPE-79   [5] RECONDE AMBOS"
+  },
+  {
+   "i": 4694,
+   "msgid": "SHIELD IN OTHER HAND - ONE-HANDED ONLY",
+   "translation": "SCUTUM IN ALTERA MANU - MANU UNA TANTUM"
+  },
+  {
+   "i": 4695,
+   "msgid": "%s RIFLE IN HAND   [H + %s] HOLSTER, THEN [MMB] TWO HANDS",
+   "translation": "%s SCLOPETUM IN MANU   [H + %s] RECONDE, DEINDE [MMB] DUABUS MANIBUS"
+  },
+  {
+   "i": 4696,
+   "msgid": "SHIELD LOST   [MMB] ONE HAND",
+   "translation": "SCUTUM AMISSUM   [MMB] UNA MANU"
+  },
+  {
+   "i": 4697,
+   "msgid": "FINISHER",
+   "translation": "FINITOR"
+  },
+  {
+   "i": 4699,
+   "msgid": "360 SLASH",
+   "translation": "360 SECTIO"
+  },
+  {
+   "i": 4700,
+   "msgid": "360 TURN",
+   "translation": "360 CONVERSIO"
+  },
+  {
+   "i": 4701,
+   "msgid": "360 FINISH",
+   "translation": "360 FINIS"
+  },
+  {
+   "i": 4702,
+   "msgid": "STEP LEFT",
+   "translation": "PASSUS LAEVORSUM"
+  },
+  {
+   "i": 4703,
+   "msgid": "STEP RIGHT",
+   "translation": "PASSUS DEXTRORSUM"
+  },
+  {
+   "i": 4704,
+   "msgid": "STEP BACK",
+   "translation": "PASSUS RETRORSUM"
+  },
+  {
+   "i": 4705,
+   "msgid": "STEP IN",
+   "translation": "PASSUS INTRORSUM"
+  },
+  {
+   "i": 4706,
+   "msgid": "SYSTEM VOICE ",
+   "translation": "VOX SYSTEMATIS "
+  },
+  {
+   "i": 4707,
+   "msgid": "TRAINING AREA",
+   "translation": "AREA EXERCITATIONIS"
+  },
+  {
+   "i": 4708,
+   "msgid": "FRONT  前線",
+   "translation": "ACIES  前線"
+  },
+  {
+   "i": 4709,
+   "msgid": "BASE  ",
+   "translation": "BASIS  "
+  },
+  {
+   "i": 4710,
+   "msgid": "  KIA",
+   "translation": "  IN PUGNA CECIDIT"
+  },
+  {
+   "i": 4711,
+   "msgid": "  ON FOOT",
+   "translation": "  PEDES"
+  },
+  {
+   "i": 4712,
+   "msgid": "HUMAN",
+   "translation": "HOMO"
+  },
+  {
+   "i": 4713,
+   "msgid": "TACTICAL MAP  戦術図  -  %s",
+   "translation": "TABULA TACTICA  戦術図  -  %s"
+  },
+  {
+   "i": 4714,
+   "msgid": "%d km",
+   "translation": "%d km"
+  },
+  {
+   "i": 4715,
+   "msgid": "GRID %s",
+   "translation": "RETICULUM %s"
+  },
+  {
+   "i": 4716,
+   "msgid": "WHEEL  ZOOM %d / %d     RELEASE TAB  CLOSE",
+   "translation": "ROTA  AMPLIFICA %d / %d     TAB DIMITTE  CLAUDE"
+  },
+  {
+   "i": 4717,
+   "msgid": "LASER CEILING  %+d m",
+   "translation": "FASTIGIUM LASER  %+d m"
+  },
+  {
+   "i": 4718,
+   "msgid": "MISSION TIME  %d:%02d",
+   "translation": "TEMPUS MISSIONIS  %d:%02d"
+  },
+  {
+   "i": 4719,
+   "msgid": "YOU  (velocity: 10 / 20 / 30 s)",
+   "translation": "TU  (celeritas: 10 / 20 / 30 s)"
+  },
+  {
+   "i": 4720,
+   "msgid": "WING  (callsign, AI / HUMAN)",
+   "translation": "ALA  (signum, AI / HOMO)"
+  },
+  {
+   "i": 4721,
+   "msgid": "HUMAN PILOT",
+   "translation": "AVIATOR HUMANUS"
+  },
+  {
+   "i": 4722,
+   "msgid": "DOWN / EJECTED / ON FOOT",
+   "translation": "DEIECTUM / EIECTUM / PEDES"
+  },
+  {
+   "i": 4723,
+   "msgid": "BETA HERD  (way, speed)",
+   "translation": "GREX BETA  (iter, celeritas)"
+  },
+  {
+   "i": 4724,
+   "msgid": "BETA BROKEN OFF",
+   "translation": "BETA RECESSERUNT"
+  },
+  {
+   "i": 4725,
+   "msgid": "LASER-CLASS (confirmed)",
+   "translation": "CLASSIS LASERIS (confirmatum)"
+  },
+  {
+   "i": 4726,
+   "msgid": "FRONT LINE",
+   "translation": "PRIMA ACIES"
+  },
+  {
+   "i": 4727,
+   "msgid": "TOWN",
+   "translation": "OPPIDUM"
+  },
+  {
+   "i": 4728,
+   "msgid": "ROAD / RIVER",
+   "translation": "VIA / FLUMEN"
+  },
+  {
+   "i": 4729,
+   "msgid": "EVACUATION  (quay, ships, buses)",
+   "translation": "EVACUATIO  (moles, naves, curricula)"
+  },
+  {
+   "i": 4730,
+   "msgid": "LEGEND  凡例",
+   "translation": "LEGENDA  凡例"
+  },
+  {
+   "i": 4748,
+   "msgid": "TSF BASIC FLIGHT   演習終了",
+   "translation": "TSF TURMA ELEMENTARIA   演習終了"
+  },
+  {
+   "i": 4749,
+   "msgid": "ADVANCED MANOEUVRES   演習終了",
+   "translation": "EVOLUTIONES PROVECTAE   演習終了"
+  },
+  {
+   "i": 4750,
+   "msgid": "CLOSE COMBAT   演習終了",
+   "translation": "PUGNA COMMINUS   演習終了"
+  },
+  {
+   "i": 4751,
+   "msgid": "COMBAT SURVIVAL   演習終了",
+   "translation": "SUPERVIVENTIA IN PUGNA   演習終了"
+  },
+  {
+   "i": 4752,
+   "msgid": "LOOK AROUND",
+   "translation": "CIRCUMSPICE"
+  },
+  {
+   "i": 4753,
+   "msgid": "MOUSE  turn the mech",
+   "translation": "MOUSE  machinam verte"
+  },
+  {
+   "i": 4754,
+   "msgid": "JUMP ON THE LEGS",
+   "translation": "SALI IN CRURIBUS"
+  },
+  {
+   "i": 4755,
+   "msgid": "tap SPACE",
+   "translation": "pulsa SPACE"
+  },
+  {
+   "i": 4756,
+   "msgid": "JUMP MODE - LIGHT THE JUMP UNITS",
+   "translation": "MODUS SALTUS - ACCENDE UNITATES SALTUS"
+  },
+  {
+   "i": 4757,
+   "msgid": "tap SPACE, then SPACE again mid-jump",
+   "translation": "pulsa SPACE, deinde iterum SPACE in saltu"
+  },
+  {
+   "i": 4758,
+   "msgid": "LAND",
+   "translation": "DESCENDE"
+  },
+  {
+   "i": 4759,
+   "msgid": "hold C  down onto the legs     SPACE  climb",
+   "translation": "tene C  deorsum ad crura     SPACE  ascende"
+  },
+  {
+   "i": 4760,
+   "msgid": "TERRAIN ASSIST - DRIVE FORWARD",
+   "translation": "AUXILIUM TERRAE - PROGREDERE"
+  },
+  {
+   "i": 4761,
+   "msgid": "X  terrain assist     WASD  fly     SPACE / C  climb - dive",
+   "translation": "X  auxilium terrae     WASD  vola     SPACE / C  ascende - descende"
+  },
+  {
+   "i": 4762,
+   "msgid": "BOOST - WATCH THE HEAT GAUGE",
+   "translation": "ACCELERA - ASPICE INDICEM CALORIS"
+  },
+  {
+   "i": 4763,
+   "msgid": "hold SHIFT",
+   "translation": "tene SHIFT"
+  },
+  {
+   "i": 4764,
+   "msgid": "SWITCH TO NOE FLIGHT",
+   "translation": "TRANSFERE AD VOLATUM NOE"
+  },
+  {
+   "i": 4765,
+   "msgid": "FLY TO THE WAYPOINT",
+   "translation": "VOLA AD PUNCTUM VIAE"
+  }
+ ]
+}

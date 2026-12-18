@@ -1,0 +1,2926 @@
+{
+ "chunk": "i03",
+ "count": 193,
+ "chars": 13572,
+ "main": "interface",
+ "note": "interface and UI text",
+ "entries": [
+  {
+   "i": 1430,
+   "msgid": "\nGRAPHICS %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/fps_counter.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1431,
+   "msgid": "T+%d:%02d  %s\nFREE CAMERA  WASD move  E/Q up/down  mouse look  wheel zoom  Shift fast  F6 off",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/free_cam.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1432,
+   "msgid": "front flights: far TSF LOD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/front_flights.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1433,
+   "msgid": "\"Hotaru Flight. Flight leader, First Lieutenant Ayane Tachibana: promoted posthumously to Captain.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1434,
+   "msgid": "\"The following seven cadets are promoted posthumously to Second Lieutenant.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1435,
+   "msgid": "\"Second Lieutenant Hinata Asakura.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1436,
+   "msgid": "\"Second Lieutenant Shun Ogata.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1437,
+   "msgid": "\"Second Lieutenant Haruto Iwasaki.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1438,
+   "msgid": "\"Second Lieutenant Daichi Fujimura.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1439,
+   "msgid": "\"Second Lieutenant Kaede Morishita.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1440,
+   "msgid": "\"Second Lieutenant Rin Kurosawa.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1441,
+   "msgid": "\"Second Lieutenant Yuma Kirishima.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1442,
+   "msgid": "\"They were given their orders. They held their ground, and not one of them fell back.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1443,
+   "msgid": "\"They paid for that duty with their lives.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1444,
+   "msgid": "\"...In war, no death is in vain.\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1445,
+   "msgid": "HOTARU-1",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1446,
+   "msgid": "CAPT. AYANE TACHIBANA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1447,
+   "msgid": "HOTARU-2",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1448,
+   "msgid": "2LT. KAEDE MORISHITA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1449,
+   "msgid": "HOTARU-3",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1450,
+   "msgid": "2LT. SHUN OGATA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1451,
+   "msgid": "HOTARU-4",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd",
+    "scripts/pilots.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1452,
+   "msgid": "2LT. YUMA KIRISHIMA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1453,
+   "msgid": "HOTARU-5",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1454,
+   "msgid": "2LT. RIN KUROSAWA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1455,
+   "msgid": "HOTARU-6",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1456,
+   "msgid": "2LT. HARUTO IWASAKI",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1457,
+   "msgid": "HOTARU-7",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1458,
+   "msgid": "2LT. DAICHI FUJIMURA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1459,
+   "msgid": "HOTARU-8",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1460,
+   "msgid": "2LT. HINATA ASAKURA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1461,
+   "msgid": "HOTARU FLIGHT   ホタル小隊",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd",
+    "scripts/funeral_3d.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1462,
+   "msgid": "THE KAMIYAMA DEPOT AND THE NISHI-SAWA, KITAYAMA VALLEY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd",
+    "scripts/funeral_3d.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1463,
+   "msgid": "KILLED IN ACTION - PROMOTED POSTHUMOUSLY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd",
+    "scripts/funeral_3d.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1464,
+   "msgid": "NEVER DIE IN VAIN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral.gd",
+    "scripts/funeral_3d.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1465,
+   "msgid": "drill/Attention",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral_figure.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1466,
+   "msgid": "drill/Salute",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/funeral_figure.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1467,
+   "msgid": "POTATO",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1468,
+   "msgid": "for very weak PCs (integrated graphics, old CPUs): ~480x270, the least of everything, the CPU's visual work cut furthest; the same fight",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1469,
+   "msgid": "LOW",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "chat"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd",
+    "scripts/swarm_state.gd",
+    "data/pilot_moods.json:labels.sad.word"
+   ],
+   "comment": "interface, chat"
+  },
+  {
+   "i": 1470,
+   "msgid": "for weaker PCs and older laptops: 640x360, less of everything, the lightest CPU effects",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1471,
+   "msgid": "RETRO",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1472,
+   "msgid": "SHARP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1473,
+   "msgid": "2/3 res, MSAA 2x + SMAA, more detail at range",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1474,
+   "msgid": "NATIVE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1475,
+   "msgid": "full res, MSAA 4x, the most detail (close-up animation the furthest out)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1476,
+   "msgid": "RENDER RESOLUTION",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1477,
+   "msgid": "The world view's resolution: the biggest GPU cost. The pixel modes keep the hard-pixel retro look. FSR 2 QUALITY: drawn at 2/3 and rebuilt to the window's size over several frames: steady thin lines, does its own anti-aliasing (ANTI-ALIASING set aside), but trails and grain on moving BETA and no faster than FULL WINDOW here (the upscale costs about what it saves). FSR 1: drawn at 2/3 and sharpened up to the window: SHARP's cost, crisper, edges a little harder.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1478,
+   "msgid": "~480x270 PIXELS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1479,
+   "msgid": "640x360 PIXELS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1480,
+   "msgid": "854x480 PIXELS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1481,
+   "msgid": "2/3 WINDOW",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1482,
+   "msgid": "FULL WINDOW",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1483,
+   "msgid": "FSR 1 (2/3, SHARPENED)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1484,
+   "msgid": "FSR 2 QUALITY (2/3)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1485,
+   "msgid": "ANTI-ALIASING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1486,
+   "msgid": "Smooths jagged edges. MSAA costs GPU (4x the most) and only smooths the edges of shapes; FXAA is nearly free but softer; SMAA is nearly free and sharper than FXAA; MSAA 2X + SMAA (SHARP's): MSAA on the shapes' edges, SMAA on what it misses (wires, thin rails), at next to no extra cost. TAA blends over several frames: steady when still, but soft, and the BETA smear when they or you move fast. The cockpit keeps MSAA 2x with SMAA and TAA.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1487,
+   "msgid": "FXAA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1488,
+   "msgid": "MSAA 2X",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1489,
+   "msgid": "MSAA 4X",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1490,
+   "msgid": "SMAA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1491,
+   "msgid": "MSAA 2X + SMAA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1492,
+   "msgid": "TAA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1493,
+   "msgid": "SHADOWS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1494,
+   "msgid": "Sun shadows from the machines. Costs GPU and draw calls; OFF is the original look.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1495,
+   "msgid": "LOW (150 M)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1496,
+   "msgid": "HIGH (500 M)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1497,
+   "msgid": "VIEW DISTANCE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1498,
+   "msgid": "How far the world is drawn (distance fog hides the edge). Shorter saves GPU on big vistas; every BETA is still there.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1499,
+   "msgid": "8 KM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1500,
+   "msgid": "14 KM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1501,
+   "msgid": "24 KM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1502,
+   "msgid": "MODEL DETAIL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1503,
+   "msgid": "How far TSFs and BETA keep their full meshes before simpler ones. Further costs GPU (triangles). SHORT up: the TSFs, their guns and shields lit per pixel (smooth, no triangles showing); STANDARD up: the army's vehicles and the props too. SHORTEST: lit per vertex, the cheapest.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1504,
+   "msgid": "SHORTEST",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1505,
+   "msgid": "SHORT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1506,
+   "msgid": "STANDARD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd",
+    "scripts/main.gd",
+    "scripts/quick_menu.gd",
+    "scripts/quick_setup.gd",
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1507,
+   "msgid": "FAR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1508,
+   "msgid": "FARTHEST",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1509,
+   "msgid": "SWARM ZOOM DETAIL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1510,
+   "msgid": "Extra BETA detail inside the optical zoom inset (Z): walking meshes far off. Costs GPU while zoomed.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1512,
+   "msgid": "BUILDING DETAIL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1513,
+   "msgid": "How far facades keep their windows, signs and wear. Costs GPU in towns.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1514,
+   "msgid": "SHORTEST (160 M)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1515,
+   "msgid": "SHORT (260 M)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1516,
+   "msgid": "STANDARD (520 M)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1517,
+   "msgid": "FAR (900 M)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1518,
+   "msgid": "GORE & DEBRIS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1519,
+   "msgid": "Chunks, blood and ichor from kills and hits. Fewer: less GPU in big fights.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1520,
+   "msgid": "LOWEST",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1521,
+   "msgid": "MINIMAL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1522,
+   "msgid": "REDUCED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1523,
+   "msgid": "FULL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1524,
+   "msgid": "PARTICLES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1525,
+   "msgid": "Sparks, dirt, scraps, BETA dust, chaff glitter. Fewer: less overdraw. Chaff blocks beams the same.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1526,
+   "msgid": "CROWD DENSITY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1527,
+   "msgid": "Civilian figures drawn in refugee missions (the same people, fewer figures). Applies next mission.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1528,
+   "msgid": "QUARTER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1529,
+   "msgid": "HALF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1530,
+   "msgid": "VEGETATION",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1531,
+   "msgid": "How far trees are drawn (and, with GROUND PAINTERLY, how far ahead its grass and bushes reach). Trees still stop rounds at any range. 1.4 KM (POTATO) also leaves out GROUND DETAIL's scatter and the GRASS (looks only).",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1532,
+   "msgid": "1.4 KM (NO SCATTER)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1533,
+   "msgid": "2 KM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1534,
+   "msgid": "2.6 KM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1535,
+   "msgid": "3.5 KM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1536,
+   "msgid": "COCKPIT SCREENS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1537,
+   "msgid": "The side and chin sensor screens' resolution and refresh: three extra views, GPU.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1538,
+   "msgid": "LOWEST (10 HZ)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1539,
+   "msgid": "LOW (20 HZ)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1540,
+   "msgid": "MAX",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1541,
+   "msgid": "SKY / WEATHER FX",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1542,
+   "msgid": "LOW: the original plain sky. MEDIUM: drifting clouds and their shadows, war smoke, a colour grade per weather, glow, rain on the screens, puddles, lightning, ash at the front. HIGH: more cloud layers, more ash. Small GPU cost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1543,
+   "msgid": "MEDIUM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd",
+    "data/missions/incursion.json:difficulty_name"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 1544,
+   "msgid": "With SKY / WEATHER FX MEDIUM or HIGH. HIGH: volumetric cumulus, lit toward the sun (bright tops, darker bases, a silver lining round the sun), drifting with the wind over their own shadows; a heavy lumpy deck in grey weather; high cirrus; the sun hidden by the clouds that cross it. GPU only (drawn at half resolution), no CPU. STANDARD: the painted sky as before.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1545,
+   "msgid": "BETA CLARITY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1546,
+   "msgid": "Helps the BETA stand out from the ground and the air: darker living BETA, a soft contact shadow under the big ones (Grappler, Destroyer, Fort-class), under a grey sky a low sun direction behind the cloud (a lit and a shaded side) and a thinner ground haze, big cloud shadows drifting over the land (SKY / WEATHER FX MEDIUM or HIGH), darker smoother wet sand by the sea. No shadow maps; next to no cost. OFF: as before.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1547,
+   "msgid": "LIGHT SHAFTS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1548,
+   "msgid": "Under a grey sky, a few faint beams of light falling through breaks in the cloud onto the land and the sea, slanting with the sun and drifting with the clouds. Small GPU cost. OFF: none.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1549,
+   "msgid": "Screen-space ambient occlusion and bounce light (SSAO + SSIL): soft shade where things meet the ground and each other (under the machines, in the trenches, round the buildings), and a little of the lit ground's colour bounced back up onto them. GPU only, no CPU. OFF: as before.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1550,
+   "msgid": "VOLUMETRIC HAZE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1551,
+   "msgid": "A thin lit haze in the air near you: the sun glows through it, and muzzle flashes, blasts, flares and the laser kills light the dust and smoke around them (thicker at the front and in bad weather). GPU only, no CPU. OFF (every preset): the plain distance fog alone.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1552,
+   "msgid": "HEAT HAZE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1553,
+   "msgid": "The air shimmering behind the jump units' plumes while they fire (every machine) and for a moment round a Laser-class's beam: a faint refraction of what's behind. GPU only, no CPU. OFF: none.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1554,
+   "msgid": "LIT GROUND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1555,
+   "msgid": "The painted ground drawn through the engine's lighting (GROUND PAINTERLY): CONTACT SHADING's soft shade reaches it round the machines' and the BETA's feet and under walls, blasts and muzzle flashes light it, and SHADOWS fall on it. Same colours. GPU only. OFF: the ground lit by its own shader, as before.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1556,
+   "msgid": "EFFECTS & ANIMATION (CPU)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1557,
+   "msgid": "The CPU spent on what you see and hear, never on what happens: how often and how far out the BETA's close-up animations (reaching, biting, idling, a herd's walk) are updated, how small a far TSF must be on screen before it's animated less often, and how many explosions, sounds and hull thumps play at once. LOW frees CPU in big fights on weaker PCs; POTATO goes further (the HUD's gauges and the radio box redrawn less often, the tank crews' idle motions, fewer BETA ground shadows, gore lying half as long). The fight itself (every BETA, hit and decision) is identical at every setting.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1558,
+   "msgid": "TSF ANIMATION RANGE (CPU)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1559,
+   "msgid": "How near another TSF must be before its limbs are animated every frame. NEAR: every frame inside about 60 m, then every 2nd, 3rd, 4th and 8th frame as it gets further off (a little steppy on machines in the middle distance): about a quarter less CPU spent animating TSFs, most in a fight with many of them. FAR: every frame out to about 170 m, smoother, more CPU. (Distances at 1440p; EFFECTS & ANIMATION scales them.) Looks only: the machines fly and fight the same. NATIVE sets FAR, the other presets NEAR.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1560,
+   "msgid": "NEAR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1561,
+   "msgid": "VSYNC",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1562,
+   "msgid": "Locks to the monitor's refresh: no tearing, a little more input latency. ADAPTIVE: locked while the game keeps up, but a frame that runs a little long is shown at once (a brief tear) instead of waiting a whole refresh: no drops from 60 straight to 30-40.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1563,
+   "msgid": "ADAPTIVE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1564,
+   "msgid": "FPS CAP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1565,
+   "msgid": "Highest frame rate. Lower saves power and heat; UNLIMITED for the least latency.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1566,
+   "msgid": "UNLIMITED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1567,
+   "msgid": "WINDOW MODE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1568,
+   "msgid": "Windowed, borderless (fills the screen) or exclusive fullscreen (can be a little faster).",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1569,
+   "msgid": "WINDOWED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1570,
+   "msgid": "BORDERLESS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1571,
+   "msgid": "FULLSCREEN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1572,
+   "msgid": "COCKPIT FOV",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1573,
+   "msgid": "The pilot's field of view in the cockpit (the sensor pictures are the same).",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1574,
+   "msgid": "74 (DEFAULT)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1575,
+   "msgid": "SCREEN LOOK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd",
+    "scripts/quick_menu.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1576,
+   "msgid": "How the cockpit's display panels (and the zoom inset) show the sensor picture. CURRENT is the original greyed picture; the rest show it clear, with a touch of screen. No GPU difference.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1577,
+   "msgid": "CURRENT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1578,
+   "msgid": "CLEAR + SCANLINES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1579,
+   "msgid": "CLEAR + PIXEL GRID",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1580,
+   "msgid": "CLEAR + COOL BEZEL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1581,
+   "msgid": "CLEAR + GLASS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1582,
+   "msgid": "COCKPIT VIEW",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1583,
+   "msgid": "CLASSIC: the head sensor sees a fixed cone; side and chin sensors fill the rest at 20-30 Hz, and the screens stretch what none of them sees. NEW: the head sensor is fitted to your view every frame: nothing stretched or torn at the edges, and no extra sensor views to draw.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1584,
+   "msgid": "CLASSIC",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd",
+    "scripts/quick_setup.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1585,
+   "msgid": "COCKPIT LAYOUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1586,
+   "msgid": "CLASSIC: the armoured cockpit with its framed screens, consoles and walls. LORE: the Codex's control unit: the connect seat and its console arms in a sealed pod, the outside projected all round you with nothing framing it. Takes effect on the next sortie.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1587,
+   "msgid": "LORE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd",
+    "scripts/quick_setup.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1588,
+   "msgid": "LORE: TSF BODY (TRIAL)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1589,
+   "msgid": "COCKPIT MOTION",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1590,
+   "msgid": "How the pilot's head moves with the machine. SUBTLE: strafes and side kicks (A / D) ease the view over instead of jerking it, and NOE leans the view forward 3 degrees. FULL: the original sharp sideways response, and a 5 degree lean in NOE. The machine, its aim and the reticle are the same either way. No cost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1591,
+   "msgid": "SUBTLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1592,
+   "msgid": "CAMERA SHAKE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1593,
+   "msgid": "Every shake and jolt of the view, cockpit and chase cameras alike: hits, landings, dashes, the guns, the hull shuddering low and fast. OFF: a steady view (the machine flies the same). No cost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1594,
+   "msgid": "MOTION BLUR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1595,
+   "msgid": "The speed effects on the view: the air streaks and vapour rushing past, the field of view widening on boost, and the sensor pictures smearing (SPEED SMEAR sets how). OFF: a clear, steady picture at any speed. No cost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1596,
+   "msgid": "SPEED SMEAR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1597,
+   "msgid": "The sensor pictures smearing toward the edges at speed (and a colour split on boost). STRONG is the original, with the scanline tear. No GPU difference.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1598,
+   "msgid": "STRONG",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1599,
+   "msgid": "SPEED FX",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1600,
+   "msgid": "Low and fast: grass, leaves and grit streaking past in the first metres over the ground, the hull shuddering, the chase view banking into turns and buffeting. OFF: none of that (the jump units' dust and spray and the machines' contact shadows stay: they tell you you're on the units). Next to no cost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1601,
+   "msgid": "ANIME LOOK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1602,
+   "msgid": "A test look: thin ink lines and softly banded light on the machines, vehicles, buildings and the cockpit (never the BETA, the ground or the HUD). LIGHT costs a little GPU; STRONG is heavier ink for comparing. OFF is the normal look.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1603,
+   "msgid": "LIGHT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1604,
+   "msgid": "MISSION STYLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1605,
+   "msgid": "Retired: its pixel-art clutter, the little cone cedars and round bushes, is gone. The painterly layers replace it: GROUND, SKY STYLE, TREES, PROPS STYLE.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1606,
+   "msgid": "SKY STYLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1607,
+   "msgid": "The sky and the far land (graphics layer 2). CLASSIC: the original. PAINTERLY: big painted cumulus lit on the sun's side and cool blue in the shade, a deeper blue overhead, a bank of cloud along the horizon (at SKY / WEATHER FX MEDIUM or HIGH), and three blue mountain ranges round the map, in a softer blue haze. AFTERNOON: the same under a low golden late-afternoon sun (long shadows, warm light, cool shade; fair weather). Small GPU cost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1608,
+   "msgid": "PAINTERLY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1609,
+   "msgid": "PAINTERLY AFTERNOON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1610,
+   "msgid": "GRASS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1611,
+   "msgid": "With GROUND PAINTERLY: 3D grass tufts, bushes and blades over the painted ground. OFF (default): the painted ground alone (no pop-in at speed).",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1612,
+   "msgid": "GROUND DETAIL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1613,
+   "msgid": "With GROUND PAINTERLY: something every few hundred metres so the land isn't empty: boulders (more on the hills), old fences, dry-stone walls, stumps and logs, roadside shrines and jizo, signposts, utility poles, a broken-down car, ruined walls. Each one dissolves in and out with distance (no pop-in). Looks only: nothing to collide with. Small GPU cost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1614,
+   "msgid": "The look of the land itself (graphics layer 1). CLASSIC: the original. PAINTERLY: the same land repainted by hand: painted grass with straw tones, warm brown earth, soft brushwork and soft blends between them (no camo blotches, no pixel noise), an overgrown old country road. Paint only: the ground's shape and everything on it are the same. Next to no GPU cost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1615,
+   "msgid": "TREES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1616,
+   "msgid": "The look of the trees (graphics). CLASSIC: the original. PAINTERLY: hand-painted cedars, broadleaf trees, pines and bamboo built from painted leafy cards, softly lit, swaying in the wind; far off each turns into one painted card in the same spot, and further still melts into the painted forest. Looks only: the same trees in the same places, stopping rounds the same. Small GPU cost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1617,
+   "msgid": "STREET TREES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1618,
+   "msgid": "The trees along a city's streets, close to (KUNIHARA's cities for now). DETAILED: full trees with every branch and leaf modelled, a few willows, cedars and red maples among them, simpler at range. LIGHT: the lighter trees with leaves on painted cards: far fewer triangles and about 150 MB less video memory. Looks only: the same trees in the same places. Next sortie. MODEL DETAIL on POTATO always stands the light ones.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1619,
+   "msgid": "DETAILED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd",
+    "scripts/loadout_editor.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1620,
+   "msgid": "ARMY & CIVILIAN MODELS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1621,
+   "msgid": "The soldiers, vehicle crews, civilians, army vehicles, evacuation ferries and landing craft. LIGHT: the simpler models, about half the triangles or fewer. DETAILED: the newer ones. Looks only. Next sortie. MODEL DETAIL on LOW or POTATO always uses the light ones.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1622,
+   "msgid": "PROPS STYLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1623,
+   "msgid": "Buildings and props (graphics layer 3). CLASSIC: the original. PAINTERLY: every house, barn, hangar, works, bridge, pylon, shrine and fence repainted from one hand-painted set (pale plaster, dark cedar, kawara and tin roofs, thatch, concrete, steel, vermilion shrine wood), soft warm sunlight and cool shade, and buildings fading smoothly between their levels of detail instead of popping. The same shapes; nothing else changes. Small GPU cost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  }
+ ]
+}

@@ -516,7 +516,13 @@ def cmd_chunks(args):
     intro = sum((by_main[k] for k in ("intro", "television", "street")), [])
     split_sorted(intro, "s", targets["intro_tv"], "story scenes, TV and street voices")
     split_sorted(by_main["archive"], "l", targets["archive"], "archive / lore prose")
-    extras = sum((by_main[k] for k in ("card", "award", "place", "shop", "loadout", "rank", "the", "your")), [])
+    extras_cats = ("card", "award", "place", "shop", "loadout", "rank", "the", "your")
+    extras = sum((by_main[k] for k in extras_cats), [])
+    known_cats = {
+        "interface", "radio", "briefing", "mission", "character", "chat", "dialogue",
+        "base", "intro", "television", "street", "archive", *extras_cats,
+    }
+    extras += [u for u in remaining if u["main"] not in known_cats]
     split_sorted(extras, "x", targets["extras"], "cards, awards, shops, place and loadout labels")
     missing = [u["i"] for u in remaining if u["i"] not in assigned]
     if missing:
