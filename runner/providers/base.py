@@ -53,7 +53,17 @@ def parse_translation_json(text: str, expected_ids: list[int]) -> dict[int, str]
     try:
         data = json.loads(body)
     except json.JSONDecodeError as exc:
-        raise ProviderError(f"model reply is not valid JSON: {exc}; got {body[:200]!r}")
+        # Some endpoints (notably one-shot text generation) wrap the JSON in prose despite
+        # being asked not to. Accept the first complete JSON object in the reply.
+        start = body.find("{")
+        data = None
+        if start >= 0:
+            try:
+                data, _end = json.JSONDecoder().raw_decode(body, start)
+            except json.JSONDecodeError:
+                data = None
+        if data is None:
+            raise ProviderError(f"model reply is not valid JSON: {exc}; got {body[:200]!r}") from exc
     if not isinstance(data, dict):
         raise ProviderError(f"model reply must be a JSON object, got {type(data).__name__}")
     table = data.get("translations")

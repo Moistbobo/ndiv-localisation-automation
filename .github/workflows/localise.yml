@@ -6,10 +6,24 @@ name: Localise
 # per language (branch loc/<lang>/<game-version>) with the updated workspace and the
 # rendered catalogue under ndiv_translation_<lang>/dist/.
 #
-# Repository secrets (this repo):
-#   LLM_API_KEY  - API key for the OpenAI-compatible endpoint
-#   LLM_MODEL    - model name
-#   LLM_BASE_URL - base URL (default https://api.openai.com/v1)
+# Providers:
+#   opencode_v2 (default) - the workflow installs the OpenCode CLI and starts `opencode serve`
+#                           (the v2 server API) on localhost, then the runner calls
+#                           POST /api/experimental/generate/text. The server holds the credentials:
+#                           OPENCODE_API_KEY comes from LLM_API_KEY, or put the output of
+#                           `opencode auth export` in the OPENCODE_AUTH_JSON secret to use a
+#                           subscription integration such as opencode-go.
+#   openai_compat         - direct POST {LLM_BASE_URL}/chat/completions (OpenAI, OpenRouter, ...)
+#   fake                  - free offline smoke test
+#
+# Repository secrets / variables (this repo):
+#   LLM_API_KEY  - API key (opencode_v2: passed to the server as OPENCODE_API_KEY)
+#   LLM_MODEL    - model name; for opencode_v2 "deepseek-v4.1-flash" means provider
+#                  "opencode" (override with the OPENCODE_PROVIDER_ID variable), or write
+#                  "opencode-go/deepseek-v4.1-flash" to name the provider explicitly
+#   LLM_BASE_URL - base URL for openai_compat (default https://api.openai.com/v1)
+#   OPENCODE_AUTH_JSON - optional opencode_v2 credential export (secret)
+#   OPENCODE_PROVIDER_ID - optional default providerID for opencode_v2 (variable)
 #
 # Only languages that have a workspace folder here are processed. Japanese (ja) is the
 # only workspace at the moment.
@@ -43,9 +57,9 @@ on:
         type: string
         default: ""
       provider:
-        description: "openai_compat, or fake for a free offline smoke test"
+        description: "opencode_v2 (OpenCode v2 server API), openai_compat, or fake for a free offline smoke test"
         type: string
-        default: openai_compat
+        default: opencode_v2
       dry_run:
         description: "Translate but do not push branches or open pull requests"
         type: boolean
@@ -158,6 +172,7 @@ jobs:
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
       LLM_MODEL: ${{ secrets.LLM_MODEL }}
       LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+      OPENCODE_PROVIDER_ID: ${{ vars.OPENCODE_PROVIDER_ID }}
       LLM_CONCURRENCY: "3"
     steps:
       - uses: actions/checkout@v4
@@ -176,6 +191,47 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+      - name: Install OpenCode CLI
+        if: inputs.provider == 'opencode_v2' || inputs.provider == ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://opencode.ai/install | bash
+          opencode --version
+
+      - name: Start OpenCode v2 server
+        if: inputs.provider == 'opencode_v2' || inputs.provider == ''
+        shell: bash
+        env:
+          OPENCODE_DISABLE_AUTOUPDATE: "1"
+          OPENCODE_API_KEY: ${{ secrets.LLM_API_KEY }}
+          OPENCODE_AUTH_JSON: ${{ secrets.OPENCODE_AUTH_JSON }}
+          OPENCODE_SERVER_PASSWORD: ${{ secrets.OPENCODE_SERVER_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p .loc-auto
+          pw="${OPENCODE_SERVER_PASSWORD:-}"
+          if [ -z "$pw" ]; then pw="$(openssl rand -hex 24)"; fi
+          echo "OPENCODE_SERVER_URL=http://127.0.0.1:4096" >> "$GITHUB_ENV"
+          echo "OPENCODE_SERVER_PASSWORD=${pw}" >> "$GITHUB_ENV"
+          export OPENCODE_SERVER_PASSWORD="$pw"
+          if [ -n "${OPENCODE_AUTH_JSON:-}" ]; then
+            printf '%s' "$OPENCODE_AUTH_JSON" | opencode auth import --standalone >/dev/null
+            echo "Imported OpenCode credentials from OPENCODE_AUTH_JSON"
+          fi
+          nohup opencode serve --hostname 127.0.0.1 --port 4096 > .loc-auto/opencode-server.log 2>&1 &
+          echo $! > .loc-auto/opencode-server.pid
+          for i in $(seq 1 90); do
+            if curl -fsS -u "opencode:${pw}" http://127.0.0.1:4096/api/info >/dev/null 2>&1; then
+              echo "OpenCode v2 server is ready on http://127.0.0.1:4096"
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "::error::OpenCode v2 server did not start within 90s"
+          cat .loc-auto/opencode-server.log || true
+          exit 1
+
       - name: Translate ${{ matrix.lang }}
         id: run
         shell: bash
@@ -192,7 +248,7 @@ jobs:
           args=(run --repo "$GITHUB_WORKSPACE" --pot "$POT_PATH" --lang "$LANG_CODE"
                 --pot-version "$POT_VERSION" --base-branch main
                 --concurrency "${LLM_CONCURRENCY:-3}" --max-repair-rounds 3
-                --provider "${INPUT_PROVIDER:-openai_compat}"
+                --provider "${INPUT_PROVIDER:-opencode_v2}"
                 --report-dir "$GITHUB_WORKSPACE/.loc-auto/reports" --github-output "$GITHUB_OUTPUT")
           if [ -n "$INPUT_TRANSLATION_VERSION" ]; then args+=(--translation-version "$INPUT_TRANSLATION_VERSION"); fi
           if [ -n "$INPUT_LIMIT" ] && [ "$INPUT_LIMIT" != "0" ]; then args+=(--limit "$INPUT_LIMIT"); fi
@@ -200,6 +256,14 @@ jobs:
           rc=0
           python -m runner "${args[@]}" || rc=$?
           exit "$rc"
+
+      - name: Stop OpenCode v2 server
+        if: always()
+        shell: bash
+        run: |
+          if [ -f .loc-auto/opencode-server.pid ]; then
+            kill "$(cat .loc-auto/opencode-server.pid)" 2>/dev/null || true
+          fi
 
       - name: Job summary
         if: always()

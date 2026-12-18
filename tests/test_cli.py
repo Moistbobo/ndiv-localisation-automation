@@ -6,7 +6,7 @@ import pytest
 
 from runner.cli import build_parser, main, make_provider
 from runner.pot import bump_version, derive_pot_version
-from runner.providers import FakeProvider, OpenAICompatProvider
+from runner.providers import FakeProvider, OpenAICompatProvider, OpenCodeV2Provider
 
 
 def test_derive_pot_version(tmp_path):
@@ -41,6 +41,28 @@ def test_make_provider(monkeypatch):
     provider = make_provider("openai_compat", "zh_CN")
     assert isinstance(provider, OpenAICompatProvider)
     assert provider.model == "zh-model" and provider.base_url == "https://llm.example/v1"
+
+
+def test_make_provider_opencode_v2(monkeypatch):
+    for var in ("LLM_MODEL", "LLM_MODEL_JA", "OPENCODE_SERVER_URL", "OPENCODE_SERVER_URL_JA",
+                "OPENCODE_SERVER_PASSWORD", "OPENCODE_PASSWORD", "OPENCODE_PROVIDER_ID", "LLM_API_KEY"):
+        monkeypatch.delenv(var, raising=False)
+    with pytest.raises(ValueError, match="no model"):
+        make_provider("opencode_v2", "ja")
+    monkeypatch.setenv("LLM_MODEL", "deepseek-v4.1-flash")
+    provider = make_provider("opencode_v2", "ja")
+    assert isinstance(provider, OpenCodeV2Provider)
+    # No LLM_API_KEY needed on the client: the v2 server holds the credentials.
+    assert provider.endpoint == "http://127.0.0.1:4096/api/experimental/generate/text"
+    assert provider.model == "opencode/deepseek-v4.1-flash"
+    monkeypatch.setenv("OPENCODE_SERVER_URL_JA", "http://127.0.0.1:5555")
+    monkeypatch.setenv("OPENCODE_SERVER_PASSWORD_JA", "secret")
+    monkeypatch.setenv("OPENCODE_PROVIDER_ID", "opencode-go")
+    monkeypatch.setenv("LLM_MODEL_JA", "glm-5.3-flash")
+    provider = make_provider("opencode_v2", "ja")
+    assert provider.endpoint == "http://127.0.0.1:5555/api/experimental/generate/text"
+    assert provider.password == "secret"
+    assert provider.model == "opencode-go/glm-5.3-flash"
 
 
 def test_plan_cli_writes_outputs(repo, pot_v1, tmp_path, capsys):
