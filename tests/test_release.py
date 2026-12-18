@@ -53,8 +53,8 @@ def _base_repo(tmp_path: Path) -> Path:
     repo = tmp_path / "repo"
     (repo / "pot").mkdir(parents=True)
     (repo / "pot" / "ndiv-0.7.7.pot").write_text("", encoding="utf-8")
-    _write_notes(repo, "ja", "## 日本語\n\nNDIV {game_version} の AI 生成翻訳です。\n")
-    _write_notes(repo, "zh_TW", "## 繁體中文\n\n這是 NDIV {game_version} 的 AI 生成翻譯。\n")
+    _write_notes(repo, "ja", "## 日本語\n\nNDIV {game_version} の AI 生成翻訳です。\n\n- [{asset_name}]({asset_url}) から `.po` を展開\n")
+    _write_notes(repo, "zh_TW", "## 繁體中文\n\n這是 NDIV {game_version} 的 AI 生成翻譯。\n\n- 從 [{asset_name}]({asset_url}) 解壓縮 `.po`\n")
     return repo
 
 
@@ -81,12 +81,18 @@ def test_prepare_release_combines_available_languages(tmp_path):
     notes = (out_dir / "notes.md").read_text(encoding="utf-8")
     assert notes.startswith("AI-generated translations for NDIV 0.7.7.")
     assert "### Installing" in notes
+    assert "Download the `.zip` for your language below" in notes
     assert "**Settings > Gameplay > Language**" in notes
     assert "## 日本語\n\nNDIV 0.7.7 の AI 生成翻訳です。" in notes
     assert "## 繁體中文\n\n這是 NDIV 0.7.7 的 AI 生成翻譯。" in notes
     assert "Latine" not in notes and "Français" not in notes and "Deutsch" not in notes
-    assert "- `ja_2.zip` — contains `日本語_2.po` (Japanese / 日本語)" in notes
-    assert "- `zh_TW_3.zip` — contains `繁體中文_3.po` (Traditional Chinese / 繁體中文)" in notes
+    ja_url = "https://github.com/Moistbobo/ndiv-localisation-automation/releases/download/1700000000/ja_2.zip"
+    zh_url = "https://github.com/Moistbobo/ndiv-localisation-automation/releases/download/1700000000/zh_TW_3.zip"
+    assert f"- [ja_2.zip]({ja_url}) から `.po` を展開" in notes
+    assert f"- 從 [zh_TW_3.zip]({zh_url}) 解壓縮 `.po`" in notes
+    assert f"- [ja_2.zip]({ja_url}) — contains `日本語_2.po` (Japanese / 日本語)" in notes
+    assert f"- [zh_TW_3.zip]({zh_url}) — contains `繁體中文_3.po` (Traditional Chinese / 繁體中文)" in notes
+    assert "{" not in notes
 
     assets = (out_dir / "assets.txt").read_text(encoding="utf-8").splitlines()
     assert [Path(a).name for a in assets] == ["ja_2.zip", "zh_TW_3.zip"]
