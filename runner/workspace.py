@@ -12,6 +12,8 @@ from pathlib import Path
 
 WORKSPACES_DIR = "translations"
 WORKSPACE_PREFIX = "ndiv_translation_"
+REPO_ROOT = Path(__file__).resolve().parents[1]
+CLI_SCRIPT = REPO_ROOT / "tools" / "ndiv_loc.py"
 
 
 class CliError(RuntimeError):
@@ -127,8 +129,8 @@ class Workspace:
 
     # -- CLI --------------------------------------------------------------
     def cli(self, *args: str, check: bool = True) -> CommandResult:
-        """Run the workspace's own tools/ndiv_loc.py with --root pointing here."""
-        script = self.root / "tools" / "ndiv_loc.py"
+        """Run the shared tools/ndiv_loc.py with --root pointing here."""
+        script = CLI_SCRIPT
         if not script.is_file():
             raise CliError(list(args), CommandResult(list(args), 2, "", f"missing {script}"))
         cmd = [sys.executable, str(script), "--root", str(self.root), *args]

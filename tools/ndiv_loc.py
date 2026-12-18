@@ -284,10 +284,9 @@ def cmd_init(args):
     cfg["install_filename"] = cfg["install_filename"].replace("{lang}", lang)
     cfg.setdefault("translation_version", "v1.0.0")
 
-    for d in ["data", "tools", "work/chunks", "work/maps", "work/translations", "out", "releases"]:
+    for d in ["data", "work/chunks", "work/maps", "work/translations", "out", "releases"]:
         (ws / d).mkdir(parents=True, exist_ok=True)
     shutil.copyfile(pot, ws / "data" / "source.pot")
-    shutil.copyfile(SCRIPT_DIR / "ndiv_loc.py", ws / "tools" / "ndiv_loc.py")
     write_json(ws / "work" / "config.json", cfg)
     shutil.copyfile(prof_src, ws / "work" / "profile.json")
     if not (ws / "work" / "units.json").exists() or args.force:
@@ -308,7 +307,7 @@ def cmd_init(args):
     print(f"  profile: {prof_src.name}; install destination: {install_dir / install_name(cfg, lang)}")
     print("Next:")
     print("  python -m venv .venv; .\\.venv\\Scripts\\python -m pip install -r requirements.txt")
-    print("  .\\.venv\\Scripts\\python <skill>/scripts/ndiv_loc.py build")
+    print(f"  python tools/ndiv_loc.py --root {ws} build")
     print("  Edit work/glossary.md, work/profile.json and work/config.json (terms) for this language.")
 
 

@@ -1,6 +1,6 @@
 """Placeholder helpers for the automatic validation-repair pass.
 
-The validator (workspace tools/ndiv_loc.py) requires the list of placeholders in a
+The validator (shared tools/ndiv_loc.py) requires the list of placeholders in a
 translation to equal the list in the English source. Some placeholders only exist for
 English grammar and are naturally dropped in other languages:
 

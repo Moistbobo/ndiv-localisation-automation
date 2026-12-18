@@ -137,9 +137,9 @@ def parse_validation(report_path: Path) -> ValidationReport:
 def index_validation_errors(error_lines: list[str], units: list[dict]) -> tuple[dict[int, list[str]], list[str]]:
     """Group validation error messages by entry index.
 
-    Errors from an updated ndiv_loc.py start with "[<i>] ". Older workspace tools omit
-    the index; those lines are matched back to a unit through the msgid snippet they
-    append. Returns ({index: [messages]}, unattributed_lines).
+    Validator errors start with "[<i>] ". Lines without an index are matched back to a
+    unit through the msgid snippet they append. Returns ({index: [messages]},
+    unattributed_lines).
     """
     players = [u for u in units if u.get("layer") == "player"]
     by_i = {u["i"]: u for u in players}

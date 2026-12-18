@@ -1,10 +1,10 @@
 # Translator brief — {{LANGUAGE}} localisation of Never Die in Vain
 
 You are translating one assigned chunk of the game's player-facing text from English into **{{LANGUAGE}}**.
-You work inside the localisation workspace (the folder that holds `work/config.json`, `work/units.json`,
-`tools/ndiv_loc.py`). Other translators handle every other chunk, so **do not edit `work/units.json`,
-`work/config.json`, `tools/`, other chunks, other maps or other batch files**. Never run `apply`, `export`
-or `install`; a coordinator does that after all chunks are in.
+You work inside the localisation workspace (the folder that holds `work/config.json`, `work/units.json`).
+Other translators handle every other chunk, so **do not edit `work/units.json`, `work/config.json`,
+other chunks, other maps or other batch files**. Never run `apply`, `export` or `install`; a coordinator
+does that after all chunks are in.
 
 ## Read first
 
@@ -23,11 +23,9 @@ or `install`; a coordinator does that after all chunks are in.
 2. Write `work/maps/<chunk>.json`: a flat JSON object mapping the index **as a string** to the translation,
    e.g. `{"123": "...", "456": "..."}`. UTF-8, `ensure_ascii=False`. Every chunk index exactly once; no others.
    Using a short Python script to assemble it from an `{index: translation}` mapping avoids msgid copying errors.
-3. Run from the workspace root:
+3. Run from the repository root:
 
-       .\.venv\Scripts\python tools/ndiv_loc.py import-map <chunk>
-
-   (On POSIX: `.venv/bin/python tools/ndiv_loc.py import-map <chunk>`.)
+       python tools/ndiv_loc.py --root translations/ndiv_translation_<lang> import-map <chunk>
    It checks placeholders, newlines, leading/trailing whitespace, face tags, replacement characters and the
    language rules in `work/profile.json`, then writes `work/translations/tr_<chunk>.json` when clean. Fix the
    map and rerun until it prints `OK`.

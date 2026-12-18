@@ -11,7 +11,6 @@ Exit code 0 = no errors (warnings allowed), 1 = errors found.
 from __future__ import annotations
 
 import argparse
-import hashlib
 import json
 import re
 import shutil
@@ -30,7 +29,6 @@ REQUIRED_FILES = (
     "work/glossary.md",
     "work/speaker_map.md",
     "work/TRANSLATOR_BRIEF.md",
-    "tools/ndiv_loc.py",
     "data/source.pot",
 )
 
@@ -126,13 +124,8 @@ def main(argv: list[str] | None = None) -> int:
         if not isinstance(cfg.get(key, []), kind):
             errors.append(f"work/config.json {key} must be a JSON array")
 
-    ja_tool = repo / "translations" / "ndiv_translation_ja" / "tools" / "ndiv_loc.py"
-    tool = ws / "tools" / "ndiv_loc.py"
-    if ja_tool.is_file() and hashlib.sha256(tool.read_bytes()).hexdigest() != hashlib.sha256(ja_tool.read_bytes()).hexdigest():
-        errors.append(
-            "tools/ndiv_loc.py differs from translations/ndiv_translation_ja/tools/ndiv_loc.py; "
-            "refresh it with a byte-identical copy so validate/repair-map are supported"
-        )
+    if not (repo / "tools" / "ndiv_loc.py").is_file():
+        errors.append("missing shared repository CLI: tools/ndiv_loc.py")
 
     # -- draft warnings -----------------------------------------------------
     glossary = (ws / "work" / "glossary.md").read_text(encoding="utf-8-sig")

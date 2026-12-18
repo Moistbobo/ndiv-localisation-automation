@@ -90,11 +90,9 @@ then be completed (see its `SKILL.md` and `references/`); `scripts/verify_langua
 `runner plan` plus an offline fake-provider run on a temporary copy. New scaffolds start with `"enabled": false`
 in `work/config.json`: `plan` still reports them, but the workflow's translate matrix skips them until the flag is
 flipped to `true`, so a POT push never translates a language with draft documents. A finished workspace needs `work/config.json`,
-`profile.json`, `glossary.md`, `TRANSLATOR_BRIEF.md`, `speaker_map.md`, `tools/ndiv_loc.py` and `data/source.pot`;
-`units.json` is built by the first run. Workspaces copied from `ndiv_localisations` must have their
-`tools/ndiv_loc.py` refreshed from `translations/ndiv_translation_ja/tools/ndiv_loc.py`: the runner needs the
-indexed `validate` error lines (`[<i>] ...`) and the `repair-map` subcommand (an older tool still works through the
-msgid-snippet fallback, but cannot apply repairs).
+`profile.json`, `glossary.md`, `TRANSLATOR_BRIEF.md`, `speaker_map.md` and `data/source.pot`;
+`units.json` is built by the first run. The CLI (`tools/ndiv_loc.py`) is shared at the repository root and runs
+against any workspace with `--root translations/ndiv_translation_<lang>`; workspaces do not carry their own copy.
 
 ## Running locally
 
@@ -136,6 +134,8 @@ Labels `localisation` and `lang:<code>` are created and added (best effort).
 
 ```
 pot/                  ndiv-<version>.pot drop folder
+tools/
+  ndiv_loc.py         shared workspace CLI (build, chunks, import-map, repair-map, apply, export, validate, ...)
 translations/
   ndiv_translation_ja/    Japanese workspace (binding glossary, profile, units, audit trail)
   ndiv_translation_zh_TW/ Traditional Chinese workspace
@@ -145,7 +145,7 @@ translations/
 runner/
   cli.py              python -m runner plan | run
   plan.py             discover languages, count pending entries in scratch copies, matrix + markdown summary
-  workspace.py        workspace access, ndiv_loc.py subprocess wrapper, POT install/archive
+  workspace.py        workspace access, shared tools/ndiv_loc.py subprocess wrapper, POT install/archive
   pot.py              version derivation and bump
   prompt.py           static system prompt (brief, glossary, speaker map, profile, term checks) + batch payload
   batching.py         token-bounded batching inside a chunk
@@ -156,15 +156,8 @@ runner/
   report.py           markdown / JSON reports for PR body and job summary
   publish.py          git branch/commit/push, gh PR create/edit, draft on non-updated status
 .github/workflows/    localise.yml (push POT -> plan -> translate -> PR), ci.yml (tests)
-tests/                pytest suite: fixture POTs, fixture workspace, fake provider, real ndiv_loc.py
+tests/                pytest suite: fixture POTs, fixture workspace, fake provider, real tools/ndiv_loc.py
 ```
-
-## Updating the workspace copies of `ndiv_loc.py`
-
-The runner executes each workspace's own `tools/ndiv_loc.py`. When the CLI changes, update
-`translations/ndiv_translation_ja/tools/ndiv_loc.py` and copy it to every other `translations/ndiv_translation_*/tools/ndiv_loc.py` and to
-`tests/fixtures/workspace/tools/ndiv_loc.py` (the test copy must stay byte-identical), then rerun
-`python -m pytest -q`.
 
 ## Roadmap
 

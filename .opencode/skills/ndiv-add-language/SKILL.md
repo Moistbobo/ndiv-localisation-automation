@@ -1,6 +1,6 @@
 ---
 name: Add NDIV language
-description: Use whenever the user wants to add, onboard or scaffold a new translation language (locale/workspace) in the ndiv-localisation-automation repository — e.g. "add a folder for Latin", "add French to the automation", "set up a new language workspace". Covers creating translations/ndiv_translation_<lang>/ (config.json, profile.json, glossary.md, TRANSLATOR_BRIEF.md, speaker_map.md, ndiv_loc.py, source.pot), filling profile/glossary/config, verifying with plan plus an offline fake-provider run, and committing without touching the runner or existing languages. Not for translating existing workspaces or changing the pipeline code.
+description: Use whenever the user wants to add, onboard or scaffold a new translation language (locale/workspace) in the ndiv-localisation-automation repository — e.g. "add a folder for Latin", "add French to the automation", "set up a new language workspace". Covers creating translations/ndiv_translation_<lang>/ (config.json, profile.json, glossary.md, TRANSLATOR_BRIEF.md, speaker_map.md, source.pot), filling profile/glossary/config, verifying with plan plus an offline fake-provider run, and committing without touching the runner or existing languages. Not for translating existing workspaces or changing the pipeline code.
 ---
 
 # Add a new language workspace
@@ -64,7 +64,6 @@ translations/ndiv_translation_<lang>/
   work/glossary.md            template with {{LANGUAGE}}/{{LANG}} replaced, Status: draft
   work/TRANSLATOR_BRIEF.md    template with language name filled
   work/speaker_map.md         language-neutral speaker code map
-  tools/ndiv_loc.py           copy of translations/ndiv_translation_ja/tools/ndiv_loc.py
   data/source.pot             copy of the chosen POT
   config.example.json, requirements.txt, README.md
 ```
@@ -112,7 +111,7 @@ number of player-facing entries, typically 12,406 for a full new language, with 
 and runs an offline `--provider fake --limit 50 --dry-run` translation on a **temporary copy**
 of the workspace (nothing in the real workspace changes and no network/API is used). It exits
 non-zero on errors such as: missing files, `lang` mismatch, `install_filename` without
-`{version}`, invalid `translation_version`, `tools/ndiv_loc.py` differing from the `ja` copy,
+`{version}`, invalid `translation_version`, missing shared `tools/ndiv_loc.py`,
 unreplaced `{{LANGUAGE}}`/`{{LANG}}` in the brief, `runner plan` failure, or smoke-run failure.
 
 Warnings are for unfinished drafts (glossary still `draft`, `TODO` in profile notes, empty

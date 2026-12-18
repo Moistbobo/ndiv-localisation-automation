@@ -43,6 +43,17 @@ def test_next_translation_version_is_strictly_increasing(repo):
     assert next_translation_version(ws, "v1.0.1") == "8"  # legacy deliverable is respected too
 
 
+def test_workspace_cli_uses_shared_tool(repo):
+    from runner.workspace import CLI_SCRIPT, load_workspace
+
+    assert CLI_SCRIPT.is_file() and CLI_SCRIPT.parent.name == "tools"
+    ws = load_workspace(repo, "zh_CN")
+    assert not (ws.root / "tools" / "ndiv_loc.py").exists()
+    result = ws.cli("build")
+    assert result.returncode == 0
+    assert (ws.root / "work" / "units.json").is_file()
+
+
 def test_make_provider(monkeypatch):
     assert isinstance(make_provider("fake", "zh_CN"), FakeProvider)
     with pytest.raises(ValueError, match="unknown provider"):

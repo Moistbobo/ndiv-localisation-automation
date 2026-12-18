@@ -59,16 +59,16 @@ catalogue is installed as `0.7.6/user-dropbox/???_v1.0.1.po`.
 
 ## Commands
 
-Run from this folder:
+Run from the repository root (the CLI is shared across all language workspaces):
 
 ```powershell
-.\.venv\Scripts\python tools\ndiv_loc.py status
-.\.venv\Scripts\python tools\ndiv_loc.py import-map <chunk>
-.\.venv\Scripts\python tools\ndiv_loc.py apply
-.\.venv\Scripts\python tools\ndiv_loc.py export
-.\.venv\Scripts\python tools\ndiv_loc.py validate --complete
-.\.venv\Scripts\python tools\ndiv_loc.py consistency
-.\.venv\Scripts\python tools\ndiv_loc.py install --version v1.0.1
+python tools\ndiv_loc.py --root translations\ndiv_translation_ja status
+python tools\ndiv_loc.py --root translations\ndiv_translation_ja import-map <chunk>
+python tools\ndiv_loc.py --root translations\ndiv_translation_ja apply
+python tools\ndiv_loc.py --root translations\ndiv_translation_ja export
+python tools\ndiv_loc.py --root translations\ndiv_translation_ja validate --complete
+python tools\ndiv_loc.py --root translations\ndiv_translation_ja consistency
+python tools\ndiv_loc.py --root translations\ndiv_translation_ja install --version v1.0.1
 ```
 
 Workflow reference: `../.agents/skills/ndiv-localisation/SKILL.md` and

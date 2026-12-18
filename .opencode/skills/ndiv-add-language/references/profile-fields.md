@@ -6,7 +6,7 @@ while `config.json` holds the per-language term lists and runner settings.
 
 ## `work/profile.json`
 
-Read by the workspace CLI (`tools/ndiv_loc.py`: `import-map`, `repair-map`, `validate`,
+Read by the repository CLI (`tools/ndiv_loc.py`: `import-map`, `repair-map`, `validate`,
 `consistency`) and by the runner's prompt builder (`runner/prompt.py`). Keep it small
 and unambiguous: the whole file (minus `notes`) is pasted into the system prompt as
 "Profile", and `notes` is appended as a separate prompt rule.
