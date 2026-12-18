@@ -156,3 +156,21 @@ def test_openai_requires_model_and_key():
         OpenAICompatProvider(base_url="https://x", api_key="k", model="")
     with pytest.raises(ValueError):
         OpenAICompatProvider(base_url="https://x", api_key="", model="m")
+
+
+def test_openai_accepts_full_chat_completions_url_and_reports_endpoint_on_error():
+    seen = {}
+
+    def handler(request):
+        seen["url"] = str(request.url)
+        return httpx.Response(404, text="")
+
+    provider = OpenAICompatProvider(
+        base_url=" https://llm.example/v1/chat/completions/ ", api_key="k", model="m",
+        transport=httpx.MockTransport(handler), sleep=lambda _s: None,
+    )
+    with pytest.raises(ProviderError) as exc:
+        provider.translate(_request())
+    assert not exc.value.retryable
+    assert seen["url"] == "https://llm.example/v1/chat/completions"
+    assert "POST https://llm.example/v1/chat/completions -> HTTP 404" in str(exc.value)

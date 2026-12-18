@@ -28,7 +28,12 @@ class OpenAICompatProvider:
             raise ValueError("a model name is required (LLM_MODEL / LLM_MODEL_<LANG>)")
         if not api_key:
             raise ValueError("an API key is required (LLM_API_KEY)")
-        self.base_url = base_url.rstrip("/")
+        self.base_url = base_url.strip().rstrip("/")
+        # Accept either the base URL (https://host/v1) or the full chat-completions URL.
+        if self.base_url.endswith("/chat/completions"):
+            self.endpoint = self.base_url
+        else:
+            self.endpoint = f"{self.base_url}/chat/completions"
         self.api_key = api_key
         self.model = model
         self.timeout = timeout
@@ -40,7 +45,7 @@ class OpenAICompatProvider:
 
     def _post(self, payload: dict) -> httpx.Response:
         return self._client.post(
-            f"{self.base_url}/chat/completions",
+            self.endpoint,
             headers={"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"},
             json=payload,
         )
@@ -63,14 +68,15 @@ class OpenAICompatProvider:
             try:
                 resp = self._post(payload)
             except httpx.HTTPError as exc:
-                last_error = ProviderError(f"request failed: {exc}", retryable=True)
+                last_error = ProviderError(f"request to {self.endpoint} failed: {exc}", retryable=True)
             else:
                 if resp.status_code == 429 or resp.status_code >= 500:
                     last_error = ProviderError(
-                        f"HTTP {resp.status_code} from provider: {resp.text[:300]}", retryable=True)
+                        f"POST {self.endpoint} -> HTTP {resp.status_code}: {resp.text[:300]}", retryable=True)
                 elif resp.status_code >= 400:
                     raise ProviderError(
-                        f"HTTP {resp.status_code} from provider: {resp.text[:500]}", retryable=False)
+                        f"POST {self.endpoint} -> HTTP {resp.status_code}: {resp.text[:500]} "
+                        f"(check LLM_BASE_URL and LLM_MODEL)", retryable=False)
                 else:
                     try:
                         data = resp.json()
