@@ -1,0 +1,53 @@
+name: Release
+
+# Merge to the `release` branch to publish a GitHub release containing every
+# enabled language workspace that already has a translated catalogue.
+# The tag and title use the current unix timestamp (language translation
+# versions differ, so there is no shared release number). Each language ships
+# as `<lang>_<translation_version>.zip` holding its in-game `.po` file.
+
+on:
+  push:
+    branches:
+      - release
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Prepare release assets and notes
+        id: prepare
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag="$(date +%s)"
+          python -m runner.release prepare --repo . --tag "$tag" --out-dir .release
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      - name: Create GitHub release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.prepare.outputs.tag }}
+        run: |
+          set -euo pipefail
+          mapfile -t assets < .release/assets.txt
+          gh release create "$TAG" "${assets[@]}" \
+            --title "$(cat .release/title.txt)" \
+            --notes-file .release/notes.md \
+            --target "$GITHUB_SHA"
