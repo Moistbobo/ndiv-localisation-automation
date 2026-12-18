@@ -42,14 +42,7 @@ replaced with English on an outage. `--limit` smoke runs skip the whole-catalogu
 | `provider` | What it calls | Credentials |
 |---|---|---|
 | `openai_compat` (default) | `POST {LLM_BASE_URL}/chat/completions` with JSON mode (OpenAI, OpenRouter, OpenCode gateway at `https://opencode.ai/inference/openai/v1`, vLLM, ...) | `LLM_API_KEY` (+ `LLM_BASE_URL`) |
-| `opencode_v2` | the OpenCode v2 server API: the workflow installs the OpenCode CLI, starts `opencode serve` on `127.0.0.1:4096` and the runner posts each batch to `POST /api/experimental/generate/text` | the server reads `OPENCODE_API_KEY` (filled from `LLM_API_KEY`) or credentials imported from the `OPENCODE_AUTH_JSON` secret |
 | `fake` | offline deterministic translator for tests | none |
-
-With `opencode_v2`, `LLM_MODEL` is the v2 model reference: a bare id (`deepseek-v4.1-flash`) uses the provider named
-by the `OPENCODE_PROVIDER_ID` variable (default `opencode`, the OpenCode gateway that `OPENCODE_API_KEY` activates), or
-write `providerID/modelID` (`opencode-go/deepseek-v4.1-flash`) to name it explicitly. The v2 server owns the
-credentials; `LLM_BASE_URL` is not used. To use an OpenCode subscription integration such as `opencode-go` in CI,
-export credentials on your machine with `opencode auth export` and store the JSON in the `OPENCODE_AUTH_JSON` secret.
 
 ### Repository settings
 
@@ -57,11 +50,9 @@ Settings → Secrets and variables → Actions (in **this** repository):
 
 | Kind | Name | Value |
 |---|---|---|
-| Secret | `LLM_API_KEY` | API key (`opencode_v2`: passed to the server as `OPENCODE_API_KEY`; `openai_compat`: bearer token) |
-| Secret | `LLM_MODEL` | model name; for `opencode_v2` e.g. `deepseek-v4.1-flash` or `opencode-go/deepseek-v4.1-flash` |
+| Secret | `LLM_API_KEY` | API key (bearer token for `openai_compat`) |
+| Secret | `LLM_MODEL` | model name |
 | Secret | `LLM_BASE_URL` | `openai_compat` base URL (optional, default `https://api.openai.com/v1`) |
-| Secret | `OPENCODE_AUTH_JSON` | optional `opencode_v2` credentials (output of `opencode auth export`) for subscription providers |
-| Variable | `OPENCODE_PROVIDER_ID` | optional `opencode_v2` default providerID when `LLM_MODEL` is a bare model id (default `opencode`) |
 
 Settings → Actions → General → Workflow permissions: **Read and write permissions** and **Allow GitHub Actions to
 create and approve pull requests** (needed so the run can open the language PR).
@@ -77,11 +68,10 @@ Actions → **Localise** → Run workflow:
 | `languages` | `""` | e.g. `ja`; empty = every `ndiv_translation_*` workspace in this repo |
 | `limit` | `0` | smoke test: only whole first chunks up to N entries |
 | `translation_version` | `""` | output label; a strictly increasing integer (empty = next integer in this workspace) |
-| `provider` | `openai_compat` | `opencode_v2`, or `fake` for a free offline run |
+| `provider` | `openai_compat` | `fake` for a free offline run |
 | `dry_run` | `false` | translate but never push or open PRs |
 
-First real test: `provider: fake`, `dry_run: true` (no API calls, no changes), then a real run. To check just the
-`opencode_v2` plumbing, run with `provider: opencode_v2`, `limit: 20` and `dry_run: true`.
+First real test: `provider: fake`, `dry_run: true` (no API calls, no changes), then a real run.
 
 ## Languages
 
@@ -110,12 +100,6 @@ python -m runner run --repo . --pot pot/ndiv-0.7.7.pot --lang ja --pot-version 0
 Environment for real runs (flags `--model`, `--base-url`, `--provider` override them): `LLM_API_KEY`,
 `LLM_MODEL`, `LLM_BASE_URL` (or `LLM_API_KEY_<LANG>`, `LLM_MODEL_<LANG>`, `LLM_BASE_URL_<LANG>`),
 `LLM_CONCURRENCY`, `LLM_TEMPERATURE`, `GH_TOKEN` (for `gh` when publishing).
-
-For `opencode_v2` the runner needs a running OpenCode v2 server instead: start one with
-`OPENCODE_API_KEY=... opencode serve --hostname 127.0.0.1 --port 4096`, then set `OPENCODE_SERVER_URL`
-(default `http://127.0.0.1:4096`), `OPENCODE_SERVER_PASSWORD` (or `OPENCODE_PASSWORD`; Basic auth user is `opencode`),
-optional `OPENCODE_PROVIDER_ID` (default `opencode`), and run with `--provider opencode_v2`. `--base-url` overrides
-`OPENCODE_SERVER_URL` in this mode.
 
 ## What a run changes in a language workspace
 
@@ -149,7 +133,7 @@ runner/
   batching.py         token-bounded batching inside a chunk
   translate.py        per-language pipeline, per-chunk repair/fallback loop, whole-catalogue validation repair
   placeholders.py     grammar-only placeholder classification (auto-waive policy)
-  providers/          base contract + JSON parser, openai_compat.py, opencode_v2.py, fake.py
+  providers/          base contract + JSON parser, openai_compat.py, fake.py
   models.py           result dataclasses
   report.py           markdown / JSON reports for PR body and job summary
   publish.py          git branch/commit/push, gh PR create/edit, draft on non-updated status

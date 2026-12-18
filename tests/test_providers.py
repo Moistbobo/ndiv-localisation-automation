@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import base64
 import json
 
 import httpx
@@ -9,7 +8,6 @@ import pytest
 from runner.providers import (
     FakeProvider,
     OpenAICompatProvider,
-    OpenCodeV2Provider,
     ProviderError,
     TranslationRequest,
     parse_translation_json,
@@ -181,73 +179,3 @@ def test_openai_accepts_full_chat_completions_url_and_reports_endpoint_on_error(
     assert not exc.value.retryable
     assert seen["url"] == "https://llm.example/v1/chat/completions"
     assert "POST https://llm.example/v1/chat/completions -> HTTP 404" in str(exc.value)
-
-
-# -- OpenCodeV2Provider ------------------------------------------------------
-
-def _v2_provider(handler, **kw):
-    return OpenCodeV2Provider(
-        server_url="http://127.0.0.1:4096/", password="pw", model="deepseek-v4.1-flash",
-        transport=httpx.MockTransport(handler), sleep=lambda _s: None, **kw,
-    )
-
-
-def _v2_ok(text: str) -> httpx.Response:
-    return httpx.Response(200, json={"data": {"text": text}})
-
-
-def test_opencode_v2_request_shape_and_parse():
-    seen = {}
-
-    def handler(request: httpx.Request) -> httpx.Response:
-        seen["url"] = str(request.url)
-        seen["auth"] = request.headers.get("authorization")
-        seen["body"] = json.loads(request.content)
-        return _v2_ok('{"translations": {"1": "你好", "2": "再见"}}')
-
-    resp = _v2_provider(handler).translate(_request())
-    assert seen["url"] == "http://127.0.0.1:4096/api/experimental/generate/text"
-    assert seen["auth"] == "Basic " + base64.b64encode(b"opencode:pw").decode()
-    assert seen["body"]["model"] == {"providerID": "opencode", "id": "deepseek-v4.1-flash"}
-    assert "sys" in seen["body"]["prompt"] and "usr" in seen["body"]["prompt"]
-    assert resp.translations == {1: "你好", 2: "再见"}
-    assert resp.model == "opencode/deepseek-v4.1-flash"
-    assert (resp.input_tokens, resp.output_tokens) == (0, 0)
-
-
-def test_opencode_v2_model_ref_with_provider_prefix():
-    seen = {}
-
-    def handler(request):
-        seen["body"] = json.loads(request.content)
-        return _v2_ok('{"translations": {"1": "a", "2": "b"}}')
-
-    provider = OpenCodeV2Provider(
-        server_url="http://127.0.0.1:4096", model="opencode-go/deepseek-v4.1-flash",
-        transport=httpx.MockTransport(handler), sleep=lambda _s: None,
-    )
-    provider.translate(_request())
-    assert seen["body"]["model"] == {"providerID": "opencode-go", "id": "deepseek-v4.1-flash"}
-    assert provider.model == "opencode-go/deepseek-v4.1-flash"
-
-
-def test_opencode_v2_retries_then_succeeds_and_404_is_fatal():
-    calls = {"n": 0}
-
-    def flaky(request):
-        calls["n"] += 1
-        return httpx.Response(503, text="starting") if calls["n"] < 2 else _v2_ok('{"translations": {"1": "a"}}')
-
-    assert _v2_provider(flaky).translate(_request()).translations == {1: "a"}
-    assert calls["n"] == 2
-
-    calls["n"] = 0
-
-    def not_found(request):
-        calls["n"] += 1
-        return httpx.Response(404, json={"_tag": "ModelNotFoundError", "message": "Model not found"})
-
-    with pytest.raises(ProviderError) as exc:
-        _v2_provider(not_found).translate(_request())
-    assert not exc.value.retryable and calls["n"] == 1
-    assert "api/experimental/generate/text" in str(exc.value) and "LLM_MODEL" in str(exc.value)

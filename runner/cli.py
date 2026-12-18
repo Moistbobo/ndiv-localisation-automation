@@ -9,7 +9,7 @@ from pathlib import Path
 
 from .plan import github_matrix, plan_all, render_plan
 from .pot import derive_pot_version
-from .providers import FakeProvider, OpenAICompatProvider, OpenCodeV2Provider
+from .providers import FakeProvider, OpenAICompatProvider
 from .publish import branch_name, publish_run
 from .report import render_report, write_reports
 from .translate import RunOptions, run_language
@@ -37,30 +37,10 @@ def make_provider(name: str, lang: str, model: str | None = None, base_url: str 
     name = (name or os.environ.get("LOC_PROVIDER") or "openai_compat").strip()
     if name == "fake":
         return FakeProvider()
-    if name not in ("openai_compat", "opencode_v2"):
-        raise ValueError(f"unknown provider {name!r} (supported: openai_compat, opencode_v2, fake)")
+    if name != "openai_compat":
+        raise ValueError(f"unknown provider {name!r} (supported: openai_compat, fake)")
     suffix = lang.upper().replace("-", "_")
     chosen_model = model or os.environ.get(f"LLM_MODEL_{suffix}") or os.environ.get("LLM_MODEL")
-    if name == "opencode_v2":
-        # Client for a running `opencode serve` v2 server. Credentials live in the server
-        # (OPENCODE_API_KEY or imported auth), not here. --base-url is the server URL.
-        if not chosen_model:
-            raise ValueError("no model configured: set LLM_MODEL (or LLM_MODEL_<LANG>) or pass --model")
-        server_url = (
-            base_url or os.environ.get(f"OPENCODE_SERVER_URL_{suffix}") or os.environ.get("OPENCODE_SERVER_URL")
-            or "http://127.0.0.1:4096"
-        )
-        password = (
-            os.environ.get(f"OPENCODE_SERVER_PASSWORD_{suffix}") or os.environ.get("OPENCODE_SERVER_PASSWORD")
-            or os.environ.get("OPENCODE_PASSWORD") or ""
-        )
-        provider_id = os.environ.get("OPENCODE_PROVIDER_ID") or "opencode"
-        return OpenCodeV2Provider(
-            server_url=server_url,
-            password=password,
-            model=chosen_model,
-            provider_id=provider_id,
-        )
     chosen_base = (
         base_url or os.environ.get(f"LLM_BASE_URL_{suffix}") or os.environ.get("LLM_BASE_URL")
         or "https://api.openai.com/v1"
@@ -179,10 +159,9 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--limit", type=int, help="translate only the first whole chunks up to this many entries")
     p.add_argument("--dry-run", action="store_true", help="translate locally but never push or open a PR")
     p.add_argument("--no-publish", action="store_true", help="alias for --dry-run for publishing only")
-    p.add_argument("--provider", help="openai_compat (default), opencode_v2 or fake")
+    p.add_argument("--provider", help="openai_compat (default) or fake")
     p.add_argument("--model", help="default: $LLM_MODEL_<LANG> or $LLM_MODEL")
-    p.add_argument("--base-url", help="LLM base URL (openai_compat) or server URL (opencode_v2); "
-                                      "default: $LLM_BASE_URL[_<LANG>] / $OPENCODE_SERVER_URL[_<LANG>]")
+    p.add_argument("--base-url", help="LLM base URL (openai_compat); default: $LLM_BASE_URL[_<LANG>]")
     p.add_argument("--concurrency", type=int, help="chunks translated in parallel (default: $LLM_CONCURRENCY or 3)")
     p.add_argument("--max-repair-rounds", type=int, default=3)
     p.add_argument("--base-branch", default="main")
