@@ -1,0 +1,1690 @@
+{
+ "batch": "i04",
+ "entries": [
+  {
+   "i": 1623,
+   "msgid": "One switch for every visual overhaul option. ORIGINAL: the look from before the overhaul (SKY / WEATHER FX LOW, ANIME LOOK OFF, MISSION STYLE CLASSIC, GROUND CLASSIC, TREES CLASSIC, PROPS STYLE CLASSIC, the original BETA, COCKPIT VIEW CLASSIC, SPEED SMEAR STRONG, SPEED FX OFF, HUD MODE FIGURE OFF). MAIN GRAPHICS: the game's look (the painterly ground, sky, trees and props, ground detail, no grass, the new BETA, cockpit and speed FX). Anything changed after reads EXPERIMENTAL. Not here: the terrain version and the landmarks, which are the game's world (the host's in multiplayer), not per-player graphics.",
+   "translation": "每個視覺翻新選項各有一個開關。「原版」：翻新前的外觀（天空／天氣特效：低、動畫風格：關、任務風格：經典、地面：經典、樹木：經典、道具風格：經典、原版 BETA、座艙視角：經典、速度殘影：強、速度特效：關、HUD 機體圖示：關）。「主要畫面」：遊戲的標準外觀（油畫質感的地面、天空、樹木與道具、地面細節、不長草、新版 BETA、座艙與速度特效）。之後只要改動任何一項，就會顯示為「實驗性」。不在這裡的：地形版本與地標，那些屬於遊戲世界（多人遊戲中由主機決定），不是個別玩家的畫面設定。"
+  },
+  {
+   "i": 1624,
+   "msgid": "MAIN GRAPHICS",
+   "translation": "主要畫面"
+  },
+  {
+   "i": 1625,
+   "msgid": "ORIGINAL (OLD)",
+   "translation": "原版（舊）"
+  },
+  {
+   "i": 1626,
+   "msgid": "EXPERIMENTAL (MIXED)",
+   "translation": "實驗性（混合）"
+  },
+  {
+   "i": 1627,
+   "msgid": "STYLE OPTIONS",
+   "translation": "風格選項"
+  },
+  {
+   "i": 1628,
+   "msgid": "SIMPLE: just LOOK. ADVANCED: every look and style layer under it, for experimenting (MAIN GRAPHICS is the game's look; anything else reads EXPERIMENTAL). The performance options on the left always show.",
+   "translation": "「簡單」：只調整外觀。「進階」：連底層的每一層外觀與風格都能調，方便實驗（主要畫面是遊戲的標準外觀；其他組合都會顯示為實驗性）。左側的效能選項一律顯示。"
+  },
+  {
+   "i": 1629,
+   "msgid": "SIMPLE",
+   "translation": "簡單"
+  },
+  {
+   "i": 1630,
+   "msgid": "ADVANCED",
+   "translation": "進階"
+  },
+  {
+   "i": 1631,
+   "msgid": "BETA LOOK",
+   "translation": "BETA 外觀"
+  },
+  {
+   "i": 1632,
+   "msgid": "NEW: the overhauled BETA (models, skin, motion). ORIGINAL: as they were before the overhaul. Takes effect the next time the game starts.",
+   "translation": "「新版」：翻新後的 BETA（模型、外皮、動作）。「原版」：翻新前的樣子。下次啟動遊戲時生效。"
+  },
+  {
+   "i": 1633,
+   "msgid": "ORIGINAL",
+   "translation": "原版"
+  },
+  {
+   "i": 1634,
+   "msgid": "TONEMAP (TRIAL)",
+   "translation": "色調映射（試驗）"
+  },
+  {
+   "i": 1635,
+   "msgid": "A test grade: AGX swaps the filmic tonemap for AgX, with slightly cooler shadows and warmer highlights (the sand). Only with SKY / WEATHER FX MEDIUM or HIGH. OFF is the game's look. No cost.",
+   "translation": "試驗性質的調色：AGX 會把電影色調映射換成 AgX，陰影稍微偏冷、亮部（沙地）稍微偏暖。僅限天空／天氣特效設為中或高時使用。OFF 是遊戲的標準外觀。不耗效能。"
+  },
+  {
+   "i": 1636,
+   "msgid": "AGX",
+   "translation": "AGX"
+  },
+  {
+   "i": 1637,
+   "msgid": "FPS COUNTER",
+   "translation": "FPS 計數器"
+  },
+  {
+   "i": 1638,
+   "msgid": "A corner readout: FPS and frame time; DETAILED adds the CPU / GPU breakdown.",
+   "translation": "角落的讀數：FPS 與影格時間；「詳細」會加上 CPU／GPU 細項。"
+  },
+  {
+   "i": 1639,
+   "msgid": "HUD MODE FIGURE",
+   "translation": "HUD 機體圖示"
+  },
+  {
+   "i": 1640,
+   "msgid": "The little TSF hologram beside the SPEED readout: walking, on the jump units, NOE, HAF, down, on foot at a glance. Next to no cost.",
+   "translation": "速度讀數旁的小型 TSF 全像圖：一眼就能看出是步行、使用跳躍單元、NOE、HAF、倒下還是徒步。幾乎不耗效能。"
+  },
+  {
+   "i": 1641,
+   "msgid": "HUD DAMAGE DISPLAY",
+   "translation": "HUD 損傷顯示"
+  },
+  {
+   "i": 1642,
+   "msgid": "The damage box (bottom right). HOLOGRAM: your own machine as a small turning hologram, each part cyan, amber, red or gone, and a hard hit called out on it (the part, what's left of it). CLASSIC: the flat FRONT / REAR diagram. AUTO: the hologram, CLASSIC on POTATO. The hologram costs a small render 15 times a second.",
+   "translation": "右下角的損傷面板。「全像圖」：把自己的機體顯示成小型旋轉全像模型，各部位以青色、琥珀色、紅色或消失表示，受到重擊時還會在模型上標出（哪個部位、剩下多少）。「經典」：平面的前方／後方示意圖。「自動」：使用全像圖，但在 POTATO 設定下改用經典。全像圖每秒會多跑 15 次小型渲染。"
+  },
+  {
+   "i": 1643,
+   "msgid": "HOLOGRAM",
+   "translation": "全像圖"
+  },
+  {
+   "i": 1644,
+   "msgid": "HUD STYLE",
+   "translation": "HUD 風格"
+  },
+  {
+   "i": 1645,
+   "msgid": "How the HUD is laid out. STANDARD: as ever. RING SIGHT, in third person only: a big ring round the reticle, SPEED and ALTITUDE as scrolling tapes left and right of your machine, four weapon panels bottom left and right, the radar top left and the damage display top right. LORE, in the cockpit and in third person: the same places dressed as a TSF's own display: teal flight brackets, a lower compass, stepped armament panels and one detailed contact at a time.",
+   "translation": "HUD 的配置方式。「標準」：跟以往一樣。「環形準星」僅限第三人稱：準星外圍有一圈大環，速度與高度以捲動刻度帶顯示在機體左右兩側，四個武器面板置於左下與右下，雷達在左上，損傷顯示在右上。「設定集風格」適用於座艙與第三人稱：位置相同，但換成 TSF 自身儀表的樣式：青色飛行括弧、下方羅盤、階梯式武裝面板，以及一次只顯示一個詳細目標。"
+  },
+  {
+   "i": 1646,
+   "msgid": "RING SIGHT",
+   "translation": "環形準星"
+  },
+  {
+   "i": 1647,
+   "msgid": "RENDER THREAD",
+   "translation": "渲染執行緒"
+  },
+  {
+   "i": 1648,
+   "msgid": "SEPARATE (the default): the renderer runs on its own CPU thread, drawing one frame while the game works out the next: far more frames on most PCs, most of all when the CPU is the limit. The BETA, the army, the defences and effects then move at the game's 60 Hz step instead of being smoothed between steps (only visible above 60 fps). SINGLE: everything on one thread, the old way. The engine calls SEPARATE experimental.",
+   "translation": "「分開」（預設）：渲染器在自己的 CPU 執行緒上運行，畫完一格時遊戲正算出下一格：大多數電腦上影格數都高得多，尤其是 CPU 吃緊的時候。BETA、部隊、防禦設施與特效則改以遊戲的 60 Hz 步進移動，不會在步進之間平滑補償（只在超過 60 fps 時看得出來）。「單一」：全部放在同一執行緒，舊做法。引擎將「分開」標為實驗性。"
+  },
+  {
+   "i": 1649,
+   "msgid": "SINGLE",
+   "translation": "單一"
+  },
+  {
+   "i": 1650,
+   "msgid": "SEPARATE",
+   "translation": "分開"
+  },
+  {
+   "i": 1651,
+   "msgid": "RENDERER",
+   "translation": "渲染器"
+  },
+  {
+   "i": 1652,
+   "msgid": "Which part of your graphics driver draws the game. DIRECTX 12: the default. VULKAN: the old default, try it if DirectX 12 gives you trouble. It crashes on some AMD cards while a mission loads. The first load after changing it takes longer.",
+   "translation": "由顯示卡驅動程式的哪個部分來繪製遊戲。「DIRECTX 12」：預設。「VULKAN」：舊版預設，如果 DirectX 12 有問題可以試試。部分 AMD 顯示卡在載入任務時會當機。切換後第一次載入會比較久。"
+  },
+  {
+   "i": 1653,
+   "msgid": "VULKAN",
+   "translation": "VULKAN"
+  },
+  {
+   "i": 1654,
+   "msgid": "DIRECTX 12",
+   "translation": "DIRECTX 12"
+  },
+  {
+   "i": 1655,
+   "msgid": "SFX",
+   "translation": "音效"
+  },
+  {
+   "i": 1656,
+   "msgid": "SLIGHT",
+   "translation": "輕微"
+  },
+  {
+   "i": 1657,
+   "msgid": "MODERATE",
+   "translation": "中等"
+  },
+  {
+   "i": 1658,
+   "msgid": "GENEROUS",
+   "translation": "充裕"
+  },
+  {
+   "i": 1659,
+   "msgid": "WORLD + MAP",
+   "translation": "世界＋地圖"
+  },
+  {
+   "i": 1660,
+   "msgid": "MAP ONLY",
+   "translation": "僅地圖"
+  },
+  {
+   "i": 1661,
+   "msgid": "NDIV - Never Die in Vain",
+   "translation": "NDIV - Never Die in Vain"
+  },
+  {
+   "i": 1662,
+   "msgid": "Segoe UI",
+   "translation": "Segoe UI"
+  },
+  {
+   "i": 1663,
+   "msgid": "NDIV Screenshots",
+   "translation": "NDIV Screenshots"
+  },
+  {
+   "i": 1664,
+   "msgid": "SCREENSHOT SAVED  %s",
+   "translation": "螢幕截圖已儲存  %s"
+  },
+  {
+   "i": 1665,
+   "msgid": "SCREENSHOT FAILED",
+   "translation": "螢幕截圖失敗"
+  },
+  {
+   "i": 1666,
+   "msgid": "// GRAPHICS",
+   "translation": "// 圖形"
+  },
+  {
+   "i": 1668,
+   "msgid": "PERFORMANCE: GPU  (set by the preset)",
+   "translation": "效能：GPU（由預設組合設定）"
+  },
+  {
+   "i": 1669,
+   "msgid": "DISPLAY  (the presets leave these)",
+   "translation": "顯示（預設組合不會更動）"
+  },
+  {
+   "i": 1670,
+   "msgid": "GPU: MODELS AND MOTION  (the presets leave these)",
+   "translation": "GPU：模型與動作（預設組合不會更動）"
+  },
+  {
+   "i": 1671,
+   "msgid": "PERFORMANCE: CPU  (looks only: the fight is the same)",
+   "translation": "效能：CPU（只影響外觀：戰鬥內容不變）"
+  },
+  {
+   "i": 1672,
+   "msgid": "LOOK & STYLE",
+   "translation": "外觀與風格"
+  },
+  {
+   "i": 1673,
+   "msgid": "Left / right: change    Enter / click: next    Right-click: back one\nEsc: close    F6 in a sortie: next preset\nSaved as you go. Multiplayer: your machine only.",
+   "translation": "左／右：變更    Enter／點擊：下一個    按右鍵：上一個\nEsc：關閉    出擊中按 F6：下一個預設組合\n隨時自動儲存。多人遊戲：只影響你的機體。"
+  },
+  {
+   "i": 1674,
+   "msgid": "AUTO-CONFIGURE (A ~2 MINUTE TEST FLIGHT)",
+   "translation": "自動設定（約 2 分鐘測試飛行）"
+  },
+  {
+   "i": 1675,
+   "msgid": "RESTART  <  %s  >",
+   "translation": "重新開始  <  %s  >"
+  },
+  {
+   "i": 1676,
+   "msgid": "%s: %s. Sets the GPU and CPU options on the left (not the models, the motion effects or RENDER THREAD); POTATO is for very weak PCs, LOW for weaker ones, RETRO the original look. Change any option and it reads CUSTOM.",
+   "translation": "%s：%s。會設定左側的 GPU 與 CPU 選項（不含模型、動作特效或渲染執行緒）；POTATO 適合非常低階的電腦，LOW 適合較弱的電腦，RETRO 是原始外觀。只要改動任何選項，就會顯示為 CUSTOM。"
+  },
+  {
+   "i": 1677,
+   "msgid": "  Applies at once.",
+   "translation": "  立即套用。"
+  },
+  {
+   "i": 1678,
+   "msgid": "  Applies the next time the game starts (running now: %s).",
+   "translation": "  下次啟動遊戲時套用（目前執行中：%s）。"
+  },
+  {
+   "i": 1679,
+   "msgid": "TANK",
+   "translation": "戰車"
+  },
+  {
+   "i": 1680,
+   "msgid": "IFV",
+   "translation": "IFV"
+  },
+  {
+   "i": 1682,
+   "msgid": "VEHICLE",
+   "translation": "載具"
+  },
+  {
+   "i": 1683,
+   "msgid": "SET DOWN AT %s",
+   "translation": "已於 %s 下車"
+  },
+  {
+   "i": 1684,
+   "msgid": "%s KNOCKED OUT",
+   "translation": "%s 已癱瘓"
+  },
+  {
+   "i": 1685,
+   "msgid": "THE %s CAN'T GET THROUGH",
+   "translation": "%s 無法通過"
+  },
+  {
+   "i": 1686,
+   "msgid": "%s COMING FOR YOU  -  J: WAVE OFF",
+   "translation": "%s 朝你而來  -  J：揮手驅離"
+  },
+  {
+   "i": 1687,
+   "msgid": "RIDING TO %s  -  J: JUMP OFF",
+   "translation": "搭車前往 %s  -  J：跳車"
+  },
+  {
+   "i": 1688,
+   "msgid": "HAF LOCKED — NO AUTHORISATION",
+   "translation": "HAF 已鎖定 — 未獲授權"
+  },
+  {
+   "i": 1689,
+   "msgid": "HAF: CLIMB ABOVE %d m",
+   "translation": "HAF：爬升至 %d 公尺以上"
+  },
+  {
+   "i": 1690,
+   "msgid": "HIGH ALTITUDE FLIGHT",
+   "translation": "高空飛行"
+  },
+  {
+   "i": 1691,
+   "msgid": "HAF OFF — NOE FLIGHT",
+   "translation": "HAF 關閉 — NOE 飛行"
+  },
+  {
+   "i": 1692,
+   "msgid": "HAF DISENGAGED — BELOW %d m",
+   "translation": "HAF 已解除 — 低於 %d 公尺"
+  },
+  {
+   "i": 1693,
+   "msgid": "HAF AUTHORISATION WITHDRAWN",
+   "translation": "HAF 授權已撤銷"
+  },
+  {
+   "i": 1694,
+   "msgid": "HAF AUTHORISED  [U]",
+   "translation": "HAF 已授權  [U]"
+  },
+  {
+   "i": 1695,
+   "msgid": "PAGE",
+   "translation": "頁面"
+  },
+  {
+   "i": 1696,
+   "msgid": "WALL",
+   "translation": "牆面"
+  },
+  {
+   "i": 1697,
+   "msgid": "HALL OF HEROES  /  英霊の間",
+   "translation": "HALL OF HEROES  /  英霊の間"
+  },
+  {
+   "i": 1698,
+   "msgid": "No names here yet. Keep it that way.",
+   "translation": "這裡還沒有名字。但願一直如此。"
+  },
+  {
+   "i": 1699,
+   "msgid": "Find a name or callsign",
+   "translation": "搜尋姓名或呼號"
+  },
+  {
+   "i": 1700,
+   "msgid": "← →  turn the wall     click a name for their record     ESC  close",
+   "translation": "← →  轉動牆面     點選姓名查看紀錄     ESC  關閉"
+  },
+  {
+   "i": 1701,
+   "msgid": "%d found  (%s)",
+   "translation": "找到 %d 筆  （%s）"
+  },
+  {
+   "i": 1702,
+   "msgid": "%s   (%d names)",
+   "translation": "%s   （%d 筆姓名）"
+  },
+  {
+   "i": 1703,
+   "msgid": "%s %s \"%s\"%s%s\n%d sorties, %d kills%s\n%s\n%s\n%s",
+   "translation": "%s %s「%s」%s%s\n%d 次出擊，%d 擊破%s\n%s\n%s\n%s"
+  },
+  {
+   "i": 1704,
+   "msgid": ", %d Laser-class",
+   "translation": "，%d 隻光線級"
+  },
+  {
+   "i": 1705,
+   "msgid": "MAXIMILIANA-ALEXANDRIA VON HOHENZOLLERN",
+   "translation": "MAXIMILIANA-ALEXANDRIA VON HOHENZOLLERN"
+  },
+  {
+   "i": 1706,
+   "msgid": "THUNDERBOLT-CHRYSANTHEMUM",
+   "translation": "THUNDERBOLT-CHRYSANTHEMUM"
+  },
+  {
+   "i": 1707,
+   "msgid": "Grappler-class, holding the bridge at Kitakami until the refugee column was clear",
+   "translation": "突擊級，死守 Kitakami 的橋樑，直到難民隊伍全數撤離"
+  },
+  {
+   "i": 1708,
+   "msgid": "SUPERCALIFRAGILISTICEXPIALIDOCIOUS",
+   "translation": "SUPERCALIFRAGILISTICEXPIALIDOCIOUS"
+  },
+  {
+   "i": 1709,
+   "msgid": "WWWWWWWWWWWWWWWWWWWW",
+   "translation": "WWWWWWWWWWWWWWWWWWWW"
+  },
+  {
+   "i": 1710,
+   "msgid": "Laser strike",
+   "translation": "光線級射擊"
+  },
+  {
+   "i": 1711,
+   "msgid": "WOLFGANG AMADEUS SEBASTIAN WILHELMSSON",
+   "translation": "WOLFGANG AMADEUS SEBASTIAN WILHELMSSON"
+  },
+  {
+   "i": 1712,
+   "msgid": "Tank-class swarm, after ejecting",
+   "translation": "彈射後遭戰車級蟲群圍攻"
+  },
+  {
+   "i": 1713,
+   "msgid": "Crashed flying nap-of-the-earth",
+   "translation": "NOE 飛行時墜毀"
+  },
+  {
+   "i": 1714,
+   "msgid": "PILOT %03d",
+   "translation": "飛行員 %03d"
+  },
+  {
+   "i": 1715,
+   "msgid": "OPERATION: LASERJAGD",
+   "translation": "作戰：LASERJAGD"
+  },
+  {
+   "i": 1716,
+   "msgid": "HOTARU %d",
+   "translation": "HOTARU %d"
+  },
+  {
+   "i": 1717,
+   "msgid": "2ND LT. (POSTH.)",
+   "translation": "少尉（追晉）"
+  },
+  {
+   "i": 1718,
+   "msgid": "POD IN HAND - TAKE IT HOME",
+   "translation": "補給艙在手 - 帶回去"
+  },
+  {
+   "i": 1719,
+   "msgid": "REACHING FOR THE POD",
+   "translation": "伸手拿取補給艙"
+  },
+  {
+   "i": 1720,
+   "msgid": "   (RIGHT HAND)",
+   "translation": "   （右手）"
+  },
+  {
+   "i": 1721,
+   "msgid": "OUT OF REACH - USE OTHER HAND",
+   "translation": "搆不到 - 換另一隻手"
+  },
+  {
+   "i": 1722,
+   "msgid": "FORWARD",
+   "translation": "前方"
+  },
+  {
+   "i": 1725,
+   "msgid": "UP",
+   "translation": "上"
+  },
+  {
+   "i": 1726,
+   "msgid": "DOWN",
+   "translation": "下"
+  },
+  {
+   "i": 1728,
+   "msgid": "black held under the HUD; sound back",
+   "translation": "black held under the HUD; sound back"
+  },
+  {
+   "i": 1729,
+   "msgid": "EXT CAM - HATCH / BREACH %d%%",
+   "translation": "外部鏡頭 - 艙口／突破 %d%%"
+  },
+  {
+   "i": 1730,
+   "msgid": "EXT CAM - HATCH / BREACHED",
+   "translation": "外部鏡頭 - 艙口／已突破"
+  },
+  {
+   "i": 1731,
+   "msgid": "HATCH SEAL BREACHED",
+   "translation": "艙口密封已破裂"
+  },
+  {
+   "i": 1732,
+   "msgid": "HULL %d%%  ARMOUR HOLDING",
+   "translation": "外殼 %d%%  裝甲撐住"
+  },
+  {
+   "i": 1733,
+   "msgid": "HULL %d%%  PLATING DEFORMED",
+   "translation": "外殼 %d%%  裝甲板變形"
+  },
+  {
+   "i": 1734,
+   "msgid": "HULL %d%%  HATCH SEAL FAILING",
+   "translation": "外殼 %d%%  艙口密封失效中"
+  },
+  {
+   "i": 1735,
+   "msgid": "HULL %d%%  SEAL GONE - THEY'RE IN",
+   "translation": "外殼 %d%%  密封已破 - 它們進來了"
+  },
+  {
+   "i": 1736,
+   "msgid": "VISUAL cut to black",
+   "translation": "VISUAL cut to black"
+  },
+  {
+   "i": 1737,
+   "msgid": "VISUAL grab (the hand has you)",
+   "translation": "VISUAL grab (the hand has you)"
+  },
+  {
+   "i": 1738,
+   "msgid": "VISUAL drag starts (torn out of the seat toward the mouth)",
+   "translation": "VISUAL drag starts (torn out of the seat toward the mouth)"
+  },
+  {
+   "i": 1739,
+   "msgid": "HEAVY LASER-CLASS DESTROYED",
+   "translation": "重光線級已擊毀"
+  },
+  {
+   "i": 1740,
+   "msgid": "HEAVY LASER  %s",
+   "translation": "重光線  %s"
+  },
+  {
+   "i": 1742,
+   "msgid": "⚠ HEAVY LASER ON YOU  重光線級照射  GET BEHIND COVER",
+   "translation": "⚠ 重光線級瞄準你  重光線級照射  快找掩蔽"
+  },
+  {
+   "i": 1743,
+   "msgid": "THE SUPERIOR",
+   "translation": "上位者"
+  },
+  {
+   "i": 1744,
+   "msgid": "HIVE",
+   "translation": "巢穴"
+  },
+  {
+   "i": 1745,
+   "msgid": "HOST SETTINGS",
+   "translation": "主機設定"
+  },
+  {
+   "i": 1746,
+   "msgid": "Used when you HOST WING. Tick \"List this game publicly\" and friends see your game in JOIN WING. The game asks your router to open UDP ports %d and %d (UPnP).",
+   "translation": "用於你主持編隊時。勾選「在公開清單列出這場遊戲」，朋友就能在「加入編隊」看到你的遊戲。遊戲會請路由器開啟 UDP 埠 %d 與 %d（UPnP）。"
+  },
+  {
+   "i": 1747,
+   "msgid": "LOBBY PASSWORD  (optional: friends type it to join)",
+   "translation": "大廳密碼（選填：朋友加入時輸入）"
+  },
+  {
+   "i": 1748,
+   "msgid": "SHOW",
+   "translation": "顯示"
+  },
+  {
+   "i": 1749,
+   "msgid": "List this game publicly: it shows in everyone's server list, with your IP (needs a password if you want only friends)",
+   "translation": "公開列出這場遊戲：會連同你的 IP 出現在所有人的伺服器清單中（若只想讓朋友加入，請設密碼）"
+  },
+  {
+   "i": 1750,
+   "msgid": "This build has no public server list.",
+   "translation": "這個版本沒有公開伺服器清單。"
+  },
+  {
+   "i": 1751,
+   "msgid": "UPnP: ask the router to open the port automatically",
+   "translation": "UPnP：請路由器自動開啟連接埠"
+  },
+  {
+   "i": 1752,
+   "msgid": "DUCKDNS SUBDOMAIN  (optional, not needed with the public list: a fixed name friends can save, e.g. mywing for mywing.duckdns.org)",
+   "translation": "DUCKDNS 子網域（選填，使用公開清單時不需要：朋友可以儲存的固定名稱，例如 mywing 代表 mywing.duckdns.org）"
+  },
+  {
+   "i": 1753,
+   "msgid": ".duckdns.org",
+   "translation": ".duckdns.org"
+  },
+  {
+   "i": 1754,
+   "msgid": "DUCKDNS TOKEN  (from duckdns.org after you sign in; kept on this PC only)",
+   "translation": "DUCKDNS 權杖（登入 duckdns.org 後取得；只保存在這台電腦上）"
+  },
+  {
+   "i": 1755,
+   "msgid": "CLEAR TOKEN",
+   "translation": "清除權杖"
+  },
+  {
+   "i": 1756,
+   "msgid": "Share AI chat with guests: guests without their own key use YOUR AI key (through you; the key never leaves this PC)",
+   "translation": "與訪客分享 AI 聊天：沒有自己金鑰的訪客會使用你的 AI 金鑰（經由你的電腦轉送；金鑰絕不會離開這台電腦）"
+  },
+  {
+   "i": 1757,
+   "msgid": "   messages per guest per session",
+   "translation": "   每場每位訪客的訊息數"
+  },
+  {
+   "i": 1758,
+   "msgid": "   per minute",
+   "translation": "   每分鐘"
+  },
+  {
+   "i": 1759,
+   "msgid": "saved (hidden) - paste a new token to replace it",
+   "translation": "已儲存（隱藏）- 貼上新權杖即可取代"
+  },
+  {
+   "i": 1760,
+   "msgid": "paste your token here",
+   "translation": "在此貼上你的權杖"
+  },
+  {
+   "i": 1761,
+   "msgid": "Friends find this game in JOIN WING (public list).",
+   "translation": "朋友可以在「加入編隊」找到這場遊戲（公開清單）。"
+  },
+  {
+   "i": 1762,
+   "msgid": "Friends add this server: %s.duckdns.org  port %d",
+   "translation": "朋友加入此伺服器：%s.duckdns.org  連接埠 %d"
+  },
+  {
+   "i": 1763,
+   "msgid": "Friends need your public IP and port %d. Or tick the public list.",
+   "translation": "朋友需要你的公開 IP 與連接埠 %d。或者勾選公開清單。"
+  },
+  {
+   "i": 1764,
+   "msgid": "\nPassword: %s     DuckDNS: %s     UPnP: %s",
+   "translation": "\n密碼：%s     DuckDNS：%s     UPnP：%s"
+  },
+  {
+   "i": 1765,
+   "msgid": "     Public list: %s",
+   "translation": "     公開清單：%s"
+  },
+  {
+   "i": 1766,
+   "msgid": "ON (applies the next time you host)",
+   "translation": "開啟（下次主持時套用）"
+  },
+  {
+   "i": 1767,
+   "msgid": "\nAI chat sharing: %s",
+   "translation": "\nAI 聊天分享：%s"
+  },
+  {
+   "i": 1768,
+   "msgid": "ON (%d per guest, %d a minute)",
+   "translation": "開啟（每位訪客 %d 則，每分鐘 %d 則）"
+  },
+  {
+   "i": 1769,
+   "msgid": "  - but you have no AI key yet: SETTINGS > AI CHAT",
+   "translation": "  - 但你還沒有 AI 金鑰：設定 > AI 聊天"
+  },
+  {
+   "i": 1770,
+   "msgid": "   This session: ",
+   "translation": "   本場工作階段： "
+  },
+  {
+   "i": 1771,
+   "msgid": "The DuckDNS subdomain is just the name part: letters, digits and dashes (e.g. mywing).",
+   "translation": "DuckDNS 子網域只要名稱部分：字母、數字與連字號（例如 mywing）。"
+  },
+  {
+   "i": 1772,
+   "msgid": "That token doesn't look right: copy the whole token from duckdns.org (letters, digits and dashes).",
+   "translation": "這個權杖看起來不對：請從 duckdns.org 複製完整權杖（字母、數字與連字號）。"
+  },
+  {
+   "i": 1773,
+   "msgid": "Keep the password under 64 characters.",
+   "translation": "密碼請保持在 64 個字元以內。"
+  },
+  {
+   "i": 1774,
+   "msgid": "Saved.\n",
+   "translation": "已儲存。\n"
+  },
+  {
+   "i": 1775,
+   "msgid": "TSFQ",
+   "translation": "TSFQ"
+  },
+  {
+   "i": 1776,
+   "msgid": "TSFI",
+   "translation": "TSFI"
+  },
+  {
+   "i": 1777,
+   "msgid": "TSFL",
+   "translation": "TSFL"
+  },
+  {
+   "i": 1778,
+   "msgid": "NDIV",
+   "translation": "NDIV"
+  },
+  {
+   "i": 1779,
+   "msgid": "Status query: UDP %d is busy, so the server list can't see this game.",
+   "translation": "狀態查詢：UDP %d 已被占用，伺服器清單因此看不到這場遊戲。"
+  },
+  {
+   "i": 1780,
+   "msgid": "UPnP: skipped (test run)",
+   "translation": "UPnP：已略過（測試執行）"
+  },
+  {
+   "i": 1781,
+   "msgid": "UPnP: off (HOST SETTINGS). Forward UDP %d-%d on your router for internet play.",
+   "translation": "UPnP：關閉（主機設定）。若要在網路上連線遊玩，請在路由器轉送 UDP %d-%d。"
+  },
+  {
+   "i": 1782,
+   "msgid": "DuckDNS: skipped (test run)",
+   "translation": "DuckDNS：已略過（測試執行）"
+  },
+  {
+   "i": 1783,
+   "msgid": "Public list: off (HOST SETTINGS). Friends join by your address.",
+   "translation": "公開清單：關閉（主機設定）。朋友透過你的位址加入。"
+  },
+  {
+   "i": 1784,
+   "msgid": "Public list: not listed, because the status query port is busy.",
+   "translation": "公開清單：未列出，因為狀態查詢連接埠已被占用。"
+  },
+  {
+   "i": 1785,
+   "msgid": "shared (100.64/10)",
+   "translation": "共用（100.64/10）"
+  },
+  {
+   "i": 1786,
+   "msgid": "UPnP: asking your router to open UDP %d-%d ...",
+   "translation": "UPnP：正在請路由器開啟 UDP %d-%d……"
+  },
+  {
+   "i": 1787,
+   "msgid": "no UPnP router answered",
+   "translation": "沒有 UPnP 路由器回應"
+  },
+  {
+   "i": 1788,
+   "msgid": "UDP",
+   "translation": "UDP"
+  },
+  {
+   "i": 1789,
+   "msgid": "UPnP: router opened UDP %d-%d",
+   "translation": "UPnP：路由器已開啟 UDP %d-%d"
+  },
+  {
+   "i": 1790,
+   "msgid": "UPnP unavailable (%s): enable UPnP on your router or forward UDP %d-%d manually",
+   "translation": "UPnP 無法使用（%s）：請在路由器啟用 UPnP，或手動轉送 UDP %d-%d"
+  },
+  {
+   "i": 1791,
+   "msgid": "WARNING: your router's internet address is %s: your internet provider uses carrier-grade NAT, so friends over the internet can't connect without a relay or VPN (LAN play still works).",
+   "translation": "警告：你路由器的網際網路位址是 %s：你的網路服務業者使用電信級 NAT，因此網路上的朋友沒有中繼或 VPN 就無法連線（區域網路遊玩仍可正常使用）。"
+  },
+  {
+   "i": 1792,
+   "msgid": "WARNING: the internet sees you on a different address from your router's, so there is another router in between (your provider's, or a second one at home). Opening ports on yours won't be enough.",
+   "translation": "警告：網際網路看到你的位址與路由器上的不同，表示中間還有另一台路由器（業者的，或家裡第二台）。只在你這台開啟連接埠並不足以連線。"
+  },
+  {
+   "i": 1793,
+   "msgid": "DuckDNS: not set up (optional: HOST SETTINGS)",
+   "translation": "DuckDNS：尚未設定（選填：主機設定）"
+  },
+  {
+   "i": 1794,
+   "msgid": "DuckDNS: the subdomain or token looks wrong (HOST SETTINGS)",
+   "translation": "DuckDNS：子網域或權杖看起來有誤（主機設定）"
+  },
+  {
+   "i": 1795,
+   "msgid": "DuckDNS: couldn't send the update (will retry)",
+   "translation": "DuckDNS：無法傳送更新（將重試）"
+  },
+  {
+   "i": 1796,
+   "msgid": "DuckDNS: %s.duckdns.org points here (OK)",
+   "translation": "DuckDNS：%s.duckdns.org 已指向這裡（OK）"
+  },
+  {
+   "i": 1797,
+   "msgid": "DuckDNS: KO - check the subdomain and token in HOST SETTINGS",
+   "translation": "DuckDNS：KO - 請檢查主機設定中的子網域與權杖"
+  },
+  {
+   "i": 1798,
+   "msgid": "DuckDNS: couldn't reach duckdns.org (will retry in 5 min)",
+   "translation": "DuckDNS：無法連上 duckdns.org（將在 5 分鐘後重試）"
+  },
+  {
+   "i": 1799,
+   "msgid": "Public list: couldn't send (will retry)",
+   "translation": "公開清單：無法傳送（將重試）"
+  },
+  {
+   "i": 1800,
+   "msgid": "Public list: listed - anyone with the game can see this game and your IP",
+   "translation": "公開清單：已列出 - 任何擁有遊戲的人都能看到這場遊戲與你的 IP"
+  },
+  {
+   "i": 1801,
+   "msgid": "Public list: not listed (%s; will retry)",
+   "translation": "公開清單：未列出（%s；將重試）"
+  },
+  {
+   "i": 1802,
+   "msgid": "A player outside your network has reached this PC: your ports are open.",
+   "translation": "你的網路以外的玩家已連上這台電腦：你的連接埠是開通的。"
+  },
+  {
+   "i": 1803,
+   "msgid": "Friends can join even if your router's ports are closed. If one can't: see the FAQ, MULTIPLAYER.",
+   "translation": "即使路由器的連接埠關閉，朋友也能加入。如果有人無法加入：請見常見問題的多人遊戲章節。"
+  },
+  {
+   "i": 1804,
+   "msgid": "Being listed doesn't mean friends can connect. If they see OFFLINE: see the FAQ, MULTIPLAYER.",
+   "translation": "列在清單上不代表朋友一定能連線。如果他們看到 OFFLINE：請見常見問題的多人遊戲章節。"
+  },
+  {
+   "i": 1805,
+   "msgid": "HOSTING  port %d   pilots %d/%d   password %s   %s",
+   "translation": "主持中  連接埠 %d   飛行員 %d/%d   密碼 %s   %s"
+  },
+  {
+   "i": 1806,
+   "msgid": "IN SORTIE",
+   "translation": "出擊中"
+  },
+  {
+   "i": 1807,
+   "msgid": "\nFriends find this game in JOIN WING",
+   "translation": "\n朋友可在「加入編隊」找到這場遊戲"
+  },
+  {
+   "i": 1808,
+   "msgid": "\nFriends add: %s  (port %d)",
+   "translation": "\n朋友加入：%s  （連接埠 %d）"
+  },
+  {
+   "i": 1809,
+   "msgid": "your public IP",
+   "translation": "你的公開 IP"
+  },
+  {
+   "i": 2088,
+   "msgid": "CEIL ----",
+   "translation": "升限 ----"
+  },
+  {
+   "i": 2092,
+   "msgid": "MAIN ARM",
+   "translation": "主武裝"
+  },
+  {
+   "i": 2107,
+   "msgid": "<WEAPON LOCK>",
+   "translation": "<WEAPON LOCK>"
+  },
+  {
+   "i": 2108,
+   "msgid": "THE LAST MORNING",
+   "translation": "最後的早晨"
+  },
+  {
+   "i": 2109,
+   "msgid": "BREAKFAST",
+   "translation": "早餐"
+  },
+  {
+   "i": 2110,
+   "msgid": "THE BUS NORTH",
+   "translation": "北上的巴士"
+  },
+  {
+   "i": 2111,
+   "msgid": "REPORTING IN",
+   "translation": "報到"
+  },
+  {
+   "i": 2112,
+   "msgid": "THE TOUR",
+   "translation": "導覽"
+  },
+  {
+   "i": 2113,
+   "msgid": "FIRST CLASS",
+   "translation": "第一堂課"
+  },
+  {
+   "i": 2114,
+   "msgid": "THE EVENING",
+   "translation": "夜晚"
+  },
+  {
+   "i": 2115,
+   "msgid": "THE LAST EXERCISE",
+   "translation": "最後的演習"
+  },
+  {
+   "i": 2116,
+   "msgid": "PASSING OUT",
+   "translation": "畢業演習"
+  },
+  {
+   "i": 2117,
+   "msgid": "MEI",
+   "translation": "MEI"
+  },
+  {
+   "i": 2118,
+   "msgid": "KENJI",
+   "translation": "KENJI"
+  },
+  {
+   "i": 2119,
+   "msgid": "Follow %s",
+   "translation": "跟隨 %s"
+  },
+  {
+   "i": 2120,
+   "msgid": "PAUSED  -  the chapter is saved",
+   "translation": "已暫停  -  章節已儲存"
+  },
+  {
+   "i": 2121,
+   "msgid": "CARRY ON",
+   "translation": "繼續"
+  },
+  {
+   "i": 2122,
+   "msgid": "QUIT TO THE MENU",
+   "translation": "返回選單"
+  },
+  {
+   "i": 2123,
+   "msgid": "TSF TRAINING COMMAND  /  戦術機教育隊",
+   "translation": "TSF 訓練司令部  /  戦術機教育隊"
+  },
+  {
+   "i": 2124,
+   "msgid": "ORDER OF TRANSFER  転属命令",
+   "translation": "轉調命令  転属命令"
+  },
+  {
+   "i": 2125,
+   "msgid": "CADET:  %s",
+   "translation": "學員：  %s"
+  },
+  {
+   "i": 2126,
+   "msgid": "CALLSIGN (REQUESTED):  %s",
+   "translation": "呼號（申請）：  %s"
+  },
+  {
+   "i": 2127,
+   "msgid": "FROM:  Tsuiki TSF Training School, Kyushu (school evacuated 1998)",
+   "translation": "寄自：  Tsuiki TSF 訓練學校，Kyushu（學校已於 1998 年撤離）"
+  },
+  {
+   "i": 2128,
+   "msgid": "TO:  Kitayama Forward Airfield, training wing",
+   "translation": "收件：  Kitayama 前線機場，訓練編隊"
+  },
+  {
+   "i": 2129,
+   "msgid": "The cadet has completed the full course of instruction except the final",
+   "translation": "該學員已完成所有訓練課程，僅缺最後的"
+  },
+  {
+   "i": 2130,
+   "msgid": "(passing-out) exercise, which the receiving base will set and assess.",
+   "translation": "（結訓）演習，該演習將由接收基地安排與評鑑。"
+  },
+  {
+   "i": 2131,
+   "msgid": "On passing, the cadet is to be commissioned 2nd Lieutenant and posted to",
+   "translation": "通過演習後，該學員將任官為少尉，並分發至"
+  },
+  {
+   "i": 2132,
+   "msgid": "the receiving base's TSF wing.",
+   "translation": "接收基地的 TSF 編隊。"
+  },
+  {
+   "i": 2133,
+   "msgid": "Class standing: satisfactory.   Flight hours (machine): 62.   Simulator: 340.",
+   "translation": "學業成績：合格。   實機飛行時數：62。   模擬器：340。"
+  },
+  {
+   "i": 2134,
+   "msgid": "転属\nAPPROVED",
+   "translation": "転属\n已核准"
+  },
+  {
+   "i": 2135,
+   "msgid": "the model TSF on the desk",
+   "translation": "書桌上的 TSF 模型"
+  },
+  {
+   "i": 2136,
+   "msgid": "Get dressed: the mirror  [E]",
+   "translation": "換好衣服：鏡子  [E]"
+  },
+  {
+   "i": 2137,
+   "msgid": "Go downstairs (the door)",
+   "translation": "下樓（門）"
+  },
+  {
+   "i": 2138,
+   "msgid": "Breakfast: sit at the table",
+   "translation": "吃早餐：在餐桌旁坐下"
+  },
+  {
+   "i": 2139,
+   "msgid": "Shoes on: the front door",
+   "translation": "穿上鞋：前門"
+  },
+  {
+   "i": 2140,
+   "msgid": "Report to the officer in the corridor",
+   "translation": "向走廊上的軍官報到"
+  },
+  {
+   "i": 2141,
+   "msgid": "Follow Kagari to the lobby",
+   "translation": "跟著 Kagari 前往大廳"
+  },
+  {
+   "i": 2142,
+   "msgid": "THE LOBBY",
+   "translation": "大廳"
+  },
+  {
+   "i": 2143,
+   "msgid": "Follow Kagari",
+   "translation": "跟著 Kagari"
+  },
+  {
+   "i": 2144,
+   "msgid": "Follow Kagari to the hangar",
+   "translation": "跟著 Kagari 前往機庫"
+  },
+  {
+   "i": 2145,
+   "msgid": "THE HANGAR",
+   "translation": "機庫"
+  },
+  {
+   "i": 2146,
+   "msgid": "Follow Kagari to the bay",
+   "translation": "跟著 Kagari 前往停機區"
+  },
+  {
+   "i": 2147,
+   "msgid": "Take a look at the machine",
+   "translation": "看看機體"
+  },
+  {
+   "i": 2148,
+   "msgid": "Follow Kagari: the quarters",
+   "translation": "跟著 Kagari：前往宿舍"
+  },
+  {
+   "i": 2149,
+   "msgid": "Follow Kagari: the quarters (west door)",
+   "translation": "跟著 Kagari：前往宿舍（西門）"
+  },
+  {
+   "i": 2150,
+   "msgid": "THE QUARTERS",
+   "translation": "宿舍"
+  },
+  {
+   "i": 2151,
+   "msgid": "Follow Kagari: your room",
+   "translation": "跟著 Kagari：前往你的房間"
+  },
+  {
+   "i": 2152,
+   "msgid": "Your room: 04",
+   "translation": "你的房間：04"
+  },
+  {
+   "i": 2153,
+   "msgid": "ROOM 04",
+   "translation": "04 號房"
+  },
+  {
+   "i": 2154,
+   "msgid": "Unpack: the wardrobe  [E]",
+   "translation": "整理行李：衣櫃  [E]"
+  },
+  {
+   "i": 2155,
+   "msgid": "Take the empty seat (back left)",
+   "translation": "坐下空位（左後方）"
+  },
+  {
+   "i": 2156,
+   "msgid": "talk to Hayabusa and Kogarashi",
+   "translation": "與 Hayabusa 和 Kogarashi 交談"
+  },
+  {
+   "i": 2157,
+   "msgid": "talk to Ibuki",
+   "translation": "與 Ibuki 交談"
+  },
+  {
+   "i": 2158,
+   "msgid": "talk to Shigure",
+   "translation": "與 Shigure 交談"
+  },
+  {
+   "i": 2159,
+   "msgid": "talk to Kagari and Shirasagi",
+   "translation": "與 Kagari 和 Shirasagi 交談"
+  },
+  {
+   "i": 2160,
+   "msgid": "talk to Tsukikage",
+   "translation": "與 Tsukikage 交談"
+  },
+  {
+   "i": 2161,
+   "msgid": "Spend the evening with the class. When you're ready, turn in: the quarters (west door)",
+   "translation": "與全班共度夜晚。準備好後就回房休息：宿舍（西門）"
+  },
+  {
+   "i": 2162,
+   "msgid": "Go to bed  [E at the bed]",
+   "translation": "上床睡覺  [在床邊按 E]"
+  },
+  {
+   "i": 2163,
+   "msgid": "Take your seat (front row)",
+   "translation": "坐到位子上（前排）"
+  },
+  {
+   "i": 2164,
+   "msgid": "END OF CHAPTER ONE",
+   "translation": "第一章 完"
+  },
+  {
+   "i": 2165,
+   "msgid": "2nd Lt. %s, callsign %s: posted to Kurenai's wing.",
+   "translation": "少尉 %s，呼號 %s：已分發至 Kurenai 上尉的編隊。"
+  },
+  {
+   "i": 2166,
+   "msgid": "Story Mission 2, THE MINAMIDA LINE, is on the board.",
+   "translation": "故事任務 2「THE MINAMIDA LINE」已出現在任務板上。"
+  },
+  {
+   "i": 2167,
+   "msgid": "KILLED IN ACTION",
+   "translation": "陣亡"
+  },
+  {
+   "i": 2168,
+   "msgid": "Cadet %s, callsign %s, did not come home from their first day.",
+   "translation": "學員 %s，呼號 %s，第一天就沒能回家。"
+  },
+  {
+   "i": 2169,
+   "msgid": "Their name goes on the Hall of Heroes. The war goes on.",
+   "translation": "名字將列入 Hall of Heroes。戰爭仍會繼續。"
+  },
+  {
+   "i": 2170,
+   "msgid": "INVENTORY",
+   "translation": "物品欄"
+  },
+  {
+   "i": 2171,
+   "msgid": "STUB OUT",
+   "translation": "捻熄"
+  },
+  {
+   "i": 2172,
+   "msgid": "   I / Esc to close",
+   "translation": "   按 I／Esc 關閉"
+  },
+  {
+   "i": 2173,
+   "msgid": "PUT AWAY",
+   "translation": "收起來"
+  },
+  {
+   "i": 2174,
+   "msgid": "Nothing on you. The PEEPMASTER in the rec room is free for pilots.",
+   "translation": "你身上什麼都沒有。交誼廳裡的 PEEPMASTER 供飛行員免費使用。"
+  },
+  {
+   "i": 2175,
+   "msgid": "%d left. Click: one between the lips.",
+   "translation": "剩 %d 支。點擊：叼一支在嘴邊。"
+  },
+  {
+   "i": 2176,
+   "msgid": "Click: light what's in your mouth.",
+   "translation": "點擊：點燃嘴裡的那支。"
+  },
+  {
+   "i": 2177,
+   "msgid": "Click: crack it open and sip it.",
+   "translation": "點擊：打開來啜一口。"
+  },
+  {
+   "i": 2178,
+   "msgid": "Click: open it and snack on it.",
+   "translation": "點擊：拆開來吃點心。"
+  },
+  {
+   "i": 2179,
+   "msgid": "Sgt. Oda (mechanic)",
+   "translation": "Oda 中士（技師）"
+  },
+  {
+   "i": 2180,
+   "msgid": "  LOCKED",
+   "translation": "  已鎖定"
+  },
+  {
+   "i": 2182,
+   "msgid": "Liberation Serif",
+   "translation": "Liberation Serif"
+  },
+  {
+   "i": 2183,
+   "msgid": "DejaVu Serif",
+   "translation": "DejaVu Serif"
+  },
+  {
+   "i": 2184,
+   "msgid": "HALL  OF  HEROES",
+   "translation": "HALL  OF  HEROES"
+  },
+  {
+   "i": 2185,
+   "msgid": "WALL  %d / %d",
+   "translation": "牆面  %d / %d"
+  },
+  {
+   "i": 2186,
+   "msgid": "click a name: bring their plate up     wheel / A D: along the wall     F: find a name     ESC: leave",
+   "translation": "點選姓名：顯示其名牌     滾輪／A D：沿牆移動     F：搜尋姓名     ESC：離開"
+  },
+  {
+   "i": 2188,
+   "msgid": "SHIRASAGI",
+   "translation": "SHIRASAGI"
+  },
+  {
+   "i": 2189,
+   "msgid": "KOGARASHI",
+   "translation": "KOGARASHI"
+  },
+  {
+   "i": 2190,
+   "msgid": "IBUKI",
+   "translation": "IBUKI"
+  },
+  {
+   "i": 2191,
+   "msgid": "SHIGURE",
+   "translation": "SHIGURE"
+  },
+  {
+   "i": 2192,
+   "msgid": "Stay close to me in the simulator if you're not sure what to do. Nobody will laugh. Well, Hayabusa will.",
+   "translation": "在模擬器裡如果不確定該怎麼做，就待在我旁邊。沒有人會笑你。嗯，Hayabusa 會。"
+  },
+  {
+   "i": 2193,
+   "msgid": "Have you eaten? Ibuki will ask you. Ibuki always asks.",
+   "translation": "吃過了嗎？Ibuki 會這樣問你。Ibuki 每次都問。"
+  },
+  {
+   "i": 2194,
+   "msgid": "I'm reading. That wasn't an invitation.",
+   "translation": "我在看書。那不是邀請。"
+  },
+  {
+   "i": 2195,
+   "msgid": "You're still here. I've made a note of it.",
+   "translation": "你還在這。我記下了。"
+  },
+  {
+   "i": 2196,
+   "msgid": "Rule one of the simulator: never believe a word Kogarashi says. Rule two: that's it, that's the whole of it.",
+   "translation": "模擬器第一條規則：千萬別相信 Kogarashi 說的任何話。第二條：就這樣，沒別的了。"
+  },
+  {
+   "i": 2197,
+   "msgid": "I fly fast and I shoot first. It works about half of the time, and I remember that half.",
+   "translation": "我飛得快，而且先開火。大概一半的時候有效，而我記得的就是那一半。"
+  },
+  {
+   "i": 2198,
+   "msgid": "My family has served for six generations. I mention it only because people ask. They don't, as a rule, but I mention it.",
+   "translation": "我們家已經連續六代從軍。我會提只是因為有人問。一般來說他們不會問，但我還是會提。"
+  },
+  {
+   "i": 2199,
+   "msgid": "Good luck this afternoon. I do mean that, it's so much duller when it's easy.",
+   "translation": "下午好好加油。我是真心的，太容易反而無聊得多。"
+  },
+  {
+   "i": 2200,
+   "msgid": "Have you looked at the jump units on these trainers? Somebody's been treating them like furniture! It's criminal!",
+   "translation": "你看過這些教練機的跳躍單元了嗎？有人把它們當家具一樣對待！這根本是犯罪！"
+  },
+  {
+   "i": 2201,
+   "msgid": "I'm going to run straight at you, you know. Just so you know. It's not a trick, I really am.",
+   "translation": "我會直直朝你衝過去，先跟你說一聲。這不是騙人的，我真的會。"
+  },
+  {
+   "i": 2202,
+   "msgid": "The canteen does a rice ball on Thursdays that's nearly a real rice ball. I'll save you one if you remind me. I won't remember otherwise, I'll have eaten it.",
+   "translation": "餐廳星期四做的飯糰，幾乎算得上真正的飯糰了。你提醒我的話，我幫你留一個。不然我會忘記，把它吃掉。"
+  },
+  {
+   "i": 2203,
+   "msgid": "Are you settling in all right? It gets easier after the first week, or at least you stop noticing.",
+   "translation": "你還適應得來嗎？第一週之後會好一些，至少你會習慣到不再在意。"
+  },
+  {
+   "i": 2204,
+   "msgid": "I... I can lend you my notes, if the lieutenant's are too neat. Mine have got diagrams in them.",
+   "translation": "我……我可以把筆記借你，如果中尉的筆記太工整的話。我的筆記裡面有圖解。"
+  },
+  {
+   "i": 2205,
+   "msgid": "I always freeze up for the first few seconds in the pods. Please don't tell Hayabusa. She knows. Please don't tell her anyway.",
+   "translation": "我進模擬艙後的前幾秒總是會僵住。拜託別告訴 Hayabusa。她知道的。不管怎樣還是別告訴她。"
+  },
+  {
+   "i": 2206,
+   "msgid": "The archive terminals are open if you'd like to read up on Kashgar. I'm not saying you have to.",
+   "translation": "如果你想查 Kashgar 的資料，檔案終端機是開放的。我沒有說你一定得看。"
+  },
+  {
+   "i": 2207,
+   "msgid": "You did wake up in the end, and that's what counts. Try to manage it a little earlier tomorrow.",
+   "translation": "你最後還是醒過來了，這才是重點。明天試著早一點醒。"
+  },
+  {
+   "i": 2208,
+   "msgid": "1ST LT. YASHIRO",
+   "translation": "Yashiro 中尉"
+  },
+  {
+   "i": 2209,
+   "msgid": "REPORT TO THE CAPTAIN IN THE LOBBY",
+   "translation": "到大廳向 Kurenai 上尉報到"
+  },
+  {
+   "i": 2210,
+   "msgid": "FOLLOW IBUKI",
+   "translation": "跟著 Ibuki"
+  },
+  {
+   "i": 2211,
+   "msgid": "CLAIM A ROOM: E AT THE DESK OF ANY FREE ROOM",
+   "translation": "挑一間房：在任一空房的書桌旁按 E"
+  },
+  {
+   "i": 2212,
+   "msgid": "YOU'VE BEEN TRAVELLING ALL DAY: E ON THE BED",
+   "translation": "你已經奔波了一整天：在床上按 E"
+  },
+  {
+   "i": 2213,
+   "msgid": "FREE TIME. TALK TO THE CLASS (E). WHEN YOU'RE READY, CHECK THE MISSION BOARD IN THE READY ROOM",
+   "translation": "自由時間。與同學交談（E）。準備好後，到待命室查看任務板"
+  },
+  {
+   "i": 2214,
+   "msgid": "All cadets, report to the briefing room now. Whoever arrives last cleans the simulator pods.",
+   "translation": "全體學員，立刻到簡報室集合。最後一個到的負責清潔模擬艙。"
+  },
+  {
+   "i": 2215,
+   "msgid": "REPORT TO THE BRIEFING ROOM",
+   "translation": "前往簡報室報到"
+  },
+  {
+   "i": 2216,
+   "msgid": "TAKE A SEAT (E AT ANY CHAIR)",
+   "translation": "坐下（在任一椅子上按 E）"
+  },
+  {
+   "i": 2217,
+   "msgid": "YOUR SIM POD: E TO CLIMB IN",
+   "translation": "你的模擬艙：按 E 進入"
+  },
+  {
+   "i": 2218,
+   "msgid": "SIMULATOR EXERCISE: 4 v 4, TWO ROUNDS",
+   "translation": "模擬器演習：4 對 4，兩回合"
+  },
+  {
+   "i": 2219,
+   "msgid": "FLIGHT 1",
+   "translation": "第1小隊"
+  },
+  {
+   "i": 2220,
+   "msgid": "KAGARI\nTSUKIKAGE\nHAYABUSA\n%s",
+   "translation": "KAGARI\nTSUKIKAGE\nHAYABUSA\n%s"
+  },
+  {
+   "i": 2221,
+   "msgid": "FLIGHT 2",
+   "translation": "第2小隊"
+  },
+  {
+   "i": 2222,
+   "msgid": "SHIRASAGI\nKOGARASHI\nIBUKI\nSHIGURE",
+   "translation": "SHIRASAGI\nKOGARASHI\nIBUKI\nSHIGURE"
+  },
+  {
+   "i": 2223,
+   "msgid": "DAMAGE BY RANGE",
+   "translation": "距離與傷害"
+  },
+  {
+   "i": 2224,
+   "msgid": "MACHINE GUN",
+   "translation": "機槍"
+  },
+  {
+   "i": 2225,
+   "msgid": "LONG GUN",
+   "translation": "長砲"
+  },
+  {
+   "i": 2226,
+   "msgid": "GREEN: FULL DAMAGE   AMBER: FADING   GREY: BOUNCES OFF",
+   "translation": "綠色：全額傷害   琥珀色：遞減   灰色：彈開無效"
+  },
+  {
+   "i": 2227,
+   "msgid": "EACH TEAM",
+   "translation": "每隊"
+  },
+  {
+   "i": 2228,
+   "msgid": "x2   SHIELD + MACHINE GUN",
+   "translation": "x2   盾牌＋機槍"
+  },
+  {
+   "i": 2229,
+   "msgid": "x1   LONG SUPPORT GUN (BOTH HANDS)",
+   "translation": "x1   長型支援砲（雙手）"
+  },
+  {
+   "i": 2230,
+   "msgid": "x1   SWORD + GUN: ONE GOOD CUT FINISHES ANYTHING",
+   "translation": "x1   刀＋槍：一記好刀就能了結任何目標"
+  },
+  {
+   "i": 2231,
+   "msgid": "THE CLASS ARE IN THE REC ROOM",
+   "translation": "全班都在交誼廳"
+  },
+  {
+   "i": 2232,
+   "msgid": "All eight of us.",
+   "translation": "我們八個人全員。"
+  },
+  {
+   "i": 2233,
+   "msgid": "All personnel to battle stations. This is not a drill. Cadets, report to the briefing room, now.",
+   "translation": "所有人員進入戰鬥位置。這不是演習。學員，立刻到簡報室報到。"
+  },
+  {
+   "i": 2234,
+   "msgid": "TO THE BRIEFING ROOM. MOVE!",
+   "translation": "前往簡報室。快走！"
+  },
+  {
+   "i": 2235,
+   "msgid": "%s  -  ROOKIE PILOT",
+   "translation": "%s  -  菜鳥飛行員"
+  },
+  {
+   "i": 2236,
+   "msgid": "Free time means free time, cadet. You'll hear the call when I want you.",
+   "translation": "自由時間就是自由時間，學員。我需要你的時候會叫你。"
+  },
+  {
+   "i": 2237,
+   "msgid": "BASE",
+   "translation": "基地"
+  },
+  {
+   "i": 2238,
+   "msgid": "Not yet, cadet. Your class comes first.",
+   "translation": "還不行，學員。你的班級優先。"
+  },
+  {
+   "i": 2239,
+   "msgid": "I'll be with the captain a minute.",
+   "translation": "我跟上尉談一下。"
+  },
+  {
+   "i": 2240,
+   "msgid": "Got to see the captain about something.",
+   "translation": "有點事要去找上尉。"
+  },
+  {
+   "i": 2241,
+   "msgid": "Captain wanted a word.",
+   "translation": "上尉找我說句話。"
+  },
+  {
+   "i": 2242,
+   "msgid": "Going to lie down for a bit.",
+   "translation": "我去躺一下。"
+  },
+  {
+   "i": 2243,
+   "msgid": "I've got a letter to finish.",
+   "translation": "我還有一封信要寫完。"
+  },
+  {
+   "i": 2244,
+   "msgid": "Back in a while. Don't touch my seat.",
+   "translation": "等會回來。別碰我的位子。"
+  },
+  {
+   "i": 2245,
+   "msgid": "I need ten minutes with my eyes shut.",
+   "translation": "我需要閉眼休息十分鐘。"
+  },
+  {
+   "i": 2246,
+   "msgid": "Going to call home. If the line's up.",
+   "translation": "去打個電話回家。如果線路通的話。"
+  },
+  {
+   "i": 2247,
+   "msgid": "Ton up!",
+   "translation": "破百！"
+  },
+  {
+   "i": 2248,
+   "msgid": "Not bad.",
+   "translation": "不錯嘛。"
+  },
+  {
+   "i": 2249,
+   "msgid": "...Don't tell anyone.",
+   "translation": "……別告訴任何人。"
+  },
+  {
+   "i": 2250,
+   "msgid": "Wall. Again.",
+   "translation": "又撞牆了。"
+  },
+  {
+   "i": 2251,
+   "msgid": "Bullseye. Witness it.",
+   "translation": "正中紅心。親眼見證吧。"
+  },
+  {
+   "i": 2252,
+   "msgid": "ual2/OverhandThrow",
+   "translation": "ual2/OverhandThrow"
+  },
+  {
+   "i": 2253,
+   "msgid": "Cracked open a %s.",
+   "translation": "開了一罐%s。"
+  },
+  {
+   "i": 2254,
+   "msgid": "Got some %s.",
+   "translation": "拿到了一些%s。"
+  },
+  {
+   "i": 2255,
+   "msgid": "Listen up, {fl}. Command's handed us a sortie.",
+   "translation": "聽好了，{fl}。上頭派給我們一次出擊。"
+  },
+  {
+   "i": 2256,
+   "msgid": "Same drill as ever: we go in, we do the job, and we all come home.",
+   "translation": "老規矩：進去、完成任務、全員回家。"
+  },
+  {
+   "i": 2257,
+   "msgid": "Watch your fuel, watch your wingman, and nobody plays the hero today.",
+   "translation": "注意燃料，注意僚機，今天誰都不許逞英雄。"
+  },
+  {
+   "i": 2258,
+   "msgid": "Wheels up in five. Move it.",
+   "translation": "五分鐘後起飛。動作快。"
+  },
+  {
+   "i": 2259,
+   "msgid": "第2小隊、ブリーフィングルームへ集合。\n%s, to the briefing room.",
+   "translation": "第2小隊、ブリーフィングルームへ集合。\n%s，到簡報室報到。"
+  },
+  {
+   "i": 2260,
+   "msgid": "A pilot couldn't join. ",
+   "translation": "有一名飛行員無法加入。 "
+  },
+  {
+   "i": 2261,
+   "msgid": "Say something (Enter sends, Esc cancels)",
+   "translation": "說點什麼（Enter 傳送，Esc 取消）"
+  },
+  {
+   "i": 2262,
+   "msgid": "The host left, or the connection was lost.",
+   "translation": "主機已離開，或連線中斷。"
+  }
+ ]
+}

@@ -1,0 +1,6149 @@
+{
+ "chunk": "i10",
+ "count": 399,
+ "chars": 10725,
+ "main": "interface",
+ "note": "interface and UI text",
+ "entries": [
+  {
+   "i": 4696,
+   "msgid": "WHEEL  ZOOM %d / %d     RELEASE TAB  CLOSE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4697,
+   "msgid": "LASER CEILING  %+d m",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4698,
+   "msgid": "MISSION TIME  %d:%02d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4699,
+   "msgid": "YOU  (velocity: 10 / 20 / 30 s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4700,
+   "msgid": "WING  (callsign, AI / HUMAN)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4701,
+   "msgid": "HUMAN PILOT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4702,
+   "msgid": "DOWN / EJECTED / ON FOOT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4703,
+   "msgid": "BETA HERD  (way, speed)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4704,
+   "msgid": "BETA BROKEN OFF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4705,
+   "msgid": "LASER-CLASS (confirmed)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4706,
+   "msgid": "FRONT LINE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4707,
+   "msgid": "TOWN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd",
+    "data/sorties/refugee/sortie.json:stages.1.name"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 4708,
+   "msgid": "ROAD / RIVER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4709,
+   "msgid": "EVACUATION  (quay, ships, buses)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4710,
+   "msgid": "LEGEND  凡例",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tac_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4728,
+   "msgid": "TSF BASIC FLIGHT   演習終了",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4729,
+   "msgid": "ADVANCED MANOEUVRES   演習終了",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4730,
+   "msgid": "CLOSE COMBAT   演習終了",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4731,
+   "msgid": "COMBAT SURVIVAL   演習終了",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4732,
+   "msgid": "LOOK AROUND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd",
+    "data/missions/prologue_01.json:story.beats.1.objective"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 4733,
+   "msgid": "MOUSE  turn the mech",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4734,
+   "msgid": "JUMP ON THE LEGS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd",
+    "data/missions/prologue_01.json:story.beats.6.objective"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 4735,
+   "msgid": "tap SPACE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4736,
+   "msgid": "JUMP MODE - LIGHT THE JUMP UNITS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4737,
+   "msgid": "tap SPACE, then SPACE again mid-jump",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4738,
+   "msgid": "LAND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd",
+    "data/missions/prologue_01.json:story.beats.9.objective",
+    "data/missions/tutorial_02.json:steps.4"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 4739,
+   "msgid": "hold C  down onto the legs     SPACE  climb",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4740,
+   "msgid": "TERRAIN ASSIST - DRIVE FORWARD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4741,
+   "msgid": "X  terrain assist     WASD  fly     SPACE / C  climb - dive",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4742,
+   "msgid": "BOOST - WATCH THE HEAT GAUGE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4743,
+   "msgid": "hold SHIFT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd",
+    "data/missions/training.json:briefing.1.slide.cards.3.key"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 4744,
+   "msgid": "SWITCH TO NOE FLIGHT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4745,
+   "msgid": "FLY TO THE WAYPOINT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4746,
+   "msgid": "MOUSE steer   W / SHIFT thrust   WHEEL throttle",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4747,
+   "msgid": "TERRAIN-FOLLOW OFF - FLY BY HAND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4748,
+   "msgid": "X  assist off     SPACE / C  height",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4749,
+   "msgid": "TERRAIN-FOLLOW BACK ON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4750,
+   "msgid": "X  assist on",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4751,
+   "msgid": "CLIMB ABOVE THE SIM CEILING (80 m)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4752,
+   "msgid": "SPACE  climb",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4753,
+   "msgid": "DESCEND BELOW 50 m",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4754,
+   "msgid": "C  descend",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4755,
+   "msgid": "JUMP MODE - COME TO A STOP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4756,
+   "msgid": "CTRL  stance     S  brake",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4757,
+   "msgid": "KILL THE TARGETS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4758,
+   "msgid": "LEFT / RIGHT CLICK  fire that hand's gun",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4759,
+   "msgid": "SIMULATION COMPLETE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4760,
+   "msgid": "ADVANCED MANOEUVRES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd",
+    "data/missions/training_moves.json:briefing.0.title",
+    "data/missions/training_moves.json:briefing.0.slide.head"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 4761,
+   "msgid": "THE PIVOT - 180 ON THE UNITS, THREE TIMES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4762,
+   "msgid": "THE SPIN - A FULL 360",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4763,
+   "msgid": "Q + E   pressed at the same instant",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4764,
+   "msgid": "HARD DASH - ALL FOUR WAYS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4765,
+   "msgid": "HARD DASH UP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4766,
+   "msgid": "LEFT ALT + SPACE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4767,
+   "msgid": "HARD DASH DOWN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4768,
+   "msgid": "LEFT ALT + C",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4769,
+   "msgid": "JUMP MODE - CLIMB ABOVE 60 m",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4770,
+   "msgid": "SPACE SPACE  jump mode     SPACE  climb",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4771,
+   "msgid": "CUT THE UNITS - FREEFALL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4772,
+   "msgid": "C C  quickly",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4773,
+   "msgid": "RELIGHT THEM - RETRO-BURN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4774,
+   "msgid": "C  again",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4775,
+   "msgid": "HIGH-G KICKS - THREE OF THEM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4776,
+   "msgid": "DOUBLE-TAP S  retro kick",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4777,
+   "msgid": "PIVOT ROUND - FLY ON BACKWARDS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4778,
+   "msgid": "Q + D  or  A + E",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4779,
+   "msgid": "PIVOT AGAIN - FACE THE WAY YOU'RE FLYING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4780,
+   "msgid": "Q + D  or  A + E   once more",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4781,
+   "msgid": "THE BACK SHOT - PAST IT, ROUND, SHOOT ITS BACK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4782,
+   "msgid": "fly past     Q + D / A + E  pivot     LEFT / RIGHT CLICK  fire",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4783,
+   "msgid": "SHOOT THE DUMMIES DOWN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4784,
+   "msgid": "LEFT / RIGHT CLICK  fire that hand's Type 87 (36 mm)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4785,
+   "msgid": "SWITCH TO THE 120 MM BARREL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4786,
+   "msgid": "G  (six rounds, no spares)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4787,
+   "msgid": "KILL THE STEEL-FACED DUMMY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4788,
+   "msgid": "CLIMB THROUGH THE CEILING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4789,
+   "msgid": "tap SPACE, SPACE again in the air, then hold SPACE: above 80 m",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4790,
+   "msgid": "FIRE CHAFF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4791,
+   "msgid": "BACK BELOW THE CEILING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4792,
+   "msgid": "KILL THE THREE DUMMIES ON THE DECK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4793,
+   "msgid": "CTRL  NOE, stay under the ceiling     LEFT / RIGHT CLICK  fire",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4794,
+   "msgid": "OPEN THE RADIO WHEEL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4795,
+   "msgid": "6  who, then what     F  formation lock on your lead",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4796,
+   "msgid": "LEG CRIPPLED: FLY HOME TO THE MARKER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4797,
+   "msgid": "CTRL  NOE     the leg's tank leaks: don't stop",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4798,
+   "msgid": "J  (only once the machine is crippled, or the self-destruct is running)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4799,
+   "msgid": "LOADOUTS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd",
+    "data/missions/prologue_01.json:briefing.2.params.2",
+    "data/missions/prologue_01.json:params.3.0",
+    "data/missions/training_cqb.json:steps.0"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 4800,
+   "msgid": "fitted in the hangar: GUN SWEEPER, HEAVY SWEEPER, STORM VANGUARD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4801,
+   "msgid": "HOLSTER BOTH RIFLES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4802,
+   "msgid": "hold H + LEFT and RIGHT CLICK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4803,
+   "msgid": "DRAW THE TYPE-79",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4804,
+   "msgid": "CUT THE DUMMIES DOWN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4805,
+   "msgid": "hold LEFT CLICK a beat, drag the way, let go: cut     a quick tap only returns to guard",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4806,
+   "msgid": "PRACTISE THE PARRY - TWICE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4807,
+   "msgid": "RIGHT CLICK  just as a blow comes in     hold: guard",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4808,
+   "msgid": "CUT THE DUMMY DOWN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4809,
+   "msgid": "hold LEFT CLICK a beat, let go",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4810,
+   "msgid": "THE THROW-OFF SPIN - TWICE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4811,
+   "msgid": "Q + E  together",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4812,
+   "msgid": "NOE FLIGHT, SWORD IN HAND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4813,
+   "msgid": "CUT THREE IN FLY-BYS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4814,
+   "msgid": "the blade's out at your side: fly past close     hold LEFT / RIGHT CLICK  that arm out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4815,
+   "msgid": "SWORD BACK ON ITS PYLON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4816,
+   "msgid": "RIFLES BACK IN HAND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4817,
+   "msgid": "RAISE THE SHIELD - THREE TIMES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4818,
+   "msgid": "hold LEFT CLICK  the Type-92 up, front only     raised just as a blow lands: PERFECT BLOCK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4819,
+   "msgid": "SHOOT THE DUMMY DOWN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4820,
+   "msgid": "RIGHT CLICK  the Type 87     T  the 87-P",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4821,
+   "msgid": "Listen to the captain...",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4822,
+   "msgid": "BACK TO NOE FLIGHT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4823,
+   "msgid": "Waypoint %.1f km",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4824,
+   "msgid": "HEAT %d%%",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4825,
+   "msgid": "ALT %d m   (sim ceiling %d m)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4826,
+   "msgid": "RUN %d / %d     TIME %.1f s     %.0f m",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4827,
+   "msgid": "ALT %d m",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/training.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4828,
+   "msgid": "WAIST",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training_dummy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4829,
+   "msgid": "HIPS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training_dummy.gd",
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4830,
+   "msgid": "SHOULDERS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/training_dummy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4831,
+   "msgid": "DUMMY: %s   (%s %s)   hit %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/training_dummy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4832,
+   "msgid": "TRAINING DUMMY   hits %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/training_dummy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4833,
+   "msgid": "TYPE-77 GEKISHIN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "archive"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd",
+    "data/terminal_lore.json:entries.9.title"
+   ],
+   "comment": "interface, archive"
+  },
+  {
+   "i": 4834,
+   "msgid": "TYPE-89 KAGEROU",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "archive"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd",
+    "data/terminal_lore.json:entries.10.title"
+   ],
+   "comment": "interface, archive"
+  },
+  {
+   "i": 4835,
+   "msgid": "AIM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4836,
+   "msgid": "OVERALL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4837,
+   "msgid": "HEIGHT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "archive"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd",
+    "data/terminal_lore.json:entries.9.illus.spec.rows.2.0",
+    "data/terminal_lore.json:entries.10.illus.spec.rows.2.0",
+    "data/terminal_lore.json:entries.11.illus.spec.rows.2.0"
+   ],
+   "comment": "interface, archive"
+  },
+  {
+   "i": 4838,
+   "msgid": "The whole machine bigger or smaller.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4840,
+   "msgid": "GRIP DOWN THE ARM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4841,
+   "msgid": "Where the hand sits: the elbow to the palm.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4842,
+   "msgid": "GRIP OUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4843,
+   "msgid": "The palm out from the forearm's line.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4844,
+   "msgid": "GRIP FORWARD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4845,
+   "msgid": "The palm ahead of (-) or behind the forearm's line.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4846,
+   "msgid": "BACK PYLONS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4847,
+   "msgid": "PYLONS OUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4848,
+   "msgid": "Both back pylons, out from the middle.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4849,
+   "msgid": "PYLONS UP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4850,
+   "msgid": "PYLONS BACK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4851,
+   "msgid": "SWORD MOUNT OUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4852,
+   "msgid": "The sword's pylon on its own, on top of the pylons' place.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4853,
+   "msgid": "SWORD MOUNT UP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4854,
+   "msgid": "SWORD MOUNT BACK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4855,
+   "msgid": "UNITS OUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4856,
+   "msgid": "Where each jump unit hangs, from the hips.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4857,
+   "msgid": "UNITS UP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4858,
+   "msgid": "UNITS BACK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4859,
+   "msgid": "UNIT ARM OUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4860,
+   "msgid": "The ball joint each unit's arm swings on, from the hips.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4861,
+   "msgid": "UNIT ARM UP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4862,
+   "msgid": "UNIT ARM BACK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4863,
+   "msgid": "NOZZLE UP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4864,
+   "msgid": "Where the flame comes out, from the unit's joint.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4865,
+   "msgid": "NOZZLE BACK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4866,
+   "msgid": "FEET",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4867,
+   "msgid": "SOLE AHEAD OF THE ANKLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4868,
+   "msgid": "How far the foot reaches forward.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4869,
+   "msgid": "SOLE BEHIND THE ANKLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4870,
+   "msgid": "How far it reaches back.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4871,
+   "msgid": "ANKLE OVER THE GROUND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4872,
+   "msgid": "The ankle joint's height over the sole.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4873,
+   "msgid": "that tsf.json can't be read",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4874,
+   "msgid": "Couldn't use %s: %s.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4875,
+   "msgid": "Nothing to save yet: NEW TSF first.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4876,
+   "msgid": "NOT SAVED: the model file %s has gone.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4877,
+   "msgid": "TSF BUILDER: %s, the model",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4878,
+   "msgid": "TSF BUILDER: %s, its joints and settings",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4879,
+   "msgid": "SAVED %s to the %s mod. Pick it in the hangar: LOADOUT > MACHINE. The mod is ticked on the MODS page.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4880,
+   "msgid": "your own TSF model as a machine to fly",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4881,
+   "msgid": "NEW TSF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4882,
+   "msgid": "Rig your model in Blender to the modding kit's joints (JOINT_<part>), export one .glb, and choose it here.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4883,
+   "msgid": "its name, e.g. TYPE-00 TAKEMIKAZUCHI",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4884,
+   "msgid": "BASE MACHINE: it lends the animations, cockpit, stats, hands and pylons.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4885,
+   "msgid": "CHOOSE A .GLB ...",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4886,
+   "msgid": "CHOOSE ANOTHER .GLB ...",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4887,
+   "msgid": "YOUR TSFs",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4888,
+   "msgid": "SHOW IT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4889,
+   "msgid": "Drag to turn it, the wheel to zoom.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4890,
+   "msgid": "BACK TO THE MODEL'S OWN JOINTS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4891,
+   "msgid": "%s: %d triangles, %d of %d joints found.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4892,
+   "msgid": "MISSING: %s. Those keep the base machine's measures.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4893,
+   "msgid": "NOT A JOINT THE GAME KNOWS (misnamed?): %s.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4894,
+   "msgid": "Choose your TSF model",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4895,
+   "msgid": "a custom TSF needs an \"id\" of lower case letters, digits and _ (not a built-in machine's)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_custom.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4896,
+   "msgid": " isn't valid JSON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_custom.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 4897,
+   "msgid": "not a .glb (export glTF Binary from Blender)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_custom.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4898,
+   "msgid": "JOINT_%s is in the file twice (%s): the first is used",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_custom.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4899,
+   "msgid": "no part of it hangs on a JOINT_<part> (its objects parented to the joints, or one mesh weighted to the bones)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_custom.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4900,
+   "msgid": "L SKIRT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4901,
+   "msgid": "R SKIRT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4902,
+   "msgid": "L UPPER ARM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4903,
+   "msgid": "R UPPER ARM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4904,
+   "msgid": "L FOREARM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4905,
+   "msgid": "R FOREARM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4906,
+   "msgid": "L THIGH",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4907,
+   "msgid": "R THIGH",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4908,
+   "msgid": "L KNEE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4909,
+   "msgid": "R KNEE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4910,
+   "msgid": "L SHIN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4911,
+   "msgid": "R SHIN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4912,
+   "msgid": "L FOOT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4913,
+   "msgid": "R FOOT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4914,
+   "msgid": "L JUMP UNIT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4915,
+   "msgid": "R JUMP UNIT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4916,
+   "msgid": "YOUR IMAGE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_decals.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4917,
+   "msgid": "UNKNOWN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_fight.gd",
+    "data/radio_lines.json:speakers.HX.name"
+   ],
+   "comment": "interface, radio"
+  },
+  {
+   "i": 4918,
+   "msgid": "Microsoft Sans Serif",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4919,
+   "msgid": "MS Sans Serif",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4920,
+   "msgid": "IMPERIAL ARMY  TERMINAL  T-1",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4921,
+   "msgid": "KITAYAMA FORWARD BASE  //  SIGNALS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4922,
+   "msgid": "TSF-NET",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "archive"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd",
+    "data/terminal_lore.json:os.name"
+   ],
+   "comment": "interface, archive"
+  },
+  {
+   "i": 4923,
+   "msgid": "IMPERIAL ARMY SIGNALS  -  RESTRICTED SYSTEM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4924,
+   "msgid": "LOG OFF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4925,
+   "msgid": "TSF-NET  2.1   (C) 1996  IMPERIAL ARMY SIGNALS COMMAND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4926,
+   "msgid": "MEMORY TEST  4096K  OK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4927,
+   "msgid": "NET  KITAYAMA FWD BASE  T-1  ...  CONNECTED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4928,
+   "msgid": "STARTING DESKTOP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4929,
+   "msgid": "ARCHIVE:$",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4930,
+   "msgid": "ARCHIVE:$.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 4931,
+   "msgid": "PUBLIC",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4932,
+   "msgid": "THE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4933,
+   "msgid": "AND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4934,
+   "msgid": "WHY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4935,
+   "msgid": "WHO",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4936,
+   "msgid": "FILE.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 4937,
+   "msgid": "MAN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4938,
+   "msgid": "FIG. 1  %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4939,
+   "msgid": "PILOT'S MANUAL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4940,
+   "msgid": "FIELD DOCTRINE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4941,
+   "msgid": "Pilot, Capt. Kurenai's wing (the fourth seat). This is your own file: the terminal shows it read only.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4942,
+   "msgid": "Posted to Kitayama Forward Base, generated sortie roster. Flies the Type-77 Gekishin on the base's repeatable operations; picked for a sortie's wing at the MISSION BOARD.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4943,
+   "msgid": "RANK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "archive"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd",
+    "data/terminal_lore.json:entries.24.fields.0.0",
+    "data/terminal_lore.json:entries.25.fields.0.0"
+   ],
+   "comment": "interface, archive"
+  },
+  {
+   "i": 4944,
+   "msgid": "SORTIES COMPLETED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4945,
+   "msgid": "BETA CONFIRMED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4946,
+   "msgid": "ON THE ROLL SINCE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4947,
+   "msgid": "ACTIVE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "archive"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd",
+    "data/terminal_lore.json:entries.24.fields.4.1",
+    "data/terminal_lore.json:entries.25.fields.2.1"
+   ],
+   "comment": "interface, archive"
+  },
+  {
+   "i": 4948,
+   "msgid": ".PER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 4949,
+   "msgid": "Service photograph.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4950,
+   "msgid": "\n\nThis file is generated from the base's live roster and is updated after every sortie.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 4951,
+   "msgid": "PERSONNEL ROLL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4952,
+   "msgid": "%s  -  TSF-Write",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4953,
+   "msgid": "DOC",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4954,
+   "msgid": "About this machine",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4955,
+   "msgid": "FILE  %s\\%s     REV 98.07     %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4956,
+   "msgid": "IMPERIAL JAPANESE ARMY  /  KITAYAMA FORWARD BASE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4957,
+   "msgid": "BASE ARCHIVE  -  %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4958,
+   "msgid": "-  END OF DOCUMENT  -",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4959,
+   "msgid": "TSF-NET 2.1  /  ACCESS TO THIS FILE IS LOGGED  /  DO NOT REMOVE FROM THE BASE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4960,
+   "msgid": "ROLL OF HONOUR  /  英霊名簿",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4961,
+   "msgid": "DRG. %d-0417   GEN %d   NOT TO SCALE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4962,
+   "msgid": "CONTACT 1967",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4963,
+   "msgid": "EARTH",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4964,
+   "msgid": "Nishi-sawa",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4965,
+   "msgid": "MINAMIDA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd",
+    "data/missions/intro_exercise.json:story.plan_labels.bout_s",
+    "data/missions/story_01.json:briefing.1.do.2.label",
+    "data/sorties/zones/kitayama.json:snd.targets.1.name"
+   ],
+   "comment": "interface, mission, place name\nJapanese in the game: 南田"
+  },
+  {
+   "i": 4966,
+   "msgid": "KAMIYAMA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd",
+    "data/missions/story_01.json:briefing.1.do.3.label",
+    "data/sorties/zones/kitayama.json:evac.small.name",
+    "data/sorties/zones/kitayama.json:snd.targets.0.name"
+   ],
+   "comment": "interface, mission, place name\nJapanese in the game: 上山"
+  },
+  {
+   "i": 4967,
+   "msgid": "NAKAMURA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd",
+    "data/missions/story_01.json:briefing.1.do.4.label",
+    "data/sorties/zones/kitayama.json:evac.large.name"
+   ],
+   "comment": "interface, mission, place name\nJapanese in the game: 中村"
+  },
+  {
+   "i": 4968,
+   "msgid": "KITAYAMA FWD BASE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4969,
+   "msgid": "IMPERIAL JAPANESE ARMY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd",
+    "scripts/ui_frame.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4970,
+   "msgid": "Kitayama Forward Base",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4971,
+   "msgid": "TSF-NET  2.1",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4972,
+   "msgid": "Imperial Army Signals Command, 1996",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4973,
+   "msgid": "Host:  KITAYAMA FWD BASE  T-1",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4974,
+   "msgid": "Memory:  4096K     Volume:  ARCHIVE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4975,
+   "msgid": "Authorised users only. Access is logged.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4976,
+   "msgid": "NEVER DIE IN VAIN is an unofficial, free fan game. It is not affiliated with or endorsed by the Muv-Luv rights holders.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4977,
+   "msgid": "COMMISSARY:$.STORE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4978,
+   "msgid": "BASE COMMISSARY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4979,
+   "msgid": "Quarters fittings, posters and refreshments. Credits are earned on sorties.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 4980,
+   "msgid": " Last: ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 4981,
+   "msgid": "%d CREDITS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4982,
+   "msgid": "OWNED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd",
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4983,
+   "msgid": "BUY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4984,
+   "msgid": "TSF OPERATING SYSTEM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4985,
+   "msgid": "DIRECT INTERFACE OPEN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4986,
+   "msgid": "TYPE HELP FOR COMMANDS.  ESC TO CLOSE.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4987,
+   "msgid": "HELP   LIST THE COMMANDS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4988,
+   "msgid": "CLEAR  CLEAR THE SCREEN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4989,
+   "msgid": "EXT CAMERA ON / OFF   THE OUTSIDE VIEW WHILE A SWORD IS OUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4990,
+   "msgid": "AIM ASSIST ON / OFF   THE GUNS CONVERGE ON A BETA BESIDE THE RETICLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4991,
+   "msgid": "AIM ASSIST SLIGHT / MODERATE / GENEROUS   HOW WIDE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4992,
+   "msgid": "EXIT   CLOSE THE INTERFACE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4993,
+   "msgid": "EXT CAMERA ON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4994,
+   "msgid": "EXT CAMERA OFF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4995,
+   "msgid": "EXT CAM ON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4996,
+   "msgid": "EXT CAM OFF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4997,
+   "msgid": "EXT CAMERA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4998,
+   "msgid": "SWORD EXT CAMERA: %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4999,
+   "msgid": "AIM ASSIST ON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5000,
+   "msgid": "AIM ASSIST OFF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5001,
+   "msgid": "AIM ASSIST SLIGHT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5002,
+   "msgid": "AIM ASSIST MODERATE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5003,
+   "msgid": "AIM ASSIST: %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5004,
+   "msgid": "COMMAND NOT RECOGNISED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5005,
+   "msgid": "HELPSTATUS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_os_console.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 5006,
+   "msgid": "TSFPARTS %d machines, a machine:",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_parts.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5007,
+   "msgid": " HIDDEN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_parts.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5008,
+   "msgid": "訓練機はホタル小隊の塗装のまま。\nHotaru Flight's trainers keep the flight's paint. (Paint and loadout come with your own pilot, after the prologue.)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_terminal.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5009,
+   "msgid": "%s %d %.1f m off its floor at %s (mode %d, edge %d)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tunnel_swarm.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5010,
+   "msgid": "KITAYAMA FWD BASE  //  TSF OPERATIONS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/ui_frame.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5011,
+   "msgid": "OPS BOARD 3-A  //  RESTRICTED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/ui_frame.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5012,
+   "msgid": "HVS2",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/voxel_tunnels.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5013,
+   "msgid": "HVF2",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/voxel_tunnels.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5014,
+   "msgid": "HVM2",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/voxel_tunnels.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5015,
+   "msgid": "SLOTS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5016,
+   "msgid": "\nCOLLECTED %d / %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5017,
+   "msgid": "Kept by your account:\nwhatever happens to\nthe pilot.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5018,
+   "msgid": "PREVIEW",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5019,
+   "msgid": "<  TURN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5020,
+   "msgid": "TURN  >",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5021,
+   "msgid": "REVERT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5022,
+   "msgid": "Pick an item. NONE takes it off.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5023,
+   "msgid": "Nothing here yet. New gear for this slot comes in later updates, earned on sorties.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5024,
+   "msgid": "LOCKED. ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 5025,
+   "msgid": "Applied. You look sharp, pilot.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5026,
+   "msgid": "%s TIER: %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5027,
+   "msgid": "WARMUP %d combinations drawn for %d frames under %s (%.1f ms from its start to its end)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/warmup.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5028,
+   "msgid": "BOMBING RUN IN PROGRESS - CLEAR THE AREA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/watch_feed.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5029,
+   "msgid": "KILL THE LASER-CLASS  -  %d LEFT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/watch_feed.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5030,
+   "msgid": "RETURN TO BASE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/watch_feed.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5031,
+   "msgid": "ROLL %s seed %d grade %s | zone %s | start %s | Laser-class %d groups (%d) | artillery %s | exit %s | hold %s | surprise %s | site %d | weather %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wave_director.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5032,
+   "msgid": "yes (AL + HE)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wave_director.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5033,
+   "msgid": "%s %d/%d mass %.0f m nearest %.0f m%s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wave_director.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5034,
+   "msgid": "THE SEA: %d bands, %d enveloped the flight, %d recycled to the far end; %d within 3 km of the lead at the end",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wave_director.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5035,
+   "msgid": "DESTROYER CAP %s: %d waves, Destroyer-class per wave %s (cap %d); set pieces %d (at most %d%s); the Laser-class escort herds %s%s%s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wave_director.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5050,
+   "msgid": "Two 36 mm rifles, two heavy 120 mm pintle autocannons firing armour-piercing slugs that punch through BETA: line them up. Few shells.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5051,
+   "msgid": "AR 36mm",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5052,
+   "msgid": "AC 120mm",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5053,
+   "msgid": "Front line generalist: assault rifle and sword, medium pintles.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5055,
+   "msgid": "PINTLE 20mm",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5056,
+   "msgid": "Ranged devastation: two MGs, heavy pintle autoguns. Eats ammo; no melee.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5057,
+   "msgid": "MG 36mm",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5058,
+   "msgid": "AUTOGUN 57mm",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5059,
+   "msgid": "AC 120mm APFSDS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5060,
+   "msgid": "AC 57mm AP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5061,
+   "msgid": "EMPTY MOUNT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5062,
+   "msgid": "IFF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5063,
+   "msgid": "PINTLES OUT OF ARC (NOE)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5064,
+   "msgid": "TRACER PARITY %s: %d rounds compared, %d flown by the native pass alone, %d handed to the GDScript, %d different (Terrain.height's port %d / %d exact)%s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/weapons.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5065,
+   "msgid": "WEAPONS %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/weapons_order.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5066,
+   "msgid": "WEAPONS HOLD  兵器使用制限",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons_order.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5067,
+   "msgid": "WEAPONS FREE  射撃自由",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/weapons_order.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5068,
+   "msgid": "WEAPONS ORDER: FLIGHT LEAD (%s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/weapons_order.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5069,
+   "msgid": "BETA within %d m",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/weapons_order.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5070,
+   "msgid": "Welcome to Never Die in Vain",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5071,
+   "msgid": "This is a pre-alpha.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5072,
+   "msgid": "Expect bugs, missing pieces and big changes between versions.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5073,
+   "msgid": "Best way to playtest: the PLAYTESTING menu.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5074,
+   "msgid": "It takes you straight into a mission. Use that, not SINGLE PLAYER, which opens the isometric base.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5075,
+   "msgid": "The game now runs on DirectX 12.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5076,
+   "msgid": "If it gives you trouble, switch to Vulkan in SETTINGS > GRAPHICS > RENDERER and restart.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5077,
+   "msgid": "No bully.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5078,
+   "msgid": "Fans are welcome to contribute and help improve things.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5079,
+   "msgid": "// PRE-ALPHA BUILD ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 5080,
+   "msgid": "DON'T SHOW THIS AGAIN   [%s]",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/welcome_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5081,
+   "msgid": "ELEMENT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wing_element.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5082,
+   "msgid": "slot %d %s the flight, %.0f m off its lead",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wing_pairs.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5083,
+   "msgid": "has left",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wing_pairs.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5084,
+   "msgid": "is back with",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wing_pairs.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5085,
+   "msgid": "the flight lead in NOE (formation: the regroup)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wing_pairs.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5086,
+   "msgid": "off: %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wing_pairs.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5087,
+   "msgid": "no shot for %.0f s: in toward the nearest, %.0f m off",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wing_pairs.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5088,
+   "msgid": "%s on the %s flank, %.0f m off the lead (work r %.1f l %.1f)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wing_pairs.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5089,
+   "msgid": " SEEN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wing_picture.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5090,
+   "msgid": " DRY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wing_picture.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5091,
+   "msgid": " LEGLESS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wing_picture.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5092,
+   "msgid": " HOLD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wing_picture.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5093,
+   "msgid": " STEEP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wingman.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5094,
+   "msgid": "no HOLD / ENGAGE (post, panic, scripted ...)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wingman.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5095,
+   "msgid": "on HOLD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wingman.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5096,
+   "msgid": "BETA where she'd stand",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wingman.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5097,
+   "msgid": "pick: D ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wingman.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 5098,
+   "msgid": "D dead: ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wingman.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 5099,
+   "msgid": "WING PICK PARITY %s: %d grid rebuilds, %d queries compared (%d creatures), %d different%s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/wingman_helpers.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5100,
+   "msgid": "CRASHED (LEGLESS)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wingman_tactics.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5101,
+   "msgid": "SIM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/wood_targets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5102,
+   "msgid": "SCOPE  照準",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5103,
+   "msgid": "WHEEL: ZOOM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5104,
+   "msgid": "  STEADY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5105,
+   "msgid": "  UNSTEADY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5106,
+   "msgid": "RELOADING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5107,
+   "msgid": "%d / %d MAG",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5108,
+   "msgid": "OPTICS SLAVED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 5109,
+   "msgid": "[%s] CLOSE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5110,
+   "msgid": "OPTICS  光学",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5111,
+   "msgid": "[%s] NEXT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5112,
+   "msgid": "WHEEL: ZOOM   [%s] OFF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/zoom_view.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5113,
+   "msgid": "Type 9X main battle tank",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/allies.json:mbt.name"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5114,
+   "msgid": "Type 9X engineer carrier",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/allies.json:eng.name"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5115,
+   "msgid": "Type 9X infantry fighting vehicle",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/allies.json:ifv.name"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5116,
+   "msgid": "Type 9X light utility vehicle",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/allies.json:jeep.name"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5117,
+   "msgid": "Type 9X heavy cargo truck",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/allies.json:truck.name"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5118,
+   "msgid": "Type 9X multiple rocket launcher",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/allies.json:mlrs.name"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5119,
+   "msgid": "Type 9X towed 155 mm howitzer",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/allies.json:howitzer.name"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5120,
+   "msgid": "Type 9X 155 mm self-propelled howitzer",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/allies.json:spg.name"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5121,
+   "msgid": "prefectural police car, directing the evacuation (THE SEAWALL: Quaternius' Lowpoly Cars)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/allies.json:civ_qc_police.name"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5240,
+   "msgid": "RKE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/pilot_ranks.json:classes.0.short"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5241,
+   "msgid": "PLT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/pilot_ranks.json:classes.1.short"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5242,
+   "msgid": "VET",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/pilot_ranks.json:classes.2.short"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5243,
+   "msgid": "KSN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/pilot_ranks.json:classes.4.short"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5244,
+   "msgid": "SWORD SAINT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/pilot_ranks.json:classes.4.title"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5245,
+   "msgid": "CALLSIGNS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/player_callsigns.json:groups.0.name"
+   ],
+   "comment": "interface"
+  }
+ ]
+}
