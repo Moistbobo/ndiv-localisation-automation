@@ -1,0 +1,11 @@
+{
+  "name": "zh_CN",
+  "language": "Simplified Chinese",
+  "question_mark": "？",
+  "forbid_ascii_question": true,
+  "accented_uppercase_chars": "",
+  "target_script_regex": "[\\u3400-\\u4dbf\\u4e00-\\u9fff]",
+  "target_script_name": "Chinese",
+  "transliteration_traps": [],
+  "notes": "Simplified Chinese. Write questions with the full-width question mark '？'; ASCII '?' outside placeholders is rejected unless the translation is identical to the English source."
+}

@@ -1,0 +1,74 @@
+"""Provider contract shared by the OpenAI-compatible and fake providers."""
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import dataclass, field
+from typing import Protocol
+
+
+class ProviderError(RuntimeError):
+    def __init__(self, message: str, *, retryable: bool = True):
+        super().__init__(message)
+        self.retryable = retryable
+
+
+@dataclass
+class TranslationRequest:
+    system: str
+    user: str
+    entries: list[dict]
+
+
+@dataclass
+class TranslationResponse:
+    translations: dict[int, str] = field(default_factory=dict)
+    input_tokens: int = 0
+    output_tokens: int = 0
+    model: str = ""
+
+
+class Provider(Protocol):
+    name: str
+    model: str
+
+    def translate(self, request: TranslationRequest) -> TranslationResponse: ...
+
+
+_FENCE_RE = re.compile(r"^```(?:json)?\s*(.*?)\s*```$", re.DOTALL)
+
+
+def parse_translation_json(text: str, expected_ids: list[int]) -> dict[int, str]:
+    """Parse the model's JSON reply into {index: translation}.
+
+    Missing ids are not an error here: the chunk loop asks for them again. Bad JSON,
+    a missing "translations" object or non-string values are ProviderError.
+    """
+    if not isinstance(text, str) or not text.strip():
+        raise ProviderError("empty model response")
+    body = text.strip()
+    m = _FENCE_RE.match(body)
+    if m:
+        body = m.group(1)
+    try:
+        data = json.loads(body)
+    except json.JSONDecodeError as exc:
+        raise ProviderError(f"model reply is not valid JSON: {exc}; got {body[:200]!r}")
+    if not isinstance(data, dict):
+        raise ProviderError(f"model reply must be a JSON object, got {type(data).__name__}")
+    table = data.get("translations")
+    if not isinstance(table, dict):
+        raise ProviderError(f"model reply has no 'translations' object: {body[:200]!r}")
+    expected = set(expected_ids)
+    out: dict[int, str] = {}
+    for key, value in table.items():
+        try:
+            idx = int(key)
+        except (TypeError, ValueError):
+            continue
+        if idx not in expected:
+            continue
+        if not isinstance(value, str):
+            raise ProviderError(f"translation for [{idx}] is not a string")
+        out[idx] = value
+    return out

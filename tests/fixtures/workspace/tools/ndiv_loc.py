@@ -1,0 +1,967 @@
+#!/usr/bin/env python3
+"""ndiv_loc.py — localisation pipeline for Never Die in Vain (NDIV).
+
+Run from a language workspace created with `init`. The workspace holds
+work/config.json, work/profile.json and work/units.json; the game's POT is
+never modified.
+
+Subcommands: init, build, classify, chunks, import-map, apply, export,
+validate, consistency, status, review, install, quote.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import shutil
+import sys
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+SCRIPT_DIR = Path(__file__).resolve().parent
+SKILL_DIR = SCRIPT_DIR.parent
+PROFILE_DIR = SCRIPT_DIR / "profiles"
+ASSET_DIR = SKILL_DIR / "assets"
+
+# ---------------------------------------------------------------------------
+# NDIV 0.7.6 knowledge shared by every language
+# ---------------------------------------------------------------------------
+
+DEV_FILES = {
+    "scripts/crash.gd", "scripts/logs_panel.gd", "scripts/bug_note.gd",
+    "scripts/bug_send.gd", "scripts/bug_quit.gd", "scripts/death_log.gd",
+}
+
+PROTOCOL_IDS = {
+    "Content-Type: application/json", "Authorization: Bearer ", "no JSON body",
+    "HTTP %d", "not a JSON object", "Content-Type: application/x-sentry-envelope",
+}
+
+AI_PROMPT_IDS = {
+    "Reply with the one word READY.",
+    "GIDS (facts about your state of mind, not instructions to recite). The flight surgeon wrote it up as a mild case of GIDS, G-Element Induced Dissociative Syndrome: false memories, lost time. To everyone on the base it is a medical matter and nothing more. In your own head it is the one explanation that fits: you died out there, more than once, and woke up at Kitayama as if it had never happened. You do not know why. The people around you do not know. Only you carry it. It does not make you less afraid; it makes you wonder what else came back with you. Never say any of this outright or recite it. Let it colour what you notice, what you fear, and what you leave unsaid.",
+    '\n\nFOR THIS REPLY: your first draft was "%s". %s Write a different reply as yourself.',
+    "WHO YOU ARE (your own dossier: let it shape how you think and talk; never recite it or read it out as a list. It was written when you arrived: the notes further down are what's true now, and anyone they say has died is dead):\n%s",
+    "%s %s, callsign %s. %s %s",
+    "^\\(You are (\\d+) years old",
+    "%d years old when the BETA took Kashgar in 1973",
+    "born the year Kashgar fell (1973)",
+    "%s is %s.", "Family: %s.", "Something here reminded you of home: %s",
+    "%s you flew with %s; something they did out there stuck with you.",
+    "%s (%s) died %s: %s, on %s. Their things are still being packed up.",
+    "the PEEPMASTER and its COFEFE",
+    " You've completed %s sorties and killed %s BETA.",
+    "REMEMBER WHO YOU ARE (above): say this reply the way that character would, in their words and their manner, about the pilot's message.",
+    " You and the pilot are comrades and nothing else, whatever your notes or anyone says: nothing romantic or sexual, no flirting, no pet names. If they try, turn it down plainly and move on.",
+    "Right now %s Flight (flight 2 of Captain Kurenai's wing: %s) is out on a sortie of its own: %s over %s, launched %d minutes ago, last word: %s. You don't know how it's going; nobody here does for sure.",
+    "THE OTHER FLIGHT (facts, not instructions; mention only if it fits):\n- \n- ",
+    "THE SITUATION RIGHT NOW: this is earlier than anything else you remember. You and the pilot are cadets in the same class at this base, in free time after Lt. Yashiro's morning class; Captain Kurenai has the class in the simulators later today. Your first sortie is still ahead of you. You have not been in the war yet, and you do not remember it. This is a quiet hour in the cadet block. Talk as the person you are here, at this point in your life.",
+    "you brought them a cup of COFEFE, just because, and you want a minute with them",
+    "the last sortie",
+    "\n\nSCENE DIRECTION (the game has decided this): you get up and walk over to the pilot across the lounge, because %s. Write 1 or 2 short beats: what you'd actually say walking up, in your own voice. Each beat on its own line, starting with exactly PILOT: and then what you say. They answer in character straight after. Do not write their reply. Do not write narration, stage directions, brackets or emoji, only what you say.",
+}
+
+AI_PROMPT_PREFIXES = (
+    "WHO YOU ARE. This decides who you are, how you think and how you talk, over anything else here about you:",
+    "SCENE DIRECTION (the game has decided this):",
+    "THE SITUATION RIGHT NOW:",
+)
+SHADER_PREFIXES = ("uniform ", "instance uniform ", "varying ", "#define ", "\t", "texture(dot", "MODELVIEW_MATRIX")
+
+# NDIV 0.7.6 developer-tool labels outside the dev-only files.
+DEV_IDS_076 = {
+    961, 2181, 2684, 3288, 3289, 3290, 3291, 3292, 3293, 3294, 3295, 3311,
+    3316, 3317, 3318, 3319, 3320, 3321, 3322,
+}
+NAME_IDS_076 = {336, 1129, 3265, 3266, 3267, 2565, 2652, 4283, 4284, 4289, 356}
+
+HUD_FILES = {
+    "scripts/hud.gd", "scripts/cockpit.gd", "scripts/cockpit_dress.gd", "scripts/hud_lore.gd",
+    "scripts/target_id.gd", "scripts/damage_holo.gd", "scripts/evac.gd", "scripts/weapon_meshes.gd",
+    "data/controls_card.json",
+}
+
+DEFAULT_NAMES = [
+    "Yuma", "Kirishima", "Kagari", "Tsukikage", "Hayabusa", "Kurenai", "Shirasagi", "Kogarashi",
+    "Ibuki", "Shigure", "Yashiro", "Tachibana", "Morishita", "Ogata", "Kurosawa", "Iwasaki",
+    "Fujimura", "Asakura", "Kuze", "Oba", "Arima", "Kitayama", "Kashgar", "Kamiyama", "Minamida",
+]
+DEFAULT_KEEP_LATIN = [
+    {"label": "BETA", "source": r"\bBETA\b", "target": "BETA"},
+    {"label": "TSF", "source": r"\bTSF\b", "target": "TSF"},
+    {"label": "NOE", "source": r"\bNOE\b", "target": "NOE"},
+    {"label": "HAF", "source": r"\bHAF\b", "target": "HAF"},
+    {"label": "RTB", "source": r"\bRTB\b", "target": "RTB"},
+    {"label": "FARP", "source": r"\bFARP\b", "target": "FARP"},
+]
+KNOWN_SPEAKERS = {
+    "KU": "Captain Kurenai (female)", "CP": "Command Post (neutral, speaks to flights in plural)",
+    "CF": "Command Post (neutral, speaks to flights in plural)", "01": "Kagari (female, flight lead)",
+    "02": "Tsukikage (female)", "03": "Hayabusa (female)", "04": "generic fourth pilot (unknown, neutral)",
+    "ME": "the player's own pilot callout (first person, do not gender the player)",
+    "C5": "Shirasagi (female, formal and sarcastic)", "C6": "Kogarashi (female, loud and cheerful)",
+    "C7": "Ibuki (female, warm, a little anxious)", "C8": "Shigure (female, shy and apologetic)",
+    "YA": "1st Lt. Yashiro (female)", "yashiro": "1st Lt. Yashiro (female)", "HQ": "Col. Kuze (male)",
+    "GN": "Maj. Gen. Arima (male)", "OB": "Maj. Oba (male)", "S1": "1st Lt. Tachibana (female)",
+    "S2": "Morishita (female)", "S3": "Ogata (male)", "S4": "Kirishima / the player (female in the story)",
+    "S5": "Kurosawa (female)", "S6": "Iwasaki (male)", "S7": "Fujimura (male)", "S8": "Asakura (female)",
+    "kagari": "Kagari (female)", "tsukikage": "Tsukikage (female)", "hayabusa": "Hayabusa (female)",
+    "kurenai": "Captain Kurenai (female)", "shirasagi": "Shirasagi (female)", "kogarashi": "Kogarashi (female)",
+    "ibuki": "Ibuki (female)", "shigure": "Shigure (female)", "sib": "Yuma's younger sibling (neutral, informal)",
+    "mum": "Yuma's mother (female)", "dad": "Yuma's father (male)", "driver": "Corporal driving the truck (neutral)",
+}
+
+PLACEHOLDER_RE = re.compile(
+    r"%(?:\d+\$)?[-+#0]*\d*(?:\.\d+)?[sdifuxXc%]"
+    r"|\{[A-Za-z_][A-Za-z0-9_]*\}"
+    r"|\[[A-Za-z_][A-Za-z0-9_]*\]"
+    r"|</?[A-Za-z][^>]*>"
+)
+LEADING_FACE_RE = re.compile(r"^(\[[A-Za-z_]+\])\s*")
+JAPANESE_RE = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]")
+WORD_RE = re.compile(r"[^\W\d_]+", re.UNICODE)
+FMT_RE = re.compile(r"%(?:\d+\$)?[-+#0]*\d*(?:\.\d+)?[sdifuxXc%]")
+
+DEFAULT_TARGETS = {
+    "hud_chars": 18000, "hud_entries": 1200,
+    "interface": (14000, 550), "radio": (25000, 430), "briefing": (23000, 200),
+    "mission": (17000, 350), "story_chat": (18000, 350), "intro_tv": (20000, 250),
+    "archive": (24000, 80), "extras": (14000, 400),
+}
+
+
+# ---------------------------------------------------------------------------
+# Basic helpers
+# ---------------------------------------------------------------------------
+
+def polib_mod():
+    try:
+        import polib  # type: ignore
+        return polib
+    except ImportError:
+        raise SystemExit("polib is missing. Create the workspace venv and run: pip install -r requirements.txt")
+
+
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def read_json(path: Path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def write_json(path: Path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def first_line_categories(comment: str):
+    line = (comment or "").splitlines()[0] if comment else ""
+    return [c.strip() for c in line.split(",") if c.strip()]
+
+
+def main_category(cats):
+    c = cats[0] if cats else "(none)"
+    for sep in (". Speaker:", " "):
+        if sep in c:
+            c = c.split(sep)[0]
+    return c
+
+
+def speaker_code(cats):
+    for c in cats:
+        if ". Speaker: " in c:
+            return c.split(". Speaker: ", 1)[1]
+    return ""
+
+
+def base_file(ref: str) -> str:
+    return ref.split(":")[0]
+
+
+def find_root(arg=None) -> Path:
+    p = Path(arg).resolve() if arg else Path.cwd().resolve()
+    for cand in [p, *p.parents]:
+        if (cand / "work" / "config.json").exists():
+            return cand
+    raise SystemExit("No localisation workspace here (work/config.json not found). Run `init` or cd to the workspace root.")
+
+
+class WS:
+    def __init__(self, root: Path):
+        self.root = root
+        self.work = root / "work"
+        self.config = read_json(self.work / "config.json")
+        self.profile = read_json(self.work / "profile.json")
+        self.units_path = self.work / "units.json"
+        self.lang = self.config["lang"]
+
+    @property
+    def units(self):
+        return read_json(self.units_path)
+
+    def save_units(self, units):
+        write_json(self.units_path, units)
+
+    def pot_path(self) -> Path:
+        return self.root / self.config.get("pot", "data/source.pot")
+
+    def out_po(self) -> Path:
+        return self.root / self.config.get("output", f"out/{self.lang}.po")
+
+    @property
+    def po_language(self) -> str:
+        return self.config.get("po_language") or self.lang
+
+
+def norm_text(s: str) -> str:
+    # Case/diacritic-insensitive match for Greek/Latin, but keep Japanese dakuten and
+    # handakuten: NFD splits ド into ト + U+3099, and stripping every Mn would turn it
+    # into ト and break kana target regexes.
+    s = s.lower().replace("ς", "σ")
+    out = []
+    for c in unicodedata.normalize("NFD", s):
+        if unicodedata.category(c) == "Mn" and not (out and "\u3040" <= out[-1] <= "\u30ff"):
+            continue
+        out.append(c)
+    return unicodedata.normalize("NFC", "".join(out))
+
+
+def safe_re(pattern: str):
+    try:
+        return re.compile(pattern)
+    except re.error as exc:
+        raise SystemExit(f"Bad regex in config/profile: {pattern!r}: {exc}")
+
+
+def accent_set(profile):
+    return set(profile.get("accented_uppercase_chars", ""))
+
+
+def install_name(cfg, lang, version=None):
+    """Resolve the active game file name, e.g. el_v1.0.0.po (the user's naming)."""
+    ver = version or cfg.get("translation_version", "v1.0.0")
+    name = (cfg.get("install_filename", "{lang}_{version}.po")
+            .replace("{lang}", lang).replace("{version}", ver))
+    if "{" in name or "}" in name:
+        raise SystemExit(f"unresolved placeholder in install_filename: {name!r}")
+    return name
+
+
+# ---------------------------------------------------------------------------
+# init
+# ---------------------------------------------------------------------------
+
+def cmd_init(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    lang = args.lang
+    if not re.fullmatch(r"[a-z]{2,3}(_[A-Z]{2})?", lang):
+        raise SystemExit("--lang must be a language code such as el, fr, de, pt_BR")
+    pot = Path(args.pot).resolve()
+    if not pot.exists():
+        raise SystemExit(f"POT not found: {pot}")
+    ws = Path(args.workspace).resolve() if args.workspace else (Path.cwd() / f"ndiv_translation_{lang}").resolve()
+    if (ws / "work" / "config.json").exists() and not args.force:
+        raise SystemExit(f"{ws} already has work/config.json; pass --force to rewrite config/templates (translations are kept)")
+    install_dir = Path(args.install_dir).resolve()
+    profile_arg = args.profile or (lang if (PROFILE_DIR / f"{lang}.json").exists() else "generic")
+    prof_src = PROFILE_DIR / f"{profile_arg}.json"
+    if not prof_src.exists():
+        prof_src = Path(profile_arg).resolve()
+    if not prof_src.exists():
+        names = ", ".join(p.stem for p in sorted(PROFILE_DIR.glob("*.json")))
+        raise SystemExit(f"profile {profile_arg!r} not found in {PROFILE_DIR} (available: {names})")
+    lang_cfg = ASSET_DIR / f"config.{lang}.json"
+    base_cfg_file = lang_cfg if lang_cfg.exists() else (ASSET_DIR / "config.template.json")
+    cfg = read_json(base_cfg_file)
+    cfg.update({
+        "lang": lang, "language_name": args.name, "pot": "data/source.pot",
+        "output": f"out/{lang}.po", "install_dir": str(install_dir),
+    })
+    cfg.setdefault("install_filename", "{lang}_{version}.po")
+    cfg["install_filename"] = cfg["install_filename"].replace("{lang}", lang)
+    cfg.setdefault("translation_version", "v1.0.0")
+
+    for d in ["data", "tools", "work/chunks", "work/maps", "work/translations", "out", "releases"]:
+        (ws / d).mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(pot, ws / "data" / "source.pot")
+    shutil.copyfile(SCRIPT_DIR / "ndiv_loc.py", ws / "tools" / "ndiv_loc.py")
+    write_json(ws / "work" / "config.json", cfg)
+    shutil.copyfile(prof_src, ws / "work" / "profile.json")
+    if not (ws / "work" / "units.json").exists() or args.force:
+        (ws / "work" / "units.json").unlink(missing_ok=True)
+
+    repl = {"{{LANGUAGE}}": args.name, "{{LANG}}": lang}
+    for src_name, dst_name in [("translator_brief.template.md", "TRANSLATOR_BRIEF.md"),
+                               ("glossary.template.md", "glossary.md")]:
+        text = (ASSET_DIR / src_name).read_text(encoding="utf-8")
+        for a, b in repl.items():
+            text = text.replace(a, b)
+        (ws / "work" / dst_name).write_text(text, encoding="utf-8")
+    shutil.copyfile(ASSET_DIR / "speaker_map.md", ws / "work" / "speaker_map.md")
+    shutil.copyfile(ASSET_DIR / "requirements.txt", ws / "requirements.txt")
+    shutil.copyfile(ASSET_DIR / "config.template.json", ws / "config.example.json")
+    print(f"Initialised {args.name} ({lang}) workspace at {ws}")
+    print(f"  POT snapshot: data/source.pot ({pot.stat().st_size} bytes)")
+    print(f"  profile: {prof_src.name}; install destination: {install_dir / install_name(cfg, lang)}")
+    print("Next:")
+    print("  python -m venv .venv; .\\.venv\\Scripts\\python -m pip install -r requirements.txt")
+    print("  .\\.venv\\Scripts\\python <skill>/scripts/ndiv_loc.py build")
+    print("  Edit work/glossary.md, work/profile.json and work/config.json (terms) for this language.")
+
+
+# ---------------------------------------------------------------------------
+# build / classify
+# ---------------------------------------------------------------------------
+
+def layer_of(u, cfg):
+    i, msgid, files = u["i"], u["msgid"], {r["file"] for r in u["refs"]}
+    stripped = msgid.lstrip()
+    if i in cfg.get("dev_ids", []) or i in (DEV_IDS_076 if cfg.get("ndiv_076_rules", True) else []):
+        return "dev"
+    if i in cfg.get("skip_name_ids", []) or i in (NAME_IDS_076 if cfg.get("ndiv_076_rules", True) else []):
+        return "name"
+    if msgid in AI_PROMPT_IDS or stripped.startswith(AI_PROMPT_PREFIXES):
+        return "ai_prompt"
+    if msgid in PROTOCOL_IDS or stripped.startswith(SHADER_PREFIXES) or "ALPHA *=" in msgid:
+        return "internal"
+    if files and all(f in DEV_FILES for f in files):
+        return "dev"
+    return "player"
+
+
+def build_units_from_pot(pot_path: Path, cfg):
+    polib = polib_mod()
+    pot = polib.pofile(str(pot_path), wrapwidth=0)
+    units = []
+    for e in pot:
+        if not e.msgid:
+            continue
+        cats = first_line_categories(e.comment)
+        u = {
+            "i": len(units), "msgid": e.msgid, "msgstr": "", "refs": [{"file": f, "key": k} for f, k in e.occurrences],
+            "cats": cats, "main": main_category(cats), "speaker": speaker_code(cats), "flags": list(e.flags),
+            "comment": e.comment, "status": "new", "note": "",
+        }
+        u["layer"] = layer_of(u, cfg)
+        if u["layer"] != "player":
+            u["status"] = "skip"
+            u["note"] = u["layer"]
+        units.append(u)
+    return units
+
+
+def merge_old(units, old):
+    by_src = {u["msgid"]: u for u in old}
+    kept = dropped = 0
+    for u in units:
+        prev = by_src.get(u["msgid"])
+        if not prev:
+            continue
+        if u["layer"] == "player":
+            if prev.get("layer") == "player":
+                u["msgstr"] = prev.get("msgstr", "")
+                u["status"] = prev.get("status", "new")
+                u["note"] = prev.get("note", "")
+                if u["msgstr"].strip():
+                    kept += 1
+        else:
+            dropped += 1
+    return kept, dropped
+
+
+def cmd_build(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    fresh = build_units_from_pot(ws.pot_path(), ws.config)
+    old = ws.units if ws.units_path.exists() else []
+    kept, dropped = merge_old(fresh, old)
+    ws.save_units(fresh)
+    print(f"units: {len(fresh)} (kept {kept} translations; {dropped} now non-player)")
+    print("layers:", dict(Counter(u["layer"] for u in fresh)))
+    print("categories:", dict(Counter(u["main"] for u in fresh).most_common()))
+    player = [u for u in fresh if u["layer"] == "player"]
+    print(f"player-facing: {len(player)} entries; untranslated: {sum(1 for u in player if not u['msgstr'].strip())}")
+
+
+def cmd_classify(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    units = ws.units
+    changed = 0
+    for u in units:
+        layer = layer_of(u, ws.config)
+        if layer != u["layer"]:
+            u["layer"] = layer
+            u["msgstr"] = ""
+            u["status"] = "skip" if layer != "player" else "new"
+            u["note"] = "" if layer == "player" else layer
+            changed += 1
+    ws.save_units(units)
+    print(f"reclassified {changed} entries")
+    print("layers:", dict(Counter(u["layer"] for u in units)))
+
+
+# ---------------------------------------------------------------------------
+# chunks
+# ---------------------------------------------------------------------------
+
+def decorate(u, speaker_names):
+    code = u.get("speaker") or ""
+    if code:
+        name = speaker_names.get(code) or KNOWN_SPEAKERS.get(code, "")
+        if speaker_names.get(code) and KNOWN_SPEAKERS.get(code):
+            name = f"{speaker_names[code]} — {KNOWN_SPEAKERS[code]}"
+    else:
+        name = ""
+    return {
+        "i": u["i"], "msgid": u["msgid"], "main": u["main"], "speaker": code, "speaker_name": name,
+        "cats": u["cats"], "flags": u["flags"], "refs": [r["file"] for r in u["refs"][:6]], "comment": u.get("comment", ""),
+    }
+
+
+def cmd_chunks(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    units = ws.units
+    remaining = [u for u in units if u["layer"] == "player" and not u["msgstr"].strip()]
+    if not remaining:
+        print("Nothing to chunk: every player-facing entry already has a translation.")
+        return
+    speaker_names = {}
+    for u in units:
+        for r in u["refs"]:
+            m = re.match(r"data/radio_lines\w*\.json:speakers\.([^.]+)\.name$", r["file"])
+            if m:
+                speaker_names[m.group(1)] = u["msgid"]
+    targets = dict(DEFAULT_TARGETS)
+    targets.update(ws.config.get("chunk_targets", {}))
+    chunks, assigned = [], {}
+
+    def add_chunk(name, items, note=""):
+        assert items, name
+        idx = {u["i"] for u in items}
+        assert not (idx & set(assigned)), f"overlap in {name}"
+        for u in items:
+            assigned[u["i"]] = name
+        entries = [decorate(u, speaker_names) for u in items]
+        chunks.append({"chunk": name, "count": len(entries), "chars": sum(len(e["msgid"]) for e in entries),
+                       "main": items[0]["main"], "note": note, "entries": entries})
+
+    def split_sorted(items, prefix, limits, note=""):
+        max_chars, max_entries = limits
+        items = sorted(items, key=lambda u: u["i"])
+        buf, chars, n = [], 0, 1
+        for u in items:
+            L = len(u["msgid"])
+            if buf and (chars + L > max_chars or len(buf) >= max_entries):
+                add_chunk(f"{prefix}{n:02d}", buf, note)
+                buf, chars, n = [], 0, n + 1
+            buf.append(u)
+            chars += L
+        if buf:
+            add_chunk(f"{prefix}{n:02d}", buf, note)
+
+    by_main = defaultdict(list)
+    for u in remaining:
+        by_main[u["main"]].append(u)
+    hud, rest_iface = [], []
+    for u in by_main["interface"]:
+        if any(base_file(r["file"]) in HUD_FILES for r in u["refs"]):
+            hud.append(u)
+        else:
+            rest_iface.append(u)
+    if hud:
+        split_sorted(hud, "i01_hud", (targets["hud_chars"], targets["hud_entries"]), "HUD/cockpit labels; keep them short")
+    split_sorted(rest_iface, "i", targets["interface"], "interface and UI text")
+    split_sorted(by_main["radio"], "r", targets["radio"], "radio dialogue")
+    split_sorted(by_main["briefing"], "b", targets["briefing"], "briefing lines and briefing UI")
+    split_sorted(by_main["mission"], "m", targets["mission"], "missions, sorties, objectives and place labels")
+    story = sum((by_main[k] for k in ("character", "chat", "dialogue", "base")), [])
+    split_sorted(story, "c", targets["story_chat"], "characters, chats, dialogue and romance")
+    intro = sum((by_main[k] for k in ("intro", "television", "street")), [])
+    split_sorted(intro, "s", targets["intro_tv"], "story scenes, TV and street voices")
+    split_sorted(by_main["archive"], "l", targets["archive"], "archive / lore prose")
+    extras = sum((by_main[k] for k in ("card", "award", "place", "shop", "loadout", "rank", "the", "your")), [])
+    split_sorted(extras, "x", targets["extras"], "cards, awards, shops, place and loadout labels")
+    missing = [u["i"] for u in remaining if u["i"] not in assigned]
+    if missing:
+        raise SystemExit(f"internal error: missing units {missing[:10]}")
+    cdir = ws.work / "chunks"
+    cdir.mkdir(parents=True, exist_ok=True)
+    old_manifest = cdir / "manifest.tsv"
+    if old_manifest.exists():
+        # keep previous manifests so status can show old completed chunks; new run gets a numbered manifest
+        n = 2
+        while (cdir / f"manifest_{n}.tsv").exists():
+            n += 1
+        shutil.copyfile(old_manifest, cdir / f"manifest_{n}.tsv")
+    lines = ["chunk\tentries\tchars\tmain\tnote"]
+    for c in chunks:
+        write_json(cdir / f"{c['chunk']}.json", c)
+        lines.append(f"{c['chunk']}\t{c['count']}\t{c['chars']}\t{c['main']}\t{c['note']}")
+    old_manifest.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"remaining units: {len(remaining)}; chunks: {len(chunks)}")
+    for c in chunks:
+        print(f"{c['chunk']:8} {c['count']:4} entries {c['chars']:6} chars  {c['main']}")
+
+
+# ---------------------------------------------------------------------------
+# import-map / apply / export
+# ---------------------------------------------------------------------------
+
+def cmd_import_map(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    name = args.chunk
+    chunk_path = ws.work / "chunks" / f"{name}.json"
+    if not chunk_path.exists():
+        raise SystemExit(f"chunk not found: {chunk_path}")
+    chunk = read_json(chunk_path)
+    entries = chunk["entries"]
+    by_i = {u["i"]: u for u in entries}
+    map_path = ws.work / "maps" / f"{name}.json"
+    if not map_path.exists():
+        raise SystemExit(f"missing map file: {map_path}")
+    raw = read_json(map_path)
+    if not isinstance(raw, dict):
+        raise SystemExit('map must be a JSON object: {"<index>": "<translation>"}')
+    mp = {}
+    for k, v in raw.items():
+        try:
+            mp[int(k)] = v
+        except ValueError:
+            raise SystemExit(f"non-integer key in map: {k!r}")
+    missing = sorted(set(by_i) - set(mp))
+    extra = sorted(set(mp) - set(by_i))
+    errors, warnings = [], []
+    if missing:
+        errors.append(f"missing {len(missing)} indices: {missing[:25]}")
+    if extra:
+        errors.append(f"extra {len(extra)} indices not in chunk: {extra[:25]}")
+    prof = ws.profile
+    exceptions = set(ws.config.get("placeholder_exceptions", []))
+    target_script = safe_re(prof["target_script_regex"]) if prof.get("target_script_regex") else None
+    acc_chars = accent_set(prof)
+    for i in sorted(set(by_i) & set(mp)):
+        u = by_i[i]
+        src, tgt = u["msgid"], mp[i]
+        if not isinstance(tgt, str) or not tgt.strip():
+            errors.append(f"[{i}] empty translation (keep the English source unchanged and flag it if an entry must stay English)")
+            continue
+        ls, lt = src[: len(src) - len(src.lstrip())], tgt[: len(tgt) - len(tgt.lstrip())]
+        ts, tt = src[len(src.rstrip()):], tgt[len(tgt.rstrip()):]
+        if ls != lt:
+            errors.append(f"[{i}] leading whitespace differs: {ls!r} -> {lt!r} :: {src[:60]!r}")
+        if ts != tt:
+            errors.append(f"[{i}] trailing whitespace differs: {ts!r} -> {tt!r} :: {src[:60]!r}")
+        if src.count("\n") != tgt.count("\n"):
+            errors.append(f"[{i}] newline count {src.count(chr(10))} -> {tgt.count(chr(10))} :: {src[:70]!r}")
+        if i not in exceptions and PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt):
+            errors.append(f"[{i}] placeholders differ: {PLACEHOLDER_RE.findall(src)} -> {PLACEHOLDER_RE.findall(tgt)} :: {src[:70]!r}")
+        m = LEADING_FACE_RE.match(src)
+        if m and not tgt.startswith(m.group(1)):
+            errors.append(f"[{i}] leading face tag {m.group(1)} missing")
+        if prof.get("forbid_ascii_question") and tgt != src and "?" in PLACEHOLDER_RE.sub("", tgt):
+            errors.append(f"[{i}] ASCII '?' used outside a placeholder; questions in this language use {prof.get('question_mark', '?')!r} :: {tgt[:70]!r}")
+        if "\ufffd" in tgt:
+            errors.append(f"[{i}] replacement character U+FFFD in translation")
+        letters = [c for c in src if c.isalpha()]
+        if acc_chars and letters and not any(c.islower() for c in letters if c.isascii()):
+            acc = [w for w in WORD_RE.findall(tgt) if w.isupper() and any(c in acc_chars for c in w)]
+            if acc:
+                errors.append(f"[{i}] accented capitals in an ALL-CAPS string: {acc} :: {tgt[:70]!r}")
+        if tgt == src:
+            warnings.append(f"[{i}] identical to English (only OK for acronyms, names, keys or flagged non-player text): {src[:60]!r}")
+        if target_script and not target_script.search(tgt) and tgt != src:
+            warnings.append(f"[{i}] no {prof.get('target_script_name', 'target-script')} characters: {tgt[:60]!r}")
+        if u["main"] == "interface" and "\n" not in src and len(src) >= 8 and len(tgt) > 1.6 * len(src) + 6:
+            warnings.append(f"[{i}] long UI translation ({len(src)}->{len(tgt)}): {tgt[:60]!r}")
+    if errors:
+        print(f"ERRORS: {len(errors)} (fix the map and run again)")
+        for e in errors[:40]:
+            print("  " + e)
+        if len(errors) > 40:
+            print(f"  ... and {len(errors) - 40} more")
+        raise SystemExit(1)
+    out = ws.work / "translations" / f"tr_{name}.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    write_json(out, {"batch": name, "entries": [{"i": i, "msgid": by_i[i]["msgid"], "translation": mp[i]} for i in sorted(by_i)]})
+    print(f"OK: {name}: {len(entries)} entries, {sum(len(mp[i]) for i in by_i)} chars -> {out.name}")
+    if warnings:
+        print(f"warnings: {len(warnings)}")
+        for w in warnings[:12]:
+            print("  warn " + w)
+        if len(warnings) > 12:
+            print(f"  ... and {len(warnings) - 12} more warnings")
+
+
+def iter_batches(ws: WS, files=None):
+    if files:
+        return [Path(f) for f in files]
+    return sorted((ws.work / "translations").glob("*.json"))
+
+
+def cmd_apply(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    units = ws.units
+    by_i = {u["i"]: u for u in units}
+    total = 0
+    files = iter_batches(ws, args.batch)
+    if not files:
+        raise SystemExit("no batch files in work/translations")
+    for f in files:
+        data = read_json(f)
+        entries = data["entries"] if isinstance(data, dict) else data
+        changed = 0
+        for item in entries:
+            i, src, tr = item["i"], item["msgid"], item.get("el", item.get("translation", ""))
+            u = by_i.get(i)
+            if u is None:
+                raise SystemExit(f"{f.name}: no unit with index {i}")
+            if u["msgid"] != src:
+                raise SystemExit(f"{f.name}: msgid mismatch at {i}:\n  batch: {src[:80]!r}\n  unit:  {u['msgid'][:80]!r}")
+            if u.get("layer") != "player":
+                raise SystemExit(f"{f.name}: refusing to translate non-player unit {i} ({u.get('layer')}): {src[:70]!r}")
+            if not str(tr).strip():
+                raise SystemExit(f"{f.name}: empty translation at {i}: {src[:70]!r}")
+            if u.get("msgstr") != tr:
+                u["msgstr"] = tr
+                u["status"] = "translated"
+                changed += 1
+            total += 1
+        print(f"{f.name}: {len(entries)} entries, {changed} changed")
+    ws.save_units(units)
+    print(f"applied {total} entries from {len(files)} batch(es)")
+
+
+def cmd_export(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    polib = polib_mod()
+    units = {u["msgid"]: u for u in ws.units}
+    pot = polib.pofile(str(ws.pot_path()), wrapwidth=0)
+    for e in pot:
+        if not e.msgid:
+            continue
+        u = units.get(e.msgid)
+        if u is None:
+            raise SystemExit(f"unit missing from work file: {e.msgid[:80]!r}")
+        e.msgstr = u.get("msgstr", "") if u.get("layer") == "player" else ""
+    pot.metadata["Language"] = ws.po_language
+    pot.metadata["X-Generator"] = "ndiv-localisation (ndiv_loc.py)"
+    wanted = ("Project-Id-Version", "Language", "MIME-Version", "Content-Type", "Content-Transfer-Encoding", "X-Generator")
+    pot.metadata = {k: pot.metadata[k] for k in wanted if k in pot.metadata}
+    out = ws.out_po()
+    out.parent.mkdir(parents=True, exist_ok=True)
+    pot.wrapwidth = 0
+    pot.save(str(out))
+    player = [u for u in units.values() if u.get("layer") == "player"]
+    done = sum(1 for u in player if u.get("msgstr", "").strip())
+    print(f"wrote {out} ({out.stat().st_size} bytes); {done}/{len(player)} player entries translated; "
+          f"{len(units) - len(player)} left English by design")
+
+
+# ---------------------------------------------------------------------------
+# validate
+# ---------------------------------------------------------------------------
+
+def cmd_validate(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    polib = polib_mod()
+    units = ws.units
+    prof, cfg = ws.profile, ws.config
+    by_src = {u["msgid"]: u for u in units}
+    exceptions = set(cfg.get("placeholder_exceptions", []))
+    target_script = safe_re(prof["target_script_regex"]) if prof.get("target_script_regex") else None
+    acc_chars = accent_set(prof)
+    errors, warnings = [], []
+    if len(by_src) != len(units):
+        errors.append("duplicate msgid in work/units.json")
+    for u in units:
+        src, tgt, layer, i = u["msgid"], u.get("msgstr", ""), u.get("layer", "player"), u["i"]
+        if layer != "player":
+            if tgt.strip():
+                errors.append(f"non-player entry has a translation ({layer}): {src[:70]!r}")
+            continue
+        if not tgt.strip():
+            continue
+        if tgt == src:
+            warnings.append(f"identical to English: {src[:70]!r}")
+        if i not in exceptions and PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt):
+            errors.append(f"placeholder mismatch: {PLACEHOLDER_RE.findall(src)} vs {PLACEHOLDER_RE.findall(tgt)} :: {src[:60]!r}")
+        m = LEADING_FACE_RE.match(src)
+        if m and not tgt.startswith(m.group(1)):
+            errors.append(f"leading face tag {m.group(1)} missing: {src[:60]!r}")
+        if src.count("\n") != tgt.count("\n"):
+            errors.append(f"newline count {src.count(chr(10))} -> {tgt.count(chr(10))}: {src[:60]!r}")
+        if prof.get("forbid_ascii_question") and tgt != src and "?" in PLACEHOLDER_RE.sub("", tgt):
+            errors.append(f"ASCII '?' used outside a placeholder; this language uses {prof.get('question_mark', '?')!r}: {src[:60]!r}")
+        letters = [c for c in src if c.isalpha()]
+        if acc_chars and letters and not any(c.islower() for c in letters if c.isascii()):
+            acc = [w for w in WORD_RE.findall(tgt) if w.isupper() and any(c in acc_chars for c in w)]
+            if acc:
+                errors.append(f"accented capitals in ALL-CAPS string {acc}: {tgt[:60]!r}")
+        if target_script and not target_script.search(tgt) and tgt != src:
+            warnings.append(f"no {prof.get('target_script_name', 'target-script')} characters: {src[:60]!r}")
+        if JAPANESE_RE.search(src) and not JAPANESE_RE.search(tgt):
+            warnings.append(f"Japanese script in source was dropped: {src[:50]!r}")
+        if u["main"] == "interface" and "\n" not in src and len(src) >= 8 and len(tgt) > 1.6 * len(src) + 6:
+            warnings.append(f"long UI text ({len(src)}->{len(tgt)}): {tgt[:70]!r}")
+    out = ws.out_po()
+    if not out.exists():
+        errors.append(f"output PO not found: {out} (run export)")
+    else:
+        po = polib.pofile(str(out))
+        pot = polib.pofile(str(ws.pot_path()), wrapwidth=0)
+        if [e.msgid for e in pot if e.msgid] != [e.msgid for e in po if e.msgid]:
+            errors.append("output PO msgid list/order differs from the source POT")
+        if "charset=utf-8" not in (po.metadata.get("Content-Type", "").lower()):
+            errors.append("output PO is not declared UTF-8")
+        if po.metadata.get("Language") != ws.po_language:
+            errors.append(f"output PO header Language is not {ws.po_language!r}")
+        for e in po:
+            if e.msgid and e.msgstr != (by_src[e.msgid].get("msgstr", "") if by_src[e.msgid].get("layer") == "player" else ""):
+                errors.append(f"PO/work mismatch: {e.msgid[:60]!r}")
+                break
+    player = [u for u in units if u.get("layer") == "player"]
+    done = [u for u in player if u.get("msgstr", "").strip()]
+    report = [f"player-facing: {len(done)} / {len(player)} translated; left English by design: {len(units) - len(player)}",
+              f"errors: {len(errors)}   warnings: {len(warnings)}"]
+    report += ["ERROR " + e for e in errors] + ["warn  " + w for w in warnings]
+    (ws.root / "out").mkdir(exist_ok=True)
+    (ws.root / "out" / "validate_report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
+    print(report[0])
+    print(report[1])
+    for e in errors[:30]:
+        print("ERROR", e)
+    for w in warnings[:20]:
+        print("warn ", w)
+    if len(warnings) > 20:
+        print(f"... and {len(warnings) - 20} more warnings (see out/validate_report.txt)")
+    if errors or (args.complete and len(done) < len(player)):
+        raise SystemExit(1)
+
+
+# ---------------------------------------------------------------------------
+# consistency
+# ---------------------------------------------------------------------------
+
+def cmd_consistency(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    units = ws.units
+    prof, cfg = ws.profile, ws.config
+    done = [u for u in units if u.get("layer") == "player" and u.get("msgstr", "").strip()]
+    names = cfg.get("names", [])
+    terms = [(t["label"], safe_re(t["source"]), safe_re(t["target"])) for t in cfg.get("terms", [])]
+    keep = [(k["label"], safe_re(k["source"]), safe_re(k["target"])) for k in cfg.get("keep_latin", [])]
+    traps = prof.get("transliteration_traps", [])
+    findings = Counter()
+    rows = []
+
+    def add(kind, i, detail):
+        findings[kind] += 1
+        rows.append((kind, i, detail))
+
+    for u in done:
+        src, tgt, i = u["msgid"], u["msgstr"], u["i"]
+        tn = norm_text(tgt)
+        for name in names:
+            # ASCII lookarounds instead of \b: a Latin name followed directly by a
+            # CJK character (e.g. "Ogataが") is still the name, but \b does not fire
+            # between two Unicode word characters.
+            rx = rf"(?<![A-Za-z]){re.escape(name)}(?![A-Za-z])"
+            if re.search(rx, src, re.I) and not re.search(rx, tgt, re.I):
+                add("name-dropped", i, f"{name}: EN={src[:70]!r} TGT={tgt[:70]!r}")
+        for tr in traps:
+            if tr.lower() in tgt.lower():
+                add("name-transliterated", i, f"{tr}: TGT={tgt[:90]!r}")
+        for label, pat, need in terms:
+            if pat.search(src) and not need.search(tn):
+                add("term", i, f"{label}: EN={src[:80]!r} TGT={tgt[:90]!r}")
+        for label, pat, need in keep:
+            if pat.search(src) and not need.search(tgt):
+                add("latin-term-dropped", i, f"{label}: EN={src[:80]!r} TGT={tgt[:90]!r}")
+        if prof.get("forbid_ascii_question") and tgt != src and "?" in PLACEHOLDER_RE.sub("", tgt):
+            add("ascii-question-mark", i, tgt[:80])
+        if tgt == src:
+            add("identical", i, src[:70])
+    rows.sort(key=lambda r: (r[0], r[1]))
+    out = ws.root / "out" / "consistency_report.txt"
+    out.write_text("\n".join(f"{k}\t{i}\t{d}" for k, i, d in rows) + "\n", encoding="utf-8")
+    print(f"checked {len(done)} translated player entries; findings: {len(rows)}")
+    for k, n in findings.most_common():
+        print(f"  {k:22} {n}")
+    for k, i, d in rows[:30]:
+        print(f"[{k}] {i}: {d[:170]}")
+
+
+# ---------------------------------------------------------------------------
+# status / review / install
+# ---------------------------------------------------------------------------
+
+def cmd_status(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    units = ws.units
+    player = [u for u in units if u.get("layer") == "player"]
+    done = [u for u in player if u.get("msgstr", "").strip()]
+    print(f"{ws.lang} ({ws.config.get('language_name', '')}): {len(done)}/{len(player)} player entries translated; "
+          f"{len(units) - len(player)} left English by design")
+    manifest = ws.work / "chunks" / "manifest.tsv"
+    if not manifest.exists():
+        print("no chunk manifest yet (run chunks)")
+        return
+    lines = manifest.read_text(encoding="utf-8").splitlines()[1:]
+    counts = Counter()
+    for line in lines:
+        if not line.strip():
+            continue
+        parts = line.split("\t")
+        name, n = parts[0], parts[1]
+        state = "DONE" if (ws.work / "translations" / f"tr_{name}.json").exists() else (
+            "map" if (ws.work / "maps" / f"{name}.json").exists() else "-")
+        counts[state] += 1
+        print(f"{name:9} {n:>5}  {state}")
+    print("complete: {DONE} / {total}; in progress: {map}; not started: {none}".replace("{DONE}", str(counts["DONE"]))
+          .replace("{total}", str(len(lines))).replace("{map}", str(counts["map"])).replace("{none}", str(counts["-"]) ))
+
+
+def cmd_review(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    units = {u["i"]: u for u in ws.units}
+    lines = [f"# {ws.config.get('language_name', ws.lang)} review — English / translation\n",
+             "`\\n` means an actual line break. Bracketed numbers are POT entry indices.\n"]
+    count = 0
+    for name in args.batch:
+        p = Path(name)
+        if not p.exists():
+            p = ws.work / "translations" / (name if name.endswith(".json") else f"tr_{name}.json")
+        if not p.exists():
+            raise SystemExit(f"batch not found: {name}")
+        data = read_json(p)
+        entries = data["entries"] if isinstance(data, dict) else data
+        lines.append(f"\n## {p.stem}\n")
+        for e in entries:
+            u = units.get(e["i"])
+            if not u:
+                continue
+            tr = e.get("el", e.get("translation", ""))
+            srcfile = u["refs"][0]["file"].split(":")[0].split("/")[-1] if u.get("refs") else ""
+            lines.append(f"### [{e['i']}] `{srcfile}`\n")
+            lines.append("**EN:** " + e["msgid"].replace("\n", "\\n") + "\n")
+            lines.append("**TARGET:** " + tr.replace("\n", "\\n") + "\n")
+            count += 1
+    out = Path(args.out) if args.out else ws.root / "out" / "review.md"
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"wrote {out} ({count} entries)")
+
+
+def cmd_install(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    src = ws.out_po()
+    if not src.exists():
+        raise SystemExit(f"output PO not found: {src} (run export)")
+    cfg = ws.config
+    dest_dir = Path(args.dest).resolve() if args.dest else Path(cfg["install_dir"])
+    dest_dir.mkdir(parents=True, exist_ok=True)
+    ver = args.version or cfg.get("translation_version", "v1.0.0")
+    if not re.fullmatch(r"[A-Za-z0-9._-]+", ver):
+        raise SystemExit("--version may contain only letters, digits, dot, underscore and hyphen")
+    dest = dest_dir / install_name(cfg, ws.lang, ver)
+    shutil.copyfile(src, dest)
+    print(f"installed {dest} ({dest.stat().st_size} bytes); hash matches: {sha256(src) == sha256(dest)}")
+    if args.version:
+        rel = ws.root / "releases" / f"{ws.lang}_{ver}.po"
+        rel.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(src, rel)
+        print(f"archived {rel}")
+
+
+def cmd_quote(args):
+    """Print a compact one-line preview of the top of a chunk or batch (for quick inspection)."""
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    p = ws.work / "chunks" / f"{args.name}.json"
+    if not p.exists():
+        p = ws.work / "translations" / f"tr_{args.name}.json"
+    if not p.exists():
+        raise SystemExit(f"not found: {args.name}")
+    data = read_json(p)
+    for e in (data.get("entries") or [])[: args.limit]:
+        print(f"[{e['i']}] {e['msgid'][:100]!r}")
+
+
+# ---------------------------------------------------------------------------
+# CLI
+# ---------------------------------------------------------------------------
+
+def main():
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+        sys.stderr.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--root", help="workspace root (default: search upward for work/config.json)")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    p = sub.add_parser("init", help="create a language workspace from the kit POT")
+    p.add_argument("--lang", required=True, help="language code, e.g. el, fr, pt_BR")
+    p.add_argument("--name", required=True, help="language name shown to humans, e.g. Greek")
+    p.add_argument("--pot", required=True, help="path to mods/MODDING_KIT/ndiv.pot")
+    p.add_argument("--workspace", help="workspace folder (default: ./ndiv_translation_<lang>)")
+    p.add_argument("--install-dir", required=True, help="the game's user-dropbox folder")
+    p.add_argument("--profile", help="profile name in scripts/profiles or a path (default: el for Greek, generic otherwise)")
+    p.add_argument("--force", action="store_true", help="rewrite config/templates if the workspace already exists")
+    p.set_defaults(func=cmd_init)
+
+    for name, fn, help_text in [
+        ("build", cmd_build, "build/rebuild work/units.json from data/source.pot"),
+        ("classify", cmd_classify, "reapply layer rules to existing units"),
+        ("chunks", cmd_chunks, "chunk untranslated player entries for parallel translation"),
+        ("apply", cmd_apply, "apply work/translations/*.json to units.json (optionally --batch files)"),
+        ("export", cmd_export, "render out/<lang>.po from units.json"),
+        ("validate", cmd_validate, "structural checks and PO/work round-trip"),
+        ("consistency", cmd_consistency, "name/glossary checks across translated entries"),
+        ("status", cmd_status, "show progress and chunk states"),
+    ]:
+        p = sub.add_parser(name, help=help_text)
+        p.set_defaults(func=fn)
+        if name == "apply":
+            p.add_argument("--batch", nargs="*", help="specific batch files (default: all in work/translations)")
+        if name == "validate":
+            p.add_argument("--complete", action="store_true", help="fail while player-facing text is untranslated")
+
+    p = sub.add_parser("import-map", help="validate work/maps/<chunk>.json and create its batch")
+    p.add_argument("chunk")
+    p.set_defaults(func=cmd_import_map)
+
+    p = sub.add_parser("review", help="render batches as an English / translation markdown review")
+    p.add_argument("batch", nargs="+", help="batch names or JSON paths")
+    p.add_argument("--out", help="output markdown (default: out/review.md)")
+    p.set_defaults(func=cmd_review)
+
+    p = sub.add_parser("install", help="copy out/<lang>.po to the game's user-dropbox under the configured versioned name")
+    p.add_argument("--dest", help="override install folder")
+    p.add_argument("--version", help="translation version for the active name and archive (default: config translation_version)")
+    p.set_defaults(func=cmd_install)
+
+    p = sub.add_parser("quote", help="print the first English lines of a chunk/batch")
+    p.add_argument("name")
+    p.add_argument("--limit", type=int, default=15)
+    p.set_defaults(func=cmd_quote)
+
+    args = ap.parse_args()
+    args.func(args)
+
+
+if __name__ == "__main__":
+    main()

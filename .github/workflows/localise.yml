@@ -1,0 +1,259 @@
+name: Localise (reusable)
+
+# Called from the localisations repo (see examples/caller-localise.yml).
+# plan -> one translate job per language (matrix) -> each language opens/updates its own PR.
+
+on:
+  workflow_call:
+    inputs:
+      pot_path:
+        description: "POT file in the caller repo, e.g. pot/ndiv-0.7.7.pot. Empty = latest changed pot/*.pot."
+        type: string
+        default: ""
+      pot_version:
+        description: "Game version label. Empty = derived from the POT file name."
+        type: string
+        default: ""
+      languages:
+        description: "Space/comma separated language codes to process. Empty = every ndiv_translation_* workspace."
+        type: string
+        default: ""
+      limit:
+        description: "Only translate whole first chunks up to N entries (0 = everything). For smoke tests."
+        type: number
+        default: 0
+      translation_version:
+        description: "Override the output version label, e.g. v1.0.2. Empty = patch bump of the workspace's version."
+        type: string
+        default: ""
+      dry_run:
+        description: "Translate locally but never push branches or open PRs."
+        type: boolean
+        default: false
+      provider:
+        description: "openai_compat (default) or fake (offline, no API calls)."
+        type: string
+        default: openai_compat
+      model:
+        description: "Model name (caller passes vars.LLM_MODEL)."
+        type: string
+        default: ""
+      base_url:
+        description: "OpenAI-compatible base URL (caller passes vars.LLM_BASE_URL)."
+        type: string
+        default: ""
+      base_branch:
+        description: "Branch the language PRs target."
+        type: string
+        default: main
+      max_parallel:
+        description: "How many language jobs run at once."
+        type: number
+        default: 3
+      concurrency:
+        description: "How many chunks a language job translates at once."
+        type: number
+        default: 3
+      max_repair_rounds:
+        description: "Validator-feedback repair rounds per chunk before falling back to English."
+        type: number
+        default: 3
+      automation_repo:
+        description: "Repository holding the runner (this repository)."
+        type: string
+        default: Moistbobo/ndiv-localisation-automation
+      automation_ref:
+        description: "Ref of the automation repo to check out."
+        type: string
+        default: v1
+    secrets:
+      LLM_API_KEY:
+        description: "API key for the OpenAI-compatible provider (not needed for provider: fake)."
+        required: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      any_pending: ${{ steps.plan.outputs.any_pending }}
+      pot_path: ${{ steps.pot.outputs.pot_path }}
+      pot_version: ${{ steps.pot.outputs.pot_version }}
+    steps:
+      - name: Check out the localisations repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check out the automation runner
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ inputs.automation_repo }}
+          ref: ${{ inputs.automation_ref }}
+          path: .loc-auto
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install runner
+        run: python -m pip install --quiet ./.loc-auto
+
+      - name: Resolve POT file and game version
+        id: pot
+        shell: bash
+        env:
+          INPUT_POT_PATH: ${{ inputs.pot_path }}
+          INPUT_POT_VERSION: ${{ inputs.pot_version }}
+          EVENT_BEFORE: ${{ github.event.before }}
+          EVENT_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          pot="$INPUT_POT_PATH"
+          if [ -z "$pot" ] && [ -n "$EVENT_BEFORE" ] && [ "$EVENT_BEFORE" != "0000000000000000000000000000000000000000" ] \
+             && git cat-file -e "${EVENT_BEFORE}^{commit}" 2>/dev/null; then
+            pot="$(git diff --name-only "$EVENT_BEFORE" "$EVENT_SHA" -- 'pot/*.pot' | grep -E '\.pot$' | tail -n1 || true)"
+          fi
+          if [ -z "$pot" ]; then
+            pot="$(git log -5 --name-only --pretty=format: -- 'pot/*.pot' | grep -E '^pot/.*\.pot$' | head -n1 || true)"
+          fi
+          if [ -z "$pot" ] && [ -d pot ]; then
+            pot="$(ls -1 pot/*.pot 2>/dev/null | sort | tail -n1 || true)"
+          fi
+          if [ -z "$pot" ] || [ ! -f "$pot" ]; then
+            echo "::error::No POT file found under pot/ (resolved: '${pot}'). Push pot/ndiv-<version>.pot or pass pot_path."
+            exit 1
+          fi
+          ver="$INPUT_POT_VERSION"
+          if [ -z "$ver" ]; then
+            stem="$(basename "$pot" .pot)"
+            ver="$(printf '%s' "$stem" | grep -oE '[0-9]+(\.[0-9]+)+' | head -n1 || true)"
+          fi
+          if [ -z "$ver" ]; then
+            echo "::error::Could not derive a game version from '${pot}'. Pass pot_version."
+            exit 1
+          fi
+          echo "pot_path=$pot" >> "$GITHUB_OUTPUT"
+          echo "pot_version=$ver" >> "$GITHUB_OUTPUT"
+          echo "Using POT ${pot} (game version ${ver})"
+
+      - name: Plan languages
+        id: plan
+        shell: bash
+        env:
+          INPUT_LANGUAGES: ${{ inputs.languages }}
+          POT_PATH: ${{ steps.pot.outputs.pot_path }}
+          POT_VERSION: ${{ steps.pot.outputs.pot_version }}
+        run: |
+          set -euo pipefail
+          args=(plan --repo "$GITHUB_WORKSPACE" --pot "$POT_PATH" --pot-version "$POT_VERSION"
+                --out .loc-auto/plan.json --summary .loc-auto/plan.md --github-output "$GITHUB_OUTPUT")
+          if [ -n "$INPUT_LANGUAGES" ]; then
+            args+=(--languages "$INPUT_LANGUAGES")
+          fi
+          python -m runner "${args[@]}"
+          cat .loc-auto/plan.md >> "$GITHUB_STEP_SUMMARY"
+
+  translate:
+    needs: plan
+    if: needs.plan.outputs.any_pending == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    strategy:
+      fail-fast: false
+      max-parallel: ${{ inputs.max_parallel }}
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    concurrency:
+      group: loc-${{ matrix.lang }}
+      cancel-in-progress: true
+    env:
+      PYTHONUTF8: "1"
+      GH_TOKEN: ${{ github.token }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_MODEL: ${{ inputs.model }}
+      LLM_BASE_URL: ${{ inputs.base_url }}
+      LLM_CONCURRENCY: ${{ inputs.concurrency }}
+    steps:
+      - name: Check out the localisations repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check out the automation runner
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ inputs.automation_repo }}
+          ref: ${{ inputs.automation_ref }}
+          path: .loc-auto
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install runner
+        run: python -m pip install --quiet ./.loc-auto
+
+      - name: Configure git author
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Translate ${{ matrix.lang }}
+        id: run
+        shell: bash
+        env:
+          LANG_CODE: ${{ matrix.lang }}
+          POT_PATH: ${{ needs.plan.outputs.pot_path }}
+          POT_VERSION: ${{ needs.plan.outputs.pot_version }}
+          INPUT_TRANSLATION_VERSION: ${{ inputs.translation_version }}
+          INPUT_LIMIT: ${{ inputs.limit }}
+          INPUT_PROVIDER: ${{ inputs.provider }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          INPUT_BASE_BRANCH: ${{ inputs.base_branch }}
+          INPUT_MAX_REPAIR_ROUNDS: ${{ inputs.max_repair_rounds }}
+        run: |
+          set -uo pipefail
+          args=(run --repo "$GITHUB_WORKSPACE" --pot "$POT_PATH" --lang "$LANG_CODE"
+                --pot-version "$POT_VERSION" --base-branch "$INPUT_BASE_BRANCH"
+                --concurrency "${LLM_CONCURRENCY:-3}" --max-repair-rounds "$INPUT_MAX_REPAIR_ROUNDS"
+                --provider "$INPUT_PROVIDER" --report-dir "$GITHUB_WORKSPACE/.loc-auto/reports"
+                --github-output "$GITHUB_OUTPUT")
+          if [ -n "${LLM_MODEL:-}" ]; then args+=(--model "$LLM_MODEL"); fi
+          if [ -n "${LLM_BASE_URL:-}" ]; then args+=(--base-url "$LLM_BASE_URL"); fi
+          if [ -n "$INPUT_TRANSLATION_VERSION" ]; then args+=(--translation-version "$INPUT_TRANSLATION_VERSION"); fi
+          if [ "$INPUT_LIMIT" != "0" ]; then args+=(--limit "$INPUT_LIMIT"); fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          rc=0
+          python -m runner "${args[@]}" || rc=$?
+          exit "$rc"
+
+      - name: Job summary
+        if: always()
+        shell: bash
+        env:
+          LANG_CODE: ${{ matrix.lang }}
+        run: |
+          report=".loc-auto/reports/${LANG_CODE}.md"
+          if [ -f "$report" ]; then
+            cat "$report" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "## Localisation: ${LANG_CODE} — failed before producing a report" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload report and catalogue
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: loc-${{ matrix.lang }}-${{ needs.plan.outputs.pot_version }}
+          if-no-files-found: ignore
+          path: |
+            .loc-auto/reports/${{ matrix.lang }}.md
+            .loc-auto/reports/${{ matrix.lang }}.json
+            ndiv_translation_${{ matrix.lang }}/dist/*.po
+            ndiv_translation_${{ matrix.lang }}/out/validate_report.txt
+            ndiv_translation_${{ matrix.lang }}/out/consistency_report.txt

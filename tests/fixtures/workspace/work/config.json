@@ -1,0 +1,55 @@
+{
+ "lang": "zh_CN",
+ "language_name": "Simplified Chinese",
+ "po_language": "简体中文",
+ "pot": "data/source.pot",
+ "output": "out/zh_CN.po",
+ "install_dir": "/nonexistent/user-dropbox",
+ "install_filename": "简体中文_{version}.po",
+ "names": [
+  "Yuma",
+  "Kagari",
+  "Kitayama"
+ ],
+ "terms": [
+  {
+   "label": "sortie→出击",
+   "source": "\\bsorties?\\b",
+   "target": "出击|出擊|sortie"
+  },
+  {
+   "label": "Laser-class→光线级",
+   "source": "\\bLaser-class\\b",
+   "target": "光线级|laser-class"
+  },
+  {
+   "label": "convoy→护航队",
+   "source": "\\bconvoy\\b",
+   "target": "护航队"
+  }
+ ],
+ "keep_latin": [
+  {
+   "label": "BETA",
+   "source": "\\bBETA\\b",
+   "target": "BETA"
+  }
+ ],
+ "dev_ids": [],
+ "skip_name_ids": [],
+ "placeholder_exceptions": [],
+ "ndiv_076_rules": false,
+ "chunk_targets": {
+  "hud_chars": 60,
+  "hud_entries": 2,
+  "interface": [60, 2],
+  "radio": [60, 2],
+  "briefing": [60, 2],
+  "mission": [60, 2],
+  "story_chat": [60, 2],
+  "intro_tv": [60, 2],
+  "archive": [60, 2],
+  "extras": [60, 2]
+ },
+ "translation_version": "v1.0.1"
+}

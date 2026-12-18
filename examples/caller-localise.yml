@@ -1,0 +1,66 @@
+# Copy this file to ndiv_localisations/.github/workflows/localise.yml
+#
+# Triggers:
+#   - push a new POT to pot/ndiv-<game-version>.pot          (e.g. pot/ndiv-0.7.7.pot)
+#   - Actions -> "Localise" -> Run workflow                   (manual re-runs, smoke tests)
+#
+# Repository settings in ndiv_localisations:
+#   Secrets:   LLM_API_KEY
+#   Variables: LLM_MODEL, LLM_BASE_URL
+name: Localise
+
+on:
+  push:
+    paths:
+      - "pot/*.pot"
+  workflow_dispatch:
+    inputs:
+      pot_path:
+        description: "POT file under pot/ (empty = latest changed pot/*.pot)"
+        type: string
+        default: ""
+      pot_version:
+        description: "Game version (empty = from the POT file name, e.g. ndiv-0.7.7.pot -> 0.7.7)"
+        type: string
+        default: ""
+      languages:
+        description: "Languages to run, e.g. 'ja zh_TW' (empty = all)"
+        type: string
+        default: ""
+      limit:
+        description: "Smoke test: translate only whole first chunks up to N entries (0 = all)"
+        type: number
+        default: 0
+      translation_version:
+        description: "Output version label, e.g. v1.0.2 (empty = patch bump)"
+        type: string
+        default: ""
+      provider:
+        description: "openai_compat, or fake for a free offline smoke test"
+        type: string
+        default: openai_compat
+      dry_run:
+        description: "Translate but do not push branches or open PRs"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  localise:
+    uses: Moistbobo/ndiv-localisation-automation/.github/workflows/localise.yml@v1
+    with:
+      pot_path: ${{ inputs.pot_path || '' }}
+      pot_version: ${{ inputs.pot_version || '' }}
+      languages: ${{ inputs.languages || '' }}
+      limit: ${{ inputs.limit || 0 }}
+      translation_version: ${{ inputs.translation_version || '' }}
+      dry_run: ${{ inputs.dry_run || false }}
+      provider: ${{ inputs.provider || 'openai_compat' }}
+      model: ${{ vars.LLM_MODEL }}
+      base_url: ${{ vars.LLM_BASE_URL }}
+    secrets:
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
