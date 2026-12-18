@@ -42,7 +42,78 @@
   "Seiichiro",
   "Hagane"
  ],
- "terms": [],
+ "terms": [
+  {
+   "label": "sortie→excursio",
+   "source": "\\bsorties?\\b",
+   "target": "excur|excurs"
+  },
+  {
+   "label": "Laser-class→Classis Laseris",
+   "source": "\\bLaser-class\\b",
+   "target": "laser"
+  },
+  {
+   "label": "Heavy Laser-class→Classis Laseris Gravis",
+   "source": "\\bHeavy Laser-class\\b",
+   "target": "gravis|heavy"
+  },
+  {
+   "label": "Destroyer-class→Classis Destructoris",
+   "source": "\\bDestroyer-class\\b",
+   "target": "destructor|perditor"
+  },
+  {
+   "label": "Tank-class→Classis Carri",
+   "source": "\\bTank-class\\b",
+   "target": "carr|testudin"
+  },
+  {
+   "label": "Grappler-class→Classis Comprehensoris",
+   "source": "\\bGrappler-class\\b",
+   "target": "comprehensor|luctator"
+  },
+  {
+   "label": "Fort-class→Classis Castelli",
+   "source": "\\bFort-class\\b",
+   "target": "castell"
+  },
+  {
+   "label": "Soldier-class→Classis Militis",
+   "source": "\\bSoldier-class\\b",
+   "target": "milit"
+  },
+  {
+   "label": "Warrior-class→Classis Bellatoris",
+   "source": "\\bWarrior-class\\b",
+   "target": "bellator"
+  },
+  {
+   "label": "Hive→Alveus",
+   "source": "\\bHives?\\b",
+   "target": "alve"
+  },
+  {
+   "label": "jump mode→Modus saltus",
+   "source": "\\bjump mode\\b",
+   "target": "saltus|salien"
+  },
+  {
+   "label": "terrain assist→Auxilium terrae",
+   "source": "\\bterrain assist\\b",
+   "target": "auxilium terrae|terrae"
+  },
+  {
+   "label": "formation lock→Clausura formationis",
+   "source": "\\bformation lock\\b",
+   "target": "clausura formationis|formationis"
+  },
+  {
+   "label": "aim assist→Auxilium scopi",
+   "source": "\\baim assist\\b",
+   "target": "auxilium scopi|scopi"
+  }
+ ],
  "keep_latin": [
   {
    "label": "BETA",
@@ -103,6 +174,26 @@
    "label": "BETA-BASH",
    "source": "\\bBETA-BASH\\b",
    "target": "BETA-BASH"
+  },
+  {
+   "label": "CP",
+   "source": "\\bCP\\b",
+   "target": "CP"
+  },
+  {
+   "label": "HUD",
+   "source": "\\bHUD\\b",
+   "target": "HUD"
+  },
+  {
+   "label": "AI",
+   "source": "\\bAI\\b",
+   "target": "AI"
+  },
+  {
+   "label": "FPS",
+   "source": "\\bFPS\\b",
+   "target": "FPS"
   }
  ],
  "dev_ids": [],
@@ -111,5 +202,5 @@
  "ndiv_076_rules": true,
  "chunk_targets": {},
  "translation_version": "0",
- "enabled": false
+ "enabled": true
 }

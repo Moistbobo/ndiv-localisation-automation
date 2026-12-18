@@ -127,7 +127,7 @@ A language exists if `translations/ndiv_translation_<lang>/work/config.json` exi
 |---|---|---|
 | Japanese (`ja`) | `translations/ndiv_translation_ja/` | translated (12,406 player entries; 120 pending for NDIV 0.7.7) |
 | Traditional Chinese (`zh_TW`) | `translations/ndiv_translation_zh_TW/` | translated (12,406 player entries; 120 pending for NDIV 0.7.7) |
-| Latin (`la`) | `translations/ndiv_translation_la/` | **scaffold only** — glossary, profile notes and term checks still draft |
+| Latin (`la`) | `translations/ndiv_translation_la/` | **enabled, awaiting first manual start** — glossary, profile and term checks ready; no translated entries yet |
 
 To add a new language, use the project skill in `.opencode/skills/ndiv-add-language/` (OpenCode loads it
 automatically when asked to add a language). `scripts/new_language.py` scaffolds the workspace from bundled

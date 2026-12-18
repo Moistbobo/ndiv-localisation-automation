@@ -5,12 +5,13 @@ See the repository `README.md` for the pipeline; this folder holds everything th
 
 ## Status
 
-- Scaffolded with the `ndiv-add-language` skill. `work/glossary.md`, `work/profile.json` and the
-  language-specific parts of `work/config.json` are **draft** and must be completed for Latin before the first
-  bulk translation. The workspace starts with `"enabled": false` in `work/config.json`, so `plan` reports it but
-  the workflow's translate matrix skips it; set `"enabled": true` once the documents are ready.
-  A new language is never started by a POT push: run **Actions → Localise → Run workflow** with
-  `languages=la` once to start it; later POT updates run automatically.
+- **Ready for translation — enabled, awaiting the first manual start.** `work/glossary.md`,
+  `work/profile.json` and the language-specific parts of `work/config.json` are filled for Classical
+  Latin without macrons, and `"enabled": true` in `work/config.json` allows the workflow matrix to
+  schedule the language.
+- The workspace has no translated entries yet, so a POT push alone still skips it (`is_new` gate).
+  Start it once with **Actions → Localise → Run workflow** with `languages=la` (optionally `limit` and
+  `dry_run`); after the first translated run merges, later POT updates run automatically.
 
 ## Contents
 
@@ -27,10 +28,10 @@ See the repository `README.md` for the pipeline; this folder holds everything th
 
 ## Before the first translation run
 
-1. Fill `work/glossary.md` (terminology, ranks, names policy, tone).
-2. Fill `work/profile.json` and `work/config.json` (`names`, `terms`, `keep_latin`).
-3. Set `"enabled": true` in `work/config.json` once the documents are ready.
-4. Verify the scaffold: `python .opencode/skills/ndiv-add-language/scripts/verify_language.py la`
+1. Review `work/glossary.md` (terminology, ranks, names policy, tone) and adjust if needed.
+2. Review `work/profile.json` and `work/config.json` (`terms`, `keep_latin`).
+3. Verify the scaffold: `python .opencode/skills/ndiv-add-language/scripts/verify_language.py la`
+4. Start a real run manually with **Actions → Localise → Run workflow**, `languages=la`.
 
 The first real run translates the whole catalogue for this language; consider starting with the workflow's
 `limit` input so a partial draft PR gives you a reviewable sample first.
