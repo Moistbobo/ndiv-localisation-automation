@@ -49,7 +49,7 @@ Never delete keys from the scaffolded file. The relevant fields:
 | `terms` | List of `{label, source, target}` regex rules. When `source` matches the English, `target` must match the normalized translation; otherwise `consistency` reports `term`. Each rule goes into the prompt's "Term checks" section. Keep targets conservative: alternatives separated by `|` may include the Latin term as a fallback. |
 | `keep_latin` | Same shape as `terms`, for acronyms and brand names that must stay in Latin (`BETA`, `TSF`, `NOE`, `HAF`, `RTB`, `FARP`, `GIDS`, `TSF OS`, `PEEPMASTER`, `COFEFE`, `Croaka-Cola`, `BETA-BASH`). Both the prompt and `consistency` use it. |
 | `placeholder_exceptions` | Indices waived from the placeholder check; start `[]`. |
-| `dev_ids`, `skip_name_ids`, `ndiv_076_rules`, `chunk_targets` | Layer/chunking controls copied from the template; leave untouched unless a language-specific skip list is genuinely needed. |
+| `dev_ids`, `skip_name_ids`, `ndiv_076_rules`, `chunk_targets` | Layer/chunking controls copied from the template; leave untouched unless a language-specific skip list is genuinely needed. `dev_ids` and `skip_name_ids` are POT indices (they move when the game adds entries). The built-in NDIV 0.7.6 skip rules enabled by `ndiv_076_rules` match exact English `msgid` strings, so they keep working across POT updates. |
 
 The `names` and `keep_latin` defaults in the scaffold are language-neutral: names stay in
 Latin script uninflected and acronyms/brands stay Latin unless the requester decides
