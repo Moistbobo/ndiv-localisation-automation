@@ -1,0 +1,1690 @@
+{
+ "batch": "i04",
+ "entries": [
+  {
+   "i": 1623,
+   "msgid": "One switch for every visual overhaul option. ORIGINAL: the look from before the overhaul (SKY / WEATHER FX LOW, ANIME LOOK OFF, MISSION STYLE CLASSIC, GROUND CLASSIC, TREES CLASSIC, PROPS STYLE CLASSIC, the original BETA, COCKPIT VIEW CLASSIC, SPEED SMEAR STRONG, SPEED FX OFF, HUD MODE FIGURE OFF). MAIN GRAPHICS: the game's look (the painterly ground, sky, trees and props, ground detail, no grass, the new BETA, cockpit and speed FX). Anything changed after reads EXPERIMENTAL. Not here: the terrain version and the landmarks, which are the game's world (the host's in multiplayer), not per-player graphics.",
+   "translation": "すべてのビジュアル刷新オプションを一括で切り替えるスイッチ。ORIGINAL：刷新前の見た目（SKY / WEATHER FX LOW、ANIME LOOK OFF、MISSION STYLE CLASSIC、GROUND CLASSIC、TREES CLASSIC、PROPS STYLE CLASSIC、従来の BETA、COCKPIT VIEW CLASSIC、SPEED SMEAR STRONG、SPEED FX OFF、HUD MODE FIGURE OFF）。MAIN GRAPHICS：ゲームの見た目（絵画的な地面、空、樹木と小道具、地面のディテール、草なし、新しい BETA、コックピットとスピード FX）。その後少しでも変更すると EXPERIMENTAL と表示される。ここには含まれない：地形のバージョンとランドマーク。これらはゲームの世界（マルチプレイではホストの世界）であり、プレイヤーごとのグラフィック設定ではない。"
+  },
+  {
+   "i": 1624,
+   "msgid": "MAIN GRAPHICS",
+   "translation": "メイングラフィック"
+  },
+  {
+   "i": 1625,
+   "msgid": "ORIGINAL (OLD)",
+   "translation": "オリジナル（旧）"
+  },
+  {
+   "i": 1626,
+   "msgid": "EXPERIMENTAL (MIXED)",
+   "translation": "試験設定（混在）"
+  },
+  {
+   "i": 1627,
+   "msgid": "STYLE OPTIONS",
+   "translation": "スタイル設定"
+  },
+  {
+   "i": 1628,
+   "msgid": "SIMPLE: just LOOK. ADVANCED: every look and style layer under it, for experimenting (MAIN GRAPHICS is the game's look; anything else reads EXPERIMENTAL). The performance options on the left always show.",
+   "translation": "SIMPLE：見た目だけ。ADVANCED：その下の見た目とスタイルの全レイヤー（試験用。MAIN GRAPHICS がゲーム本来の見た目で、それ以外は EXPERIMENTAL と表示される）。左側のパフォーマンス設定は常に表示される。"
+  },
+  {
+   "i": 1629,
+   "msgid": "SIMPLE",
+   "translation": "シンプル"
+  },
+  {
+   "i": 1630,
+   "msgid": "ADVANCED",
+   "translation": "詳細"
+  },
+  {
+   "i": 1631,
+   "msgid": "BETA LOOK",
+   "translation": "BETA の見た目"
+  },
+  {
+   "i": 1632,
+   "msgid": "NEW: the overhauled BETA (models, skin, motion). ORIGINAL: as they were before the overhaul. Takes effect the next time the game starts.",
+   "translation": "NEW：刷新後の BETA（モデル、スキン、モーション）。ORIGINAL：刷新前の姿。次回ゲーム起動時に反映される。"
+  },
+  {
+   "i": 1633,
+   "msgid": "ORIGINAL",
+   "translation": "オリジナル"
+  },
+  {
+   "i": 1634,
+   "msgid": "TONEMAP (TRIAL)",
+   "translation": "トーンマップ（試行）"
+  },
+  {
+   "i": 1635,
+   "msgid": "A test grade: AGX swaps the filmic tonemap for AgX, with slightly cooler shadows and warmer highlights (the sand). Only with SKY / WEATHER FX MEDIUM or HIGH. OFF is the game's look. No cost.",
+   "translation": "試験用の色調整：AGX はフィルミックなトーンマップを AgX に置き換え、影をやや冷たく、ハイライト（砂）を暖かくする。SKY / WEATHER FX が MEDIUM か HIGH のときのみ有効。OFF がゲーム本来の見た目。負荷なし。"
+  },
+  {
+   "i": 1636,
+   "msgid": "AGX",
+   "translation": "AGX"
+  },
+  {
+   "i": 1637,
+   "msgid": "FPS COUNTER",
+   "translation": "FPS カウンター"
+  },
+  {
+   "i": 1638,
+   "msgid": "A corner readout: FPS and frame time; DETAILED adds the CPU / GPU breakdown.",
+   "translation": "画面隅の表示：FPS とフレーム時間。DETAILED を選ぶと CPU / GPU の内訳も表示。"
+  },
+  {
+   "i": 1639,
+   "msgid": "HUD MODE FIGURE",
+   "translation": "HUD モード図"
+  },
+  {
+   "i": 1640,
+   "msgid": "The little TSF hologram beside the SPEED readout: walking, on the jump units, NOE, HAF, down, on foot at a glance. Next to no cost.",
+   "translation": "SPEED 表示の横に出る小さな TSF ホログラム：歩行中、跳躍ユニット使用中、NOE、HAF、ダウン、徒歩を一目で確認できる。負荷はほぼなし。"
+  },
+  {
+   "i": 1641,
+   "msgid": "HUD DAMAGE DISPLAY",
+   "translation": "HUD ダメージ表示"
+  },
+  {
+   "i": 1642,
+   "msgid": "The damage box (bottom right). HOLOGRAM: your own machine as a small turning hologram, each part cyan, amber, red or gone, and a hard hit called out on it (the part, what's left of it). CLASSIC: the flat FRONT / REAR diagram. AUTO: the hologram, CLASSIC on POTATO. The hologram costs a small render 15 times a second.",
+   "translation": "ダメージ欄（右下）。HOLOGRAM：自機を小さな回転ホログラムで表示し、各部をシアン、琥珀、赤、喪失で示す。強烈な一撃を受けると部位と残存状態を表示する。CLASSIC：平面の FRONT / REAR 図。AUTO：ホログラム（POTATO では CLASSIC）。ホログラムは 1 秒に 15 回の軽い描画を消費する。"
+  },
+  {
+   "i": 1643,
+   "msgid": "HOLOGRAM",
+   "translation": "ホログラム"
+  },
+  {
+   "i": 1644,
+   "msgid": "HUD STYLE",
+   "translation": "HUD スタイル"
+  },
+  {
+   "i": 1645,
+   "msgid": "How the HUD is laid out. STANDARD: as ever. RING SIGHT, in third person only: a big ring round the reticle, SPEED and ALTITUDE as scrolling tapes left and right of your machine, four weapon panels bottom left and right, the radar top left and the damage display top right. LORE, in the cockpit and in third person: the same places dressed as a TSF's own display: teal flight brackets, a lower compass, stepped armament panels and one detailed contact at a time.",
+   "translation": "HUD のレイアウト。STANDARD：従来どおり。RING SIGHT（三人称のみ）：照準器の周りに大きなリング、自機の左右にスクロールするテープ状の SPEED と ALTITUDE、左右下に 4 つの武器パネル、左上にレーダー、右上にダメージ表示。LORE（コックピットと三人称）：同じ配置を TSF 自機のディスプレイ風に装飾。ティール色の飛行ブラケット、下部のコンパス、段状の兵装パネル、詳細なコンタクトを一度に 1 つ表示する。"
+  },
+  {
+   "i": 1646,
+   "msgid": "RING SIGHT",
+   "translation": "リングサイト"
+  },
+  {
+   "i": 1647,
+   "msgid": "RENDER THREAD",
+   "translation": "レンダースレッド"
+  },
+  {
+   "i": 1648,
+   "msgid": "SEPARATE (the default): the renderer runs on its own CPU thread, drawing one frame while the game works out the next: far more frames on most PCs, most of all when the CPU is the limit. The BETA, the army, the defences and effects then move at the game's 60 Hz step instead of being smoothed between steps (only visible above 60 fps). SINGLE: everything on one thread, the old way. The engine calls SEPARATE experimental.",
+   "translation": "SEPARATE（デフォルト）：レンダラーを専用の CPU スレッドで動かし、1 フレームを描画している間にゲームが次のフレームを計算する。ほとんどの PC でフレーム数が大幅に増え、CPU がボトルネックのときに最も効果的。ただし BETA、部隊、防衛設備、エフェクトはステップ間の補間ではなくゲームの 60 Hz 刻みで動く（60 fps 超でしか見えない）。SINGLE：すべてを 1 スレッドで処理する従来方式。エンジンは SEPARATE を試験的扱いとしている。"
+  },
+  {
+   "i": 1649,
+   "msgid": "SINGLE",
+   "translation": "シングル"
+  },
+  {
+   "i": 1650,
+   "msgid": "SEPARATE",
+   "translation": "セパレート"
+  },
+  {
+   "i": 1651,
+   "msgid": "RENDERER",
+   "translation": "レンダラー"
+  },
+  {
+   "i": 1652,
+   "msgid": "Which part of your graphics driver draws the game. DIRECTX 12: the default. VULKAN: the old default, try it if DirectX 12 gives you trouble. It crashes on some AMD cards while a mission loads. The first load after changing it takes longer.",
+   "translation": "グラフィックスドライバーのうち、どちらでゲームを描画するか。DIRECTX 12：デフォルト。VULKAN：以前のデフォルト。DirectX 12 で問題が出る場合に試す。一部の AMD カードでは任務の読み込み中にクラッシュする。変更後の初回読み込みは時間がかかる。"
+  },
+  {
+   "i": 1653,
+   "msgid": "VULKAN",
+   "translation": "VULKAN"
+  },
+  {
+   "i": 1654,
+   "msgid": "DIRECTX 12",
+   "translation": "DIRECTX 12"
+  },
+  {
+   "i": 1655,
+   "msgid": "SFX",
+   "translation": "SFX"
+  },
+  {
+   "i": 1656,
+   "msgid": "SLIGHT",
+   "translation": "わずか"
+  },
+  {
+   "i": 1657,
+   "msgid": "MODERATE",
+   "translation": "中程度"
+  },
+  {
+   "i": 1658,
+   "msgid": "GENEROUS",
+   "translation": "多め"
+  },
+  {
+   "i": 1659,
+   "msgid": "WORLD + MAP",
+   "translation": "ワールド + マップ"
+  },
+  {
+   "i": 1660,
+   "msgid": "MAP ONLY",
+   "translation": "マップのみ"
+  },
+  {
+   "i": 1661,
+   "msgid": "NDIV - Never Die in Vain",
+   "translation": "NDIV - Never Die in Vain"
+  },
+  {
+   "i": 1662,
+   "msgid": "Segoe UI",
+   "translation": "Segoe UI"
+  },
+  {
+   "i": 1663,
+   "msgid": "NDIV Screenshots",
+   "translation": "NDIV Screenshots"
+  },
+  {
+   "i": 1664,
+   "msgid": "SCREENSHOT SAVED  %s",
+   "translation": "スクリーンショット保存  %s"
+  },
+  {
+   "i": 1665,
+   "msgid": "SCREENSHOT FAILED",
+   "translation": "スクリーンショット保存失敗"
+  },
+  {
+   "i": 1666,
+   "msgid": "// GRAPHICS",
+   "translation": "// グラフィック"
+  },
+  {
+   "i": 1668,
+   "msgid": "PERFORMANCE: GPU  (set by the preset)",
+   "translation": "パフォーマンス：GPU（プリセットで設定）"
+  },
+  {
+   "i": 1669,
+   "msgid": "DISPLAY  (the presets leave these)",
+   "translation": "ディスプレイ（プリセットでは変更されない）"
+  },
+  {
+   "i": 1670,
+   "msgid": "GPU: MODELS AND MOTION  (the presets leave these)",
+   "translation": "GPU：モデルとモーション（プリセットでは変更されない）"
+  },
+  {
+   "i": 1671,
+   "msgid": "PERFORMANCE: CPU  (looks only: the fight is the same)",
+   "translation": "パフォーマンス：CPU（見た目のみ。戦闘内容は同じ）"
+  },
+  {
+   "i": 1672,
+   "msgid": "LOOK & STYLE",
+   "translation": "外観とスタイル"
+  },
+  {
+   "i": 1673,
+   "msgid": "Left / right: change    Enter / click: next    Right-click: back one\nEsc: close    F6 in a sortie: next preset\nSaved as you go. Multiplayer: your machine only.",
+   "translation": "左右：変更    Enter / クリック：次へ    右クリック：1 つ戻る\nEsc：閉じる    出撃中の F6：次のプリセット\n変更は自動保存。マルチプレイでは自機のみに反映。"
+  },
+  {
+   "i": 1674,
+   "msgid": "AUTO-CONFIGURE (A ~2 MINUTE TEST FLIGHT)",
+   "translation": "自動設定（約 2 分のテスト飛行）"
+  },
+  {
+   "i": 1675,
+   "msgid": "RESTART  <  %s  >",
+   "translation": "再起動  <  %s  >"
+  },
+  {
+   "i": 1676,
+   "msgid": "%s: %s. Sets the GPU and CPU options on the left (not the models, the motion effects or RENDER THREAD); POTATO is for very weak PCs, LOW for weaker ones, RETRO the original look. Change any option and it reads CUSTOM.",
+   "translation": "%s：%s。左側の GPU と CPU のオプションを設定する（モデル、モーションエフェクト、RENDER THREAD は対象外）。POTATO はごく低スペックな PC 向け、LOW はやや低スペック向け、RETRO は元の見た目。いずれかのオプションを変更すると CUSTOM と表示される。"
+  },
+  {
+   "i": 1677,
+   "msgid": "  Applies at once.",
+   "translation": "  すぐに反映されます。"
+  },
+  {
+   "i": 1678,
+   "msgid": "  Applies the next time the game starts (running now: %s).",
+   "translation": "  次回ゲーム起動時に反映されます（現在実行中：%s）。"
+  },
+  {
+   "i": 1679,
+   "msgid": "TANK",
+   "translation": "戦車"
+  },
+  {
+   "i": 1680,
+   "msgid": "IFV",
+   "translation": "IFV"
+  },
+  {
+   "i": 1682,
+   "msgid": "VEHICLE",
+   "translation": "車両"
+  },
+  {
+   "i": 1683,
+   "msgid": "SET DOWN AT %s",
+   "translation": "%s に降車"
+  },
+  {
+   "i": 1684,
+   "msgid": "%s KNOCKED OUT",
+   "translation": "%s 撃破"
+  },
+  {
+   "i": 1685,
+   "msgid": "THE %s CAN'T GET THROUGH",
+   "translation": "%s は突破できない"
+  },
+  {
+   "i": 1686,
+   "msgid": "%s COMING FOR YOU  -  J: WAVE OFF",
+   "translation": "%s が迫る  -  J：追い払う"
+  },
+  {
+   "i": 1687,
+   "msgid": "RIDING TO %s  -  J: JUMP OFF",
+   "translation": "%s へ移動中  -  J：飛び降りる"
+  },
+  {
+   "i": 1688,
+   "msgid": "HAF LOCKED — NO AUTHORISATION",
+   "translation": "HAF ロック — 許可なし"
+  },
+  {
+   "i": 1689,
+   "msgid": "HAF: CLIMB ABOVE %d m",
+   "translation": "HAF：%d m 以上へ上昇"
+  },
+  {
+   "i": 1690,
+   "msgid": "HIGH ALTITUDE FLIGHT",
+   "translation": "高高度飛行"
+  },
+  {
+   "i": 1691,
+   "msgid": "HAF OFF — NOE FLIGHT",
+   "translation": "HAF オフ — NOE 飛行"
+  },
+  {
+   "i": 1692,
+   "msgid": "HAF DISENGAGED — BELOW %d m",
+   "translation": "HAF 解除 — %d m 未満"
+  },
+  {
+   "i": 1693,
+   "msgid": "HAF AUTHORISATION WITHDRAWN",
+   "translation": "HAF 許可取り消し"
+  },
+  {
+   "i": 1694,
+   "msgid": "HAF AUTHORISED  [U]",
+   "translation": "HAF 許可  [U]"
+  },
+  {
+   "i": 1695,
+   "msgid": "PAGE",
+   "translation": "ページ"
+  },
+  {
+   "i": 1696,
+   "msgid": "WALL",
+   "translation": "壁面"
+  },
+  {
+   "i": 1697,
+   "msgid": "HALL OF HEROES  /  英霊の間",
+   "translation": "英霊の間"
+  },
+  {
+   "i": 1698,
+   "msgid": "No names here yet. Keep it that way.",
+   "translation": "ここにはまだ名もない。そのままであれ。"
+  },
+  {
+   "i": 1699,
+   "msgid": "Find a name or callsign",
+   "translation": "名前やコールサインを検索"
+  },
+  {
+   "i": 1700,
+   "msgid": "← →  turn the wall     click a name for their record     ESC  close",
+   "translation": "← →  壁面を回す     名前をクリックで記録を表示     ESC  閉じる"
+  },
+  {
+   "i": 1701,
+   "msgid": "%d found  (%s)",
+   "translation": "%d 件見つかりました（%s）"
+  },
+  {
+   "i": 1702,
+   "msgid": "%s   (%d names)",
+   "translation": "%s   （%d 件の名前）"
+  },
+  {
+   "i": 1703,
+   "msgid": "%s %s \"%s\"%s%s\n%d sorties, %d kills%s\n%s\n%s\n%s",
+   "translation": "%s %s 「%s」%s%s\n%d 回出撃、%d 撃破%s\n%s\n%s\n%s"
+  },
+  {
+   "i": 1704,
+   "msgid": ", %d Laser-class",
+   "translation": "、%d 体の光線級"
+  },
+  {
+   "i": 1705,
+   "msgid": "MAXIMILIANA-ALEXANDRIA VON HOHENZOLLERN",
+   "translation": "MAXIMILIANA-ALEXANDRIA VON HOHENZOLLERN"
+  },
+  {
+   "i": 1706,
+   "msgid": "THUNDERBOLT-CHRYSANTHEMUM",
+   "translation": "THUNDERBOLT-CHRYSANTHEMUM"
+  },
+  {
+   "i": 1707,
+   "msgid": "Grappler-class, holding the bridge at Kitakami until the refugee column was clear",
+   "translation": "突撃級。避難民の列が抜けるまで Kitakami の橋を死守"
+  },
+  {
+   "i": 1708,
+   "msgid": "SUPERCALIFRAGILISTICEXPIALIDOCIOUS",
+   "translation": "SUPERCALIFRAGILISTICEXPIALIDOCIOUS"
+  },
+  {
+   "i": 1709,
+   "msgid": "WWWWWWWWWWWWWWWWWWWW",
+   "translation": "WWWWWWWWWWWWWWWWWWWW"
+  },
+  {
+   "i": 1710,
+   "msgid": "Laser strike",
+   "translation": "光線照射"
+  },
+  {
+   "i": 1711,
+   "msgid": "WOLFGANG AMADEUS SEBASTIAN WILHELMSSON",
+   "translation": "WOLFGANG AMADEUS SEBASTIAN WILHELMSSON"
+  },
+  {
+   "i": 1712,
+   "msgid": "Tank-class swarm, after ejecting",
+   "translation": "脱出後、戦車級の群れに襲われる"
+  },
+  {
+   "i": 1713,
+   "msgid": "Crashed flying nap-of-the-earth",
+   "translation": "地縫い飛行中に墜落"
+  },
+  {
+   "i": 1714,
+   "msgid": "PILOT %03d",
+   "translation": "パイロット %03d"
+  },
+  {
+   "i": 1715,
+   "msgid": "OPERATION: LASERJAGD",
+   "translation": "作戦：LASERJAGD"
+  },
+  {
+   "i": 1716,
+   "msgid": "HOTARU %d",
+   "translation": "HOTARU %d"
+  },
+  {
+   "i": 1717,
+   "msgid": "2ND LT. (POSTH.)",
+   "translation": "少尉（戦死後）"
+  },
+  {
+   "i": 1718,
+   "msgid": "POD IN HAND - TAKE IT HOME",
+   "translation": "ポッドを手に取った - 持ち帰れ"
+  },
+  {
+   "i": 1719,
+   "msgid": "REACHING FOR THE POD",
+   "translation": "ポッドに手を伸ばしている"
+  },
+  {
+   "i": 1720,
+   "msgid": "   (RIGHT HAND)",
+   "translation": "   （右手）"
+  },
+  {
+   "i": 1721,
+   "msgid": "OUT OF REACH - USE OTHER HAND",
+   "translation": "届かない - もう一方の手を使え"
+  },
+  {
+   "i": 1722,
+   "msgid": "FORWARD",
+   "translation": "前"
+  },
+  {
+   "i": 1725,
+   "msgid": "UP",
+   "translation": "上"
+  },
+  {
+   "i": 1726,
+   "msgid": "DOWN",
+   "translation": "下"
+  },
+  {
+   "i": 1728,
+   "msgid": "black held under the HUD; sound back",
+   "translation": "HUD の下は黒いまま、音声は復帰"
+  },
+  {
+   "i": 1729,
+   "msgid": "EXT CAM - HATCH / BREACH %d%%",
+   "translation": "外部カメラ - ハッチ / 破孔 %d%%"
+  },
+  {
+   "i": 1730,
+   "msgid": "EXT CAM - HATCH / BREACHED",
+   "translation": "外部カメラ - ハッチ / 破孔"
+  },
+  {
+   "i": 1731,
+   "msgid": "HATCH SEAL BREACHED",
+   "translation": "ハッチの気密が破れた"
+  },
+  {
+   "i": 1732,
+   "msgid": "HULL %d%%  ARMOUR HOLDING",
+   "translation": "船体 %d%%  装甲維持"
+  },
+  {
+   "i": 1733,
+   "msgid": "HULL %d%%  PLATING DEFORMED",
+   "translation": "船体 %d%%  外板変形"
+  },
+  {
+   "i": 1734,
+   "msgid": "HULL %d%%  HATCH SEAL FAILING",
+   "translation": "船体 %d%%  ハッチ気密低下"
+  },
+  {
+   "i": 1735,
+   "msgid": "HULL %d%%  SEAL GONE - THEY'RE IN",
+   "translation": "船体 %d%%  気密喪失 - 侵入された"
+  },
+  {
+   "i": 1736,
+   "msgid": "VISUAL cut to black",
+   "translation": "演出：暗転"
+  },
+  {
+   "i": 1737,
+   "msgid": "VISUAL grab (the hand has you)",
+   "translation": "演出：掴まれる（手に捕まる）"
+  },
+  {
+   "i": 1738,
+   "msgid": "VISUAL drag starts (torn out of the seat toward the mouth)",
+   "translation": "演出：引きずり開始（席から口元へ引きずり出される）"
+  },
+  {
+   "i": 1739,
+   "msgid": "HEAVY LASER-CLASS DESTROYED",
+   "translation": "重光線級撃破"
+  },
+  {
+   "i": 1740,
+   "msgid": "HEAVY LASER  %s",
+   "translation": "重光線級  %s"
+  },
+  {
+   "i": 1742,
+   "msgid": "⚠ HEAVY LASER ON YOU  重光線級照射  GET BEHIND COVER",
+   "translation": "⚠ 重光線級が照射中  重光線級照射  遮蔽物の陰へ"
+  },
+  {
+   "i": 1743,
+   "msgid": "THE SUPERIOR",
+   "translation": "上位個体"
+  },
+  {
+   "i": 1744,
+   "msgid": "HIVE",
+   "translation": "巣"
+  },
+  {
+   "i": 1745,
+   "msgid": "HOST SETTINGS",
+   "translation": "ホスト設定"
+  },
+  {
+   "i": 1746,
+   "msgid": "Used when you HOST WING. Tick \"List this game publicly\" and friends see your game in JOIN WING. The game asks your router to open UDP ports %d and %d (UPnP).",
+   "translation": "「WING をホスト」するときに使う。「このゲームを公開リストに載せる」にチェックすると、フレンドが JOIN WING でこのゲームを見られる。ゲームはルーターに UDP ポート %d と %d を開けるよう要求する（UPnP）。"
+  },
+  {
+   "i": 1747,
+   "msgid": "LOBBY PASSWORD  (optional: friends type it to join)",
+   "translation": "ロビーパスワード（任意：フレンドが入力して参加）"
+  },
+  {
+   "i": 1748,
+   "msgid": "SHOW",
+   "translation": "表示"
+  },
+  {
+   "i": 1749,
+   "msgid": "List this game publicly: it shows in everyone's server list, with your IP (needs a password if you want only friends)",
+   "translation": "このゲームを公開リストに載せる：全員のサーバー一覧にあなたの IP とともに表示される（フレンド限定にしたい場合はパスワードを設定）"
+  },
+  {
+   "i": 1750,
+   "msgid": "This build has no public server list.",
+   "translation": "このビルドには公開サーバー一覧がありません。"
+  },
+  {
+   "i": 1751,
+   "msgid": "UPnP: ask the router to open the port automatically",
+   "translation": "UPnP：ルーターにポートを自動で開かせる"
+  },
+  {
+   "i": 1752,
+   "msgid": "DUCKDNS SUBDOMAIN  (optional, not needed with the public list: a fixed name friends can save, e.g. mywing for mywing.duckdns.org)",
+   "translation": "DUCKDNS サブドメイン（任意。公開リストを使う場合は不要。フレンドが保存できる固定名。例：mywing → mywing.duckdns.org）"
+  },
+  {
+   "i": 1753,
+   "msgid": ".duckdns.org",
+   "translation": ".duckdns.org"
+  },
+  {
+   "i": 1754,
+   "msgid": "DUCKDNS TOKEN  (from duckdns.org after you sign in; kept on this PC only)",
+   "translation": "DUCKDNS トークン（duckdns.org にログインして取得。この PC にのみ保存されます）"
+  },
+  {
+   "i": 1755,
+   "msgid": "CLEAR TOKEN",
+   "translation": "トークンを削除"
+  },
+  {
+   "i": 1756,
+   "msgid": "Share AI chat with guests: guests without their own key use YOUR AI key (through you; the key never leaves this PC)",
+   "translation": "ゲストと AI チャットを共有：独自のキーを持たないゲストがあなたの AI キーを使用する（あなた経由。キーがこの PC から外に出ることはない）"
+  },
+  {
+   "i": 1757,
+   "msgid": "   messages per guest per session",
+   "translation": "   ゲスト 1 人あたり 1 セッションのメッセージ数"
+  },
+  {
+   "i": 1758,
+   "msgid": "   per minute",
+   "translation": "   1 分あたり"
+  },
+  {
+   "i": 1759,
+   "msgid": "saved (hidden) - paste a new token to replace it",
+   "translation": "保存済み（非表示） - 新しいトークンを貼り付けて置き換え"
+  },
+  {
+   "i": 1760,
+   "msgid": "paste your token here",
+   "translation": "ここにトークンを貼り付け"
+  },
+  {
+   "i": 1761,
+   "msgid": "Friends find this game in JOIN WING (public list).",
+   "translation": "フレンドは JOIN WING（公開リスト）でこのゲームを見つけられます。"
+  },
+  {
+   "i": 1762,
+   "msgid": "Friends add this server: %s.duckdns.org  port %d",
+   "translation": "フレンドはこのサーバーを追加：%s.duckdns.org  ポート %d"
+  },
+  {
+   "i": 1763,
+   "msgid": "Friends need your public IP and port %d. Or tick the public list.",
+   "translation": "フレンドにはあなたのグローバル IP とポート %d が必要です。または公開リストにチェックを入れてください。"
+  },
+  {
+   "i": 1764,
+   "msgid": "\nPassword: %s     DuckDNS: %s     UPnP: %s",
+   "translation": "\nパスワード：%s     DuckDNS：%s     UPnP：%s"
+  },
+  {
+   "i": 1765,
+   "msgid": "     Public list: %s",
+   "translation": "     公開リスト：%s"
+  },
+  {
+   "i": 1766,
+   "msgid": "ON (applies the next time you host)",
+   "translation": "オン（次回ホスト時に適用）"
+  },
+  {
+   "i": 1767,
+   "msgid": "\nAI chat sharing: %s",
+   "translation": "\nAI チャット共有：%s"
+  },
+  {
+   "i": 1768,
+   "msgid": "ON (%d per guest, %d a minute)",
+   "translation": "オン（1 人 %d 件、1 分 %d 件）"
+  },
+  {
+   "i": 1769,
+   "msgid": "  - but you have no AI key yet: SETTINGS > AI CHAT",
+   "translation": "  - ただし AI キーが未設定です：設定 > AI チャット"
+  },
+  {
+   "i": 1770,
+   "msgid": "   This session: ",
+   "translation": "   このセッション： "
+  },
+  {
+   "i": 1771,
+   "msgid": "The DuckDNS subdomain is just the name part: letters, digits and dashes (e.g. mywing).",
+   "translation": "DuckDNS サブドメインは名前の部分だけです：英字、数字、ハイフン（例：mywing）。"
+  },
+  {
+   "i": 1772,
+   "msgid": "That token doesn't look right: copy the whole token from duckdns.org (letters, digits and dashes).",
+   "translation": "トークンが正しくないようです：duckdns.org からトークン全体をコピーしてください（英字、数字、ハイフン）。"
+  },
+  {
+   "i": 1773,
+   "msgid": "Keep the password under 64 characters.",
+   "translation": "パスワードは 64 文字未満にしてください。"
+  },
+  {
+   "i": 1774,
+   "msgid": "Saved.\n",
+   "translation": "保存しました。\n"
+  },
+  {
+   "i": 1775,
+   "msgid": "TSFQ",
+   "translation": "TSFQ"
+  },
+  {
+   "i": 1776,
+   "msgid": "TSFI",
+   "translation": "TSFI"
+  },
+  {
+   "i": 1777,
+   "msgid": "TSFL",
+   "translation": "TSFL"
+  },
+  {
+   "i": 1778,
+   "msgid": "NDIV",
+   "translation": "NDIV"
+  },
+  {
+   "i": 1779,
+   "msgid": "Status query: UDP %d is busy, so the server list can't see this game.",
+   "translation": "ステータスクエリ：UDP %d が使用中のため、サーバー一覧にこのゲームが表示されません。"
+  },
+  {
+   "i": 1780,
+   "msgid": "UPnP: skipped (test run)",
+   "translation": "UPnP：スキップ（テスト実行）"
+  },
+  {
+   "i": 1781,
+   "msgid": "UPnP: off (HOST SETTINGS). Forward UDP %d-%d on your router for internet play.",
+   "translation": "UPnP：オフ（HOST SETTINGS）。インターネット対戦にはルーターで UDP %d-%d を転送してください。"
+  },
+  {
+   "i": 1782,
+   "msgid": "DuckDNS: skipped (test run)",
+   "translation": "DuckDNS：スキップ（テスト実行）"
+  },
+  {
+   "i": 1783,
+   "msgid": "Public list: off (HOST SETTINGS). Friends join by your address.",
+   "translation": "公開リスト：オフ（HOST SETTINGS）。フレンドはあなたのアドレスで参加します。"
+  },
+  {
+   "i": 1784,
+   "msgid": "Public list: not listed, because the status query port is busy.",
+   "translation": "公開リスト：ステータスクエリのポートが使用中のため非掲載。"
+  },
+  {
+   "i": 1785,
+   "msgid": "shared (100.64/10)",
+   "translation": "共有（100.64/10）"
+  },
+  {
+   "i": 1786,
+   "msgid": "UPnP: asking your router to open UDP %d-%d ...",
+   "translation": "UPnP：ルーターに UDP %d-%d を開けるよう要求中……"
+  },
+  {
+   "i": 1787,
+   "msgid": "no UPnP router answered",
+   "translation": "応答する UPnP ルーターがありません"
+  },
+  {
+   "i": 1788,
+   "msgid": "UDP",
+   "translation": "UDP"
+  },
+  {
+   "i": 1789,
+   "msgid": "UPnP: router opened UDP %d-%d",
+   "translation": "UPnP：ルーターが UDP %d-%d を開放しました"
+  },
+  {
+   "i": 1790,
+   "msgid": "UPnP unavailable (%s): enable UPnP on your router or forward UDP %d-%d manually",
+   "translation": "UPnP 利用不可（%s）：ルーターの UPnP を有効にするか、UDP %d-%d を手動で転送してください"
+  },
+  {
+   "i": 1791,
+   "msgid": "WARNING: your router's internet address is %s: your internet provider uses carrier-grade NAT, so friends over the internet can't connect without a relay or VPN (LAN play still works).",
+   "translation": "警告：ルーターのインターネット側アドレスは %s です。プロバイダーがキャリアグレード NAT を使用しているため、中継サーバーや VPN なしではインターネット経由でフレンドが接続できません（LAN 対戦は利用可能）。"
+  },
+  {
+   "i": 1792,
+   "msgid": "WARNING: the internet sees you on a different address from your router's, so there is another router in between (your provider's, or a second one at home). Opening ports on yours won't be enough.",
+   "translation": "警告：インターネット側から見たアドレスがルーターのアドレスと異なります。間に別のルーター（プロバイダーのもの、または自宅の 2 台目）があります。ルーターのポートを開くだけでは不十分です。"
+  },
+  {
+   "i": 1793,
+   "msgid": "DuckDNS: not set up (optional: HOST SETTINGS)",
+   "translation": "DuckDNS：未設定（任意：HOST SETTINGS）"
+  },
+  {
+   "i": 1794,
+   "msgid": "DuckDNS: the subdomain or token looks wrong (HOST SETTINGS)",
+   "translation": "DuckDNS：サブドメインまたはトークンが正しくないようです（HOST SETTINGS）"
+  },
+  {
+   "i": 1795,
+   "msgid": "DuckDNS: couldn't send the update (will retry)",
+   "translation": "DuckDNS：更新を送信できませんでした（再試行します）"
+  },
+  {
+   "i": 1796,
+   "msgid": "DuckDNS: %s.duckdns.org points here (OK)",
+   "translation": "DuckDNS：%s.duckdns.org がここを指しています（OK）"
+  },
+  {
+   "i": 1797,
+   "msgid": "DuckDNS: KO - check the subdomain and token in HOST SETTINGS",
+   "translation": "DuckDNS：KO - HOST SETTINGS のサブドメインとトークンを確認してください"
+  },
+  {
+   "i": 1798,
+   "msgid": "DuckDNS: couldn't reach duckdns.org (will retry in 5 min)",
+   "translation": "DuckDNS：duckdns.org に接続できませんでした（5 分後に再試行します）"
+  },
+  {
+   "i": 1799,
+   "msgid": "Public list: couldn't send (will retry)",
+   "translation": "公開リスト：送信できませんでした（再試行します）"
+  },
+  {
+   "i": 1800,
+   "msgid": "Public list: listed - anyone with the game can see this game and your IP",
+   "translation": "公開リスト：掲載済み - このゲームを持つ人なら誰でもこのゲームとあなたの IP を確認できます"
+  },
+  {
+   "i": 1801,
+   "msgid": "Public list: not listed (%s; will retry)",
+   "translation": "公開リスト：未掲載（%s。再試行します）"
+  },
+  {
+   "i": 1802,
+   "msgid": "A player outside your network has reached this PC: your ports are open.",
+   "translation": "ネットワーク外のプレイヤーがこの PC に到達しました：ポートは開放されています。"
+  },
+  {
+   "i": 1803,
+   "msgid": "Friends can join even if your router's ports are closed. If one can't: see the FAQ, MULTIPLAYER.",
+   "translation": "ルーターのポートが閉じていてもフレンドは参加できます。参加できない場合は FAQ の MULTIPLAYER を参照してください。"
+  },
+  {
+   "i": 1804,
+   "msgid": "Being listed doesn't mean friends can connect. If they see OFFLINE: see the FAQ, MULTIPLAYER.",
+   "translation": "掲載されているからといってフレンドが接続できるとは限りません。OFFLINE と表示される場合は FAQ の MULTIPLAYER を参照してください。"
+  },
+  {
+   "i": 1805,
+   "msgid": "HOSTING  port %d   pilots %d/%d   password %s   %s",
+   "translation": "ホスト中  ポート %d   パイロット %d/%d   パスワード %s   %s"
+  },
+  {
+   "i": 1806,
+   "msgid": "IN SORTIE",
+   "translation": "出撃中"
+  },
+  {
+   "i": 1807,
+   "msgid": "\nFriends find this game in JOIN WING",
+   "translation": "\nフレンドは JOIN WING でこのゲームを見つけられます"
+  },
+  {
+   "i": 1808,
+   "msgid": "\nFriends add: %s  (port %d)",
+   "translation": "\nフレンドは追加：%s（ポート %d）"
+  },
+  {
+   "i": 1809,
+   "msgid": "your public IP",
+   "translation": "あなたのグローバル IP"
+  },
+  {
+   "i": 2088,
+   "msgid": "CEIL ----",
+   "translation": "天井 ----"
+  },
+  {
+   "i": 2092,
+   "msgid": "MAIN ARM",
+   "translation": "主武装"
+  },
+  {
+   "i": 2107,
+   "msgid": "<WEAPON LOCK>",
+   "translation": "<WEAPON LOCK>"
+  },
+  {
+   "i": 2108,
+   "msgid": "THE LAST MORNING",
+   "translation": "最後の朝"
+  },
+  {
+   "i": 2109,
+   "msgid": "BREAKFAST",
+   "translation": "朝食"
+  },
+  {
+   "i": 2110,
+   "msgid": "THE BUS NORTH",
+   "translation": "北へ向かうバス"
+  },
+  {
+   "i": 2111,
+   "msgid": "REPORTING IN",
+   "translation": "着任報告"
+  },
+  {
+   "i": 2112,
+   "msgid": "THE TOUR",
+   "translation": "施設案内"
+  },
+  {
+   "i": 2113,
+   "msgid": "FIRST CLASS",
+   "translation": "最初の授業"
+  },
+  {
+   "i": 2114,
+   "msgid": "THE EVENING",
+   "translation": "夜"
+  },
+  {
+   "i": 2115,
+   "msgid": "THE LAST EXERCISE",
+   "translation": "最後の演習"
+  },
+  {
+   "i": 2116,
+   "msgid": "PASSING OUT",
+   "translation": "卒業演習"
+  },
+  {
+   "i": 2117,
+   "msgid": "MEI",
+   "translation": "MEI"
+  },
+  {
+   "i": 2118,
+   "msgid": "KENJI",
+   "translation": "KENJI"
+  },
+  {
+   "i": 2119,
+   "msgid": "Follow %s",
+   "translation": "%s についていく"
+  },
+  {
+   "i": 2120,
+   "msgid": "PAUSED  -  the chapter is saved",
+   "translation": "一時停止中  -  チャプターは保存されました"
+  },
+  {
+   "i": 2121,
+   "msgid": "CARRY ON",
+   "translation": "続ける"
+  },
+  {
+   "i": 2122,
+   "msgid": "QUIT TO THE MENU",
+   "translation": "メニューに戻る"
+  },
+  {
+   "i": 2123,
+   "msgid": "TSF TRAINING COMMAND  /  戦術機教育隊",
+   "translation": "戦術機教育隊"
+  },
+  {
+   "i": 2124,
+   "msgid": "ORDER OF TRANSFER  転属命令",
+   "translation": "転属命令"
+  },
+  {
+   "i": 2125,
+   "msgid": "CADET:  %s",
+   "translation": "候補生：  %s"
+  },
+  {
+   "i": 2126,
+   "msgid": "CALLSIGN (REQUESTED):  %s",
+   "translation": "コールサイン（希望）：  %s"
+  },
+  {
+   "i": 2127,
+   "msgid": "FROM:  Tsuiki TSF Training School, Kyushu (school evacuated 1998)",
+   "translation": "差出：  Kyushu の Tsuiki TSF 訓練学校（1998 年に学校疎開）"
+  },
+  {
+   "i": 2128,
+   "msgid": "TO:  Kitayama Forward Airfield, training wing",
+   "translation": "宛先：  Kitayama 前線飛行場、訓練編隊"
+  },
+  {
+   "i": 2129,
+   "msgid": "The cadet has completed the full course of instruction except the final",
+   "translation": "候補生は最終の"
+  },
+  {
+   "i": 2130,
+   "msgid": "(passing-out) exercise, which the receiving base will set and assess.",
+   "translation": "（卒業）演習を除き、所定の課程をすべて修了した。"
+  },
+  {
+   "i": 2131,
+   "msgid": "On passing, the cadet is to be commissioned 2nd Lieutenant and posted to",
+   "translation": "合格した場合、候補生は少尉に任官し、"
+  },
+  {
+   "i": 2132,
+   "msgid": "the receiving base's TSF wing.",
+   "translation": "配属先基地の TSF 編隊に配属される。"
+  },
+  {
+   "i": 2133,
+   "msgid": "Class standing: satisfactory.   Flight hours (machine): 62.   Simulator: 340.",
+   "translation": "成績順位：良好。   飛行時間（実機）：62。   シミュレーター：340。"
+  },
+  {
+   "i": 2134,
+   "msgid": "転属\nAPPROVED",
+   "translation": "転属\n承認"
+  },
+  {
+   "i": 2135,
+   "msgid": "the model TSF on the desk",
+   "translation": "机の上の TSF 模型"
+  },
+  {
+   "i": 2136,
+   "msgid": "Get dressed: the mirror  [E]",
+   "translation": "着替える：鏡  [E]"
+  },
+  {
+   "i": 2137,
+   "msgid": "Go downstairs (the door)",
+   "translation": "階下へ降りる（ドア）"
+  },
+  {
+   "i": 2138,
+   "msgid": "Breakfast: sit at the table",
+   "translation": "朝食：テーブルに座る"
+  },
+  {
+   "i": 2139,
+   "msgid": "Shoes on: the front door",
+   "translation": "靴を履く：玄関"
+  },
+  {
+   "i": 2140,
+   "msgid": "Report to the officer in the corridor",
+   "translation": "廊下の士官に報告する"
+  },
+  {
+   "i": 2141,
+   "msgid": "Follow Kagari to the lobby",
+   "translation": "Kagari についてロビーへ"
+  },
+  {
+   "i": 2142,
+   "msgid": "THE LOBBY",
+   "translation": "ロビー"
+  },
+  {
+   "i": 2143,
+   "msgid": "Follow Kagari",
+   "translation": "Kagari についていく"
+  },
+  {
+   "i": 2144,
+   "msgid": "Follow Kagari to the hangar",
+   "translation": "Kagari についてハンガーへ"
+  },
+  {
+   "i": 2145,
+   "msgid": "THE HANGAR",
+   "translation": "ハンガー"
+  },
+  {
+   "i": 2146,
+   "msgid": "Follow Kagari to the bay",
+   "translation": "Kagari についてベイへ"
+  },
+  {
+   "i": 2147,
+   "msgid": "Take a look at the machine",
+   "translation": "機体を見る"
+  },
+  {
+   "i": 2148,
+   "msgid": "Follow Kagari: the quarters",
+   "translation": "Kagari についていく：居住区"
+  },
+  {
+   "i": 2149,
+   "msgid": "Follow Kagari: the quarters (west door)",
+   "translation": "Kagari についていく：居住区（西のドア）"
+  },
+  {
+   "i": 2150,
+   "msgid": "THE QUARTERS",
+   "translation": "居住区"
+  },
+  {
+   "i": 2151,
+   "msgid": "Follow Kagari: your room",
+   "translation": "Kagari についていく：自分の部屋"
+  },
+  {
+   "i": 2152,
+   "msgid": "Your room: 04",
+   "translation": "自分の部屋：04"
+  },
+  {
+   "i": 2153,
+   "msgid": "ROOM 04",
+   "translation": "04 号室"
+  },
+  {
+   "i": 2154,
+   "msgid": "Unpack: the wardrobe  [E]",
+   "translation": "荷解き：ワードローブ  [E]"
+  },
+  {
+   "i": 2155,
+   "msgid": "Take the empty seat (back left)",
+   "translation": "空いている席に座る（後列左）"
+  },
+  {
+   "i": 2156,
+   "msgid": "talk to Hayabusa and Kogarashi",
+   "translation": "Hayabusa と Kogarashi に話しかける"
+  },
+  {
+   "i": 2157,
+   "msgid": "talk to Ibuki",
+   "translation": "Ibuki に話しかける"
+  },
+  {
+   "i": 2158,
+   "msgid": "talk to Shigure",
+   "translation": "Shigure に話しかける"
+  },
+  {
+   "i": 2159,
+   "msgid": "talk to Kagari and Shirasagi",
+   "translation": "Kagari と Shirasagi に話しかける"
+  },
+  {
+   "i": 2160,
+   "msgid": "talk to Tsukikage",
+   "translation": "Tsukikage に話しかける"
+  },
+  {
+   "i": 2161,
+   "msgid": "Spend the evening with the class. When you're ready, turn in: the quarters (west door)",
+   "translation": "クラスの皆と夜を過ごす。準備ができたら就寝：居住区（西のドア）"
+  },
+  {
+   "i": 2162,
+   "msgid": "Go to bed  [E at the bed]",
+   "translation": "ベッドに入る  [ベッドで E]"
+  },
+  {
+   "i": 2163,
+   "msgid": "Take your seat (front row)",
+   "translation": "席に座る（最前列）"
+  },
+  {
+   "i": 2164,
+   "msgid": "END OF CHAPTER ONE",
+   "translation": "第一章 完"
+  },
+  {
+   "i": 2165,
+   "msgid": "2nd Lt. %s, callsign %s: posted to Kurenai's wing.",
+   "translation": "少尉 %s、コールサイン %s：Kurenai 大尉の編隊に配属。"
+  },
+  {
+   "i": 2166,
+   "msgid": "Story Mission 2, THE MINAMIDA LINE, is on the board.",
+   "translation": "ストーリー任務 2「THE MINAMIDA LINE」が作戦板に掲載されました。"
+  },
+  {
+   "i": 2167,
+   "msgid": "KILLED IN ACTION",
+   "translation": "戦死"
+  },
+  {
+   "i": 2168,
+   "msgid": "Cadet %s, callsign %s, did not come home from their first day.",
+   "translation": "候補生 %s、コールサイン %s は初日を終えても戻らなかった。"
+  },
+  {
+   "i": 2169,
+   "msgid": "Their name goes on the Hall of Heroes. The war goes on.",
+   "translation": "その名は Hall of Heroes に刻まれる。戦いは続く。"
+  },
+  {
+   "i": 2170,
+   "msgid": "INVENTORY",
+   "translation": "所持品"
+  },
+  {
+   "i": 2171,
+   "msgid": "STUB OUT",
+   "translation": "火を消す"
+  },
+  {
+   "i": 2172,
+   "msgid": "   I / Esc to close",
+   "translation": "   I / Esc で閉じる"
+  },
+  {
+   "i": 2173,
+   "msgid": "PUT AWAY",
+   "translation": "しまう"
+  },
+  {
+   "i": 2174,
+   "msgid": "Nothing on you. The PEEPMASTER in the rec room is free for pilots.",
+   "translation": "何も持っていない。レクリエーションルームの PEEPMASTER はパイロットなら自由に使える。"
+  },
+  {
+   "i": 2175,
+   "msgid": "%d left. Click: one between the lips.",
+   "translation": "残り %d 本。クリック：1 本を口に咥える。"
+  },
+  {
+   "i": 2176,
+   "msgid": "Click: light what's in your mouth.",
+   "translation": "クリック：咥えているものに火をつける。"
+  },
+  {
+   "i": 2177,
+   "msgid": "Click: crack it open and sip it.",
+   "translation": "クリック：栓を開けて一口飲む。"
+  },
+  {
+   "i": 2178,
+   "msgid": "Click: open it and snack on it.",
+   "translation": "クリック：開けてつまむ。"
+  },
+  {
+   "i": 2179,
+   "msgid": "Sgt. Oda (mechanic)",
+   "translation": "Oda 軍曹（整備士）"
+  },
+  {
+   "i": 2180,
+   "msgid": "  LOCKED",
+   "translation": "  ロック中"
+  },
+  {
+   "i": 2182,
+   "msgid": "Liberation Serif",
+   "translation": "Liberation Serif"
+  },
+  {
+   "i": 2183,
+   "msgid": "DejaVu Serif",
+   "translation": "DejaVu Serif"
+  },
+  {
+   "i": 2184,
+   "msgid": "HALL  OF  HEROES",
+   "translation": "HALL  OF  HEROES"
+  },
+  {
+   "i": 2185,
+   "msgid": "WALL  %d / %d",
+   "translation": "壁面  %d / %d"
+  },
+  {
+   "i": 2186,
+   "msgid": "click a name: bring their plate up     wheel / A D: along the wall     F: find a name     ESC: leave",
+   "translation": "名前をクリック：銘板を表示     ホイール / A D：壁面を移動     F：名前を検索     ESC：閉じる"
+  },
+  {
+   "i": 2188,
+   "msgid": "SHIRASAGI",
+   "translation": "SHIRASAGI"
+  },
+  {
+   "i": 2189,
+   "msgid": "KOGARASHI",
+   "translation": "KOGARASHI"
+  },
+  {
+   "i": 2190,
+   "msgid": "IBUKI",
+   "translation": "IBUKI"
+  },
+  {
+   "i": 2191,
+   "msgid": "SHIGURE",
+   "translation": "SHIGURE"
+  },
+  {
+   "i": 2192,
+   "msgid": "Stay close to me in the simulator if you're not sure what to do. Nobody will laugh. Well, Hayabusa will.",
+   "translation": "シミュレーターで何をすればいいかわからなかったら、私のそばにいて。誰も笑わないから。まあ、Hayabusa は笑うでしょうけど。"
+  },
+  {
+   "i": 2193,
+   "msgid": "Have you eaten? Ibuki will ask you. Ibuki always asks.",
+   "translation": "ご飯は食べた？と Ibuki は聞いてくる。Ibuki はいつも聞いてくる。"
+  },
+  {
+   "i": 2194,
+   "msgid": "I'm reading. That wasn't an invitation.",
+   "translation": "読書中。誘ったわけじゃない。"
+  },
+  {
+   "i": 2195,
+   "msgid": "You're still here. I've made a note of it.",
+   "translation": "まだいたのか。覚えておこう。"
+  },
+  {
+   "i": 2196,
+   "msgid": "Rule one of the simulator: never believe a word Kogarashi says. Rule two: that's it, that's the whole of it.",
+   "translation": "シミュレーターの心得その一：Kogarashi の言うことは一切信じるな。その二：以上だ、それだけだ。"
+  },
+  {
+   "i": 2197,
+   "msgid": "I fly fast and I shoot first. It works about half of the time, and I remember that half.",
+   "translation": "速く飛んで先に撃つ。だいたい半分はうまくいくし、覚えてるのはその半分だけだ。"
+  },
+  {
+   "i": 2198,
+   "msgid": "My family has served for six generations. I mention it only because people ask. They don't, as a rule, but I mention it.",
+   "translation": "我が家は六代にわたって軍にお仕えしております。皆さまがお尋ねになるので申し上げるだけです。普段はどなたもお尋ねになりませんけれど、それでも申し上げます。"
+  },
+  {
+   "i": 2199,
+   "msgid": "Good luck this afternoon. I do mean that, it's so much duller when it's easy.",
+   "translation": "午後の健闘をお祈りしています。本当にそう思っていますの。簡単に済むと、ずっと退屈ですから。"
+  },
+  {
+   "i": 2200,
+   "msgid": "Have you looked at the jump units on these trainers? Somebody's been treating them like furniture! It's criminal!",
+   "translation": "この練習機の跳躍ユニット、見た？誰かが家具みたいに扱ってるんだよ！これはもう犯罪だよ！"
+  },
+  {
+   "i": 2201,
+   "msgid": "I'm going to run straight at you, you know. Just so you know. It's not a trick, I really am.",
+   "translation": "まっすぐ突っ込んでいくからね。先に言っておくだけ。嘘じゃない、本当にやるんだから。"
+  },
+  {
+   "i": 2202,
+   "msgid": "The canteen does a rice ball on Thursdays that's nearly a real rice ball. I'll save you one if you remind me. I won't remember otherwise, I'll have eaten it.",
+   "translation": "食堂では木曜日に、ほぼ本物の握り飯が出るの。声をかけてくれたら一つ取っておくよ。言ったのを忘れたら、食べちゃうからね。"
+  },
+  {
+   "i": 2203,
+   "msgid": "Are you settling in all right? It gets easier after the first week, or at least you stop noticing.",
+   "translation": "もう慣れた？最初の一週間を過ぎれば楽になるよ。少なくとも、気にならなくなるから。"
+  },
+  {
+   "i": 2204,
+   "msgid": "I... I can lend you my notes, if the lieutenant's are too neat. Mine have got diagrams in them.",
+   "translation": "あの……中尉のノートがきれいすぎるなら、私のを貸します。私のは、図が入ってるので。"
+  },
+  {
+   "i": 2205,
+   "msgid": "I always freeze up for the first few seconds in the pods. Please don't tell Hayabusa. She knows. Please don't tell her anyway.",
+   "translation": "ポッドに入った最初の数秒は、いつも固まっちゃうんです。Hayabusa には言わないでください。知ってますから。でも、言わないでくださいね。"
+  },
+  {
+   "i": 2206,
+   "msgid": "The archive terminals are open if you'd like to read up on Kashgar. I'm not saying you have to.",
+   "translation": "Kashgar について調べたいなら、アーカイブ端末が使えます。無理にとは言いません。"
+  },
+  {
+   "i": 2207,
+   "msgid": "You did wake up in the end, and that's what counts. Try to manage it a little earlier tomorrow.",
+   "translation": "最後には起きましたから、それでよしとしましょう。明日は、もう少し早めにお願いしますね。"
+  },
+  {
+   "i": 2208,
+   "msgid": "1ST LT. YASHIRO",
+   "translation": "Yashiro 中尉"
+  },
+  {
+   "i": 2209,
+   "msgid": "REPORT TO THE CAPTAIN IN THE LOBBY",
+   "translation": "ロビーで大尉に報告"
+  },
+  {
+   "i": 2210,
+   "msgid": "FOLLOW IBUKI",
+   "translation": "Ibuki についていく"
+  },
+  {
+   "i": 2211,
+   "msgid": "CLAIM A ROOM: E AT THE DESK OF ANY FREE ROOM",
+   "translation": "部屋を確保：空いている部屋の机で E"
+  },
+  {
+   "i": 2212,
+   "msgid": "YOU'VE BEEN TRAVELLING ALL DAY: E ON THE BED",
+   "translation": "一日中移動してきた：ベッドで E"
+  },
+  {
+   "i": 2213,
+   "msgid": "FREE TIME. TALK TO THE CLASS (E). WHEN YOU'RE READY, CHECK THE MISSION BOARD IN THE READY ROOM",
+   "translation": "自由時間。クラスの皆と話す（E）。準備ができたら、待機室の作戦板を確認"
+  },
+  {
+   "i": 2214,
+   "msgid": "All cadets, report to the briefing room now. Whoever arrives last cleans the simulator pods.",
+   "translation": "訓練生は全員、今すぐブリーフィングルームへ来い。最後に来た者には、シミュレーターポッドを掃除してもらう。"
+  },
+  {
+   "i": 2215,
+   "msgid": "REPORT TO THE BRIEFING ROOM",
+   "translation": "ブリーフィングルームへ出頭"
+  },
+  {
+   "i": 2216,
+   "msgid": "TAKE A SEAT (E AT ANY CHAIR)",
+   "translation": "着席（任意の椅子で E）"
+  },
+  {
+   "i": 2217,
+   "msgid": "YOUR SIM POD: E TO CLIMB IN",
+   "translation": "あなたのシミュレーターポッド：E で搭乗"
+  },
+  {
+   "i": 2218,
+   "msgid": "SIMULATOR EXERCISE: 4 v 4, TWO ROUNDS",
+   "translation": "シミュレーター演習：4 対 4、2 ラウンド"
+  },
+  {
+   "i": 2219,
+   "msgid": "FLIGHT 1",
+   "translation": "第1小隊"
+  },
+  {
+   "i": 2220,
+   "msgid": "KAGARI\nTSUKIKAGE\nHAYABUSA\n%s",
+   "translation": "KAGARI\nTSUKIKAGE\nHAYABUSA\n%s"
+  },
+  {
+   "i": 2221,
+   "msgid": "FLIGHT 2",
+   "translation": "第2小隊"
+  },
+  {
+   "i": 2222,
+   "msgid": "SHIRASAGI\nKOGARASHI\nIBUKI\nSHIGURE",
+   "translation": "SHIRASAGI\nKOGARASHI\nIBUKI\nSHIGURE"
+  },
+  {
+   "i": 2223,
+   "msgid": "DAMAGE BY RANGE",
+   "translation": "距離別ダメージ"
+  },
+  {
+   "i": 2224,
+   "msgid": "MACHINE GUN",
+   "translation": "機関砲"
+  },
+  {
+   "i": 2225,
+   "msgid": "LONG GUN",
+   "translation": "ロングガン"
+  },
+  {
+   "i": 2226,
+   "msgid": "GREEN: FULL DAMAGE   AMBER: FADING   GREY: BOUNCES OFF",
+   "translation": "緑：最大ダメージ   琥珀：減衰   灰：弾かれる"
+  },
+  {
+   "i": 2227,
+   "msgid": "EACH TEAM",
+   "translation": "各チーム"
+  },
+  {
+   "i": 2228,
+   "msgid": "x2   SHIELD + MACHINE GUN",
+   "translation": "x2   シールド + 機関砲"
+  },
+  {
+   "i": 2229,
+   "msgid": "x1   LONG SUPPORT GUN (BOTH HANDS)",
+   "translation": "x1   長距離支援砲（両手）"
+  },
+  {
+   "i": 2230,
+   "msgid": "x1   SWORD + GUN: ONE GOOD CUT FINISHES ANYTHING",
+   "translation": "x1   剣 + 銃：一撃の斬撃で何でも仕留められる"
+  },
+  {
+   "i": 2231,
+   "msgid": "THE CLASS ARE IN THE REC ROOM",
+   "translation": "クラスの皆はレクリエーションルームにいる"
+  },
+  {
+   "i": 2232,
+   "msgid": "All eight of us.",
+   "translation": "私たち 8 人みんな。"
+  },
+  {
+   "i": 2233,
+   "msgid": "All personnel to battle stations. This is not a drill. Cadets, report to the briefing room, now.",
+   "translation": "全員、戦闘配置につけ。これは演習ではない。訓練生はブリーフィングルームへ、今すぐだ。"
+  },
+  {
+   "i": 2234,
+   "msgid": "TO THE BRIEFING ROOM. MOVE!",
+   "translation": "ブリーフィングルームへ。急げ！"
+  },
+  {
+   "i": 2235,
+   "msgid": "%s  -  ROOKIE PILOT",
+   "translation": "%s  -  新任パイロット"
+  },
+  {
+   "i": 2236,
+   "msgid": "Free time means free time, cadet. You'll hear the call when I want you.",
+   "translation": "自由時間は自由時間だ、候補生。呼ぶときは呼ぶ。"
+  },
+  {
+   "i": 2237,
+   "msgid": "BASE",
+   "translation": "基地"
+  },
+  {
+   "i": 2238,
+   "msgid": "Not yet, cadet. Your class comes first.",
+   "translation": "まだだ、候補生。まずはお前のクラスが優先だ。"
+  },
+  {
+   "i": 2239,
+   "msgid": "I'll be with the captain a minute.",
+   "translation": "ちょっと大尉のところに行ってくる。"
+  },
+  {
+   "i": 2240,
+   "msgid": "Got to see the captain about something.",
+   "translation": "大尉にちょっと用があるんだ。"
+  },
+  {
+   "i": 2241,
+   "msgid": "Captain wanted a word.",
+   "translation": "大尉が話があるって。"
+  },
+  {
+   "i": 2242,
+   "msgid": "Going to lie down for a bit.",
+   "translation": "ちょっと横になる。"
+  },
+  {
+   "i": 2243,
+   "msgid": "I've got a letter to finish.",
+   "translation": "手紙を書き終えないと。"
+  },
+  {
+   "i": 2244,
+   "msgid": "Back in a while. Don't touch my seat.",
+   "translation": "すぐ戻る。席に触るなよ。"
+  },
+  {
+   "i": 2245,
+   "msgid": "I need ten minutes with my eyes shut.",
+   "translation": "10 分だけ目を閉じてたい。"
+  },
+  {
+   "i": 2246,
+   "msgid": "Going to call home. If the line's up.",
+   "translation": "家に電話してみる。回線がつながればだけど。"
+  },
+  {
+   "i": 2247,
+   "msgid": "Ton up!",
+   "translation": "百点満点！"
+  },
+  {
+   "i": 2248,
+   "msgid": "Not bad.",
+   "translation": "悪くない。"
+  },
+  {
+   "i": 2249,
+   "msgid": "...Don't tell anyone.",
+   "translation": "……誰にも言うなよ。"
+  },
+  {
+   "i": 2250,
+   "msgid": "Wall. Again.",
+   "translation": "壁か。またか。"
+  },
+  {
+   "i": 2251,
+   "msgid": "Bullseye. Witness it.",
+   "translation": "ど真ん中だ。見とけよ。"
+  },
+  {
+   "i": 2252,
+   "msgid": "ual2/OverhandThrow",
+   "translation": "ual2/OverhandThrow"
+  },
+  {
+   "i": 2253,
+   "msgid": "Cracked open a %s.",
+   "translation": "%s を開けた。"
+  },
+  {
+   "i": 2254,
+   "msgid": "Got some %s.",
+   "translation": "%s を手に入れた。"
+  },
+  {
+   "i": 2255,
+   "msgid": "Listen up, {fl}. Command's handed us a sortie.",
+   "translation": "聞け、{fl}。司令部から出撃命令だ。"
+  },
+  {
+   "i": 2256,
+   "msgid": "Same drill as ever: we go in, we do the job, and we all come home.",
+   "translation": "いつもどおりだ：突っ込んで、仕事を片付けて、全員で帰る。"
+  },
+  {
+   "i": 2257,
+   "msgid": "Watch your fuel, watch your wingman, and nobody plays the hero today.",
+   "translation": "燃料に気をつけろ、僚機にも気を配れ。今日は誰も英雄気取りはなしだ。"
+  },
+  {
+   "i": 2258,
+   "msgid": "Wheels up in five. Move it.",
+   "translation": "5 分後に離陸だ。急げ。"
+  },
+  {
+   "i": 2259,
+   "msgid": "第2小隊、ブリーフィングルームへ集合。\n%s, to the briefing room.",
+   "translation": "第2小隊、ブリーフィングルームへ集合。\n%s、ブリーフィングルームへ。"
+  },
+  {
+   "i": 2260,
+   "msgid": "A pilot couldn't join. ",
+   "translation": "パイロットが参加できませんでした。 "
+  },
+  {
+   "i": 2261,
+   "msgid": "Say something (Enter sends, Esc cancels)",
+   "translation": "何か入力（Enter で送信、Esc でキャンセル）"
+  },
+  {
+   "i": 2262,
+   "msgid": "The host left, or the connection was lost.",
+   "translation": "ホストが退出したか、接続が切れました。"
+  }
+ ]
+}

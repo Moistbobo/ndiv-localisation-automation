@@ -1,0 +1,11 @@
+{
+  "name": "ja",
+  "language": "Japanese",
+  "question_mark": "？",
+  "forbid_ascii_question": true,
+  "accented_uppercase_chars": "",
+  "target_script_regex": "[\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff]",
+  "target_script_name": "Japanese",
+  "transliteration_traps": [],
+  "notes": "Modern standard Japanese (kanji and kana). Write questions with the full-width question mark '？'; ASCII '?' outside placeholders is rejected unless the translation is identical to the English source. No case marking. Do not put spaces between Japanese characters. Decorative Japanese already in the source stays exactly as it is. Keep Latin names uninflected."
+}

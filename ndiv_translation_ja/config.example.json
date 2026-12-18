@@ -1,0 +1,28 @@
+{
+  "lang": "xx",
+  "language_name": "Target language",
+  "pot": "data/source.pot",
+  "output": "out/xx.po",
+  "install_dir": "/absolute/path/to/game/user-dropbox",
+  "install_filename": "xx.po",
+  "names": [
+    "Yuma", "Kirishima", "Kagari", "Tsukikage", "Hayabusa", "Kurenai", "Shirasagi",
+    "Kogarashi", "Ibuki", "Shigure", "Yashiro", "Tachibana", "Morishita", "Ogata",
+    "Kurosawa", "Iwasaki", "Fujimura", "Asakura", "Kuze", "Oba", "Arima", "Kitayama",
+    "Kashgar", "Kamiyama", "Minamida"
+  ],
+  "terms": [],
+  "keep_latin": [
+    {"label": "BETA", "source": "\\bBETA\\b", "target": "BETA"},
+    {"label": "TSF", "source": "\\bTSF\\b", "target": "TSF"},
+    {"label": "NOE", "source": "\\bNOE\\b", "target": "NOE"},
+    {"label": "HAF", "source": "\\bHAF\\b", "target": "HAF"},
+    {"label": "RTB", "source": "\\bRTB\\b", "target": "RTB"},
+    {"label": "FARP", "source": "\\bFARP\\b", "target": "FARP"}
+  ],
+  "dev_ids": [],
+  "skip_name_ids": [],
+  "placeholder_exceptions": [],
+  "ndiv_076_rules": true,
+  "chunk_targets": {}
+}

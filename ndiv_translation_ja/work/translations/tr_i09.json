@@ -1,0 +1,2000 @@
+{
+ "batch": "i09",
+ "entries": [
+  {
+   "i": 4296,
+   "msgid": "MUSIC VOLUME",
+   "translation": "音楽音量"
+  },
+  {
+   "i": 4297,
+   "msgid": "Just the music, under the master volume: the title, the missions, the base's jukebox, the story scenes.",
+   "translation": "マスター音量の配下で、音楽だけを調整します。タイトル、任務、基地のジュークボックス、ストーリーシーンが対象です。"
+  },
+  {
+   "i": 4298,
+   "msgid": "VOICE VOLUME",
+   "translation": "ボイス音量"
+  },
+  {
+   "i": 4299,
+   "msgid": "Just the voices, under the master volume: the radio, the briefings, the story, the base and your TSF's computer.",
+   "translation": "マスター音量の配下で、音声だけを調整します。無線、作戦説明、ストーリー、基地、そして自分の TSF のコンピューターが対象です。"
+  },
+  {
+   "i": 4300,
+   "msgid": "EFFECTS VOLUME",
+   "translation": "効果音音量"
+  },
+  {
+   "i": 4301,
+   "msgid": "Everything that isn't music or a voice, under the master volume: guns, engines, explosions, the BETA, the base.",
+   "translation": "マスター音量の配下で、音楽と音声以外のすべてを調整します。銃砲、エンジン、爆発、BETA、基地などです。"
+  },
+  {
+   "i": 4302,
+   "msgid": "OFF: no music anywhere. Everything else sounds the same.",
+   "translation": "オフ：どこも音楽は流れません。それ以外の音は同じです。"
+  },
+  {
+   "i": 4303,
+   "msgid": "MY MUSIC: your own songs, in a sortie and at the base; only you hear them. %s: the radio show, at the base only. Story scenes keep their own music. [%s] changes it in the game.",
+   "translation": "マイミュージック：出撃中と基地で、自分の曲を流します。聴こえるのは自分だけです。%s：基地でのみ流れるラジオ番組です。ストーリーシーンは独自の音楽のままです。ゲーム中では [%s] で切り替えます。"
+  },
+  {
+   "i": 4304,
+   "msgid": " (NO SONGS)",
+   "translation": " （曲なし）"
+  },
+  {
+   "i": 4305,
+   "msgid": "MY MUSIC ORDER",
+   "translation": "マイミュージック再生順"
+  },
+  {
+   "i": 4306,
+   "msgid": "SHUFFLE: your songs in a random order. IN ORDER: by file name. [%s] skips to the next song.",
+   "translation": "シャッフル：曲をランダムな順で再生します。順番どおり：ファイル名順で再生します。[%s] で次の曲へ送ります。"
+  },
+  {
+   "i": 4307,
+   "msgid": "OPEN MY MUSIC FOLDER",
+   "translation": "マイミュージックフォルダーを開く"
+  },
+  {
+   "i": 4308,
+   "msgid": "The user-dropbox folder. Put MP3, OGG or WAV files in it; the game finds them while it runs.",
+   "translation": "user-dropbox フォルダーです。MP3、OGG、WAV ファイルを入れておくと、ゲームの実行中に見つけ出します。"
+  },
+  {
+   "i": 4309,
+   "msgid": "VOICE ACTING",
+   "translation": "ボイス再生"
+  },
+  {
+   "i": 4310,
+   "msgid": "Every voice line: the radio, the briefings, the story, the base, the PA. OFF: no voices at all, only their text.",
+   "translation": "すべてのボイスを再生します。無線、作戦説明、ストーリー、基地、館内放送です。オフ：ボイスは一切流れず、テキストのみ表示します。"
+  },
+  {
+   "i": 4311,
+   "msgid": "OFF (TEXT ONLY)",
+   "translation": "オフ（テキストのみ）"
+  },
+  {
+   "i": 4312,
+   "msgid": "RADIO VOICES",
+   "translation": "無線ボイス"
+  },
+  {
+   "i": 4313,
+   "msgid": "Your wing and the other flights talking on the radio in a sortie. OFF: you read it instead; briefings, story scenes and the base keep their voices.",
+   "translation": "出撃中に無線で話す、自分の編隊と他の小隊の音声です。オフ：無線はテキストで表示します。作戦説明、ストーリーシーン、基地のボイスはそのままです。"
+  },
+  {
+   "i": 4314,
+   "msgid": "OFF (NO VOICE ACTING)",
+   "translation": "オフ（ボイスなし）"
+  },
+  {
+   "i": 4315,
+   "msgid": "WINGMATE RADIO",
+   "translation": "僚機の無線"
+  },
+  {
+   "i": 4316,
+   "msgid": "SILENT: the AI pilots in your own flight say nothing on the radio in a sortie, no voice and no text. They fly and fight as ever. Not in story missions or the simulator.",
+   "translation": "無音：出撃中、自分の小隊の AI パイロットは無線で一切話しません。ボイスもテキストもありません。飛行と戦闘は通常どおり行います。ストーリー任務とシミュレーターでは無効です。"
+  },
+  {
+   "i": 4317,
+   "msgid": "SILENT",
+   "translation": "無音"
+  },
+  {
+   "i": 4318,
+   "msgid": "CP & OTHERS RADIO",
+   "translation": "CP とその他の無線"
+  },
+  {
+   "i": 4319,
+   "msgid": "SILENT: CP, the other flights and everyone else outside your own flight say nothing on the radio in a sortie, no voice and no text. Your orders still show on the objective. Not in story missions or the simulator.",
+   "translation": "無音：出撃中、CP、他の小隊、自分の小隊以外のすべての者は無線で一切話しません。ボイスもテキストもありません。命令は目標に引き続き表示されます。ストーリー任務とシミュレーターでは無効です。"
+  },
+  {
+   "i": 4320,
+   "msgid": "Your TSF's own computer calling out flight modes, warnings and damage. [%s] switches it in a sortie.",
+   "translation": "自分の TSF のコンピューターが、飛行モード、警告、損傷を読み上げます。出撃中は [%s] で切り替えます。"
+  },
+  {
+   "i": 4321,
+   "msgid": "MODE CALLOUTS IN 3RD PERSON",
+   "translation": "三人称視点のモード読み上げ"
+  },
+  {
+   "i": 4322,
+   "msgid": "The system voice calling NOE, jump, walk and HAF mode in the third-person views too. The cockpit always has them.",
+   "translation": "三人称視点でも、システム音声が NOE、跳躍、歩行、HAF モードを読み上げます。コックピットでは常に読み上げます。"
+  },
+  {
+   "i": 4323,
+   "msgid": "The language of the game's text; the voices stay as they are. A translation (a .po file) put in the user-dropbox folder beside the game shows up here.",
+   "translation": "ゲームテキストの言語です。ボイスはそのままです。ゲームの隣の user-dropbox フォルダーに翻訳ファイル（.po ファイル）を置くと、ここに表示されます。"
+  },
+  {
+   "i": 4324,
+   "msgid": "SUBTITLES",
+   "translation": "字幕"
+  },
+  {
+   "i": 4325,
+   "msgid": "The language the voice lines are written in on screen.",
+   "translation": "画面に表示されるボイス台詞の言語です。"
+  },
+  {
+   "i": 4326,
+   "msgid": "HUD SIZE",
+   "translation": "HUD サイズ"
+  },
+  {
+   "i": 4327,
+   "msgid": "The size of the HUD, the menus and the base's text. At 100% it grows with the window above 1080p, so it looks the same size at 4K. A small window may have no room for a bigger one.",
+   "translation": "HUD、メニュー、基地のテキストの大きさです。100% では 1080p を超えるウィンドウに合わせて拡大されるため、4K でも同じ大きさに見えます。小さいウィンドウでは、大きすぎて収まらない場合があります。"
+  },
+  {
+   "i": 4328,
+   "msgid": "TSF MODEL",
+   "translation": "TSF 型式"
+  },
+  {
+   "i": 4329,
+   "msgid": "The machine you fly. The hangar's LOADOUT has it too, with its paint and weapons.",
+   "translation": "搭乗する機体です。ハンガーの装備構成にも、塗装や武器と合わせて設定があります。"
+  },
+  {
+   "i": 4330,
+   "msgid": "FLIGHT PLAN",
+   "translation": "飛行計画"
+  },
+  {
+   "i": 4331,
+   "msgid": "The briefed route: a green trail of chevrons in the world and a line on the minimap.",
+   "translation": "作戦説明で指定された経路です。フィールド上では緑の山形の軌跡、ミニマップ上では線で表示されます。"
+  },
+  {
+   "i": 4332,
+   "msgid": "Near your flight, the TSF can hold its place in the formation for you. [%s] locks on and off in a sortie.",
+   "translation": "小隊の近くでは、TSF が編隊内の位置を自動で維持できます。出撃中は [%s] でロックのオンとオフを切り替えます。"
+  },
+  {
+   "i": 4333,
+   "msgid": "STANDARD: let go of the keys and the TSF brakes itself. FOREFRONT: it coasts on and leans into its thrust. [%s] switches it in a sortie.",
+   "translation": "標準：キーから手を離すと、TSF が自動でブレーキをかけます。前進：惰性で進み続け、推力に任せて加速します。出撃中は [%s] で切り替えます。"
+  },
+  {
+   "i": 4334,
+   "msgid": "SWORD EXT CAMERA",
+   "translation": "剣の外部カメラ"
+  },
+  {
+   "i": 4335,
+   "msgid": "ON: a small outside view at the foot of the screen while a sword is out. OFF (the default): the cockpit only. In a sortie, the TSF's console [%s] takes EXT CAMERA ON and EXT CAMERA OFF.  Applies at once.",
+   "translation": "オン：剣を抜いている間、画面下部に小さな外部視点を表示します。オフ（既定）：コックピットのみです。出撃中、TSF のコンソールで [%s] を押すと EXT CAMERA ON と EXT CAMERA OFF を受け付けます。即時反映。"
+  },
+  {
+   "i": 4336,
+   "msgid": "SWORD SOFT LOCK",
+   "translation": "剣ソフトロック"
+  },
+  {
+   "i": 4337,
+   "msgid": "With the cut button held and the blade ready, the nearest BETA to your aim inside an Alt dash's reach is locked: the aim eases onto it and Alt + W dashes at it. OFF: no lock, the dash goes where the TSF faces.  Applies at once.",
+   "translation": "斬撃ボタンを押した状態で刃を構えていると、Alt ダッシュの届く範囲内で照準に最も近い BETA をロックします。照準がそちらへ滑らかに寄り、Alt + W でそこへダッシュします。オフ：ロックせず、ダッシュは TSF の向いている方向へ進みます。即時反映。"
+  },
+  {
+   "i": 4338,
+   "msgid": "LOCK DASH CUT",
+   "translation": "ロックダッシュ斬撃"
+  },
+  {
+   "i": 4339,
+   "msgid": "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes into the blade's reach. MANUAL: the dash takes you there and you let the button go yourself.  Applies at once.",
+   "translation": "自動：ロックした BETA に Alt + W でダッシュすると、刃の届く間合いに入ったところで自動的に斬撃します。手動：ダッシュで間合いまで近づき、ボタンを離すと斬撃します。即時反映。"
+  },
+  {
+   "i": 4340,
+   "msgid": "MANUAL",
+   "translation": "手動"
+  },
+  {
+   "i": 4341,
+   "msgid": "AIM ASSIST",
+   "translation": "エイムアシスト"
+  },
+  {
+   "i": 4342,
+   "msgid": "With the reticle close beside a BETA, the guns converge on it. SLIGHT: a hair off still hits. MODERATE: a clear near miss. GENEROUS: a wide one, for a controller's stick. The rounds still scatter as ever. In a sortie, the TSF's console [%s] takes AIM ASSIST ON and AIM ASSIST OFF.  Applies at once.",
+   "translation": "照準が BETA のすぐ近くにあると、銃がそちらへ収束します。小：わずかに外れても命中します。中：明確なニアミスでも当たります。大：コントローラーのスティック向けに広く取ります。弾の散布は従来どおりです。出撃中、TSF のコンソールで [%s] を押すと AIM ASSIST ON と AIM ASSIST OFF を受け付けます。即時反映。"
+  },
+  {
+   "i": 4343,
+   "msgid": "CAUSALITY GLITCH",
+   "translation": "因果律異常"
+  },
+  {
+   "i": 4344,
+   "msgid": "OFF: permadeath. A pilot who dies is gone, yours and your wingmates'. YOU ONLY, WINGMATES ONLY or EVERYONE: those who die in a mission are back alive at the base afterwards, and nobody can quite explain it. In multiplayer the host's setting counts, as it stood when the session was made.",
+   "translation": "オフ：永久死亡です。戦死したパイロットは、自分も僚機も二度と戻りません。自分のみ、僚機のみ、全員：任務で戦死した者は、後で基地に生きて戻ります。その理由を明確に説明できる者は誰もいません。マルチプレイでは、セッション作成時点のホストの設定が適用されます。"
+  },
+  {
+   "i": 4345,
+   "msgid": "%s (HOST)",
+   "translation": "%s（ホスト）"
+  },
+  {
+   "i": 4346,
+   "msgid": "FLIGHT 2 SORTIES",
+   "translation": "第2小隊の出撃"
+  },
+  {
+   "i": 4347,
+   "msgid": "How often the other flight of your wing goes out on sorties of its own, after yours. The MISSION BOARD's FLIGHT 2 tab shows how they did. In multiplayer the host's setting counts.",
+   "translation": "自分の出撃の後、編隊のもう一つの小隊が独自の出撃をどのくらいの頻度で行うかです。作戦板の第2小隊タブで、その戦果を確認できます。マルチプレイではホストの設定が適用されます。"
+  },
+  {
+   "i": 4348,
+   "msgid": "FLIGHT 2: ASK ME FIRST",
+   "translation": "第2小隊：まず自分に確認"
+  },
+  {
+   "i": 4349,
+   "msgid": "ON: you're asked before they go (SEND THEM / NOT THIS TIME on the FLIGHT 2 tab).",
+   "translation": "オン：出撃前に確認を求められます（第2小隊タブの「送り出す」／「今回は見送る」）。"
+  },
+  {
+   "i": 4350,
+   "msgid": "OTHER PLAYERS' DECALS",
+   "translation": "他のプレイヤーのデカール"
+  },
+  {
+   "i": 4351,
+   "msgid": "The images other players have made for their TSFs. PRIVATE GAMES: shown in private and LAN games, hidden in games on the public server list. The built-in decals always show.",
+   "translation": "他のプレイヤーが自分の TSF 用に作った画像です。プライベートゲーム：プライベートおよび LAN のゲームでは表示され、公開サーバー一覧のゲームでは非表示になります。内蔵のデカールは常に表示されます。"
+  },
+  {
+   "i": 4352,
+   "msgid": "S RETRO POSE",
+   "translation": "S レトロポーズ"
+  },
+  {
+   "i": 4353,
+   "msgid": "ON: thrusting backwards, the jump units swing round and brake with their main nozzles. OFF: the original pose, with small jets out of their tops. F-4, F-15 and Type-94.  Applies at once.",
+   "translation": "オン：後方へ推力を向ける際、跳躍ユニットが回り込み、メインノズルで制動します。オフ：元のポーズで、上部の小さなジェットで制動します。F-4、F-15、Type-94 用。即時反映。"
+  },
+  {
+   "i": 4354,
+   "msgid": "OFF (ORIGINAL)",
+   "translation": "オフ（オリジナル）"
+  },
+  {
+   "i": 4355,
+   "msgid": "36 MM CASINGS",
+   "translation": "36mm 薬莢"
+  },
+  {
+   "i": 4356,
+   "msgid": "Spent cases flying from the 36 mm guns. The rounds are caseless in the lore, so it's OFF to start with. The 57 mm always throws its cases.  Applies at once.",
+   "translation": "36mm 砲から排出される使用済み薬莢です。設定上、弾薬は薬莢なしなので、初期状態はオフです。57mm 砲は常に薬莢を排出します。即時反映。"
+  },
+  {
+   "i": 4357,
+   "msgid": "TSF TEXTURES",
+   "translation": "TSF テクスチャ"
+  },
+  {
+   "i": 4358,
+   "msgid": "The wear, panel lines and grime on every TSF. OFF: flat paint.  Applies at once.",
+   "translation": "すべての TSF に表示される使用感、パネルライン、汚れです。オフ：単色の塗装になります。即時反映。"
+  },
+  {
+   "i": 4359,
+   "msgid": "Plug one in and it works: Xbox, PlayStation, Switch and most others. Found: %s.",
+   "translation": "接続するだけで使えます。Xbox、PlayStation、Switch などほとんどのものです。検出：%s。"
+  },
+  {
+   "i": 4360,
+   "msgid": "AIM SPEED",
+   "translation": "照準速度"
+  },
+  {
+   "i": 4361,
+   "msgid": "How fast the aiming stick turns you, 1 to 10. It slows by itself when you zoom in.",
+   "translation": "照準用スティックで機体を旋回させる速さです。1～10 の範囲です。ズーム時は自動的に遅くなります。"
+  },
+  {
+   "i": 4362,
+   "msgid": "INVERT AIM UP / DOWN",
+   "translation": "照準の上下反転"
+  },
+  {
+   "i": 4363,
+   "msgid": "ON: pull the stick back to look up, as in an aircraft.",
+   "translation": "オン：航空機と同じく、スティックを手前に引くと上を向きます。"
+  },
+  {
+   "i": 4364,
+   "msgid": "Which stick moves the TSF and which one aims.",
+   "translation": "どちらのスティックで TSF を移動させ、どちらで照準するかです。"
+  },
+  {
+   "i": 4365,
+   "msgid": "LEFT AIMS",
+   "translation": "左スティックで照準"
+  },
+  {
+   "i": 4366,
+   "msgid": "RIGHT AIMS",
+   "translation": "右スティックで照準"
+  },
+  {
+   "i": 4367,
+   "msgid": "STICK DEAD ZONE",
+   "translation": "スティックのデッドゾーン"
+  },
+  {
+   "i": 4368,
+   "msgid": "How far a stick moves before it counts. LARGE if yours drifts when you let go.",
+   "translation": "スティックがどこまで動いてから入力を認識するかです。手を離してもドリフトする場合は「大」にしてください。"
+  },
+  {
+   "i": 4369,
+   "msgid": "Which button does what. The quick menu (%s) has every lesser switch, so they don't need one.",
+   "translation": "各ボタンの割り当てです。細かな切り替えはすべてクイックメニュー（%s）にあるため、個別のボタンは不要です。"
+  },
+  {
+   "i": 4370,
+   "msgid": "CHANGE",
+   "translation": "変更"
+  },
+  {
+   "i": 4371,
+   "msgid": "Set up OpenRouter, Ollama or another service and the characters in the base answer whatever you type. Without one they use their written lines. Kept on this PC only.",
+   "translation": "OpenRouter や Ollama などのサービスを設定すると、基地のキャラクターが入力した内容に何でも答えます。未設定の場合は、用意された台詞のみを使います。設定はこの PC にのみ保存されます。"
+  },
+  {
+   "i": 4372,
+   "msgid": "AI CHAT MODEL",
+   "translation": "AI チャットモデル"
+  },
+  {
+   "i": 4373,
+   "msgid": "Which model plays the characters on your service (and for your guests, if you share it).",
+   "translation": "自分のサービス上でキャラクターを演じるモデルを選びます（共有している場合はゲストにも同じモデルが使われます）。"
+  },
+  {
+   "i": 4374,
+   "msgid": "SHARE AI CHAT",
+   "translation": "AI チャットを共有"
+  },
+  {
+   "i": 4375,
+   "msgid": "Guests without a key talk to the characters through yours. The key itself never leaves this PC.%s",
+   "translation": "キーを持たないゲストは、あなたのキーを通じてキャラクターと会話します。キー自体がこの PC の外に出ることはありません。%s"
+  },
+  {
+   "i": 4376,
+   "msgid": "  You have no key yet, so there's nothing to share.",
+   "translation": "  まだキーが設定されていないため、共有できるものがありません。"
+  },
+  {
+   "i": 4377,
+   "msgid": "SHIELD TORN AWAY - IT TOOK A FORT-CLASS STINGER",
+   "translation": "シールドが引き剥がされた - 要塞級の一撃を受けた"
+  },
+  {
+   "i": 4378,
+   "msgid": "SHIELD RAM",
+   "translation": "シールド殴打"
+  },
+  {
+   "i": 4379,
+   "msgid": "SHIELD MELTED - IT TOOK A LASER STRIKE",
+   "translation": "シールドが溶けた - 光線攻撃を受けた"
+  },
+  {
+   "i": 4380,
+   "msgid": "PERFECT BLOCK",
+   "translation": "パーフェクトブロック"
+  },
+  {
+   "i": 4381,
+   "msgid": "ROUND %d",
+   "translation": "ラウンド %d"
+  },
+  {
+   "i": 4382,
+   "msgid": "SIM: ARMS ONLY",
+   "translation": "シミュ：武装のみ"
+  },
+  {
+   "i": 4383,
+   "msgid": "SIM HOLD",
+   "translation": "シミュ：待機"
+  },
+  {
+   "i": 4384,
+   "msgid": "YOUR TEAM WINS",
+   "translation": "味方チームの勝利"
+  },
+  {
+   "i": 4385,
+   "msgid": "THE RED TEAM WINS",
+   "translation": "赤チームの勝利"
+  },
+  {
+   "i": 4386,
+   "msgid": "GLANCED OFF",
+   "translation": "かすり"
+  },
+  {
+   "i": 4387,
+   "msgid": "HIT  %s  %s  %d %%",
+   "translation": "命中  %s  %s  %d %%"
+  },
+  {
+   "i": 4388,
+   "msgid": "%s'S SHIELD  %d %%",
+   "translation": "%s のシールド  %d %%"
+  },
+  {
+   "i": 4389,
+   "msgid": "%s IS OUT",
+   "translation": "%s 脱落"
+  },
+  {
+   "i": 4390,
+   "msgid": "SIM: YOU'RE OUT",
+   "translation": "シミュ：脱落"
+  },
+  {
+   "i": 4391,
+   "msgid": "MACHINE DISABLED",
+   "translation": "機体行動不能"
+  },
+  {
+   "i": 4392,
+   "msgid": "LASER CEILING",
+   "translation": "光線上限高度"
+  },
+  {
+   "i": 4393,
+   "msgid": "LASERED",
+   "translation": "光線被曝"
+  },
+  {
+   "i": 4394,
+   "msgid": "YOUR CALL\n[8]  STAY AT KAGARI'S SHOULDER\n[9]  EAST SIDE WITH HAYABUSA",
+   "translation": "あなたの判断\n[8]  Kagari の側に付く\n[9]  Hayabusa と東側へ"
+  },
+  {
+   "i": 4395,
+   "msgid": "YOUR CALL\n[8]  COVER KAGARI\n[9]  COVER HAYABUSA ON THE EAST SIDE",
+   "translation": "あなたの判断\n[8]  Kagari を援護\n[9]  東側の Hayabusa を援護"
+  },
+  {
+   "i": 4396,
+   "msgid": "EAST SIDE",
+   "translation": "東側"
+  },
+  {
+   "i": 4397,
+   "msgid": "HOLD THE START LINE",
+   "translation": "スタートラインで待機"
+  },
+  {
+   "i": 4398,
+   "msgid": "ROUND %d OF 2",
+   "translation": "第%dラウンド（全2）"
+  },
+  {
+   "i": 4399,
+   "msgid": "STILL STANDING:  YOUR TEAM %d   -   RED TEAM %d",
+   "translation": "残存兵力:  味方チーム %d   -   赤チーム %d"
+  },
+  {
+   "i": 4400,
+   "msgid": "YOUR KILLS: %d",
+   "translation": "撃破数: %d"
+  },
+  {
+   "i": 4401,
+   "msgid": "ROUNDS:  YOU %d  -  %d  THEM",
+   "translation": "ラウンド:  自分 %d  -  %d  相手"
+  },
+  {
+   "i": 4402,
+   "msgid": "%s WINS THE ROUND",
+   "translation": "%s がラウンドを制した"
+  },
+  {
+   "i": 4403,
+   "msgid": "SIMULATOR ROUND %d  -  STAND BY",
+   "translation": "シミュレーター ラウンド %d  -  待機"
+  },
+  {
+   "i": 4404,
+   "msgid": "YOU'RE OUT",
+   "translation": "脱落"
+  },
+  {
+   "i": 4405,
+   "msgid": "TORSO  %d %%%s%s",
+   "translation": "胴体  %d %%%s%s"
+  },
+  {
+   "i": 4406,
+   "msgid": "   SHIELD %d %%",
+   "translation": "   シールド %d %%"
+  },
+  {
+   "i": 4407,
+   "msgid": "SOLDIER IN: %s's scream cut dead",
+   "translation": "兵士級捕食: %s の絶叫が途絶えた"
+  },
+  {
+   "i": 4408,
+   "msgid": "SOLDIER IN: %s pulled into its mouth, scream sent: %s",
+   "translation": "兵士級捕食: %s が口に引き込まれ、悲鳴を送信: %s"
+  },
+  {
+   "i": 4409,
+   "msgid": "DATALINK - %s  CKPT CAM",
+   "translation": "データリンク - %s  コックピットカメラ"
+  },
+  {
+   "i": 4410,
+   "msgid": "CAM2 INT  %02d:%05.2f",
+   "translation": "カメラ2 内部  %02d:%05.2f"
+  },
+  {
+   "i": 4411,
+   "msgid": "HATCH OPEN - COCKPIT BREACH",
+   "translation": "ハッチ開放 - コックピット貫通"
+  },
+  {
+   "i": 4412,
+   "msgid": "CAPT. KURENAI'S TSF DAMAGED - %d%%",
+   "translation": "Kurenai 大尉の TSF 損傷 - %d%%"
+  },
+  {
+   "i": 4413,
+   "msgid": "RECALLED BY CAPT. KURENAI",
+   "translation": "Kurenai 大尉の命令で帰投"
+  },
+  {
+   "i": 4414,
+   "msgid": "RECALLED: CAPT. KURENAI'S TSF DAMAGED",
+   "translation": "帰投命令：Kurenai 大尉の TSF が損傷"
+  },
+  {
+   "i": 4415,
+   "msgid": "EARLY RTB: CAPT. KURENAI'S TSF DAMAGED",
+   "translation": "早期 RTB：Kurenai 大尉の TSF が損傷"
+  },
+  {
+   "i": 4416,
+   "msgid": "CAPT. KURENAI ORDERS THE RECALL - RTB",
+   "translation": "Kurenai 大尉が帰投を命令 - RTB"
+  },
+  {
+   "i": 4417,
+   "msgid": "RECALLED",
+   "translation": "帰投"
+  },
+  {
+   "i": 4418,
+   "msgid": " (early RTB)",
+   "translation": " （早期 RTB）"
+  },
+  {
+   "i": 4419,
+   "msgid": "BENDING",
+   "translation": "BENDING"
+  },
+  {
+   "i": 4420,
+   "msgid": ", KU hurt",
+   "translation": ", KU hurt"
+  },
+  {
+   "i": 4421,
+   "msgid": "%d chatter lines said; fight silences of 10 s+: %d, the longest %.1f s",
+   "translation": "%d chatter lines said; fight silences of 10 s+: %d, the longest %.1f s"
+  },
+  {
+   "i": 4422,
+   "msgid": "Only the sortie leader can cancel.\n出撃の中止は編隊長のみ可能。",
+   "translation": "出撃を中止できるのは編隊長のみです。\n出撃の中止は編隊長のみ可能。"
+  },
+  {
+   "i": 4423,
+   "msgid": "Only the sortie leader (%s) or the host can cancel.",
+   "translation": "中止できるのは出撃の編隊長（%s）またはホストのみです。"
+  },
+  {
+   "i": 4424,
+   "msgid": "Story missions are host only: you stay in the lobby for this one.\nストーリーはホスト専用。",
+   "translation": "ストーリー任務はホスト専用です。この任務ではロビーで待機します。\nストーリーはホスト専用。"
+  },
+  {
+   "i": 4425,
+   "msgid": "(Co-op sorties need the host aboard: I'm flying this one alone.)",
+   "translation": "（協力プレイの出撃にはホストの搭乗が必要です。今回は単独で飛びます。）"
+  },
+  {
+   "i": 4426,
+   "msgid": "This sortie isn't set up for this map yet",
+   "translation": "この出撃はまだこのマップに対応していません"
+  },
+  {
+   "i": 4427,
+   "msgid": "No CULLING OPERATION places on this map yet",
+   "translation": "このマップにはまだ CULLING OPERATION の場所がありません"
+  },
+  {
+   "i": 4428,
+   "msgid": "No SEARCH AND DESTROY places on this map yet",
+   "translation": "このマップにはまだ SEARCH AND DESTROY の場所がありません"
+  },
+  {
+   "i": 4429,
+   "msgid": "THE ALTERNATE",
+   "translation": "代替地点"
+  },
+  {
+   "i": 4430,
+   "msgid": "THE LINE",
+   "translation": "防衛線"
+  },
+  {
+   "i": 4431,
+   "msgid": "%s POST",
+   "translation": "%s 陣地"
+  },
+  {
+   "i": 4432,
+   "msgid": "THE POST",
+   "translation": "陣地"
+  },
+  {
+   "i": 4433,
+   "msgid": "THE FARP",
+   "translation": "FARP"
+  },
+  {
+   "i": 4434,
+   "msgid": "ROUTE A",
+   "translation": "ルート A"
+  },
+  {
+   "i": 4435,
+   "msgid": "ROUTE B",
+   "translation": "ルート B"
+  },
+  {
+   "i": 4436,
+   "msgid": "ROUTE C",
+   "translation": "ルート C"
+  },
+  {
+   "i": 4437,
+   "msgid": "THE FLANK",
+   "translation": "側面"
+  },
+  {
+   "i": 4438,
+   "msgid": "THREAT ESTIMATE",
+   "translation": "脅威評価"
+  },
+  {
+   "i": 4439,
+   "msgid": "BETA GROUP %d",
+   "translation": "BETA 群 %d"
+  },
+  {
+   "i": 4440,
+   "msgid": "LASER-CLASS GROUP",
+   "translation": "光線級群"
+  },
+  {
+   "i": 4441,
+   "msgid": "THE CUT-OFF UNIT",
+   "translation": "孤立部隊"
+  },
+  {
+   "i": 4442,
+   "msgid": "THE POSITION",
+   "translation": "配置地点"
+  },
+  {
+   "i": 4443,
+   "msgid": "BREACH: %s",
+   "translation": "突破口: %s"
+  },
+  {
+   "i": 4444,
+   "msgid": "SECTOR %s",
+   "translation": "セクター %s"
+  },
+  {
+   "i": 4445,
+   "msgid": "PACK %d%s",
+   "translation": "パック %d"
+  },
+  {
+   "i": 4446,
+   "msgid": " (LARGE)",
+   "translation": " （大）"
+  },
+  {
+   "i": 4447,
+   "msgid": "LASER-CLASS CLUSTER",
+   "translation": "光線級集団"
+  },
+  {
+   "i": 4448,
+   "msgid": "DROPPED LASER-CLASS",
+   "translation": "降下した光線級"
+  },
+  {
+   "i": 4449,
+   "msgid": "THE HORDE",
+   "translation": "大群"
+  },
+  {
+   "i": 4450,
+   "msgid": "HORDE'S LASER-CLASS",
+   "translation": "大群の光線級"
+  },
+  {
+   "i": 4451,
+   "msgid": "BETA HERD",
+   "translation": "BETA の群れ"
+  },
+  {
+   "i": 4452,
+   "msgid": "THE FIREBASE",
+   "translation": "火力基地"
+  },
+  {
+   "i": 4453,
+   "msgid": "DESTROYER-CLASS WALL",
+   "translation": "要撃級の壁"
+  },
+  {
+   "i": 4454,
+   "msgid": "THE HERD ON THE PLATOON",
+   "translation": "陸軍小隊の群れ"
+  },
+  {
+   "i": 4455,
+   "msgid": "THE PLATOON",
+   "translation": "陸軍小隊"
+  },
+  {
+   "i": 4456,
+   "msgid": "role:nest.",
+   "translation": "role:nest."
+  },
+  {
+   "i": 4457,
+   "msgid": "%s: the marker (%s) isn't where the SL goes (%s)",
+   "translation": "%s: the marker (%s) isn't where the SL goes (%s)"
+  },
+  {
+   "i": 4458,
+   "msgid": "%s -> %s: the flight's taken to %s, then held at %s (the SL turns back)",
+   "translation": "%s -> %s: the flight's taken to %s, then held at %s (the SL turns back)"
+  },
+  {
+   "i": 4459,
+   "msgid": "%s -> %s: the route doubles back %.0f° at %s (in from %s, out to %s)",
+   "translation": "%s -> %s: the route doubles back %.0f° at %s (in from %s, out to %s)"
+  },
+  {
+   "i": 4460,
+   "msgid": "%s (no guns) but the mission has a supply drop (resupply.drop)",
+   "translation": "%s (no guns) but the mission has a supply drop (resupply.drop)"
+  },
+  {
+   "i": 4461,
+   "msgid": "%s (no guns) but %s mentions %ss: ...%s...",
+   "translation": "%s (no guns) but %s mentions %ss: ...%s..."
+  },
+  {
+   "i": 4462,
+   "msgid": "a place name not filled in ({...})",
+   "translation": "a place name not filled in ({...})"
+  },
+  {
+   "i": 4463,
+   "msgid": "fire plan: no approach / battery for the ETA",
+   "translation": "fire plan: no approach / battery for the ETA"
+  },
+  {
+   "i": 4464,
+   "msgid": "CP's window call (st_sj_cp_window) is in play: the window is the SL's",
+   "translation": "CP's window call (st_sj_cp_window) is in play: the window is the SL's"
+  },
+  {
+   "i": 4465,
+   "msgid": "no RTB wind-down (the 'winddown' cue)",
+   "translation": "no RTB wind-down (the 'winddown' cue)"
+  },
+  {
+   "i": 4466,
+   "msgid": "BETA GROUP",
+   "translation": "BETA 群"
+  },
+  {
+   "i": 4467,
+   "msgid": "%s FOUND",
+   "translation": "%s を発見"
+  },
+  {
+   "i": 4468,
+   "msgid": "%s HIT",
+   "translation": "%s に命中"
+  },
+  {
+   "i": 4469,
+   "msgid": "SEARCH",
+   "translation": "捜索"
+  },
+  {
+   "i": 4470,
+   "msgid": "SEARCH AND DESTROY - %d GROUP%s LOOSE",
+   "translation": "SEARCH AND DESTROY - %d 群が遊動中"
+  },
+  {
+   "i": 4471,
+   "msgid": "CULLING OPERATION - %d PACK%s LEFT",
+   "translation": "CULLING OPERATION - 残りパック %d"
+  },
+  {
+   "i": 4472,
+   "msgid": "%s - %d LASER-CLASS GROUP%s LEFT",
+   "translation": "%s - 残り光線級群 %d"
+  },
+  {
+   "i": 4473,
+   "msgid": "THE HORDE'S LASER-CLASS",
+   "translation": "大群の光線級"
+  },
+  {
+   "i": 4474,
+   "msgid": "THE SCREEN",
+   "translation": "掩護部隊"
+  },
+  {
+   "i": 4475,
+   "msgid": "FOLLOW THE LEAD - OR SPLIT OFF AND SEARCH ON YOUR OWN",
+   "translation": "小隊長に従う - または離脱して単独で捜索する"
+  },
+  {
+   "i": 4476,
+   "msgid": "DESTROY %s - IT'S HEADING FOR %s",
+   "translation": "%s を撃破 - %s へ向かっている"
+  },
+  {
+   "i": 4477,
+   "msgid": "JUMP MODE IN - KILL IT BEFORE IT GETS THERE",
+   "translation": "跳躍モードで突入 - 到達される前に仕留めろ"
+  },
+  {
+   "i": 4478,
+   "msgid": "CULL %s - %d LEFT",
+   "translation": "%s を掃討 - 残り %d"
+  },
+  {
+   "i": 4479,
+   "msgid": "LASER-CLASS - STAY LOW",
+   "translation": "光線級 - 低空を維持"
+  },
+  {
+   "i": 4480,
+   "msgid": "FIGHT ON FOOT - SAVE PROPELLANT",
+   "translation": "徒歩で戦闘 - 推進剤を節約"
+  },
+  {
+   "i": 4481,
+   "msgid": "AN ARMY UNIT IS CUT OFF - THIS HERD FIRST, THEN BACK TO THE REST",
+   "translation": "陸軍部隊が孤立 - まずこの群れを、その後残りへ戻れ"
+  },
+  {
+   "i": 4482,
+   "msgid": "SHIDEN FLIGHT IS IN TROUBLE ON THIS HERD - HELP THEM",
+   "translation": "Shiden 小隊がこの群れで苦戦中 - 支援せよ"
+  },
+  {
+   "i": 4483,
+   "msgid": "THE WALL IS MARCHING ON %s - HIT IT FROM BEHIND",
+   "translation": "壁が %s へ進撃中 - 背後から叩け"
+  },
+  {
+   "i": 4484,
+   "msgid": "KILL THE %s - %d LEFT",
+   "translation": "%s を撃破 - 残り %d"
+  },
+  {
+   "i": 4485,
+   "msgid": "INSIDE THE HORDE - IN, KILL THEM, OUT",
+   "translation": "大群の内側 - 突入し、仕留めて、離脱"
+  },
+  {
+   "i": 4486,
+   "msgid": "STAY LOW - GO IN UNDER THEIR LINE",
+   "translation": "低空を維持 - 敵の射線の下を抜けろ"
+  },
+  {
+   "i": 4487,
+   "msgid": "THE CONVOY",
+   "translation": "輸送隊"
+  },
+  {
+   "i": 4488,
+   "msgid": "ESCORT THE CONVOY OFF THE ROAD",
+   "translation": "輸送隊を道路の外まで護衛せよ"
+  },
+  {
+   "i": 4489,
+   "msgid": "FOLLOW THE LEAD - STAY WITH THE BUSES",
+   "translation": "小隊長に従う - バスと行動を共にせよ"
+  },
+  {
+   "i": 4490,
+   "msgid": "REPORTED CONTACT",
+   "translation": "接触報告"
+  },
+  {
+   "i": 4491,
+   "msgid": "RECON REPORT",
+   "translation": "偵察報告"
+  },
+  {
+   "i": 4492,
+   "msgid": "SEISMIC CONTACT",
+   "translation": "地震波探知"
+  },
+  {
+   "i": 4493,
+   "msgid": "SWEEP %s",
+   "translation": "%s を掃討"
+  },
+  {
+   "i": 4494,
+   "msgid": "ON FOOT - GET TO %s",
+   "translation": "徒歩 - %s へ向かえ"
+  },
+  {
+   "i": 4495,
+   "msgid": "KEEP OUT OF THE HERDS' SIGHT - THE ARMY'S VEHICLES THERE WILL PICK YOU UP",
+   "translation": "群れの視界に入るな - そこにいる陸軍の車両が収容する"
+  },
+  {
+   "i": 4496,
+   "msgid": "THE FLIGHT FIGHTS ON WITHOUT YOU",
+   "translation": "小隊は自分たちだけで戦い続ける"
+  },
+  {
+   "i": 4497,
+   "msgid": "FUEL TANK",
+   "translation": "燃料タンク"
+  },
+  {
+   "i": 4498,
+   "msgid": "SUPPLY DROP",
+   "translation": "補給投下"
+  },
+  {
+   "i": 4499,
+   "msgid": "RESUPPLY STOP - REFUEL AND REARM",
+   "translation": "再補給地点 - 燃料と弾薬を補給"
+  },
+  {
+   "i": 4500,
+   "msgid": "LAND BY THE FUEL TANK AND STAND STILL - ITS ARM COUPLES ON",
+   "translation": "燃料タンクのそばに着陸して静止せよ - 補給アームが接続する"
+  },
+  {
+   "i": 4501,
+   "msgid": "THE DROP'S ON ITS WAY - FORM ON THE LEAD",
+   "translation": "投下物資が向かっている - 小隊長に合わせて編隊を組め"
+  },
+  {
+   "i": 4502,
+   "msgid": "CANISTERS: STAND BY ONE, IT OPENS FOR YOU",
+   "translation": "カニスター：1 基のそばで待機、自動で開く"
+  },
+  {
+   "i": 4503,
+   "msgid": "%s - HIT",
+   "translation": "%s - 命中"
+  },
+  {
+   "i": 4504,
+   "msgid": "CONTACT REPORT",
+   "translation": "接触報告"
+  },
+  {
+   "i": 4505,
+   "msgid": "%d TARGET%s HIT",
+   "translation": "目標 %d 体に命中"
+  },
+  {
+   "i": 4506,
+   "msgid": "RECALLED - %d PACK%s LEFT",
+   "translation": "帰投 - 残りパック %d"
+  },
+  {
+   "i": 4507,
+   "msgid": "RECALLED - %d GROUP%s STILL LOOSE",
+   "translation": "帰投 - %d 群がなお遊動中"
+  },
+  {
+   "i": 4508,
+   "msgid": "BETA GROUPS DESTROYED: %d OF %d",
+   "translation": "撃破した BETA 群: %d / %d"
+  },
+  {
+   "i": 4509,
+   "msgid": "HELD",
+   "translation": "維持"
+  },
+  {
+   "i": 4510,
+   "msgid": "HERDS CULLED: %d OF %d - BETA KILLED: %d%s",
+   "translation": "掃討した群れ: %d / %d - 撃破 BETA: %d"
+  },
+  {
+   "i": 4511,
+   "msgid": "PACKS CULLED: %d OF %d",
+   "translation": "掃討したパック: %d / %d"
+  },
+  {
+   "i": 4512,
+   "msgid": " - HIT: %s",
+   "translation": " - 命中: %s"
+  },
+  {
+   "i": 4513,
+   "msgid": " (~%d CIVILIANS AND SOLDIERS KILLED)",
+   "translation": " （民間人と兵士 約%d 名死亡）"
+  },
+  {
+   "i": 4514,
+   "msgid": " - NOTHING BEHIND THE LINE WAS HIT",
+   "translation": " - 防衛線の後方には被害なし"
+  },
+  {
+   "i": 4515,
+   "msgid": "+%d COMMISSARY CREDITS: base %d",
+   "translation": "+%d 購買部クレジット: 基本 %d"
+  },
+  {
+   "i": 4516,
+   "msgid": "HGRID z %6.0f:",
+   "translation": "HGRID z %6.0f:"
+  },
+  {
+   "i": 4517,
+   "msgid": "%s  -  OBJECTIVE",
+   "translation": "%s  -  目標"
+  },
+  {
+   "i": 4518,
+   "msgid": "MISSION OVER",
+   "translation": "任務終了"
+  },
+  {
+   "i": 4519,
+   "msgid": "  %s %.0f m/s agl %.0f",
+   "translation": "  %s %.0f m/s agl %.0f"
+  },
+  {
+   "i": 4520,
+   "msgid": "  %s %.0f m/s yaw %.0f travel %s post %s",
+   "translation": "  %s %.0f m/s yaw %.0f travel %s post %s"
+  },
+  {
+   "i": 4521,
+   "msgid": "TIME  %d:%02d",
+   "translation": "時間  %d:%02d"
+  },
+  {
+   "i": 4522,
+   "msgid": "HOLD FIRE",
+   "translation": "射撃中止"
+  },
+  {
+   "i": 4523,
+   "msgid": "OPEN FIRE",
+   "translation": "射撃開始"
+  },
+  {
+   "i": 4524,
+   "msgid": "SAFETIES ON  安全装置",
+   "translation": "安全装置 ON"
+  },
+  {
+   "i": 4525,
+   "msgid": "SAFETIES OFF - ARMED  安全装置解除",
+   "translation": "安全装置解除 - 武装"
+  },
+  {
+   "i": 4526,
+   "msgid": "%s %.0fm agl %.1f",
+   "translation": "%s %.0fm agl %.1f"
+  },
+  {
+   "i": 4527,
+   "msgid": "SLAVE CONTROL RELEASED - %s AHEAD",
+   "translation": "スレーブ制御解除 - 前方に %s"
+  },
+  {
+   "i": 4528,
+   "msgid": "ORDERS COMING IN",
+   "translation": "命令が届いている"
+  },
+  {
+   "i": 4529,
+   "msgid": "EASING IN: THE LEG ENDS HERE",
+   "translation": "進入中: この区間はここまで"
+  },
+  {
+   "i": 4530,
+   "msgid": "TURNING IN",
+   "translation": "旋回進入"
+  },
+  {
+   "i": 4531,
+   "msgid": "HOLDING OFF THE HERD",
+   "translation": "群れを堰き止め中"
+  },
+  {
+   "i": 4532,
+   "msgid": "HOLDING SHORT OF THE TARGET",
+   "translation": "目標手前で待機中"
+  },
+  {
+   "i": 4533,
+   "msgid": "HOLDING SHORT: ORDERS STILL COMING",
+   "translation": "手前で待機: 命令を待機中"
+  },
+  {
+   "i": 4534,
+   "msgid": "WAITING ON ",
+   "translation": "待機中: "
+  },
+  {
+   "i": 4535,
+   "msgid": "HOLDING POSITION",
+   "translation": "位置を維持"
+  },
+  {
+   "i": 4536,
+   "msgid": "ON THE LEGS: INTO THE FIGHT",
+   "translation": "徒歩で戦闘へ"
+  },
+  {
+   "i": 4537,
+   "msgid": "WAITING FOR YOU TO CATCH UP",
+   "translation": "追いつくのを待機中"
+  },
+  {
+   "i": 4538,
+   "msgid": "%s   ALT %d m",
+   "translation": "%s   高度 %d m"
+  },
+  {
+   "i": 4539,
+   "msgid": "LEAD",
+   "translation": "小隊長"
+  },
+  {
+   "i": 4540,
+   "msgid": "FOLLOW [A-Z0-9]+-1",
+   "translation": "FOLLOW [A-Z0-9]+-1"
+  },
+  {
+   "i": 4541,
+   "msgid": "HOLD ON [A-Z0-9]+-1",
+   "translation": "HOLD ON [A-Z0-9]+-1"
+  },
+  {
+   "i": 4542,
+   "msgid": "DEPOT DETONATION",
+   "translation": "補給所爆発"
+  },
+  {
+   "i": 4543,
+   "msgid": "Four's down (no time)",
+   "translation": "4 番機墜落（時間切れ）"
+  },
+  {
+   "i": 4544,
+   "msgid": "IN VIEW",
+   "translation": "視界内"
+  },
+  {
+   "i": 4545,
+   "msgid": "Four disabled",
+   "translation": "4 番機行動不能"
+  },
+  {
+   "i": 4546,
+   "msgid": "RECOVERED",
+   "translation": "回収完了"
+  },
+  {
+   "i": 4547,
+   "msgid": "PICKED UP BY %s",
+   "translation": "%s に回収された"
+  },
+  {
+   "i": 4548,
+   "msgid": "SLAVE CONTROL - %s",
+   "translation": "スレーブ制御 - %s"
+  },
+  {
+   "i": 4549,
+   "msgid": "HOTARU 01",
+   "translation": "HOTARU 01"
+  },
+  {
+   "i": 4550,
+   "msgid": "THE WING HOLDS OVER YOU TILL THE RECOVERY TEAM ARRIVES",
+   "translation": "回収班が到着するまで編隊が上空を維持する"
+  },
+  {
+   "i": 4551,
+   "msgid": "RED LINE %.1f KM  -  THINNED %d/%d%%",
+   "translation": "レッドライン %.1f KM  -  削減 %d/%d%%"
+  },
+  {
+   "i": 4552,
+   "msgid": "CEILMAP z %5d:",
+   "translation": "CEILMAP z %5d:"
+  },
+  {
+   "i": 4553,
+   "msgid": "the Laser-class point moved",
+   "translation": "the Laser-class point moved"
+  },
+  {
+   "i": 4554,
+   "msgid": "ON YOUR POST - %d m TO GO",
+   "translation": "配置に就け - あと %d m"
+  },
+  {
+   "i": 4555,
+   "msgid": "RTB ALONE - BASE",
+   "translation": "単独 RTB - 基地"
+  },
+  {
+   "i": 4556,
+   "msgid": "   LASER %d",
+   "translation": "   光線 %d"
+  },
+  {
+   "i": 4557,
+   "msgid": "THE PACKS: the next group, %d Laser-class: the %s",
+   "translation": "パック: 次の群れ、光線級 %d 体: %s"
+  },
+  {
+   "i": 4558,
+   "msgid": "KILL ORDER: 6 > 0 > 0, THEN 1 STRIKE / 2 GRIND",
+   "translation": "KILL ORDER: 6 > 0 > 0, THEN 1 STRIKE / 2 GRIND"
+  },
+  {
+   "i": 4559,
+   "msgid": "%s %s(%+.0f, %+.0f) agl %.0f",
+   "translation": "%s %s(%+.0f, %+.0f) agl %.0f"
+  },
+  {
+   "i": 4560,
+   "msgid": "SHIELD ",
+   "translation": "シールド "
+  },
+  {
+   "i": 4561,
+   "msgid": "THE PACKS: %d Laser-class in this group, %d BETA round them",
+   "translation": "パック: この群れに光線級 %d 体、周囲に BETA %d 体"
+  },
+  {
+   "i": 4562,
+   "msgid": "THE PACKS: the flight's next is a group of %d",
+   "translation": "パック: 小隊の次は %d 体の群れ"
+  },
+  {
+   "i": 4563,
+   "msgid": "STRIKE: NOE RUNS OVER THEM - SHOOT THE LASER-CLASS ON THE PASS",
+   "translation": "STRIKE: NOE で頭上を通過 - 通過中に光線級を撃て"
+  },
+  {
+   "i": 4564,
+   "msgid": "GRIND: JUMP MODE, LOW - PUSH IN WITH THE FLIGHT, KILL WHAT CLOSES",
+   "translation": "GRIND: 跳躍モードで低空 - 小隊と共に押し込み、近づく敵を仕留めろ"
+  },
+  {
+   "i": 4565,
+   "msgid": "DATALINK - ",
+   "translation": "データリンク - "
+  },
+  {
+   "i": 4566,
+   "msgid": "GRINDING: PUSHING IN",
+   "translation": "GRIND 中: 押し込み中"
+  },
+  {
+   "i": 4567,
+   "msgid": "ORBITING: BETA AT THE LANDING",
+   "translation": "旋回中: 着陸地点に BETA"
+  },
+  {
+   "i": 4568,
+   "msgid": "ORBITING: WAITING AT SPEED",
+   "translation": "旋回中: 速度を保って待機"
+  },
+  {
+   "i": 4569,
+   "msgid": "DEPART",
+   "translation": "出発"
+  },
+  {
+   "i": 4570,
+   "msgid": "ALT LZ",
+   "translation": "代替 LZ"
+  },
+  {
+   "i": 4571,
+   "msgid": "LASERS",
+   "translation": "光線級"
+  },
+  {
+   "i": 4572,
+   "msgid": "SAFE LINE",
+   "translation": "安全線"
+  },
+  {
+   "i": 4573,
+   "msgid": "%s %.0f m off, %.0f m up",
+   "translation": "%s %.0f m off, %.0f m up"
+  },
+  {
+   "i": 4574,
+   "msgid": "DANGER CLOSE - SOUTH OF THE EXTRACTION POINT, NOW",
+   "translation": "危険至近 - 今すぐ回収地点の南へ"
+  },
+  {
+   "i": 4575,
+   "msgid": "the job's Laser-class down",
+   "translation": "the job's Laser-class down"
+  },
+  {
+   "i": 4576,
+   "msgid": "the arty beat (no ETA call before it)",
+   "translation": "the arty beat (no ETA call before it)"
+  },
+  {
+   "i": 4577,
+   "msgid": "%s %.1f KM OUT",
+   "translation": "%s まで %.1f KM"
+  },
+  {
+   "i": 4578,
+   "msgid": "LASER CEILING DOWN TO %d M",
+   "translation": "光線上限高度が %d m に低下"
+  },
+  {
+   "i": 4579,
+   "msgid": "%d segments under %.0f %%",
+   "translation": "%d segments under %.0f %%"
+  },
+  {
+   "i": 4580,
+   "msgid": "%.0f s after",
+   "translation": "%.0f s after"
+  },
+  {
+   "i": 4581,
+   "msgid": "  %s %s prop %.0f ammo %.0f%% %.0f m",
+   "translation": "  %s %s prop %.0f ammo %.0f%% %.0f m"
+  },
+  {
+   "i": 4582,
+   "msgid": "LASER-CLASS x%d",
+   "translation": "光線級 x%d"
+  },
+  {
+   "i": 4583,
+   "msgid": "  %s KIA",
+   "translation": "  %s 戦死"
+  },
+  {
+   "i": 4584,
+   "msgid": "  %s %.0fm %s hp%.0f%%%s",
+   "translation": "  %s %.0fm %s hp%.0f%%%s"
+  },
+  {
+   "i": 4585,
+   "msgid": "LASERS RECHARGING %d/%d",
+   "translation": "光線級 再充填中 %d/%d"
+  },
+  {
+   "i": 4586,
+   "msgid": " - %d SCATTERED BY CHAFF",
+   "translation": " - %d 体がチャフで散開"
+  },
+  {
+   "i": 4587,
+   "msgid": "BATTLE DAMAGE",
+   "translation": "戦闘損害"
+  },
+  {
+   "i": 4588,
+   "msgid": "%s - RTB ALONE",
+   "translation": "%s - 単独 RTB"
+  },
+  {
+   "i": 4589,
+   "msgid": "   (6 > CP: REFUSE, %.0f s)",
+   "translation": "   (6 > CP: REFUSE, %.0f s)"
+  },
+  {
+   "i": 4590,
+   "msgid": "WITHDRAWN ALONE: ",
+   "translation": "単独離脱: "
+  },
+  {
+   "i": 4591,
+   "msgid": "ORDER REFUSED - IT GOES ON YOUR RECORD",
+   "translation": "命令拒否 - 記録に残る"
+  },
+  {
+   "i": 4592,
+   "msgid": "REFUSED THE ORDER TO RTB (%s): A STRIKE ON YOUR RECORD%s",
+   "translation": "RTB 命令を拒否（%s）: 記録に処分が付く%s"
+  },
+  {
+   "i": 4593,
+   "msgid": "; STAYED IN AND THE OBJECTIVE WAS TAKEN: CREDITED",
+   "translation": "；残留して目標を達成: 功績として記録"
+  },
+  {
+   "i": 4594,
+   "msgid": "; THE OBJECTIVE WAS NOT TAKEN",
+   "translation": "；目標は未達成"
+  },
+  {
+   "i": 4595,
+   "msgid": "WITHDREW ALONE: ",
+   "translation": "単独で離脱: "
+  },
+  {
+   "i": 4596,
+   "msgid": "HOME - STANDING BY FOR THE FLIGHT",
+   "translation": "帰還 - 小隊を待機中"
+  },
+  {
+   "i": 4597,
+   "msgid": "HOME ALONE: STANDING BY",
+   "translation": "単独帰還: 待機中"
+  },
+  {
+   "i": 4598,
+   "msgid": "%s - REARM AT THE BEACH FOB",
+   "translation": "%s - 海岸 FOB で再武装"
+  },
+  {
+   "i": 4599,
+   "msgid": "OUT OF ROUNDS",
+   "translation": "弾切れ"
+  },
+  {
+   "i": 4600,
+   "msgid": "%s - REARM AT THE TRUCKS ON THE WALL ROAD",
+   "translation": "%s - 防壁道路のトラックで再武装"
+  },
+  {
+   "i": 4601,
+   "msgid": "ABORTED: %s",
+   "translation": "中止: %s"
+  },
+  {
+   "i": 4602,
+   "msgid": "OUT OF AMMO",
+   "translation": "弾薬切れ"
+  },
+  {
+   "i": 4603,
+   "msgid": "WITHDRAWN",
+   "translation": "離脱"
+  },
+  {
+   "i": 4604,
+   "msgid": "ABORTED: THE CONVOYS ARE LOST",
+   "translation": "中止: 輸送隊は失われた"
+  },
+  {
+   "i": 4605,
+   "msgid": "LASERS RECHARGING - GO NOW",
+   "translation": "光線級 再充填中 - 今すぐ行け"
+  },
+  {
+   "i": 4606,
+   "msgid": "%s - O / 0: CALL RTB",
+   "translation": "%s - O / 0: RTB 要請"
+  },
+  {
+   "i": 4607,
+   "msgid": "ETA %.0f s to the go point, shells %.0f s in flight + %.0f lay: they land %.0f s %s the flight gets there",
+   "translation": "ETA %.0f s to the go point, shells %.0f s in flight + %.0f lay: they land %.0f s %s the flight gets there"
+  },
+  {
+   "i": 4608,
+   "msgid": "THE WAVE HAS REACHED THE LINE",
+   "translation": "波状攻撃が防衛線に到達"
+  },
+  {
+   "i": 4609,
+   "msgid": " - BACKSPACE: SKIP TO THE DEBRIEF",
+   "translation": " - BACKSPACE: 作戦講評へスキップ"
+  },
+  {
+   "i": 4610,
+   "msgid": "BACKSPACE: SKIP TO THE DEBRIEF",
+   "translation": "BACKSPACE: 作戦講評へスキップ"
+  },
+  {
+   "i": 4611,
+   "msgid": "skipped (Backspace)",
+   "translation": "スキップしました（Backspace）"
+  },
+  {
+   "i": 4612,
+   "msgid": "THE BOMBERS CARPETED THE FRONT: %d BETA DESTROYED",
+   "translation": "爆撃機が前線を絨毯爆撃: BETA %d 体撃破"
+  },
+  {
+   "i": 4613,
+   "msgid": "THE FIRST STRIKE PACKAGE WAS SHOT DOWN; THE SECOND CARPETED THE FRONT: %d BETA DESTROYED",
+   "translation": "最初の攻撃隊は撃墜され、2 番目の攻撃隊が前線を絨毯爆撃: BETA %d 体撃破"
+  },
+  {
+   "i": 4614,
+   "msgid": "THE CONVOYS WERE LOST",
+   "translation": "輸送隊は失われた"
+  },
+  {
+   "i": 4615,
+   "msgid": "the native swarm (native/swarm/bin) isn't loaded: build it with tools/build_native.sh",
+   "translation": "the native swarm (native/swarm/bin) isn't loaded: build it with tools/build_native.sh"
+  },
+  {
+   "i": 4616,
+   "msgid": " FULL (none may break off)",
+   "translation": " 満員（離脱不可）"
+  },
+  {
+   "i": 4617,
+   "msgid": "%.1f m, %.0f deg off, agl %.1f",
+   "translation": "%.1f m, %.0f deg off, agl %.1f"
+  },
+  {
+   "i": 4618,
+   "msgid": "%.1f m (reach %.1f, across %.1f m/s), %.0f deg off",
+   "translation": "%.1f m (reach %.1f, across %.1f m/s), %.0f deg off"
+  },
+  {
+   "i": 4619,
+   "msgid": "%s %s -> %s: C++ #%s at %s, GDScript #%s at %s",
+   "translation": "%s %s -> %s: C++ #%s at %s, GDScript #%s at %s"
+  },
+  {
+   "i": 4620,
+   "msgid": "EXPOSED",
+   "translation": "露出"
+  },
+  {
+   "i": 4621,
+   "msgid": "FAST",
+   "translation": "高速"
+  },
+  {
+   "i": 4622,
+   "msgid": "TYPE-79 IN HAND: NO PYLON TO STOW IT ON",
+   "translation": "TYPE-79 を手に所持: 収納できるパイロンなし"
+  },
+  {
+   "i": 4623,
+   "msgid": "   [MMB] grip",
+   "translation": "   [MMB] グリップ"
+  },
+  {
+   "i": 4624,
+   "msgid": "ONE TYPE-79 FITTED   [5] DRAW",
+   "translation": "TYPE-79 1 本装備   [5] 抜刀"
+  },
+  {
+   "i": 4625,
+   "msgid": "%s HAND FULL   [H + %s] HOLSTER, THEN [5]",
+   "translation": "%s手 満杯   [H + %s] で収納、その後 [5]"
+  },
+  {
+   "i": 4626,
+   "msgid": "RIGHT HAND FULL   [H + RMB] HOLSTER, THEN [5] + RMB",
+   "translation": "右手 満杯   [H + RMB] で収納、その後 [5] + RMB"
+  },
+  {
+   "i": 4627,
+   "msgid": "LEFT HAND FULL   [H + LMB] HOLSTER, THEN [5] + LMB",
+   "translation": "左手 満杯   [H + LMB] で収納、その後 [5] + LMB"
+  },
+  {
+   "i": 4628,
+   "msgid": "CQB BLADES UNAVAILABLE",
+   "translation": "CQB ブレード使用不可"
+  },
+  {
+   "i": 4629,
+   "msgid": "UNARMED   [5] SWORD   TAP PUNCH   HOLD GRAB",
+   "translation": "非武装   [5] 剣   タップ: パンチ   長押し: 掴み"
+  },
+  {
+   "i": 4630,
+   "msgid": "KNIFE IN HAND   [5] SHEATHE IT FIRST",
+   "translation": "ナイフを手に所持   [5] 先に納刀"
+  },
+  {
+   "i": 4631,
+   "msgid": "SHIELD HAND - NOTHING TO HOLSTER",
+   "translation": "シールド手 - 収納するものなし"
+  },
+  {
+   "i": 4632,
+   "msgid": "SWORD IN HAND - NOTHING TO HOLSTER",
+   "translation": "剣を手に所持 - 収納するものなし"
+  },
+  {
+   "i": 4633,
+   "msgid": "%s RIFLE %s%s",
+   "translation": "%s 小銃 %s%s"
+  },
+  {
+   "i": 4634,
+   "msgid": "HOLSTERED",
+   "translation": "収納"
+  },
+  {
+   "i": 4635,
+   "msgid": "DRAWN",
+   "translation": "取り出し"
+  },
+  {
+   "i": 4636,
+   "msgid": "   [MMB] TWO HANDS",
+   "translation": "   [MMB] 両手"
+  },
+  {
+   "i": 4637,
+   "msgid": "   SWORD ONE-HANDED",
+   "translation": "   剣は片手"
+  },
+  {
+   "i": 4638,
+   "msgid": "%s RIFLE %s   SWORD ONE-HANDED",
+   "translation": "%s 小銃 %s   剣は片手"
+  },
+  {
+   "i": 4639,
+   "msgid": "LEFT RIFLE",
+   "translation": "左小銃"
+  },
+  {
+   "i": 4640,
+   "msgid": "RIGHT RIFLE",
+   "translation": "右小銃"
+  },
+  {
+   "i": 4641,
+   "msgid": "RIFLES",
+   "translation": "小銃"
+  },
+  {
+   "i": 4642,
+   "msgid": "%s %s   [H + LMB / RMB] the hands   [5] TYPE-79",
+   "translation": "%s %s   [H + LMB / RMB] 手を操作   [5] TYPE-79"
+  },
+  {
+   "i": 4643,
+   "msgid": "%s HAND EMPTY - NO RIFLE ON PYLONS",
+   "translation": "%s手 空 - パイロンに小銃なし"
+  },
+  {
+   "i": 4644,
+   "msgid": "%s RIFLE %s THE %s PYLON   [H + %s] %s",
+   "translation": "%s 小銃 %s %s パイロン   [H + %s] %s"
+  },
+  {
+   "i": 4645,
+   "msgid": "ONTO",
+   "translation": "装着"
+  },
+  {
+   "i": 4646,
+   "msgid": "TAKEN FROM",
+   "translation": "取り出し元"
+  },
+  {
+   "i": 4647,
+   "msgid": "take it back",
+   "translation": "取り戻す"
+  },
+  {
+   "i": 4648,
+   "msgid": "put it back",
+   "translation": "戻す"
+  },
+  {
+   "i": 4649,
+   "msgid": "HOLSTER   HOLD H + LMB / RMB / BOTH",
+   "translation": "収納   H + LMB / RMB / 両方 を長押し"
+  },
+  {
+   "i": 4650,
+   "msgid": "RIFLES DRAWN",
+   "translation": "小銃 取り出し中"
+  },
+  {
+   "i": 4651,
+   "msgid": "TYPE-79 ON PYLON   [H + CLICK] RIFLES   LMB GRAB",
+   "translation": "TYPE-79 はパイロン   [H + CLICK] 小銃   LMB で掴む"
+  },
+  {
+   "i": 4652,
+   "msgid": "TYPE-79 ONE-HANDED (LEFT)   LMB CUT / COMBO   [5] SHEATHE",
+   "translation": "TYPE-79 片手（左）   LMB 斬撃 / コンボ   [5] 納刀"
+  },
+  {
+   "i": 4653,
+   "msgid": "TYPE-79 ONE-HANDED   RMB CUT / COMBO   LMB LEFT HAND   [MMB] TWO HANDS   [5] SHEATHE",
+   "translation": "TYPE-79 片手   RMB 斬撃 / コンボ   LMB 左手   [MMB] 両手   [5] 納刀"
+  },
+  {
+   "i": 4654,
+   "msgid": "TYPE-79 TWO-HANDED   LMB CUT / COMBO   RMB PARRY, HOLD BLOCK   [MMB] ONE HAND   [5] SHEATHE   [5 + %s] DRAW SECOND",
+   "translation": "TYPE-79 両手   LMB 斬撃 / コンボ   RMB パリィ、長押しで防御   [MMB] 片手   [5] 納刀   [5 + %s] 2 本目を抜刀"
+  },
+  {
+   "i": 4655,
+   "msgid": "TYPE-79 TWO-HANDED   LMB CUT / COMBO   RMB PARRY, HOLD BLOCK   [MMB] ONE HAND   [5] SHEATHE",
+   "translation": "TYPE-79 両手   LMB 斬撃 / コンボ   RMB パリィ、長押しで防御   [MMB] 片手   [5] 納刀"
+  },
+  {
+   "i": 4656,
+   "msgid": "DUAL TYPE-79   LMB CUT (DRAG: UP BOTH, DOWN THRUST, SIDE ONE)   RMB BLOCK   [5 + LMB / RMB] SHEATHE ONE   [5] SHEATHE BOTH",
+   "translation": "TYPE-79 二刀   LMB 斬撃（ドラッグ: 上で両手、下で突き、左右で該当の一振り）   RMB 防御   [5 + LMB / RMB] 一振りを納刀   [5] 両方を納刀"
+  },
+  {
+   "i": 4657,
+   "msgid": "FORWARD thrust",
+   "translation": "前: 突き"
+  },
+  {
+   "i": 4658,
+   "msgid": "BACK stab",
+   "translation": "後: 刺突"
+  },
+  {
+   "i": 4659,
+   "msgid": "LEFT slash",
+   "translation": "左: 斬撃"
+  },
+  {
+   "i": 4660,
+   "msgid": "RIGHT slash",
+   "translation": "右: 斬撃"
+  },
+  {
+   "i": 4661,
+   "msgid": "PARRIED   COUNTER!",
+   "translation": "パリィ成功   カウンター!"
+  },
+  {
+   "i": 4662,
+   "msgid": "DEFLECTED!",
+   "translation": "弾いた!"
+  },
+  {
+   "i": 4663,
+   "msgid": "RIPOSTE!",
+   "translation": "反撃!"
+  },
+  {
+   "i": 4664,
+   "msgid": "WRONG",
+   "translation": "違う"
+  },
+  {
+   "i": 4665,
+   "msgid": "the Type-92 blocks (its button held, the sword in the other hand)",
+   "translation": "Type-92 で防御（ボタン長押し、もう片手に剣）"
+  },
+  {
+   "i": 4666,
+   "msgid": "MMB: one hand",
+   "translation": "MMB: 片手"
+  },
+  {
+   "i": 4667,
+   "msgid": "MMB again: two hands",
+   "translation": "MMB で再度: 両手"
+  },
+  {
+   "i": 4668,
+   "msgid": "TYPE-79 LOST",
+   "translation": "TYPE-79 喪失"
+  },
+  {
+   "i": 4669,
+   "msgid": "TYPE-92 DISCARDED",
+   "translation": "TYPE-92 を破棄"
+  },
+  {
+   "i": 4670,
+   "msgid": "ARM LOST   ONE-HANDED   [%s] CUT",
+   "translation": "腕を失った   片手   [%s] 斬撃"
+  },
+  {
+   "i": 4671,
+   "msgid": "ARM LOST - ONE-HANDED ONLY",
+   "translation": "腕を失った - 片手のみ"
+  },
+  {
+   "i": 4672,
+   "msgid": "DUAL TYPE-79 IN HAND",
+   "translation": "TYPE-79 二刀を所持"
+  },
+  {
+   "i": 4673,
+   "msgid": "DUAL TYPE-79   [5] SHEATHE BOTH",
+   "translation": "TYPE-79 二刀   [5] 両方を納刀"
+  },
+  {
+   "i": 4674,
+   "msgid": "SHIELD IN OTHER HAND - ONE-HANDED ONLY",
+   "translation": "もう片方の手にシールド - 片手のみ"
+  },
+  {
+   "i": 4675,
+   "msgid": "%s RIFLE IN HAND   [H + %s] HOLSTER, THEN [MMB] TWO HANDS",
+   "translation": "%s 小銃を手に所持   [H + %s] で収納、その後 [MMB] 両手"
+  },
+  {
+   "i": 4676,
+   "msgid": "SHIELD LOST   [MMB] ONE HAND",
+   "translation": "シールド喪失   [MMB] 片手"
+  },
+  {
+   "i": 4677,
+   "msgid": "FINISHER",
+   "translation": "フィニッシャー"
+  },
+  {
+   "i": 4679,
+   "msgid": "360 SLASH",
+   "translation": "360 度斬り"
+  },
+  {
+   "i": 4680,
+   "msgid": "360 TURN",
+   "translation": "360 度旋回"
+  },
+  {
+   "i": 4681,
+   "msgid": "360 FINISH",
+   "translation": "360 度フィニッシュ"
+  },
+  {
+   "i": 4682,
+   "msgid": "STEP LEFT",
+   "translation": "左へステップ"
+  },
+  {
+   "i": 4683,
+   "msgid": "STEP RIGHT",
+   "translation": "右へステップ"
+  },
+  {
+   "i": 4684,
+   "msgid": "STEP BACK",
+   "translation": "後ろへステップ"
+  },
+  {
+   "i": 4685,
+   "msgid": "STEP IN",
+   "translation": "前へステップ"
+  },
+  {
+   "i": 4686,
+   "msgid": "SYSTEM VOICE ",
+   "translation": "システム音声 "
+  },
+  {
+   "i": 4687,
+   "msgid": "TRAINING AREA",
+   "translation": "訓練区域"
+  },
+  {
+   "i": 4688,
+   "msgid": "FRONT  前線",
+   "translation": "前線"
+  },
+  {
+   "i": 4689,
+   "msgid": "BASE  ",
+   "translation": "基地  "
+  },
+  {
+   "i": 4690,
+   "msgid": "  KIA",
+   "translation": "  戦死"
+  },
+  {
+   "i": 4691,
+   "msgid": "  ON FOOT",
+   "translation": "  徒歩"
+  },
+  {
+   "i": 4692,
+   "msgid": "HUMAN",
+   "translation": "人間"
+  },
+  {
+   "i": 4693,
+   "msgid": "TACTICAL MAP  戦術図  -  %s",
+   "translation": "戦術図  -  %s"
+  },
+  {
+   "i": 4694,
+   "msgid": "%d km",
+   "translation": "%d km"
+  },
+  {
+   "i": 4695,
+   "msgid": "GRID %s",
+   "translation": "グリッド %s"
+  }
+ ]
+}

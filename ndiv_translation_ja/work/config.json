@@ -1,0 +1,218 @@
+{
+ "lang": "ja",
+ "language_name": "Japanese",
+ "po_language": "日本語",
+ "pot": "data/source.pot",
+ "output": "out/ja.po",
+ "install_dir": "E:\\Other\\never_die_in_vain\\0.7.6\\user-dropbox",
+ "install_filename": "日本語_{version}.po",
+ "names": [
+  "Yuma",
+  "Kirishima",
+  "Kagari",
+  "Tsukikage",
+  "Hayabusa",
+  "Kurenai",
+  "Shirasagi",
+  "Kogarashi",
+  "Ibuki",
+  "Shigure",
+  "Yashiro",
+  "Tachibana",
+  "Morishita",
+  "Ogata",
+  "Kurosawa",
+  "Iwasaki",
+  "Fujimura",
+  "Asakura",
+  "Kuze",
+  "Oba",
+  "Arima",
+  "Kitayama",
+  "Kashgar",
+  "Kamiyama",
+  "Minamida",
+  "Ayane",
+  "Kaede",
+  "Shun",
+  "Rin",
+  "Haruto",
+  "Daichi",
+  "Hinata",
+  "Seiichiro",
+  "Hagane"
+ ],
+ "terms": [
+  {
+   "label": "sortie→出撃",
+   "source": "\\bsorties?\\b",
+   "target": "出撃|sortie"
+  },
+  {
+   "label": "Laser-class→光線級",
+   "source": "\\bLaser-class\\b",
+   "target": "光線級|レーザー|レーザ|laser"
+  },
+  {
+   "label": "Heavy Laser-class→重光線級",
+   "source": "\\bHeavy Laser-class\\b",
+   "target": "重光線級|heavy laser"
+  },
+  {
+   "label": "Destroyer-class→要撃級",
+   "source": "\\bDestroyer-class\\b",
+   "target": "要撃級|駆逐級|destroyer"
+  },
+  {
+   "label": "Tank-class→戦車級",
+   "source": "\\bTank-class\\b",
+   "target": "戦車級|タンク級|tank"
+  },
+  {
+   "label": "Grappler-class→突撃級",
+   "source": "\\bGrappler-class\\b",
+   "target": "突撃級|格闘級|grappler"
+  },
+  {
+   "label": "Fort-class→要塞級",
+   "source": "\\bFort-class\\b",
+   "target": "要塞級|fort"
+  },
+  {
+   "label": "Soldier-class→兵士級",
+   "source": "\\bSoldier-class\\b",
+   "target": "兵士級|soldier"
+  },
+  {
+   "label": "Warrior-class→戦士級",
+   "source": "\\bWarrior-class\\b",
+   "target": "戦士級|warrior"
+  },
+  {
+   "label": "Hive→巣",
+   "source": "\\bHives?\\b",
+   "target": "巣|ハイブ|hive"
+  },
+  {
+   "label": "jump mode→跳躍モード",
+   "source": "\\bjump mode\\b",
+   "target": "跳躍モード|jump mode"
+  },
+  {
+   "label": "terrain assist→地形アシスト",
+   "source": "\\bterrain assist\\b",
+   "target": "地形アシスト|terrain assist"
+  },
+  {
+   "label": "formation lock→編隊ロック",
+   "source": "\\bformation lock\\b",
+   "target": "編隊ロック|formation lock"
+  },
+  {
+   "label": "aim assist→エイムアシスト",
+   "source": "\\baim assist\\b",
+   "target": "エイムアシスト|aim assist"
+  }
+ ],
+ "keep_latin": [
+  {
+   "label": "BETA",
+   "source": "\\bBETA\\b",
+   "target": "BETA"
+  },
+  {
+   "label": "TSF",
+   "source": "\\bTSF\\b",
+   "target": "TSF"
+  },
+  {
+   "label": "NOE",
+   "source": "\\bNOE\\b",
+   "target": "NOE"
+  },
+  {
+   "label": "HAF",
+   "source": "\\bHAF\\b",
+   "target": "HAF"
+  },
+  {
+   "label": "RTB",
+   "source": "\\bRTB\\b",
+   "target": "RTB"
+  },
+  {
+   "label": "FARP",
+   "source": "\\bFARP\\b",
+   "target": "FARP"
+  },
+  {
+   "label": "GIDS",
+   "source": "\\bGIDS\\b",
+   "target": "GIDS"
+  },
+  {
+   "label": "TSF OS",
+   "source": "\\bTSF OS\\b",
+   "target": "TSF OS"
+  },
+  {
+   "label": "PEEPMASTER",
+   "source": "\\bPEEPMASTER\\b",
+   "target": "PEEPMASTER"
+  },
+  {
+   "label": "COFEFE",
+   "source": "\\bCOFEFE\\b",
+   "target": "COFEFE"
+  },
+  {
+   "label": "Croaka-Cola",
+   "source": "\\bCroaka-Cola\\b",
+   "target": "Croaka-Cola"
+  },
+  {
+   "label": "BETA-BASH",
+   "source": "\\bBETA-BASH\\b",
+   "target": "BETA-BASH"
+  }
+ ],
+ "dev_ids": [],
+ "skip_name_ids": [],
+ "placeholder_exceptions": [
+  42,
+  67,
+  649,
+  1387,
+  1903,
+  2043,
+  2044,
+  2810,
+  3390,
+  3787,
+  3941,
+  3947,
+  3966,
+  3967,
+  4445,
+  4470,
+  4471,
+  4472,
+  4505,
+  4506,
+  4507,
+  4510,
+  10596,
+  10774,
+  10775,
+  10780,
+  10783,
+  10864,
+  10869,
+  10871,
+  10873,
+  10874
+ ],
+ "ndiv_076_rules": true,
+ "chunk_targets": {},
+ "translation_version": "v1.0.1"
+}

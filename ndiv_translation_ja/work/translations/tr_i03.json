@@ -1,0 +1,975 @@
+{
+ "batch": "i03",
+ "entries": [
+  {
+   "i": 1427,
+   "msgid": "\nCPU process %.1f  physics %.1f ms   GPU %.1f ms   draws %d  objects %d",
+   "translation": "\nCPU process %.1f  physics %.1f ms   GPU %.1f ms   draws %d  objects %d"
+  },
+  {
+   "i": 1428,
+   "msgid": "\nGRAPHICS %s",
+   "translation": "\nGRAPHICS %s"
+  },
+  {
+   "i": 1429,
+   "msgid": "T+%d:%02d  %s\nFREE CAMERA  WASD move  E/Q up/down  mouse look  wheel zoom  Shift fast  F6 off",
+   "translation": "T+%d:%02d  %s\nフリーカメラ  WASD 移動  E/Q 上下  マウス 視点  ホイール ズーム  Shift 高速  F6 終了"
+  },
+  {
+   "i": 1430,
+   "msgid": "front flights: far TSF LOD",
+   "translation": "前線小隊：遠方 TSF LOD"
+  },
+  {
+   "i": 1431,
+   "msgid": "\"Hotaru Flight. Flight leader, First Lieutenant Ayane Tachibana: promoted posthumously to Captain.\"",
+   "translation": "「Hotaru 小隊。小隊長、Ayane Tachibana 中尉。戦死により大尉へ特進。」"
+  },
+  {
+   "i": 1432,
+   "msgid": "\"The following seven cadets are promoted posthumously to Second Lieutenant.\"",
+   "translation": "「以下の七名の候補生は、戦死により少尉へ特進する。」"
+  },
+  {
+   "i": 1433,
+   "msgid": "\"Second Lieutenant Hinata Asakura.\"",
+   "translation": "「Hinata Asakura 少尉。」"
+  },
+  {
+   "i": 1434,
+   "msgid": "\"Second Lieutenant Shun Ogata.\"",
+   "translation": "「Shun Ogata 少尉。」"
+  },
+  {
+   "i": 1435,
+   "msgid": "\"Second Lieutenant Haruto Iwasaki.\"",
+   "translation": "「Haruto Iwasaki 少尉。」"
+  },
+  {
+   "i": 1436,
+   "msgid": "\"Second Lieutenant Daichi Fujimura.\"",
+   "translation": "「Daichi Fujimura 少尉。」"
+  },
+  {
+   "i": 1437,
+   "msgid": "\"Second Lieutenant Kaede Morishita.\"",
+   "translation": "「Kaede Morishita 少尉。」"
+  },
+  {
+   "i": 1438,
+   "msgid": "\"Second Lieutenant Rin Kurosawa.\"",
+   "translation": "「Rin Kurosawa 少尉。」"
+  },
+  {
+   "i": 1439,
+   "msgid": "\"Second Lieutenant Yuma Kirishima.\"",
+   "translation": "「Yuma Kirishima 少尉。」"
+  },
+  {
+   "i": 1440,
+   "msgid": "\"They were given their orders. They held their ground, and not one of them fell back.\"",
+   "translation": "「命を受け、持ち場を守り抜いた。後退した者は一人もいない。」"
+  },
+  {
+   "i": 1441,
+   "msgid": "\"They paid for that duty with their lives.\"",
+   "translation": "「その務めを、命と引き換えに果たした。」"
+  },
+  {
+   "i": 1442,
+   "msgid": "\"...In war, no death is in vain.\"",
+   "translation": "「……戦争に、無駄な死はない。」"
+  },
+  {
+   "i": 1443,
+   "msgid": "HOTARU-1",
+   "translation": "HOTARU-1"
+  },
+  {
+   "i": 1444,
+   "msgid": "CAPT. AYANE TACHIBANA",
+   "translation": "Ayane Tachibana 大尉"
+  },
+  {
+   "i": 1445,
+   "msgid": "HOTARU-2",
+   "translation": "HOTARU-2"
+  },
+  {
+   "i": 1446,
+   "msgid": "2LT. KAEDE MORISHITA",
+   "translation": "Kaede Morishita 少尉"
+  },
+  {
+   "i": 1447,
+   "msgid": "HOTARU-3",
+   "translation": "HOTARU-3"
+  },
+  {
+   "i": 1448,
+   "msgid": "2LT. SHUN OGATA",
+   "translation": "Shun Ogata 少尉"
+  },
+  {
+   "i": 1449,
+   "msgid": "HOTARU-4",
+   "translation": "HOTARU-4"
+  },
+  {
+   "i": 1450,
+   "msgid": "2LT. YUMA KIRISHIMA",
+   "translation": "Yuma Kirishima 少尉"
+  },
+  {
+   "i": 1451,
+   "msgid": "HOTARU-5",
+   "translation": "HOTARU-5"
+  },
+  {
+   "i": 1452,
+   "msgid": "2LT. RIN KUROSAWA",
+   "translation": "Rin Kurosawa 少尉"
+  },
+  {
+   "i": 1453,
+   "msgid": "HOTARU-6",
+   "translation": "HOTARU-6"
+  },
+  {
+   "i": 1454,
+   "msgid": "2LT. HARUTO IWASAKI",
+   "translation": "Haruto Iwasaki 少尉"
+  },
+  {
+   "i": 1455,
+   "msgid": "HOTARU-7",
+   "translation": "HOTARU-7"
+  },
+  {
+   "i": 1456,
+   "msgid": "2LT. DAICHI FUJIMURA",
+   "translation": "Daichi Fujimura 少尉"
+  },
+  {
+   "i": 1457,
+   "msgid": "HOTARU-8",
+   "translation": "HOTARU-8"
+  },
+  {
+   "i": 1458,
+   "msgid": "2LT. HINATA ASAKURA",
+   "translation": "Hinata Asakura 少尉"
+  },
+  {
+   "i": 1459,
+   "msgid": "HOTARU FLIGHT   ホタル小隊",
+   "translation": "ホタル小隊"
+  },
+  {
+   "i": 1460,
+   "msgid": "THE KAMIYAMA DEPOT AND THE NISHI-SAWA, KITAYAMA VALLEY",
+   "translation": "Kamiyama 補給所と Kitayama 渓谷の NISHI-SAWA"
+  },
+  {
+   "i": 1461,
+   "msgid": "KILLED IN ACTION - PROMOTED POSTHUMOUSLY",
+   "translation": "戦死 —— 死後特進"
+  },
+  {
+   "i": 1462,
+   "msgid": "NEVER DIE IN VAIN",
+   "translation": "NEVER DIE IN VAIN"
+  },
+  {
+   "i": 1463,
+   "msgid": "drill/Attention",
+   "translation": "drill/Attention"
+  },
+  {
+   "i": 1464,
+   "msgid": "drill/Salute",
+   "translation": "drill/Salute"
+  },
+  {
+   "i": 1465,
+   "msgid": "POTATO",
+   "translation": "POTATO"
+  },
+  {
+   "i": 1466,
+   "msgid": "for very weak PCs (integrated graphics, old CPUs): ~480x270, the least of everything, the CPU's visual work cut furthest; the same fight",
+   "translation": "ごく弱い PC（内蔵グラフィックス、旧世代 CPU）向け：約 480x270、あらゆる要素を最小限に抑え、CPU の映像処理を最大限削減。戦闘は同じ。"
+  },
+  {
+   "i": 1467,
+   "msgid": "LOW",
+   "translation": "低"
+  },
+  {
+   "i": 1468,
+   "msgid": "for weaker PCs and older laptops: 640x360, less of everything, the lightest CPU effects",
+   "translation": "弱めの PC や古いノート PC 向け：640x360、各要素を軽減し、CPU 処理の最も軽いエフェクト。"
+  },
+  {
+   "i": 1469,
+   "msgid": "RETRO",
+   "translation": "レトロ"
+  },
+  {
+   "i": 1470,
+   "msgid": "SHARP",
+   "translation": "シャープ"
+  },
+  {
+   "i": 1471,
+   "msgid": "2/3 res, MSAA 2x + SMAA, more detail at range",
+   "translation": "2/3 解像度、MSAA 2x + SMAA、遠景のディテールを増加"
+  },
+  {
+   "i": 1472,
+   "msgid": "NATIVE",
+   "translation": "ネイティブ"
+  },
+  {
+   "i": 1473,
+   "msgid": "full res, MSAA 4x, the most detail (close-up animation the furthest out)",
+   "translation": "フル解像度、MSAA 4x、ディテール最大（近接アニメーションの表示距離も最大）"
+  },
+  {
+   "i": 1474,
+   "msgid": "RENDER RESOLUTION",
+   "translation": "描画解像度"
+  },
+  {
+   "i": 1475,
+   "msgid": "The world view's resolution: the biggest GPU cost. The pixel modes keep the hard-pixel retro look. FSR 2 QUALITY: drawn at 2/3 and rebuilt to the window's size over several frames: steady thin lines, does its own anti-aliasing (ANTI-ALIASING set aside), but trails and grain on moving BETA and no faster than FULL WINDOW here (the upscale costs about what it saves). FSR 1: drawn at 2/3 and sharpened up to the window: SHARP's cost, crisper, edges a little harder.",
+   "translation": "ワールドビューの解像度。GPU 負荷が最も大きい設定。ピクセル系モードは硬いピクセル感のあるレトロな見た目を保つ。FSR 2 QUALITY：2/3 で描画し、数フレームかけてウィンドウサイズへ再構築する。細い線が安定し、独自のアンチエイリアス処理も行う（ANTI-ALIASING の設定は無効になる）が、動く BETA に残像と粒状感が出て、ここではフルウィンドウより速くならない（アップスケールのコストが節約分とほぼ同じ）。FSR 1：2/3 で描画しウィンドウまでシャープ化する。SHARP と同じコストで、よりくっきりし、エッジはやや硬くなる。"
+  },
+  {
+   "i": 1476,
+   "msgid": "~480x270 PIXELS",
+   "translation": "~480x270 ピクセル"
+  },
+  {
+   "i": 1477,
+   "msgid": "640x360 PIXELS",
+   "translation": "640x360 ピクセル"
+  },
+  {
+   "i": 1478,
+   "msgid": "854x480 PIXELS",
+   "translation": "854x480 ピクセル"
+  },
+  {
+   "i": 1479,
+   "msgid": "2/3 WINDOW",
+   "translation": "2/3 ウィンドウ"
+  },
+  {
+   "i": 1480,
+   "msgid": "FULL WINDOW",
+   "translation": "フルウィンドウ"
+  },
+  {
+   "i": 1481,
+   "msgid": "FSR 1 (2/3, SHARPENED)",
+   "translation": "FSR 1（2/3、シャープ化）"
+  },
+  {
+   "i": 1482,
+   "msgid": "FSR 2 QUALITY (2/3)",
+   "translation": "FSR 2 QUALITY（2/3）"
+  },
+  {
+   "i": 1483,
+   "msgid": "ANTI-ALIASING",
+   "translation": "アンチエイリアス"
+  },
+  {
+   "i": 1484,
+   "msgid": "Smooths jagged edges. MSAA costs GPU (4x the most) and only smooths the edges of shapes; FXAA is nearly free but softer; SMAA is nearly free and sharper than FXAA; MSAA 2X + SMAA (SHARP's): MSAA on the shapes' edges, SMAA on what it misses (wires, thin rails), at next to no extra cost. TAA blends over several frames: steady when still, but soft, and the BETA smear when they or you move fast. The cockpit keeps MSAA 2x with SMAA and TAA.",
+   "translation": "ギザギザしたエッジを滑らかにする。MSAA は GPU を消費し（4x が最も重い）、図形のエッジしか滑らかにしない。FXAA はほぼ無料だがややぼやける。SMAA はほぼ無料で FXAA よりくっきりする。MSAA 2X + SMAA（SHARP の設定）：図形のエッジには MSAA、取りこぼした部分（ワイヤーや細いレール）には SMAA を適用し、追加コストはほとんどない。TAA は数フレームかけて合成するため、静止時は安定するが柔らかくなり、BETA や自機が速く動くと残像が出る。コックピットでは TAA でも MSAA 2x と SMAA を併用する。"
+  },
+  {
+   "i": 1485,
+   "msgid": "FXAA",
+   "translation": "FXAA"
+  },
+  {
+   "i": 1486,
+   "msgid": "MSAA 2X",
+   "translation": "MSAA 2X"
+  },
+  {
+   "i": 1487,
+   "msgid": "MSAA 4X",
+   "translation": "MSAA 4X"
+  },
+  {
+   "i": 1488,
+   "msgid": "SMAA",
+   "translation": "SMAA"
+  },
+  {
+   "i": 1489,
+   "msgid": "MSAA 2X + SMAA",
+   "translation": "MSAA 2X + SMAA"
+  },
+  {
+   "i": 1490,
+   "msgid": "TAA",
+   "translation": "TAA"
+  },
+  {
+   "i": 1491,
+   "msgid": "SHADOWS",
+   "translation": "影"
+  },
+  {
+   "i": 1492,
+   "msgid": "Sun shadows from the machines. Costs GPU and draw calls; OFF is the original look.",
+   "translation": "機体による太陽の影。GPU とドローコールを消費する。オフは元の見た目。"
+  },
+  {
+   "i": 1493,
+   "msgid": "LOW (150 M)",
+   "translation": "低（150 M）"
+  },
+  {
+   "i": 1494,
+   "msgid": "HIGH (500 M)",
+   "translation": "高（500 M）"
+  },
+  {
+   "i": 1495,
+   "msgid": "VIEW DISTANCE",
+   "translation": "描画距離"
+  },
+  {
+   "i": 1496,
+   "msgid": "How far the world is drawn (distance fog hides the edge). Shorter saves GPU on big vistas; every BETA is still there.",
+   "translation": "世界を描画する距離（距離フォグが端を隠す）。短くすると広大な景色での GPU 負荷を抑えられる。BETA はすべてそのまま存在する。"
+  },
+  {
+   "i": 1497,
+   "msgid": "8 KM",
+   "translation": "8 KM"
+  },
+  {
+   "i": 1498,
+   "msgid": "14 KM",
+   "translation": "14 KM"
+  },
+  {
+   "i": 1499,
+   "msgid": "24 KM",
+   "translation": "24 KM"
+  },
+  {
+   "i": 1500,
+   "msgid": "MODEL DETAIL",
+   "translation": "モデルディテール"
+  },
+  {
+   "i": 1501,
+   "msgid": "How far TSFs and BETA keep their full meshes before simpler ones. Further costs GPU (triangles). SHORT up: the TSFs, their guns and shields lit per pixel (smooth, no triangles showing); STANDARD up: the army's vehicles and the props too. SHORTEST: lit per vertex, the cheapest.",
+   "translation": "TSF と BETA が簡略モデルに切り替わる前に、フルメッシュを保つ距離。遠くするほど GPU 負荷（三角形数）が増える。短 以上：TSF とその火砲・シールドをピクセル単位でライティング（滑らかで三角形感が出ない）。標準 以上：軍用車両と小道具も同様。最短：頂点単位のライティングで最も軽い。"
+  },
+  {
+   "i": 1502,
+   "msgid": "SHORTEST",
+   "translation": "最短"
+  },
+  {
+   "i": 1503,
+   "msgid": "SHORT",
+   "translation": "短"
+  },
+  {
+   "i": 1504,
+   "msgid": "STANDARD",
+   "translation": "標準"
+  },
+  {
+   "i": 1505,
+   "msgid": "FAR",
+   "translation": "遠"
+  },
+  {
+   "i": 1506,
+   "msgid": "FARTHEST",
+   "translation": "最遠"
+  },
+  {
+   "i": 1507,
+   "msgid": "SWARM ZOOM DETAIL",
+   "translation": "ズーム時の群れディテール"
+  },
+  {
+   "i": 1508,
+   "msgid": "Extra BETA detail inside the optical zoom inset (Z): walking meshes far off. Costs GPU while zoomed.",
+   "translation": "光学ズームのインセット（Z）内で BETA のディテールを追加：遠方の歩行メッシュを描画。ズーム中のみ GPU を消費。"
+  },
+  {
+   "i": 1510,
+   "msgid": "BUILDING DETAIL",
+   "translation": "建物ディテール"
+  },
+  {
+   "i": 1511,
+   "msgid": "How far facades keep their windows, signs and wear. Costs GPU in towns.",
+   "translation": "建物の外壁が窓、看板、汚れを保つ距離。街中で GPU を消費。"
+  },
+  {
+   "i": 1512,
+   "msgid": "SHORTEST (160 M)",
+   "translation": "最短（160 M）"
+  },
+  {
+   "i": 1513,
+   "msgid": "SHORT (260 M)",
+   "translation": "短（260 M）"
+  },
+  {
+   "i": 1514,
+   "msgid": "STANDARD (520 M)",
+   "translation": "標準（520 M）"
+  },
+  {
+   "i": 1515,
+   "msgid": "FAR (900 M)",
+   "translation": "遠（900 M）"
+  },
+  {
+   "i": 1516,
+   "msgid": "GORE & DEBRIS",
+   "translation": "流血・破片"
+  },
+  {
+   "i": 1517,
+   "msgid": "Chunks, blood and ichor from kills and hits. Fewer: less GPU in big fights.",
+   "translation": "撃破や被弾で飛び散る肉片、血、体液。少なくすると大規模戦闘での GPU 負荷を軽減。"
+  },
+  {
+   "i": 1518,
+   "msgid": "LOWEST",
+   "translation": "最低"
+  },
+  {
+   "i": 1519,
+   "msgid": "MINIMAL",
+   "translation": "最小"
+  },
+  {
+   "i": 1520,
+   "msgid": "REDUCED",
+   "translation": "軽減"
+  },
+  {
+   "i": 1521,
+   "msgid": "FULL",
+   "translation": "フル"
+  },
+  {
+   "i": 1522,
+   "msgid": "PARTICLES",
+   "translation": "パーティクル"
+  },
+  {
+   "i": 1523,
+   "msgid": "Sparks, dirt, scraps, BETA dust, chaff glitter. Fewer: less overdraw. Chaff blocks beams the same.",
+   "translation": "火花、土砂、破片、BETA の塵、チャフのきらめき。少なくするとオーバードローを軽減。チャフが光線を遮る効果は同じ。"
+  },
+  {
+   "i": 1524,
+   "msgid": "CROWD DENSITY",
+   "translation": "群衆密度"
+  },
+  {
+   "i": 1525,
+   "msgid": "Civilian figures drawn in refugee missions (the same people, fewer figures). Applies next mission.",
+   "translation": "避難民任務で描画する民間人の人数（人々は同じで、表示する人物のみ削減）。次の任務から適用。"
+  },
+  {
+   "i": 1526,
+   "msgid": "QUARTER",
+   "translation": "1/4"
+  },
+  {
+   "i": 1527,
+   "msgid": "HALF",
+   "translation": "1/2"
+  },
+  {
+   "i": 1528,
+   "msgid": "VEGETATION",
+   "translation": "植生"
+  },
+  {
+   "i": 1529,
+   "msgid": "How far trees are drawn (and, with GROUND PAINTERLY, how far ahead its grass and bushes reach). Trees still stop rounds at any range. 1.4 KM (POTATO) also leaves out GROUND DETAIL's scatter and the GRASS (looks only).",
+   "translation": "木を描画する距離（地面をペインターリー調にした場合は、その草と茂みがどこまで届くかも決まる）。木は距離に関係なく弾を止める。1.4 KM（POTATO）では地面ディテールの散布物と草も省略される（見た目のみ）。"
+  },
+  {
+   "i": 1530,
+   "msgid": "1.4 KM (NO SCATTER)",
+   "translation": "1.4 KM（散布なし）"
+  },
+  {
+   "i": 1531,
+   "msgid": "2 KM",
+   "translation": "2 KM"
+  },
+  {
+   "i": 1532,
+   "msgid": "2.6 KM",
+   "translation": "2.6 KM"
+  },
+  {
+   "i": 1533,
+   "msgid": "3.5 KM",
+   "translation": "3.5 KM"
+  },
+  {
+   "i": 1534,
+   "msgid": "COCKPIT SCREENS",
+   "translation": "コックピット画面"
+  },
+  {
+   "i": 1535,
+   "msgid": "The side and chin sensor screens' resolution and refresh: three extra views, GPU.",
+   "translation": "側面と下面のセンサー画面の解像度と更新頻度。追加で 3 つのビューを描画するため GPU を消費。"
+  },
+  {
+   "i": 1536,
+   "msgid": "LOWEST (10 HZ)",
+   "translation": "最低（10 HZ）"
+  },
+  {
+   "i": 1537,
+   "msgid": "LOW (20 HZ)",
+   "translation": "低（20 HZ）"
+  },
+  {
+   "i": 1538,
+   "msgid": "MAX",
+   "translation": "最大"
+  },
+  {
+   "i": 1539,
+   "msgid": "SKY / WEATHER FX",
+   "translation": "空/天候エフェクト"
+  },
+  {
+   "i": 1540,
+   "msgid": "LOW: the original plain sky. MEDIUM: drifting clouds and their shadows, war smoke, a colour grade per weather, glow, rain on the screens, puddles, lightning, ash at the front. HIGH: more cloud layers, more ash. Small GPU cost.",
+   "translation": "低：元の簡素な空。中：流れる雲とその影、戦争の煙、天候ごとのカラーグレーディング、グロー、画面にかかる雨、水たまり、稲妻、前線の灰。高：雲の層を増やし、灰も増加。GPU 負荷は小さい。"
+  },
+  {
+   "i": 1541,
+   "msgid": "MEDIUM",
+   "translation": "中"
+  },
+  {
+   "i": 1542,
+   "msgid": "With SKY / WEATHER FX MEDIUM or HIGH. HIGH: volumetric cumulus, lit toward the sun (bright tops, darker bases, a silver lining round the sun), drifting with the wind over their own shadows; a heavy lumpy deck in grey weather; high cirrus; the sun hidden by the clouds that cross it. GPU only (drawn at half resolution), no CPU. STANDARD: the painted sky as before.",
+   "translation": "空/天候エフェクトが「中」または「高」のとき有効。「高」：太陽の方向から照らされるボリューメトリック積雲（明るい雲頂、暗い底面、太陽の周りの銀色の縁取り）が風に流れて自らの影を落とす。曇天時は重くむらのある雲層、高い位置の巻雲、太陽を横切る雲による日射遮蔽。GPU のみ使用（半分の解像度で描画）、CPU 負荷なし。「標準」：従来の描き込み空。"
+  },
+  {
+   "i": 1543,
+   "msgid": "BETA CLARITY",
+   "translation": "BETA の視認性"
+  },
+  {
+   "i": 1544,
+   "msgid": "Helps the BETA stand out from the ground and the air: darker living BETA, a soft contact shadow under the big ones (Grappler, Destroyer, Fort-class), under a grey sky a low sun direction behind the cloud (a lit and a shaded side) and a thinner ground haze, big cloud shadows drifting over the land (SKY / WEATHER FX MEDIUM or HIGH), darker smoother wet sand by the sea. No shadow maps; next to no cost. OFF: as before.",
+   "translation": "BETA を地面や空気から際立たせる：生きた BETA をより暗く、大型種（突撃級、要撃級、要塞級）の下に柔らかな接地影を落とす。曇天時は雲の背後から低い方向の太陽光（明部と陰部を作る）と薄い地表のもや、大地を流れる大きな雲影（空/天候エフェクトが「中」以上）、海沿いの濡れた砂をより暗く滑らかにする。シャドウマップなし、コストはほとんどない。オフ：従来どおり。"
+  },
+  {
+   "i": 1545,
+   "msgid": "LIGHT SHAFTS",
+   "translation": "光の筋"
+  },
+  {
+   "i": 1546,
+   "msgid": "Under a grey sky, a few faint beams of light falling through breaks in the cloud onto the land and the sea, slanting with the sun and drifting with the clouds. Small GPU cost. OFF: none.",
+   "translation": "曇天時、雲の切れ間から陸と海へ差し込む淡い光の筋。太陽の角度に沿って傾き、雲とともに流れる。GPU 負荷は小さい。オフ：なし。"
+  },
+  {
+   "i": 1547,
+   "msgid": "Screen-space ambient occlusion and bounce light (SSAO + SSIL): soft shade where things meet the ground and each other (under the machines, in the trenches, round the buildings), and a little of the lit ground's colour bounced back up onto them. GPU only, no CPU. OFF: as before.",
+   "translation": "スクリーンスペースのアンビエントオクルージョンと間接光（SSAO + SSIL）：物が地面や互いに接する場所（機体の下、塹壕の中、建物の周り）に柔らかな陰影を落とし、照らされた地面の色を少量上方へ反射させる。GPU のみ使用、CPU 負荷なし。オフ：従来どおり。"
+  },
+  {
+   "i": 1548,
+   "msgid": "VOLUMETRIC HAZE",
+   "translation": "ボリューメトリックヘイズ"
+  },
+  {
+   "i": 1549,
+   "msgid": "A thin lit haze in the air near you: the sun glows through it, and muzzle flashes, blasts, flares and the laser kills light the dust and smoke around them (thicker at the front and in bad weather). GPU only, no CPU. OFF (every preset): the plain distance fog alone.",
+   "translation": "近くの空気に漂う薄い光るもや：太陽がその中で光り、砲口閃光、爆発、フレア、レーザーによる撃破が周囲の塵や煙を照らす（前線や悪天候では濃くなる）。GPU のみ使用、CPU 負荷なし。オフ（全プリセット）：従来の距離フォグのみ。"
+  },
+  {
+   "i": 1550,
+   "msgid": "HEAT HAZE",
+   "translation": "陽炎"
+  },
+  {
+   "i": 1551,
+   "msgid": "The air shimmering behind the jump units' plumes while they fire (every machine) and for a moment round a Laser-class's beam: a faint refraction of what's behind. GPU only, no CPU. OFF: none.",
+   "translation": "跳躍ユニットの噴射炎の後ろで空気が揺らぐ（全機体、噴射中）、また光線級のビームの周囲でも一瞬揺らぐ：背後がわずかに屈折して見える。GPU のみ使用、CPU 負荷なし。オフ：なし。"
+  },
+  {
+   "i": 1552,
+   "msgid": "LIT GROUND",
+   "translation": "地面のライティング"
+  },
+  {
+   "i": 1553,
+   "msgid": "The painted ground drawn through the engine's lighting (GROUND PAINTERLY): CONTACT SHADING's soft shade reaches it round the machines' and the BETA's feet and under walls, blasts and muzzle flashes light it, and SHADOWS fall on it. Same colours. GPU only. OFF: the ground lit by its own shader, as before.",
+   "translation": "描き込み地面をエンジンのライティング経由で描画する（GROUND PAINTERLY）。機体や BETA の足元、壁の下に CONTACT SHADING の柔らかな陰影が及び、爆発や砲口閃光が地面を照らし、影が落ちる。色味は同じ。GPU のみ使用。オフ：従来どおり地面自身のシェーダーでライティング。"
+  },
+  {
+   "i": 1554,
+   "msgid": "EFFECTS & ANIMATION (CPU)",
+   "translation": "エフェクトとアニメーション（CPU）"
+  },
+  {
+   "i": 1555,
+   "msgid": "The CPU spent on what you see and hear, never on what happens: how often and how far out the BETA's close-up animations (reaching, biting, idling, a herd's walk) are updated, how small a far TSF must be on screen before it's animated less often, and how many explosions, sounds and hull thumps play at once. LOW frees CPU in big fights on weaker PCs; POTATO goes further (the HUD's gauges and the radio box redrawn less often, the tank crews' idle motions, fewer BETA ground shadows, gore lying half as long). The fight itself (every BETA, hit and decision) is identical at every setting.",
+   "translation": "見た目と音に使う CPU 処理であり、戦闘の結果には一切影響しない：BETA の近接アニメーション（手を伸ばす、噛みつく、待機、群れの歩行）を更新する頻度と距離、遠くの TSF が画面内でどれだけ小さくなったら更新頻度を下げるか、同時に再生する爆発・効果音・機体の衝撃音の数。低 は弱い PC での大規模戦闘時に CPU を解放する。POTATO はさらに踏み込み、HUD のゲージや無線ボックスの再描画頻度を下げ、戦車兵の待機モーションを省略し、BETA の接地影を減らし、流血の残存時間を半分にする。戦闘そのもの（すべての BETA、命中、判断）はどの設定でも同一。"
+  },
+  {
+   "i": 1556,
+   "msgid": "TSF ANIMATION RANGE (CPU)",
+   "translation": "TSF アニメーション距離（CPU）"
+  },
+  {
+   "i": 1557,
+   "msgid": "How near another TSF must be before its limbs are animated every frame. NEAR: every frame inside about 60 m, then every 2nd, 3rd, 4th and 8th frame as it gets further off (a little steppy on machines in the middle distance): about a quarter less CPU spent animating TSFs, most in a fight with many of them. FAR: every frame out to about 170 m, smoother, more CPU. (Distances at 1440p; EFFECTS & ANIMATION scales them.) Looks only: the machines fly and fight the same. NATIVE sets FAR, the other presets NEAR.",
+   "translation": "別の TSF がどれだけ近ければ四肢を毎フレームアニメーションするか。近：約 60 m 以内は毎フレーム、離れるにつれて 2、3、4、8 フレームごとに更新（中距離の機体はややカクつく）。TSF アニメーションの CPU 負荷を約 4 分の 1 削減でき、特に多数の機体が戦う場合に効果が大きい。遠：約 170 m まで毎フレーム更新し、滑らかだが CPU 負荷は増える。（距離は 1440p 時。エフェクトとアニメーション の設定で変動する。）見た目のみの設定で、機体の飛行や戦闘は同じ。ネイティブ では 遠、その他のプリセットでは 近 になる。"
+  },
+  {
+   "i": 1558,
+   "msgid": "NEAR",
+   "translation": "近"
+  },
+  {
+   "i": 1559,
+   "msgid": "VSYNC",
+   "translation": "VSYNC"
+  },
+  {
+   "i": 1560,
+   "msgid": "Locks to the monitor's refresh: no tearing, a little more input latency. ADAPTIVE: locked while the game keeps up, but a frame that runs a little long is shown at once (a brief tear) instead of waiting a whole refresh: no drops from 60 straight to 30-40.",
+   "translation": "モニターのリフレッシュレートに同期する：ティアリングなし、入力遅延はやや増加。アダプティブ：ゲームが追いついている間は同期し、わずかに長引いたフレームは 1 リフレッシュ待たずに即座に表示する（一瞬のティアリング）。60 から 30～40 へ急落することはない。"
+  },
+  {
+   "i": 1561,
+   "msgid": "ADAPTIVE",
+   "translation": "アダプティブ"
+  },
+  {
+   "i": 1562,
+   "msgid": "FPS CAP",
+   "translation": "FPS 上限"
+  },
+  {
+   "i": 1563,
+   "msgid": "Highest frame rate. Lower saves power and heat; UNLIMITED for the least latency.",
+   "translation": "フレームレートの上限。低くすると電力と発熱を抑えられる。無制限にすると最も遅延が少ない。"
+  },
+  {
+   "i": 1564,
+   "msgid": "UNLIMITED",
+   "translation": "無制限"
+  },
+  {
+   "i": 1565,
+   "msgid": "WINDOW MODE",
+   "translation": "ウィンドウモード"
+  },
+  {
+   "i": 1566,
+   "msgid": "Windowed, borderless (fills the screen) or exclusive fullscreen (can be a little faster).",
+   "translation": "ウィンドウ、ボーダーレス（画面全体を占有）、排他フルスクリーン（やや高速になる場合がある）。"
+  },
+  {
+   "i": 1567,
+   "msgid": "WINDOWED",
+   "translation": "ウィンドウ"
+  },
+  {
+   "i": 1568,
+   "msgid": "BORDERLESS",
+   "translation": "ボーダーレス"
+  },
+  {
+   "i": 1569,
+   "msgid": "FULLSCREEN",
+   "translation": "フルスクリーン"
+  },
+  {
+   "i": 1570,
+   "msgid": "COCKPIT FOV",
+   "translation": "コックピット FOV"
+  },
+  {
+   "i": 1571,
+   "msgid": "The pilot's field of view in the cockpit (the sensor pictures are the same).",
+   "translation": "コックピット内でのパイロットの視野（センサー映像は同じ）。"
+  },
+  {
+   "i": 1572,
+   "msgid": "74 (DEFAULT)",
+   "translation": "74（デフォルト）"
+  },
+  {
+   "i": 1573,
+   "msgid": "SCREEN LOOK",
+   "translation": "画面の見た目"
+  },
+  {
+   "i": 1574,
+   "msgid": "How the cockpit's display panels (and the zoom inset) show the sensor picture. CURRENT is the original greyed picture; the rest show it clear, with a touch of screen. No GPU difference.",
+   "translation": "コックピットの表示パネル（およびズームインセット）がセンサー映像をどう表示するか。従来は元の灰色がかった映像、それ以外はクリアに表示し、画面らしい演出を少し加える。GPU 負荷は変わらない。"
+  },
+  {
+   "i": 1575,
+   "msgid": "CURRENT",
+   "translation": "従来"
+  },
+  {
+   "i": 1576,
+   "msgid": "CLEAR + SCANLINES",
+   "translation": "クリア + 走査線"
+  },
+  {
+   "i": 1577,
+   "msgid": "CLEAR + PIXEL GRID",
+   "translation": "クリア + ピクセルグリッド"
+  },
+  {
+   "i": 1578,
+   "msgid": "CLEAR + COOL BEZEL",
+   "translation": "クリア + クールベゼル"
+  },
+  {
+   "i": 1579,
+   "msgid": "CLEAR + GLASS",
+   "translation": "クリア + ガラス"
+  },
+  {
+   "i": 1580,
+   "msgid": "COCKPIT VIEW",
+   "translation": "コックピットビュー"
+  },
+  {
+   "i": 1581,
+   "msgid": "CLASSIC: the head sensor sees a fixed cone; side and chin sensors fill the rest at 20-30 Hz, and the screens stretch what none of them sees. NEW: the head sensor is fitted to your view every frame: nothing stretched or torn at the edges, and no extra sensor views to draw.",
+   "translation": "クラシック：頭部センサーは固定の円錐範囲を見て、側面と下面のセンサーが残りを 20～30 Hz で補い、画面はどのセンサーも捉えていない部分を引き延ばして表示する。新方式：頭部センサーを毎フレームの視界に合わせるため、端が引き延ばされたり破綻したりせず、追加のセンサー描画も不要。"
+  },
+  {
+   "i": 1582,
+   "msgid": "CLASSIC",
+   "translation": "クラシック"
+  },
+  {
+   "i": 1583,
+   "msgid": "COCKPIT LAYOUT",
+   "translation": "コックピットレイアウト"
+  },
+  {
+   "i": 1584,
+   "msgid": "CLASSIC: the armoured cockpit with its framed screens, consoles and walls. LORE: the Codex's control unit: the connect seat and its console arms in a sealed pod, the outside projected all round you with nothing framing it. Takes effect on the next sortie.",
+   "translation": "クラシック：枠付きスクリーン、コンソール、壁を備えた装甲コックピット。LORE：Codex の管制ユニット。密閉ポッド内の接続シートとコンソールアームで、外の光景が周囲 360 度に投影され、視界を遮る枠はない。次の出撃から有効。"
+  },
+  {
+   "i": 1585,
+   "msgid": "LORE",
+   "translation": "LORE"
+  },
+  {
+   "i": 1586,
+   "msgid": "LORE: TSF BODY (TRIAL)",
+   "translation": "LORE：TSF 機体（試験）"
+  },
+  {
+   "i": 1587,
+   "msgid": "COCKPIT MOTION",
+   "translation": "コックピットモーション"
+  },
+  {
+   "i": 1588,
+   "msgid": "How the pilot's head moves with the machine. SUBTLE: strafes and side kicks (A / D) ease the view over instead of jerking it, and NOE leans the view forward 3 degrees. FULL: the original sharp sideways response, and a 5 degree lean in NOE. The machine, its aim and the reticle are the same either way. No cost.",
+   "translation": "パイロットの頭が機体とともにどう動くか。控えめ：横移動やサイドキック（A / D）時に視点が急に跳ねず滑らかに移り、NOE では視点が前方へ 3 度傾く。フル：元の鋭い横方向の反応と、NOE 時の 5 度の傾き。機体、照準、レティクルはどちらも同じ。コストなし。"
+  },
+  {
+   "i": 1589,
+   "msgid": "SUBTLE",
+   "translation": "控えめ"
+  },
+  {
+   "i": 1590,
+   "msgid": "CAMERA SHAKE",
+   "translation": "カメラの揺れ"
+  },
+  {
+   "i": 1591,
+   "msgid": "Every shake and jolt of the view, cockpit and chase cameras alike: hits, landings, dashes, the guns, the hull shuddering low and fast. OFF: a steady view (the machine flies the same). No cost.",
+   "translation": "コックピットと追従カメラ双方の、視界の揺れや衝撃すべて：被弾、着地、ダッシュ、火砲、低空高速飛行時の機体の震え。オフ：安定した視界（機体の飛行は同じ）。コストなし。"
+  },
+  {
+   "i": 1592,
+   "msgid": "MOTION BLUR",
+   "translation": "モーションブラー"
+  },
+  {
+   "i": 1593,
+   "msgid": "The speed effects on the view: the air streaks and vapour rushing past, the field of view widening on boost, and the sensor pictures smearing (SPEED SMEAR sets how). OFF: a clear, steady picture at any speed. No cost.",
+   "translation": "視界に現れる速度演出：流れ去る空気の筋と蒸気、ブースト時の視野拡大、センサー映像の滲み（強さは速度の滲みで設定）。オフ：どんな速度でもクリアで安定した映像。コストなし。"
+  },
+  {
+   "i": 1594,
+   "msgid": "SPEED SMEAR",
+   "translation": "速度の滲み"
+  },
+  {
+   "i": 1595,
+   "msgid": "The sensor pictures smearing toward the edges at speed (and a colour split on boost). STRONG is the original, with the scanline tear. No GPU difference.",
+   "translation": "高速時にセンサー映像が画面端へ向かって滲む（ブースト時は色ずれも）。強 は元の設定で、走査線の乱れも付く。GPU 負荷は変わらない。"
+  },
+  {
+   "i": 1596,
+   "msgid": "STRONG",
+   "translation": "強"
+  },
+  {
+   "i": 1597,
+   "msgid": "SPEED FX",
+   "translation": "速度エフェクト"
+  },
+  {
+   "i": 1598,
+   "msgid": "Low and fast: grass, leaves and grit streaking past in the first metres over the ground, the hull shuddering, the chase view banking into turns and buffeting. OFF: none of that (the jump units' dust and spray and the machines' contact shadows stay: they tell you you're on the units). Next to no cost.",
+   "translation": "低空高速時：地面から最初の数メートルで草、葉、砂粒が流れ去り、機体が震え、追従視点が旋回に合わせて傾いて揺さぶられる。オフ：これらは全て無効（跳躍ユニットの土煙と水しぶき、機体の接地影は残る。跳躍ユニットを使っている実感を伝えるため）。コストはほとんどない。"
+  },
+  {
+   "i": 1599,
+   "msgid": "ANIME LOOK",
+   "translation": "アニメ調"
+  },
+  {
+   "i": 1600,
+   "msgid": "A test look: thin ink lines and softly banded light on the machines, vehicles, buildings and the cockpit (never the BETA, the ground or the HUD). LIGHT costs a little GPU; STRONG is heavier ink for comparing. OFF is the normal look.",
+   "translation": "試験的な見た目：機体、車両、建物、コックピットに細い輪郭線と柔らかな段階状の光を加える（BETA、地面、HUD には適用されない）。軽 は GPU 負荷が少し増える程度、強 は比較用に輪郭線を濃くした設定。オフ は通常の見た目。"
+  },
+  {
+   "i": 1601,
+   "msgid": "LIGHT",
+   "translation": "軽"
+  },
+  {
+   "i": 1602,
+   "msgid": "MISSION STYLE",
+   "translation": "任務のスタイル"
+  },
+  {
+   "i": 1603,
+   "msgid": "Retired: its pixel-art clutter, the little cone cedars and round bushes, is gone. The painterly layers replace it: GROUND, SKY STYLE, TREES, PROPS STYLE.",
+   "translation": "廃止：ピクセルアート風の装飾、小さな円錐形の杉や丸い茂みは削除された。代わりにペインターリー調の各レイヤー（地面、空のスタイル、木々、小道具のスタイル）を使用する。"
+  },
+  {
+   "i": 1604,
+   "msgid": "SKY STYLE",
+   "translation": "空のスタイル"
+  },
+  {
+   "i": 1605,
+   "msgid": "The sky and the far land (graphics layer 2). CLASSIC: the original. PAINTERLY: big painted cumulus lit on the sun's side and cool blue in the shade, a deeper blue overhead, a bank of cloud along the horizon (at SKY / WEATHER FX MEDIUM or HIGH), and three blue mountain ranges round the map, in a softer blue haze. AFTERNOON: the same under a low golden late-afternoon sun (long shadows, warm light, cool shade; fair weather). Small GPU cost.",
+   "translation": "空と遠景の大地（グラフィックレイヤー 2）。クラシック：元の見た目。ペインターリー：太陽側から照らされ日陰が涼やかな青になる大きな描き込み積雲、頭上はより深い青、地平線に沿う雲の帯（空/天候エフェクトが「中」以上の場合）、マップを囲む 3 つの青い山脈を柔らかな青い霞で描く。午後：同じ景色を低く金色に傾いた午後の太陽の下で描く（長い影、暖かな光、涼しい日陰、晴天）。GPU 負荷は小さい。"
+  },
+  {
+   "i": 1606,
+   "msgid": "PAINTERLY",
+   "translation": "ペインターリー"
+  },
+  {
+   "i": 1607,
+   "msgid": "PAINTERLY AFTERNOON",
+   "translation": "ペインターリー（午後）"
+  },
+  {
+   "i": 1608,
+   "msgid": "GRASS",
+   "translation": "草"
+  },
+  {
+   "i": 1609,
+   "msgid": "With GROUND PAINTERLY: 3D grass tufts, bushes and blades over the painted ground. OFF (default): the painted ground alone (no pop-in at speed).",
+   "translation": "GROUND PAINTERLY の場合：描き込み地面の上に 3D の草むら、茂み、草の葉を生やす。オフ（デフォルト）：描き込み地面のみ（高速移動時もポップインなし）。"
+  },
+  {
+   "i": 1610,
+   "msgid": "GROUND DETAIL",
+   "translation": "地面ディテール"
+  },
+  {
+   "i": 1611,
+   "msgid": "With GROUND PAINTERLY: something every few hundred metres so the land isn't empty: boulders (more on the hills), old fences, dry-stone walls, stumps and logs, roadside shrines and jizo, signposts, utility poles, a broken-down car, ruined walls. Each one dissolves in and out with distance (no pop-in). Looks only: nothing to collide with. Small GPU cost.",
+   "translation": "GROUND PAINTERLY の場合：大地が空っぽに見えないよう、数百メートルごとに何かを配置する：岩（丘には多め）、古い柵、石垣、切り株と丸太、道端の祠や地蔵、道標、電柱、壊れた車、崩れた壁。いずれも距離に応じてフェードイン・アウトする（ポップインなし）。見た目のみで、当たり判定はない。GPU 負荷は小さい。"
+  },
+  {
+   "i": 1612,
+   "msgid": "The look of the land itself (graphics layer 1). CLASSIC: the original. PAINTERLY: the same land repainted by hand: painted grass with straw tones, warm brown earth, soft brushwork and soft blends between them (no camo blotches, no pixel noise), an overgrown old country road. Paint only: the ground's shape and everything on it are the same. Next to no GPU cost.",
+   "translation": "大地そのものの見た目（グラフィックレイヤー 1）。クラシック：元の見た目。ペインターリー：同じ大地を手描きで塗り直したもの。藁色がかった描き込みの草、暖かな茶色の土、柔らかな筆致とそれらの間の滑らかな塗り分け（迷彩風のまだらやピクセルノイズなし）、草に覆われた古い田舎道。塗り替えのみで、地面の形状とその上のものはすべて同じ。GPU 負荷はほとんどない。"
+  },
+  {
+   "i": 1613,
+   "msgid": "TREES",
+   "translation": "木々"
+  },
+  {
+   "i": 1614,
+   "msgid": "The look of the trees (graphics). CLASSIC: the original. PAINTERLY: hand-painted cedars, broadleaf trees, pines and bamboo built from painted leafy cards, softly lit, swaying in the wind; far off each turns into one painted card in the same spot, and further still melts into the painted forest. Looks only: the same trees in the same places, stopping rounds the same. Small GPU cost.",
+   "translation": "木々の見た目（グラフィック）。クラシック：元の見た目。ペインターリー：描き込まれた葉のカードを組み合わせた手描き風の杉、広葉樹、松、竹。柔らかく照らされ、風に揺れる。遠くでは同じ位置で 1 枚の描き込みカードに切り替わり、さらに遠いと描き込まれた森へ溶け込む。見た目のみで、同じ場所に同じ木々があり、弾を止める効果も同じ。GPU 負荷は小さい。"
+  },
+  {
+   "i": 1615,
+   "msgid": "STREET TREES",
+   "translation": "街路樹"
+  },
+  {
+   "i": 1616,
+   "msgid": "The trees along a city's streets, close to (KUNIHARA's cities for now). DETAILED: full trees with every branch and leaf modelled, a few willows, cedars and red maples among them, simpler at range. LIGHT: the lighter trees with leaves on painted cards: far fewer triangles and about 150 MB less video memory. Looks only: the same trees in the same places. Next sortie. MODEL DETAIL on POTATO always stands the light ones.",
+   "translation": "街の通り沿いの近景の木々（今のところ KUNIHARA の都市のみ）。詳細：枝や葉までモデリングした完全な木々で、その中に柳、杉、紅葉が少し混じる。遠くでは簡略化。軽：葉を描き込みカードにした軽い木々で、三角形数は大幅に減り、ビデオメモリを約 150 MB 節約できる。見た目のみで、同じ場所に同じ木々がある。次の出撃から適用。POTATO ではモデルディテールの設定に関わらず常に軽量版になる。"
+  },
+  {
+   "i": 1617,
+   "msgid": "DETAILED",
+   "translation": "詳細"
+  },
+  {
+   "i": 1618,
+   "msgid": "ARMY & CIVILIAN MODELS",
+   "translation": "軍と民間のモデル"
+  },
+  {
+   "i": 1619,
+   "msgid": "The soldiers, vehicle crews, civilians, army vehicles, evacuation ferries and landing craft. LIGHT: the simpler models, about half the triangles or fewer. DETAILED: the newer ones. Looks only. Next sortie. MODEL DETAIL on LOW or POTATO always uses the light ones.",
+   "translation": "兵士、車両乗員、民間人、軍用車両、避難用フェリー、上陸艇。軽：簡略モデルで、三角形数は約半分以下。詳細：新しい方のモデル。見た目のみ。次の出撃から適用。低 または POTATO では、モデルディテールの設定に関わらず常に軽量版を使う。"
+  },
+  {
+   "i": 1620,
+   "msgid": "PROPS STYLE",
+   "translation": "小道具のスタイル"
+  },
+  {
+   "i": 1621,
+   "msgid": "Buildings and props (graphics layer 3). CLASSIC: the original. PAINTERLY: every house, barn, hangar, works, bridge, pylon, shrine and fence repainted from one hand-painted set (pale plaster, dark cedar, kawara and tin roofs, thatch, concrete, steel, vermilion shrine wood), soft warm sunlight and cool shade, and buildings fading smoothly between their levels of detail instead of popping. The same shapes; nothing else changes. Small GPU cost.",
+   "translation": "建物と小道具（グラフィックレイヤー 3）。クラシック：元の見た目。ペインターリー：家屋、納屋、ハンガー、工場、橋、鉄塔、祠、柵のすべてを、1 つの手描きセットから塗り直したもの（淡い漆喰、暗い杉材、瓦屋根とトタン屋根、茅葺き、コンクリート、鋼材、朱塗りの祠の木材）。柔らかな暖かい日差しと涼しい日陰を入れ、建物はポップインせず LOD 間を滑らかにフェードする。形状は同じで、それ以外は何も変わらない。GPU 負荷は小さい。"
+  }
+ ]
+}

@@ -1,117 +1,80 @@
-name: Localise (reusable)
+name: Localise
 
-# Called from the localisations repo (see examples/caller-localise.yml).
-# plan -> one translate job per language (matrix) -> each language opens/updates its own PR.
+# Push a new POT to pot/ndiv-<game-version>.pot (for example pot/ndiv-0.7.7.pot) on main.
+# The workflow plans every ndiv_translation_* workspace in this repository, runs one
+# translation job per language with pending entries, and opens/updates one pull request
+# per language (branch loc/<lang>/<game-version>) with the updated workspace and the
+# rendered catalogue under ndiv_translation_<lang>/dist/.
+#
+# Repository secrets (this repo):
+#   LLM_API_KEY  - API key for the OpenAI-compatible endpoint
+#   LLM_MODEL    - model name
+#   LLM_BASE_URL - base URL (default https://api.openai.com/v1)
+#
+# Only languages that have a workspace folder here are processed. Japanese (ja) is the
+# only workspace at the moment.
 
 on:
-  workflow_call:
+  push:
+    branches:
+      - main
+    paths:
+      - "pot/*.pot"
+  workflow_dispatch:
     inputs:
       pot_path:
-        description: "POT file in the caller repo, e.g. pot/ndiv-0.7.7.pot. Empty = latest changed pot/*.pot."
+        description: "POT file under pot/ (empty = latest changed pot/*.pot)"
         type: string
         default: ""
       pot_version:
-        description: "Game version label. Empty = derived from the POT file name."
+        description: "Game version (empty = from the POT file name, e.g. ndiv-0.7.7.pot -> 0.7.7)"
         type: string
         default: ""
       languages:
-        description: "Space/comma separated language codes to process. Empty = every ndiv_translation_* workspace."
+        description: "Languages to run, e.g. 'ja' (empty = every workspace in this repo)"
         type: string
         default: ""
       limit:
-        # Kept as a string on purpose: a workflow_dispatch number input passed through an
-        # expression into a `type: number` reusable-workflow input makes GitHub reject the call.
-        description: "Only translate whole first chunks up to N entries (0 or empty = everything). For smoke tests."
-        type: string
-        default: "0"
+        description: "Smoke test: translate only whole first chunks up to N entries (0 = all)"
+        type: number
+        default: 0
       translation_version:
-        description: "Override the output version label, e.g. v1.0.2. Empty = patch bump of the workspace's version."
+        description: "Output version label, e.g. v1.0.2 (empty = patch bump)"
         type: string
         default: ""
-      dry_run:
-        description: "Translate locally but never push branches or open PRs."
-        type: boolean
-        default: false
       provider:
-        description: "openai_compat (default) or fake (offline, no API calls)."
+        description: "openai_compat, or fake for a free offline smoke test"
         type: string
         default: openai_compat
-      model:
-        description: "Model name (caller passes vars.LLM_MODEL)."
-        type: string
-        default: ""
-      base_url:
-        description: "OpenAI-compatible base URL (caller passes vars.LLM_BASE_URL)."
-        type: string
-        default: ""
-      base_branch:
-        description: "Branch the language PRs target."
-        type: string
-        default: main
-      max_parallel:
-        description: "How many language jobs run at once."
-        type: number
-        default: 3
-      concurrency:
-        description: "How many chunks a language job translates at once."
-        type: number
-        default: 3
-      max_repair_rounds:
-        description: "Validator-feedback repair rounds per chunk before falling back to English."
-        type: number
-        default: 3
-      automation_repo:
-        description: "Repository holding the runner (this repository)."
-        type: string
-        default: Moistbobo/ndiv-localisation-automation
-      automation_ref:
-        description: "Ref of the automation repo to check out."
-        type: string
-        default: v1
-    secrets:
-      LLM_API_KEY:
-        description: "API key for the OpenAI-compatible provider (not needed for provider: fake)."
-        required: false
-      LLM_MODEL:
-        description: "Optional fallback for the model input when the caller stores it as a secret instead of a variable."
-        required: false
-      LLM_BASE_URL:
-        description: "Optional fallback for the base_url input when the caller stores it as a secret instead of a variable."
-        required: false
-      automation_token:
-        description: "Token with read access to automation_repo. Only needed when automation_repo is private."
-        required: false
+      dry_run:
+        description: "Translate but do not push branches or open pull requests"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
 
 jobs:
   plan:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
     outputs:
       matrix: ${{ steps.plan.outputs.matrix }}
       any_pending: ${{ steps.plan.outputs.any_pending }}
       pot_path: ${{ steps.pot.outputs.pot_path }}
       pot_version: ${{ steps.pot.outputs.pot_version }}
     steps:
-      - name: Check out the localisations repo
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-
-      - name: Check out the automation runner
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ inputs.automation_repo }}
-          ref: ${{ inputs.automation_ref }}
-          path: .loc-auto
-          token: ${{ secrets.automation_token || github.token }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Install runner
-        run: python -m pip install --quiet ./.loc-auto
+        run: python -m pip install --quiet .
 
       - name: Resolve POT file and game version
         id: pot
@@ -144,7 +107,7 @@ jobs:
             ver="$(printf '%s' "$stem" | grep -oE '[0-9]+(\.[0-9]+)+' | head -n1 || true)"
           fi
           if [ -z "$ver" ]; then
-            echo "::error::Could not derive a game version from '${pot}'. Pass pot_version."
+            echo "::error::Could not derive a game version from '${pot}'. Rename it pot/ndiv-<version>.pot or pass pot_version."
             exit 1
           fi
           echo "pot_path=$pot" >> "$GITHUB_OUTPUT"
@@ -168,17 +131,23 @@ jobs:
           python -m runner "${args[@]}"
           cat .loc-auto/plan.md >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Upload plan
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: loc-plan-${{ steps.pot.outputs.pot_version || 'unknown' }}
+          if-no-files-found: ignore
+          path: |
+            .loc-auto/plan.json
+            .loc-auto/plan.md
+
   translate:
     needs: plan
     if: needs.plan.outputs.any_pending == 'true'
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      pull-requests: write
-      issues: write
     strategy:
       fail-fast: false
-      max-parallel: ${{ inputs.max_parallel }}
+      max-parallel: 3
       matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
     concurrency:
       group: loc-${{ matrix.lang }}
@@ -187,29 +156,20 @@ jobs:
       PYTHONUTF8: "1"
       GH_TOKEN: ${{ github.token }}
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-      LLM_MODEL: ${{ inputs.model }}
-      LLM_BASE_URL: ${{ inputs.base_url }}
-      LLM_CONCURRENCY: ${{ inputs.concurrency }}
+      LLM_MODEL: ${{ secrets.LLM_MODEL }}
+      LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+      LLM_CONCURRENCY: "3"
     steps:
-      - name: Check out the localisations repo
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-
-      - name: Check out the automation runner
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ inputs.automation_repo }}
-          ref: ${{ inputs.automation_ref }}
-          path: .loc-auto
-          token: ${{ secrets.automation_token || github.token }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Install runner
-        run: python -m pip install --quiet ./.loc-auto
+        run: python -m pip install --quiet .
 
       - name: Configure git author
         run: |
@@ -227,17 +187,13 @@ jobs:
           INPUT_LIMIT: ${{ inputs.limit }}
           INPUT_PROVIDER: ${{ inputs.provider }}
           INPUT_DRY_RUN: ${{ inputs.dry_run }}
-          INPUT_BASE_BRANCH: ${{ inputs.base_branch }}
-          INPUT_MAX_REPAIR_ROUNDS: ${{ inputs.max_repair_rounds }}
         run: |
           set -uo pipefail
           args=(run --repo "$GITHUB_WORKSPACE" --pot "$POT_PATH" --lang "$LANG_CODE"
-                --pot-version "$POT_VERSION" --base-branch "$INPUT_BASE_BRANCH"
-                --concurrency "${LLM_CONCURRENCY:-3}" --max-repair-rounds "$INPUT_MAX_REPAIR_ROUNDS"
-                --provider "$INPUT_PROVIDER" --report-dir "$GITHUB_WORKSPACE/.loc-auto/reports"
-                --github-output "$GITHUB_OUTPUT")
-          if [ -n "${LLM_MODEL:-}" ]; then args+=(--model "$LLM_MODEL"); fi
-          if [ -n "${LLM_BASE_URL:-}" ]; then args+=(--base-url "$LLM_BASE_URL"); fi
+                --pot-version "$POT_VERSION" --base-branch main
+                --concurrency "${LLM_CONCURRENCY:-3}" --max-repair-rounds 3
+                --provider "${INPUT_PROVIDER:-openai_compat}"
+                --report-dir "$GITHUB_WORKSPACE/.loc-auto/reports" --github-output "$GITHUB_OUTPUT")
           if [ -n "$INPUT_TRANSLATION_VERSION" ]; then args+=(--translation-version "$INPUT_TRANSLATION_VERSION"); fi
           if [ -n "$INPUT_LIMIT" ] && [ "$INPUT_LIMIT" != "0" ]; then args+=(--limit "$INPUT_LIMIT"); fi
           if [ "$INPUT_DRY_RUN" = "true" ]; then args+=(--dry-run); fi
