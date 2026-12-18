@@ -72,6 +72,12 @@ on:
       LLM_API_KEY:
         description: "API key for the OpenAI-compatible provider (not needed for provider: fake)."
         required: false
+      LLM_MODEL:
+        description: "Optional fallback for the model input when the caller stores it as a secret instead of a variable."
+        required: false
+      LLM_BASE_URL:
+        description: "Optional fallback for the base_url input when the caller stores it as a secret instead of a variable."
+        required: false
       automation_token:
         description: "Token with read access to automation_repo. Only needed when automation_repo is private."
         required: false

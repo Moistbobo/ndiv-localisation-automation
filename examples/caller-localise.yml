@@ -4,11 +4,11 @@
 #   - push a new POT to pot/ndiv-<game-version>.pot          (e.g. pot/ndiv-0.7.7.pot)
 #   - Actions -> "Localise" -> Run workflow                   (manual re-runs, smoke tests)
 #
-# Repository settings in ndiv_localisations:
+# Repository settings in ndiv_localisations (the repo THIS workflow runs in — not the automation repo):
 #   Secrets:   LLM_API_KEY
 #              AUTOMATION_TOKEN (only if Moistbobo/ndiv-localisation-automation is private:
 #              a fine-grained token with read-only Contents access to that repo)
-#   Variables: LLM_MODEL, LLM_BASE_URL
+#   Variables: LLM_MODEL, LLM_BASE_URL  (preferred; the same names as secrets also work)
 name: Localise
 
 on:
@@ -64,8 +64,10 @@ jobs:
       translation_version: ${{ inputs.translation_version || '' }}
       dry_run: ${{ inputs.dry_run || false }}
       provider: ${{ inputs.provider || 'openai_compat' }}
-      model: ${{ vars.LLM_MODEL }}
-      base_url: ${{ vars.LLM_BASE_URL }}
+      model: ${{ vars.LLM_MODEL || secrets.LLM_MODEL }}
+      base_url: ${{ vars.LLM_BASE_URL || secrets.LLM_BASE_URL }}
     secrets:
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_MODEL: ${{ secrets.LLM_MODEL }}
+      LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
       automation_token: ${{ secrets.AUTOMATION_TOKEN }}
