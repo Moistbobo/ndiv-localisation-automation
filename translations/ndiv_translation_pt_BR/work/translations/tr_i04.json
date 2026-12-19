@@ -1,0 +1,1515 @@
+{
+ "batch": "i04",
+ "entries": [
+  {
+   "i": 1675,
+   "msgid": "The look of the trees (graphics). CLASSIC: the original. PAINTERLY: hand-painted cedars, broadleaf trees, pines and bamboo built from painted leafy cards, softly lit, swaying in the wind; far off each turns into one painted card in the same spot, and further still melts into the painted forest. Looks only: the same trees in the same places, stopping rounds the same. Small GPU cost.",
+   "translation": "A aparência das árvores (gráficos). CLÁSSICO: o original. PICTÓRICO: cedros, folhosas, pinheiros e bambus pintados à mão, montados com cartões folhosos pintados, com luz suave, balançando ao vento; ao longe cada um vira um único cartão pintado no mesmo lugar, e mais longe ainda se funde na floresta pintada. Só aparência: as mesmas árvores nos mesmos lugares, o fim das rodadas continua igual. Custo pequeno de GPU."
+  },
+  {
+   "i": 1676,
+   "msgid": "STREET TREES",
+   "translation": "ÁRVORES DE RUA"
+  },
+  {
+   "i": 1677,
+   "msgid": "The trees along a city's streets, close to (KUNIHARA's cities for now). DETAILED: full trees with every branch and leaf modelled, a few willows, cedars and red maples among them, simpler at range. LIGHT: the lighter trees with leaves on painted cards: far fewer triangles and about 150 MB less video memory. Looks only: the same trees in the same places. Next sortie. MODEL DETAIL on POTATO always stands the light ones.",
+   "translation": "As árvores nas ruas de uma cidade, de perto (por enquanto, nas cidades de KUNIHARA). DETALHADO: árvores completas, com cada galho e folha modelados, alguns salgueiros, cedros e bordos-vermelhos entre elas, mais simples à distância. LEVE: as árvores mais leves, com folhas em cartões pintados: muito menos triângulos e cerca de 150 MB a menos de memória de vídeo. Só aparência: as mesmas árvores nos mesmos lugares. Vale na próxima surtida. DETALHE DO MODELO no POTATO sempre usa as leves."
+  },
+  {
+   "i": 1678,
+   "msgid": "DETAILED",
+   "translation": "DETALHADO"
+  },
+  {
+   "i": 1679,
+   "msgid": "ARMY & CIVILIAN MODELS",
+   "translation": "MODELOS DO EXÉRCITO E CIVIS"
+  },
+  {
+   "i": 1680,
+   "msgid": "The soldiers, vehicle crews, civilians, army vehicles, evacuation ferries and landing craft. LIGHT: the simpler models, about half the triangles or fewer. DETAILED: the newer ones. Looks only. Next sortie. MODEL DETAIL on LOW or POTATO always uses the light ones.",
+   "translation": "Os soldados, tripulações de veículos, civis, veículos do exército, balsas de evacuação e embarcações de desembarque. LEVE: os modelos mais simples, cerca da metade dos triângulos ou menos. DETALHADO: os mais novos. Só aparência. Vale na próxima surtida. DETALHE DO MODELO no LOW ou no POTATO sempre usa os leves."
+  },
+  {
+   "i": 1681,
+   "msgid": "PROPS STYLE",
+   "translation": "ESTILO DE OBJETOS"
+  },
+  {
+   "i": 1682,
+   "msgid": "Buildings and props (graphics layer 3). CLASSIC: the original. PAINTERLY: every house, barn, hangar, works, bridge, pylon, shrine and fence repainted from one hand-painted set (pale plaster, dark cedar, kawara and tin roofs, thatch, concrete, steel, vermilion shrine wood), soft warm sunlight and cool shade, and buildings fading smoothly between their levels of detail instead of popping. The same shapes; nothing else changes. Small GPU cost.",
+   "translation": "Prédios e objetos de cenário (camada gráfica 3). CLÁSSICO: o original. PICTÓRICO: cada casa, celeiro, hangar, fábrica, ponte, pilar, santuário e cerca repintados a partir de um único conjunto pintado à mão (reboco claro, cedro escuro, telhados de kawara e de zinco, palha, concreto, aço, madeira de santuário em vermelhão), luz do sol quente e suave e sombra fria, e os prédios transicionando suavemente entre seus níveis de detalhe em vez de surgir de repente. As mesmas formas; nada mais muda. Custo pequeno de GPU."
+  },
+  {
+   "i": 1684,
+   "msgid": "One switch for every visual overhaul option. ORIGINAL: the look from before the overhaul (SKY / WEATHER FX LOW, ANIME LOOK OFF, MISSION STYLE CLASSIC, GROUND CLASSIC, TREES CLASSIC, PROPS STYLE CLASSIC, the original BETA, COCKPIT VIEW CLASSIC, SPEED SMEAR STRONG, SPEED FX OFF, HUD MODE FIGURE OFF). MAIN GRAPHICS: the game's look (the painterly ground, sky, trees and props, ground detail, no grass, the new BETA, cockpit and speed FX). Anything changed after reads EXPERIMENTAL. Not here: the terrain version and the landmarks, which are the game's world (the host's in multiplayer), not per-player graphics.",
+   "translation": "Um único botão para todas as opções de reforma visual. ORIGINAL: o visual de antes da reforma (CÉU / EFEITOS DE CLIMA BAIXO, VISUAL ANIME DESLIGADO, ESTILO DE MISSÃO CLÁSSICO, TERRENO CLÁSSICO, ÁRVORES CLÁSSICO, ESTILO DE OBJETOS CLÁSSICO, os BETA originais, VISUAL DA CABINE CLÁSSICO, RASTRO DE VELOCIDADE FORTE, EFEITOS DE VELOCIDADE DESLIGADOS, FIGURA DO MODO HUD DESLIGADA). GRÁFICOS PRINCIPAIS: o visual do jogo (o terreno, o céu, as árvores e os objetos pictóricos, detalhe do terreno, sem grama, os novos BETA, efeitos de cabine e de velocidade). Qualquer coisa alterada depois aparece como EXPERIMENTAL. Fora daqui: a versão do terreno e os marcos, que são o mundo do jogo (o do anfitrião no multijogador), não gráficos por jogador."
+  },
+  {
+   "i": 1685,
+   "msgid": "MAIN GRAPHICS",
+   "translation": "GRÁFICOS PRINCIPAIS"
+  },
+  {
+   "i": 1686,
+   "msgid": "ORIGINAL (OLD)",
+   "translation": "ORIGINAL (ANTIGO)"
+  },
+  {
+   "i": 1687,
+   "msgid": "EXPERIMENTAL (MIXED)",
+   "translation": "EXPERIMENTAL (MISTO)"
+  },
+  {
+   "i": 1688,
+   "msgid": "STYLE OPTIONS",
+   "translation": "OPÇÕES DE ESTILO"
+  },
+  {
+   "i": 1689,
+   "msgid": "SIMPLE: just LOOK. ADVANCED: every look and style layer under it, for experimenting (MAIN GRAPHICS is the game's look; anything else reads EXPERIMENTAL). The performance options on the left always show.",
+   "translation": "SIMPLES: só o VISUAL. AVANÇADO: cada camada de visual e estilo por baixo, para experimentar (GRÁFICOS PRINCIPAIS é o visual do jogo; qualquer outra coisa aparece como EXPERIMENTAL). As opções de desempenho à esquerda sempre aparecem."
+  },
+  {
+   "i": 1690,
+   "msgid": "SIMPLE",
+   "translation": "SIMPLES"
+  },
+  {
+   "i": 1691,
+   "msgid": "ADVANCED",
+   "translation": "AVANÇADO"
+  },
+  {
+   "i": 1692,
+   "msgid": "BETA LOOK",
+   "translation": "VISUAL DOS BETA"
+  },
+  {
+   "i": 1693,
+   "msgid": "NEW: the overhauled BETA (models, skin, motion). ORIGINAL: as they were before the overhaul. Takes effect the next time the game starts.",
+   "translation": "NOVO: os BETA reformulados (modelos, pele, movimento). ORIGINAL: como eram antes da reforma. Tem efeito na próxima vez que o jogo iniciar."
+  },
+  {
+   "i": 1694,
+   "msgid": "ORIGINAL",
+   "translation": "ORIGINAL"
+  },
+  {
+   "i": 1695,
+   "msgid": "TONEMAP (TRIAL)",
+   "translation": "MAPEAMENTO DE TONS (TESTE)"
+  },
+  {
+   "i": 1696,
+   "msgid": "A test grade: AGX swaps the filmic tonemap for AgX, with slightly cooler shadows and warmer highlights (the sand). Only with SKY / WEATHER FX MEDIUM or HIGH. OFF is the game's look. No cost.",
+   "translation": "Um ajuste de teste: AGX troca o mapeamento de tons fílmico pelo AgX, com sombras um pouco mais frias e realces mais quentes (a areia). Só com CÉU / EFEITOS DE CLIMA MÉDIO ou ALTO. DESLIGADO é o visual do jogo. Sem custo."
+  },
+  {
+   "i": 1697,
+   "msgid": "AGX",
+   "translation": "AGX"
+  },
+  {
+   "i": 1698,
+   "msgid": "FPS COUNTER",
+   "translation": "CONTADOR DE FPS"
+  },
+  {
+   "i": 1699,
+   "msgid": "A corner readout: FPS and frame time; DETAILED adds the CPU / GPU breakdown.",
+   "translation": "Leitura no canto: FPS e tempo de quadro; DETALHADO acrescenta a divisão CPU / GPU."
+  },
+  {
+   "i": 1700,
+   "msgid": "HUD MODE FIGURE",
+   "translation": "FIGURA DO MODO HUD"
+  },
+  {
+   "i": 1701,
+   "msgid": "The little TSF hologram beside the SPEED readout: walking, on the jump units, NOE, HAF, down, on foot at a glance. Next to no cost.",
+   "translation": "O pequeno holograma de TSF ao lado da leitura de VELOCIDADE: andando, nas unidades de salto, NOE, HAF, caído, a pé, num relance. Custo quase nulo."
+  },
+  {
+   "i": 1702,
+   "msgid": "HUD DAMAGE DISPLAY",
+   "translation": "EXIBIÇÃO DE DANO DO HUD"
+  },
+  {
+   "i": 1703,
+   "msgid": "The damage box (bottom right). HOLOGRAM: your own machine as a small turning hologram, each part cyan, amber, red or gone, and a hard hit called out on it (the part, what's left of it). CLASSIC: the flat FRONT / REAR diagram. AUTO: the hologram, CLASSIC on POTATO. The hologram costs a small render 15 times a second.",
+   "translation": "A caixa de dano (canto inferior direito). HOLOGRAMA: sua própria máquina como um pequeno holograma giratório, cada parte em ciano, âmbar, vermelho ou ausente, e um impacto forte indicado nele (a parte, o que sobrou dela). CLÁSSICO: o diagrama plano FRENTE / TRÁS. AUTOMÁTICO: o holograma, CLÁSSICO no POTATO. O holograma custa uma pequena renderização 15 vezes por segundo."
+  },
+  {
+   "i": 1704,
+   "msgid": "HOLOGRAM",
+   "translation": "HOLOGRAMA"
+  },
+  {
+   "i": 1705,
+   "msgid": "HUD STYLE",
+   "translation": "ESTILO DO HUD"
+  },
+  {
+   "i": 1706,
+   "msgid": "How the HUD is laid out. STANDARD: as ever. RING SIGHT, in third person only: a big ring round the reticle, SPEED and ALTITUDE as scrolling tapes left and right of your machine, four weapon panels bottom left and right, the radar top left and the damage display top right. LORE, in the cockpit and in third person: the same places dressed as a TSF's own display: teal flight brackets, a lower compass, stepped armament panels and one detailed contact at a time.",
+   "translation": "Como o HUD é organizado. PADRÃO: como sempre. MIRA CIRCULAR, só em terceira pessoa: um grande anel em volta da retícula, VELOCIDADE e ALTITUDE como fitas rolantes à esquerda e à direita da sua máquina, quatro painéis de armas embaixo à esquerda e à direita, o radar em cima à esquerda e a exibição de dano em cima à direita. LORE, na cabine e em terceira pessoa: os mesmos lugares vestidos como a própria tela de um TSF: colchetes de voo em verde-azulado, uma bússola inferior, painéis de armamento em degraus e um contato detalhado por vez."
+  },
+  {
+   "i": 1707,
+   "msgid": "RING SIGHT",
+   "translation": "MIRA CIRCULAR"
+  },
+  {
+   "i": 1708,
+   "msgid": "RENDER THREAD",
+   "translation": "THREAD DE RENDERIZAÇÃO"
+  },
+  {
+   "i": 1709,
+   "msgid": "SEPARATE (the default): the renderer runs on its own CPU thread, drawing one frame while the game works out the next: far more frames on most PCs, most of all when the CPU is the limit. The BETA, the army, the defences and effects then move at the game's 60 Hz step instead of being smoothed between steps (only visible above 60 fps). SINGLE: everything on one thread, the old way. The engine calls SEPARATE experimental.",
+   "translation": "SEPARADO (o padrão): o renderizador roda em sua própria thread de CPU, desenhando um quadro enquanto o jogo calcula o próximo: muito mais quadros na maioria dos PCs, principalmente quando a CPU é o limite. Os BETA, o exército, as defesas e os efeitos então se movem no passo de 60 Hz do jogo em vez de serem suavizados entre os passos (só visível acima de 60 fps). ÚNICO: tudo em uma só thread, do jeito antigo. A engine chama SEPARADO de experimental."
+  },
+  {
+   "i": 1710,
+   "msgid": "SINGLE",
+   "translation": "ÚNICO"
+  },
+  {
+   "i": 1711,
+   "msgid": "SEPARATE",
+   "translation": "SEPARADO"
+  },
+  {
+   "i": 1712,
+   "msgid": "RENDERER",
+   "translation": "RENDERIZADOR"
+  },
+  {
+   "i": 1713,
+   "msgid": "Which part of your graphics driver draws the game. DIRECTX 12: the default. VULKAN: the old default, try it if DirectX 12 gives you trouble. It crashes on some AMD cards while a mission loads. The first load after changing it takes longer.",
+   "translation": "Qual parte do seu driver de vídeo desenha o jogo. DIRECTX 12: o padrão. VULKAN: o padrão antigo, experimente se o DirectX 12 der problema. Ele trava em algumas placas AMD enquanto uma missão carrega. O primeiro carregamento depois de mudar demora mais."
+  },
+  {
+   "i": 1714,
+   "msgid": "VULKAN",
+   "translation": "VULKAN"
+  },
+  {
+   "i": 1715,
+   "msgid": "DIRECTX 12",
+   "translation": "DIRECTX 12"
+  },
+  {
+   "i": 1716,
+   "msgid": "SFX",
+   "translation": "SFX"
+  },
+  {
+   "i": 1717,
+   "msgid": "VIEW ONLY",
+   "translation": "SOMENTE VISUALIZAÇÃO"
+  },
+  {
+   "i": 1718,
+   "msgid": "VIEW + HUD",
+   "translation": "VISUALIZAÇÃO + HUD"
+  },
+  {
+   "i": 1719,
+   "msgid": "SLIGHT",
+   "translation": "LEVE"
+  },
+  {
+   "i": 1720,
+   "msgid": "MODERATE",
+   "translation": "MODERADO"
+  },
+  {
+   "i": 1721,
+   "msgid": "GENEROUS",
+   "translation": "GENEROSO"
+  },
+  {
+   "i": 1722,
+   "msgid": "WORLD + MAP",
+   "translation": "MUNDO + MAPA"
+  },
+  {
+   "i": 1723,
+   "msgid": "MAP ONLY",
+   "translation": "SOMENTE MAPA"
+  },
+  {
+   "i": 1724,
+   "msgid": "NDIV - Never Die in Vain",
+   "translation": "NDIV - Never Die in Vain"
+  },
+  {
+   "i": 1725,
+   "msgid": "Segoe UI",
+   "translation": "Segoe UI"
+  },
+  {
+   "i": 1726,
+   "msgid": "NDIV Screenshots",
+   "translation": "NDIV Screenshots"
+  },
+  {
+   "i": 1727,
+   "msgid": "SCREENSHOT SAVED  %s",
+   "translation": "CAPTURA SALVA  %s"
+  },
+  {
+   "i": 1728,
+   "msgid": "SCREENSHOT FAILED",
+   "translation": "FALHA NA CAPTURA"
+  },
+  {
+   "i": 1729,
+   "msgid": "// GRAPHICS",
+   "translation": "// GRÁFICOS"
+  },
+  {
+   "i": 1731,
+   "msgid": "PERFORMANCE: GPU  (set by the preset)",
+   "translation": "DESEMPENHO: GPU  (definido pelo preset)"
+  },
+  {
+   "i": 1732,
+   "msgid": "DISPLAY  (the presets leave these)",
+   "translation": "EXIBIÇÃO  (os presets não mexem nestes)"
+  },
+  {
+   "i": 1733,
+   "msgid": "GPU: MODELS AND MOTION  (the presets leave these)",
+   "translation": "GPU: MODELOS E MOVIMENTO  (os presets não mexem nestes)"
+  },
+  {
+   "i": 1734,
+   "msgid": "PERFORMANCE: CPU  (looks only, except tree destruction)",
+   "translation": "DESEMPENHO: CPU  (só visual, exceto a destruição de árvores)"
+  },
+  {
+   "i": 1735,
+   "msgid": "LOOK & STYLE",
+   "translation": "VISUAL E ESTILO"
+  },
+  {
+   "i": 1736,
+   "msgid": "Left / right: change    Enter / click: next    Right-click: back one\nEsc: close    F6 in a sortie: next preset\nSaved as you go. Multiplayer: your machine only.",
+   "translation": "Esquerda / direita: alterar    Enter / clique: próximo    Botão direito: voltar um\nEsc: fechar    F6 em surtida: próximo preset\nSalvo automaticamente. Multijogador: só a sua máquina."
+  },
+  {
+   "i": 1737,
+   "msgid": "AUTO-CONFIGURE (A ~2 MINUTE TEST FLIGHT)",
+   "translation": "CONFIGURAÇÃO AUTOMÁTICA (UM VOO DE TESTE DE ~2 MINUTOS)"
+  },
+  {
+   "i": 1738,
+   "msgid": "RESTART  <  %s  >",
+   "translation": "REINICIAR  <  %s  >"
+  },
+  {
+   "i": 1739,
+   "msgid": "%s: %s. Sets the GPU and CPU options on the left (not the models, the motion effects or RENDER THREAD); POTATO is for very weak PCs, LOW for weaker ones, RETRO the original look. Change any option and it reads CUSTOM.",
+   "translation": "%s: %s. Define as opções de GPU e CPU à esquerda (não os modelos, os efeitos de movimento nem RENDER THREAD); POTATO é para PCs muito fracos, LOW para os mais fracos, RETRO é o visual original. Altere qualquer opção e passa a mostrar CUSTOM."
+  },
+  {
+   "i": 1740,
+   "msgid": "  Applies at once.",
+   "translation": "  Aplica na hora."
+  },
+  {
+   "i": 1741,
+   "msgid": "  Applies the next time the game starts (running now: %s).",
+   "translation": "  Aplica na próxima vez que o jogo iniciar (em execução agora: %s)."
+  },
+  {
+   "i": 1742,
+   "msgid": "OPENGL, as this graphics card can start neither",
+   "translation": "OPENGL, já que esta placa de vídeo não consegue iniciar nenhum dos dois"
+  },
+  {
+   "i": 1743,
+   "msgid": "TANK",
+   "translation": "TANQUE"
+  },
+  {
+   "i": 1744,
+   "msgid": "IFV",
+   "translation": "IFV"
+  },
+  {
+   "i": 1746,
+   "msgid": "VEHICLE",
+   "translation": "VEÍCULO"
+  },
+  {
+   "i": 1747,
+   "msgid": "SET DOWN AT %s",
+   "translation": "DESEMBARQUE EM %s"
+  },
+  {
+   "i": 1748,
+   "msgid": "%s KNOCKED OUT",
+   "translation": "%s ABATIDO"
+  },
+  {
+   "i": 1749,
+   "msgid": "THE %s CAN'T GET THROUGH",
+   "translation": "O %s NÃO CONSEGUE PASSAR"
+  },
+  {
+   "i": 1750,
+   "msgid": "%s COMING FOR YOU  -  J: WAVE OFF",
+   "translation": "%s VINDO NA SUA DIREÇÃO  -  J: AFASTAR"
+  },
+  {
+   "i": 1751,
+   "msgid": "RIDING TO %s  -  J: JUMP OFF",
+   "translation": "INDO PARA %s  -  J: PULAR FORA"
+  },
+  {
+   "i": 1752,
+   "msgid": "HAF LOCKED — NO AUTHORISATION",
+   "translation": "HAF TRAVADO — SEM AUTORIZAÇÃO"
+  },
+  {
+   "i": 1753,
+   "msgid": "HAF: CLIMB ABOVE %d m",
+   "translation": "HAF: SUBA ACIMA DE %d m"
+  },
+  {
+   "i": 1754,
+   "msgid": "HIGH ALTITUDE FLIGHT",
+   "translation": "VOO EM ALTA ALTITUDE"
+  },
+  {
+   "i": 1755,
+   "msgid": "HAF OFF — NOE FLIGHT",
+   "translation": "HAF DESLIGADO — VOO NOE"
+  },
+  {
+   "i": 1756,
+   "msgid": "HAF DISENGAGED — BELOW %d m",
+   "translation": "HAF DESATIVADO — ABAIXO DE %d m"
+  },
+  {
+   "i": 1757,
+   "msgid": "HAF AUTHORISATION WITHDRAWN",
+   "translation": "AUTORIZAÇÃO HAF REVOGADA"
+  },
+  {
+   "i": 1758,
+   "msgid": "HAF AUTHORISED  [U]",
+   "translation": "AUTORIZADO PELO HAF  [U]"
+  },
+  {
+   "i": 1759,
+   "msgid": "PAGE",
+   "translation": "PÁGINA"
+  },
+  {
+   "i": 1760,
+   "msgid": "WALL",
+   "translation": "MURO"
+  },
+  {
+   "i": 1761,
+   "msgid": "HALL OF HEROES  /  英霊の間",
+   "translation": "HALL OF HEROES  /  英霊の間"
+  },
+  {
+   "i": 1762,
+   "msgid": "No names here yet. Keep it that way.",
+   "translation": "Nenhum nome aqui ainda. Que continue assim."
+  },
+  {
+   "i": 1763,
+   "msgid": "Find a name or callsign",
+   "translation": "Busque um nome ou indicativo"
+  },
+  {
+   "i": 1764,
+   "msgid": "← →  turn the wall     click a name for their record     ESC  close",
+   "translation": "← →  girar o muro     clique em um nome para ver o registro     ESC  fechar"
+  },
+  {
+   "i": 1765,
+   "msgid": "%d found  (%s)",
+   "translation": "%d encontrados  (%s)"
+  },
+  {
+   "i": 1766,
+   "msgid": "%s   (%d names)",
+   "translation": "%s   (%d nomes)"
+  },
+  {
+   "i": 1767,
+   "msgid": "%s %s \"%s\"%s%s\n%d sorties, %d kills%s\n%s\n%s\n%s",
+   "translation": "%s %s \"%s\"%s%s\n%d surtidas, %d abates%s\n%s\n%s\n%s"
+  },
+  {
+   "i": 1768,
+   "msgid": ", %d Laser-class",
+   "translation": ", %d Classe Laser"
+  },
+  {
+   "i": 1769,
+   "msgid": "MAXIMILIANA-ALEXANDRIA VON HOHENZOLLERN",
+   "translation": "MAXIMILIANA-ALEXANDRIA VON HOHENZOLLERN"
+  },
+  {
+   "i": 1770,
+   "msgid": "THUNDERBOLT-CHRYSANTHEMUM",
+   "translation": "THUNDERBOLT-CHRYSANTHEMUM"
+  },
+  {
+   "i": 1771,
+   "msgid": "Grappler-class, holding the bridge at Kitakami until the refugee column was clear",
+   "translation": "Classe Agarrador, segurando a ponte em Kitakami até a coluna de refugiados passar"
+  },
+  {
+   "i": 1772,
+   "msgid": "SUPERCALIFRAGILISTICEXPIALIDOCIOUS",
+   "translation": "SUPERCALIFRAGILISTICEXPIALIDOCIOUS"
+  },
+  {
+   "i": 1773,
+   "msgid": "WWWWWWWWWWWWWWWWWWWW",
+   "translation": "WWWWWWWWWWWWWWWWWWWW"
+  },
+  {
+   "i": 1774,
+   "msgid": "Laser strike",
+   "translation": "Ataque de laser"
+  },
+  {
+   "i": 1775,
+   "msgid": "WOLFGANG AMADEUS SEBASTIAN WILHELMSSON",
+   "translation": "WOLFGANG AMADEUS SEBASTIAN WILHELMSSON"
+  },
+  {
+   "i": 1776,
+   "msgid": "Tank-class swarm, after ejecting",
+   "translation": "Enxame de Classe Tanque, após ejetar"
+  },
+  {
+   "i": 1777,
+   "msgid": "Crashed flying nap-of-the-earth",
+   "translation": "Caiu voando em NOE"
+  },
+  {
+   "i": 1778,
+   "msgid": "PILOT %03d",
+   "translation": "PILOTO %03d"
+  },
+  {
+   "i": 1779,
+   "msgid": "OPERATION: LASERJAGD",
+   "translation": "OPERAÇÃO: LASERJAGD"
+  },
+  {
+   "i": 1780,
+   "msgid": "HOTARU %d",
+   "translation": "HOTARU %d"
+  },
+  {
+   "i": 1781,
+   "msgid": "2ND LT. (POSTH.)",
+   "translation": "2º TEN. (POST MORTEM)"
+  },
+  {
+   "i": 1782,
+   "msgid": "POD IN HAND - TAKE IT HOME",
+   "translation": "CÁPSULA NA MÃO - LEVE PARA CASA"
+  },
+  {
+   "i": 1783,
+   "msgid": "REACHING FOR THE POD",
+   "translation": "ALCANÇANDO A CÁPSULA"
+  },
+  {
+   "i": 1784,
+   "msgid": "   (RIGHT HAND)",
+   "translation": "   (MÃO DIREITA)"
+  },
+  {
+   "i": 1785,
+   "msgid": "OUT OF REACH - USE OTHER HAND",
+   "translation": "FORA DE ALCANCE - USE A OUTRA MÃO"
+  },
+  {
+   "i": 1786,
+   "msgid": "FORWARD",
+   "translation": "FRENTE"
+  },
+  {
+   "i": 1789,
+   "msgid": "UP",
+   "translation": "CIMA"
+  },
+  {
+   "i": 1790,
+   "msgid": "DOWN",
+   "translation": "BAIXO"
+  },
+  {
+   "i": 1792,
+   "msgid": "black held under the HUD; sound back",
+   "translation": "black held under the HUD; sound back"
+  },
+  {
+   "i": 1793,
+   "msgid": "EXT CAM - HATCH / BREACH %d%%",
+   "translation": "CÂM. EXT. - ESCOTILHA / ROMPIMENTO %d%%"
+  },
+  {
+   "i": 1794,
+   "msgid": "EXT CAM - HATCH / BREACHED",
+   "translation": "CÂM. EXT. - ESCOTILHA / ROMPIDA"
+  },
+  {
+   "i": 1795,
+   "msgid": "HATCH SEAL BREACHED",
+   "translation": "VEDAÇÃO DA ESCOTILHA ROMPIDA"
+  },
+  {
+   "i": 1796,
+   "msgid": "HULL %d%%  ARMOUR HOLDING",
+   "translation": "CASCO %d%%  BLINDAGEM RESISTINDO"
+  },
+  {
+   "i": 1797,
+   "msgid": "HULL %d%%  PLATING DEFORMED",
+   "translation": "CASCO %d%%  REVESTIMENTO DEFORMADO"
+  },
+  {
+   "i": 1798,
+   "msgid": "HULL %d%%  HATCH SEAL FAILING",
+   "translation": "CASCO %d%%  VEDAÇÃO DA ESCOTILHA FALHANDO"
+  },
+  {
+   "i": 1799,
+   "msgid": "HULL %d%%  SEAL GONE - THEY'RE IN",
+   "translation": "CASCO %d%%  VEDAÇÃO CEDEU - ELES ENTRARAM"
+  },
+  {
+   "i": 1800,
+   "msgid": "VISUAL cut to black",
+   "translation": "VISUAL cut to black"
+  },
+  {
+   "i": 1801,
+   "msgid": "VISUAL grab (the hand has you)",
+   "translation": "AGARRE VISUAL (a mão pegou você)"
+  },
+  {
+   "i": 1802,
+   "msgid": "VISUAL drag starts (torn out of the seat toward the mouth)",
+   "translation": "INÍCIO DO ARRASTE VISUAL (remoção do assento em direção à boca)"
+  },
+  {
+   "i": 1803,
+   "msgid": "HEAVY LASER-CLASS DESTROYED",
+   "translation": "CLASSE LASER PESADO DESTRUÍDA"
+  },
+  {
+   "i": 1804,
+   "msgid": "HEAVY LASER  %s",
+   "translation": "LASER PESADO  %s"
+  },
+  {
+   "i": 1806,
+   "msgid": "⚠ HEAVY LASER ON YOU  重光線級照射  GET BEHIND COVER",
+   "translation": "⚠ LASER PESADO EM VOCÊ  重光線級照射  PROCURE COBERTURA"
+  },
+  {
+   "i": 1807,
+   "msgid": "THE SUPERIOR",
+   "translation": "O SUPERIOR"
+  },
+  {
+   "i": 1808,
+   "msgid": "HIVE",
+   "translation": "COLMEIA"
+  },
+  {
+   "i": 1809,
+   "msgid": "HOST SETTINGS",
+   "translation": "CONFIGURAÇÕES DO ANFITRIÃO"
+  },
+  {
+   "i": 1810,
+   "msgid": "Used when you HOST WING. Tick \"List this game publicly\" and friends see your game in JOIN WING. The game asks your router to open UDP ports %d and %d (UPnP).",
+   "translation": "Usado quando você HOSPEDA ALA. Marque \"Listar este jogo publicamente\" e os amigos veem seu jogo em ENTRAR NA ALA. O jogo pede ao roteador que abra as portas UDP %d e %d (UPnP)."
+  },
+  {
+   "i": 1811,
+   "msgid": "LOBBY PASSWORD  (optional: friends type it to join)",
+   "translation": "SENHA DO SAGUÃO  (opcional: amigos digitam para entrar)"
+  },
+  {
+   "i": 1812,
+   "msgid": "no password",
+   "translation": "sem senha"
+  },
+  {
+   "i": 1813,
+   "msgid": "SHOW",
+   "translation": "MOSTRAR"
+  },
+  {
+   "i": 1814,
+   "msgid": "List this game publicly: its name shows in everyone's server list (set a password if you want only friends)",
+   "translation": "Listar este jogo publicamente: o nome aparece na lista de servidores de todo mundo (defina uma senha se quiser só amigos)"
+  },
+  {
+   "i": 1815,
+   "msgid": "This build has no public server list.",
+   "translation": "Esta versão não tem lista pública de servidores."
+  },
+  {
+   "i": 1816,
+   "msgid": "Players connect straight to your PC, so anyone who presses JOIN is given your internet address, even if you set a password.",
+   "translation": "Os jogadores se conectam direto ao seu PC, então qualquer um que aperte ENTRAR NA ALA recebe seu endereço de internet, mesmo que você defina uma senha."
+  },
+  {
+   "i": 1817,
+   "msgid": "UPnP: ask the router to open the port automatically",
+   "translation": "UPnP: pedir ao roteador que abra a porta automaticamente"
+  },
+  {
+   "i": 1818,
+   "msgid": "DUCKDNS SUBDOMAIN  (optional, not needed with the public list: a fixed name friends can save, e.g. mywing for mywing.duckdns.org)",
+   "translation": "SUBDOMÍNIO DUCKDNS  (opcional, desnecessário com a lista pública: um nome fixo que os amigos podem salvar, ex.: mywing para mywing.duckdns.org)"
+  },
+  {
+   "i": 1819,
+   "msgid": ".duckdns.org",
+   "translation": ".duckdns.org"
+  },
+  {
+   "i": 1820,
+   "msgid": "DUCKDNS TOKEN  (from duckdns.org after you sign in; kept on this PC only)",
+   "translation": "TOKEN DUCKDNS  (de duckdns.org depois de fazer login; guardado só neste PC)"
+  },
+  {
+   "i": 1821,
+   "msgid": "paste your token here",
+   "translation": "cole seu token aqui"
+  },
+  {
+   "i": 1822,
+   "msgid": "CLEAR TOKEN",
+   "translation": "LIMPAR TOKEN"
+  },
+  {
+   "i": 1823,
+   "msgid": "Share AI chat with guests: guests without their own key use YOUR AI key (through you; the key never leaves this PC)",
+   "translation": "Compartilhar chat de IA com convidados: convidados sem chave própria usam SUA chave de IA (através de você; a chave nunca sai deste PC)"
+  },
+  {
+   "i": 1824,
+   "msgid": "   messages per guest per session",
+   "translation": "   mensagens por convidado por sessão"
+  },
+  {
+   "i": 1825,
+   "msgid": "   per minute",
+   "translation": "   por minuto"
+  },
+  {
+   "i": 1826,
+   "msgid": "saved (hidden) - paste a new token to replace it",
+   "translation": "salvo (oculto) - cole um novo token para substituir"
+  },
+  {
+   "i": 1827,
+   "msgid": "Friends find this game in JOIN WING (public list).",
+   "translation": "Os amigos encontram este jogo em ENTRAR NA ALA (lista pública)."
+  },
+  {
+   "i": 1828,
+   "msgid": "Friends add this server: %s.duckdns.org  port %d",
+   "translation": "Os amigos adicionam este servidor: %s.duckdns.org  porta %d"
+  },
+  {
+   "i": 1829,
+   "msgid": "Friends need your public IP and port %d. Or tick the public list.",
+   "translation": "Os amigos precisam do seu IP público e da porta %d. Ou marque a lista pública."
+  },
+  {
+   "i": 1830,
+   "msgid": "\nPassword: %s     DuckDNS: %s     UPnP: %s",
+   "translation": "\nSenha: %s     DuckDNS: %s     UPnP: %s"
+  },
+  {
+   "i": 1831,
+   "msgid": "set up",
+   "translation": "configurado"
+  },
+  {
+   "i": 1832,
+   "msgid": "not set up",
+   "translation": "não configurado"
+  },
+  {
+   "i": 1833,
+   "msgid": "     Public list: %s",
+   "translation": "     Lista pública: %s"
+  },
+  {
+   "i": 1834,
+   "msgid": "ON (applies the next time you host)",
+   "translation": "ATIVADO (vale na próxima vez que você hospedar)"
+  },
+  {
+   "i": 1835,
+   "msgid": "\nAI chat sharing: %s",
+   "translation": "\nCompartilhamento de chat de IA: %s"
+  },
+  {
+   "i": 1836,
+   "msgid": "ON (%d per guest, %d a minute)",
+   "translation": "ATIVADO (%d por convidado, %d por minuto)"
+  },
+  {
+   "i": 1837,
+   "msgid": "  - but you have no AI key yet: SETTINGS > AI CHAT",
+   "translation": "  - mas você ainda não tem chave de IA: CONFIGURAÇÕES > CHAT DE IA"
+  },
+  {
+   "i": 1838,
+   "msgid": "   This session: ",
+   "translation": "   Esta sessão: "
+  },
+  {
+   "i": 1839,
+   "msgid": "The DuckDNS subdomain is just the name part: letters, digits and dashes (e.g. mywing).",
+   "translation": "O subdomínio DuckDNS é só a parte do nome: letras, dígitos e hífens (ex.: mywing)."
+  },
+  {
+   "i": 1840,
+   "msgid": "That token doesn't look right: copy the whole token from duckdns.org (letters, digits and dashes).",
+   "translation": "Esse token não parece certo: copie o token inteiro de duckdns.org (letras, dígitos e hífens)."
+  },
+  {
+   "i": 1841,
+   "msgid": "Keep the password under 64 characters.",
+   "translation": "Mantenha a senha com menos de 64 caracteres."
+  },
+  {
+   "i": 1842,
+   "msgid": "Saved.\n",
+   "translation": "Salvo.\n"
+  },
+  {
+   "i": 1843,
+   "msgid": "TSFQ",
+   "translation": "TSFQ"
+  },
+  {
+   "i": 1844,
+   "msgid": "TSFI",
+   "translation": "TSFI"
+  },
+  {
+   "i": 1845,
+   "msgid": "TSFL",
+   "translation": "TSFL"
+  },
+  {
+   "i": 1846,
+   "msgid": "NDIV",
+   "translation": "NDIV"
+  },
+  {
+   "i": 1847,
+   "msgid": "Status query: UDP %d is busy, so the server list can't see this game.",
+   "translation": "Consulta de status: a UDP %d está ocupada, então a lista de servidores não consegue ver este jogo."
+  },
+  {
+   "i": 1848,
+   "msgid": "UPnP: skipped (test run)",
+   "translation": "UPnP: ignorado (execução de teste)"
+  },
+  {
+   "i": 1849,
+   "msgid": "UPnP: off (HOST SETTINGS). Forward UDP %d-%d on your router for internet play.",
+   "translation": "UPnP: desligado (CONFIGURAÇÕES DE ANFITRIÃO). Encaminhe UDP %d-%d no seu roteador para jogar pela internet."
+  },
+  {
+   "i": 1850,
+   "msgid": "DuckDNS: skipped (test run)",
+   "translation": "DuckDNS: ignorado (execução de teste)"
+  },
+  {
+   "i": 1851,
+   "msgid": "Public list: off (HOST SETTINGS). Friends join by your address.",
+   "translation": "Lista pública: desligada (CONFIGURAÇÕES DE ANFITRIÃO). Os amigos entram pelo seu endereço."
+  },
+  {
+   "i": 1852,
+   "msgid": "Public list: not listed, because the status query port is busy.",
+   "translation": "Lista pública: não listado, porque a porta de consulta de status está ocupada."
+  },
+  {
+   "i": 1853,
+   "msgid": "shared (100.64/10)",
+   "translation": "compartilhado (100.64/10)"
+  },
+  {
+   "i": 1854,
+   "msgid": "UPnP: asking your router to open UDP %d-%d ...",
+   "translation": "UPnP: pedindo ao seu roteador para abrir UDP %d-%d ..."
+  },
+  {
+   "i": 1855,
+   "msgid": "no UPnP router answered",
+   "translation": "nenhum roteador UPnP respondeu"
+  },
+  {
+   "i": 1856,
+   "msgid": "UDP",
+   "translation": "UDP"
+  },
+  {
+   "i": 1857,
+   "msgid": "the router refused (code %d)",
+   "translation": "o roteador recusou (código %d)"
+  },
+  {
+   "i": 1858,
+   "msgid": "UPnP: router opened UDP %d-%d",
+   "translation": "UPnP: o roteador abriu UDP %d-%d"
+  },
+  {
+   "i": 1859,
+   "msgid": "UPnP unavailable (%s): enable UPnP on your router or forward UDP %d-%d manually",
+   "translation": "UPnP indisponível (%s): ative o UPnP no seu roteador ou encaminhe UDP %d-%d manualmente"
+  },
+  {
+   "i": 1860,
+   "msgid": "WARNING: your router's internet address is %s: your internet provider uses carrier-grade NAT, so friends over the internet can't connect without a relay or VPN (LAN play still works).",
+   "translation": "AVISO: o endereço de internet do seu roteador é %s: seu provedor de internet usa NAT de nível de operadora, então amigos pela internet não conseguem conectar sem um relay ou VPN (o jogo em LAN ainda funciona)."
+  },
+  {
+   "i": 1861,
+   "msgid": "WARNING: the internet sees you on a different address from your router's, so there is another router in between (your provider's, or a second one at home). Opening ports on yours won't be enough.",
+   "translation": "AVISO: a internet vê você em um endereço diferente do endereço do seu roteador, então há outro roteador no meio (o do seu provedor, ou um segundo em casa). Abrir portas no seu não será suficiente."
+  },
+  {
+   "i": 1862,
+   "msgid": "DuckDNS: not set up (optional: HOST SETTINGS)",
+   "translation": "DuckDNS: não configurado (opcional: CONFIGURAÇÕES DE ANFITRIÃO)"
+  },
+  {
+   "i": 1863,
+   "msgid": "DuckDNS: the subdomain or token looks wrong (HOST SETTINGS)",
+   "translation": "DuckDNS: o subdomínio ou o token parece errado (CONFIGURAÇÕES DE ANFITRIÃO)"
+  },
+  {
+   "i": 1864,
+   "msgid": "DuckDNS: couldn't send the update (will retry)",
+   "translation": "DuckDNS: não foi possível enviar a atualização (vai tentar de novo)"
+  },
+  {
+   "i": 1865,
+   "msgid": "DuckDNS: %s.duckdns.org points here (OK)",
+   "translation": "DuckDNS: %s.duckdns.org aponta para cá (OK)"
+  },
+  {
+   "i": 1866,
+   "msgid": "DuckDNS: KO - check the subdomain and token in HOST SETTINGS",
+   "translation": "DuckDNS: KO - verifique o subdomínio e o token nas CONFIGURAÇÕES DE ANFITRIÃO"
+  },
+  {
+   "i": 1867,
+   "msgid": "DuckDNS: couldn't reach duckdns.org (will retry in 5 min)",
+   "translation": "DuckDNS: não foi possível alcançar duckdns.org (nova tentativa em 5 min)"
+  },
+  {
+   "i": 1868,
+   "msgid": "Public list: couldn't send (will retry)",
+   "translation": "Lista pública: não foi possível enviar (vai tentar de novo)"
+  },
+  {
+   "i": 1869,
+   "msgid": "Public list: listed - anyone with the game can see this game",
+   "translation": "Lista pública: listado - qualquer pessoa com o jogo pode ver este jogo"
+  },
+  {
+   "i": 1870,
+   "msgid": "Public list: not listed (%s; will retry)",
+   "translation": "Lista pública: não listado (%s; vai tentar de novo)"
+  },
+  {
+   "i": 1871,
+   "msgid": "A player outside your network has reached this PC: your ports are open.",
+   "translation": "Um jogador fora da sua rede alcançou este PC: suas portas estão abertas."
+  },
+  {
+   "i": 1872,
+   "msgid": "Friends can join even if your router's ports are closed. If one can't: see the FAQ, MULTIPLAYER.",
+   "translation": "Os amigos podem entrar mesmo se as portas do seu roteador estiverem fechadas. Se algum não conseguir: veja o FAQ, MULTIJOGADOR."
+  },
+  {
+   "i": 1873,
+   "msgid": "Being listed doesn't mean friends can connect. If they see OFFLINE: see the FAQ, MULTIPLAYER.",
+   "translation": "Estar na lista não significa que os amigos conseguem conectar. Se eles virem OFFLINE: veja o FAQ, MULTIJOGADOR."
+  },
+  {
+   "i": 1874,
+   "msgid": "HOSTING  port %d   pilots %d/%d   password %s   %s",
+   "translation": "HOSPEDANDO  porta %d   pilotos %d/%d   senha %s   %s"
+  },
+  {
+   "i": 1875,
+   "msgid": "IN SORTIE",
+   "translation": "EM SURTIDA"
+  },
+  {
+   "i": 1876,
+   "msgid": "\nFriends find this game in JOIN WING",
+   "translation": "\nOs amigos encontram este jogo em ENTRAR NA ALA"
+  },
+  {
+   "i": 1877,
+   "msgid": "\nFriends add: %s  (port %d)",
+   "translation": "\nOs amigos adicionam: %s  (porta %d)"
+  },
+  {
+   "i": 1878,
+   "msgid": "your public IP",
+   "translation": "seu IP público"
+  },
+  {
+   "i": 2160,
+   "msgid": "CEIL ----",
+   "translation": "TETO ----"
+  },
+  {
+   "i": 2164,
+   "msgid": "MAIN ARM",
+   "translation": "ARM. PRINCIPAL"
+  },
+  {
+   "i": 2179,
+   "msgid": "<WEAPON LOCK>",
+   "translation": "<WEAPON LOCK>"
+  },
+  {
+   "i": 2180,
+   "msgid": "THE LAST MORNING",
+   "translation": "A ÚLTIMA MANHÃ"
+  },
+  {
+   "i": 2181,
+   "msgid": "BREAKFAST",
+   "translation": "CAFÉ DA MANHÃ"
+  },
+  {
+   "i": 2182,
+   "msgid": "THE BUS NORTH",
+   "translation": "O ÔNIBUS PARA O NORTE"
+  },
+  {
+   "i": 2183,
+   "msgid": "REPORTING IN",
+   "translation": "APRESENTAÇÃO"
+  },
+  {
+   "i": 2184,
+   "msgid": "THE TOUR",
+   "translation": "O TOUR PELA BASE"
+  },
+  {
+   "i": 2185,
+   "msgid": "FIRST CLASS",
+   "translation": "PRIMEIRA AULA"
+  },
+  {
+   "i": 2186,
+   "msgid": "THE EVENING",
+   "translation": "A NOITE"
+  },
+  {
+   "i": 2187,
+   "msgid": "THE LAST EXERCISE",
+   "translation": "O ÚLTIMO EXERCÍCIO"
+  },
+  {
+   "i": 2188,
+   "msgid": "PASSING OUT",
+   "translation": "FORMATURA"
+  },
+  {
+   "i": 2189,
+   "msgid": "MEI",
+   "translation": "MEI"
+  },
+  {
+   "i": 2190,
+   "msgid": "KENJI",
+   "translation": "KENJI"
+  },
+  {
+   "i": 2191,
+   "msgid": "Follow %s",
+   "translation": "Siga %s"
+  },
+  {
+   "i": 2192,
+   "msgid": "PAUSED  -  the chapter is saved",
+   "translation": "PAUSADO  -  o capítulo foi salvo"
+  },
+  {
+   "i": 2193,
+   "msgid": "CARRY ON",
+   "translation": "CONTINUAR"
+  },
+  {
+   "i": 2194,
+   "msgid": "QUIT TO THE MENU",
+   "translation": "SAIR PARA O MENU"
+  },
+  {
+   "i": 2195,
+   "msgid": "TSF TRAINING COMMAND  /  戦術機教育隊",
+   "translation": "COMANDO DE TREINAMENTO TSF  /  戦術機教育隊"
+  },
+  {
+   "i": 2196,
+   "msgid": "ORDER OF TRANSFER  転属命令",
+   "translation": "ORDEM DE TRANSFERÊNCIA  転属命令"
+  },
+  {
+   "i": 2197,
+   "msgid": "CADET:  %s",
+   "translation": "CADETE:  %s"
+  },
+  {
+   "i": 2198,
+   "msgid": "CALLSIGN (REQUESTED):  %s",
+   "translation": "INDICATIVO (SOLICITADO):  %s"
+  },
+  {
+   "i": 2199,
+   "msgid": "FROM:  Tsuiki TSF Training School, Kyushu (school evacuated 1998)",
+   "translation": "DE:  Escola de Treinamento TSF de Tsuiki, Kyushu (escola evacuada em 1998)"
+  },
+  {
+   "i": 2200,
+   "msgid": "TO:  Kitayama Forward Airfield, training wing",
+   "translation": "PARA:  Aeródromo Avançado Kitayama, ala de treinamento"
+  },
+  {
+   "i": 2201,
+   "msgid": "The cadet has completed the full course of instruction except the final",
+   "translation": "O cadete completou todo o curso de instrução, exceto o exercício"
+  },
+  {
+   "i": 2202,
+   "msgid": "(passing-out) exercise, which the receiving base will set and assess.",
+   "translation": "final (de formatura), que a base de destino irá definir e avaliar."
+  },
+  {
+   "i": 2203,
+   "msgid": "On passing, the cadet is to be commissioned 2nd Lieutenant and posted to",
+   "translation": "Ao ser aprovado, o cadete será promovido a 2º Tenente e designado para"
+  },
+  {
+   "i": 2204,
+   "msgid": "the receiving base's TSF wing.",
+   "translation": "a ala de TSF da base de destino."
+  },
+  {
+   "i": 2205,
+   "msgid": "Class standing: satisfactory.   Flight hours (machine): 62.   Simulator: 340.",
+   "translation": "Colocação na turma: satisfatória.   Horas de voo (máquina): 62.   Simulador: 340."
+  },
+  {
+   "i": 2206,
+   "msgid": "(click to hand the papers over)",
+   "translation": "(clique para entregar os documentos)"
+  },
+  {
+   "i": 2207,
+   "msgid": "転属\nAPPROVED",
+   "translation": "転属\nAPROVADO"
+  },
+  {
+   "i": 2208,
+   "msgid": "the photo on the shelf",
+   "translation": "a foto na estante"
+  },
+  {
+   "i": 2209,
+   "msgid": "the model TSF on the desk",
+   "translation": "o modelo de TSF na escrivaninha"
+  },
+  {
+   "i": 2210,
+   "msgid": "the radio",
+   "translation": "o rádio"
+  },
+  {
+   "i": 2211,
+   "msgid": "Get dressed: the mirror  [E]",
+   "translation": "Vista-se: o espelho  [E]"
+  },
+  {
+   "i": 2212,
+   "msgid": "Go downstairs (the door)",
+   "translation": "Desça: a porta"
+  },
+  {
+   "i": 2213,
+   "msgid": "Breakfast: sit at the table",
+   "translation": "Café da manhã: sente-se à mesa"
+  },
+  {
+   "i": 2214,
+   "msgid": "Shoes on: the front door",
+   "translation": "Calce os sapatos: a porta da frente"
+  },
+  {
+   "i": 2215,
+   "msgid": "Report to the officer in the corridor",
+   "translation": "Apresente-se ao oficial no corredor"
+  },
+  {
+   "i": 2216,
+   "msgid": "Follow Kagari to the lobby",
+   "translation": "Siga Kagari até o saguão"
+  },
+  {
+   "i": 2217,
+   "msgid": "THE LOBBY",
+   "translation": "O SAGUÃO"
+  },
+  {
+   "i": 2218,
+   "msgid": "Follow Kagari",
+   "translation": "Siga Kagari"
+  },
+  {
+   "i": 2219,
+   "msgid": "Follow Kagari to the hangar",
+   "translation": "Siga Kagari até o hangar"
+  },
+  {
+   "i": 2220,
+   "msgid": "THE HANGAR",
+   "translation": "O HANGAR"
+  },
+  {
+   "i": 2221,
+   "msgid": "Follow Kagari to the bay",
+   "translation": "Siga Kagari até a baia"
+  },
+  {
+   "i": 2222,
+   "msgid": "Take a look at the machine",
+   "translation": "Dê uma olhada na máquina"
+  },
+  {
+   "i": 2223,
+   "msgid": "Follow Kagari: the quarters",
+   "translation": "Siga Kagari: os alojamentos"
+  },
+  {
+   "i": 2224,
+   "msgid": "Follow Kagari: the quarters (west door)",
+   "translation": "Siga Kagari: os alojamentos (porta oeste)"
+  },
+  {
+   "i": 2225,
+   "msgid": "THE QUARTERS",
+   "translation": "OS ALOJAMENTOS"
+  },
+  {
+   "i": 2226,
+   "msgid": "Follow Kagari: your room",
+   "translation": "Siga Kagari: seu quarto"
+  },
+  {
+   "i": 2227,
+   "msgid": "Your room: 04",
+   "translation": "Seu quarto: 04"
+  },
+  {
+   "i": 2228,
+   "msgid": "ROOM 04",
+   "translation": "QUARTO 04"
+  },
+  {
+   "i": 2229,
+   "msgid": "unpack your bag into the wardrobe",
+   "translation": "guarde sua bolsa no armário"
+  },
+  {
+   "i": 2230,
+   "msgid": "the view",
+   "translation": "a vista"
+  },
+  {
+   "i": 2231,
+   "msgid": "Unpack: the wardrobe  [E]",
+   "translation": "Arrumar: o armário  [E]"
+  },
+  {
+   "i": 2232,
+   "msgid": "Take the empty seat (back left)",
+   "translation": "Ocupe o lugar vazio (fundo à esquerda)"
+  },
+  {
+   "i": 2233,
+   "msgid": "talk to Hayabusa and Kogarashi",
+   "translation": "fale com Hayabusa e Kogarashi"
+  },
+  {
+   "i": 2234,
+   "msgid": "talk to Ibuki",
+   "translation": "fale com Ibuki"
+  },
+  {
+   "i": 2235,
+   "msgid": "talk to Shigure",
+   "translation": "fale com Shigure"
+  },
+  {
+   "i": 2236,
+   "msgid": "talk to Kagari and Shirasagi",
+   "translation": "fale com Kagari e Shirasagi"
+  },
+  {
+   "i": 2237,
+   "msgid": "talk to Tsukikage",
+   "translation": "fale com Tsukikage"
+  },
+  {
+   "i": 2238,
+   "msgid": "Spend the evening with the class. When you're ready, turn in: the quarters (west door)",
+   "translation": "Passe a noite com a turma. Quando quiser, vá dormir: os alojamentos (porta oeste)"
+  },
+  {
+   "i": 2239,
+   "msgid": "go to bed",
+   "translation": "vá dormir"
+  },
+  {
+   "i": 2240,
+   "msgid": "Go to bed  [E at the bed]",
+   "translation": "Vá dormir  [E na cama]"
+  },
+  {
+   "i": 2241,
+   "msgid": "Take your seat (front row)",
+   "translation": "Ocupe seu lugar (primeira fila)"
+  },
+  {
+   "i": 2242,
+   "msgid": "END OF CHAPTER ONE",
+   "translation": "FIM DO CAPÍTULO UM"
+  },
+  {
+   "i": 2243,
+   "msgid": "2nd Lt. %s, callsign %s: posted to Kurenai's wing.",
+   "translation": "2º Tenente %s, indicativo %s: designação na Ala da Capitã Kurenai."
+  },
+  {
+   "i": 2244,
+   "msgid": "Story Mission 2, THE MINAMIDA LINE, is on the board.",
+   "translation": "A Missão 2 da história, THE MINAMIDA LINE, está no quadro de missões."
+  },
+  {
+   "i": 2245,
+   "msgid": "KILLED IN ACTION",
+   "translation": "BAIXA EM COMBATE"
+  },
+  {
+   "i": 2246,
+   "msgid": "Cadet %s, callsign %s, did not come home from their first day.",
+   "translation": "Cadete %s, indicativo %s, não voltou para casa depois do primeiro dia."
+  },
+  {
+   "i": 2247,
+   "msgid": "Their name goes on the Hall of Heroes. The war goes on.",
+   "translation": "Seu nome vai para o Hall of Heroes. A guerra continua."
+  },
+  {
+   "i": 2248,
+   "msgid": "INVENTORY",
+   "translation": "INVENTÁRIO"
+  },
+  {
+   "i": 2249,
+   "msgid": "STUB OUT",
+   "translation": "APAGAR"
+  },
+  {
+   "i": 2250,
+   "msgid": "   I / Esc to close",
+   "translation": "   I / Esc para fechar"
+  },
+  {
+   "i": 2251,
+   "msgid": "PUT AWAY",
+   "translation": "GUARDAR"
+  },
+  {
+   "i": 2252,
+   "msgid": "Nothing on you. The PEEPMASTER in the rec room is free for pilots.",
+   "translation": "Nada com você. O PEEPMASTER da sala de recreação está liberado para os pilotos."
+  },
+  {
+   "i": 2253,
+   "msgid": "%d left. Click: one between the lips.",
+   "translation": "Restam %d. Clique: um entre os lábios."
+  },
+  {
+   "i": 2254,
+   "msgid": "Click: light what's in your mouth.",
+   "translation": "Clique: acenda o que está na sua boca."
+  },
+  {
+   "i": 2255,
+   "msgid": "Click: crack it open and sip it.",
+   "translation": "Clique: abra e dê um gole."
+  },
+  {
+   "i": 2256,
+   "msgid": "Click: open it and snack on it.",
+   "translation": "Clique: abra e belisque."
+  },
+  {
+   "i": 2257,
+   "msgid": "Sgt. Oda (mechanic)",
+   "translation": "Sgt. Oda (mecânico)"
+  },
+  {
+   "i": 2258,
+   "msgid": "  LOCKED",
+   "translation": "  BLOQUEADO"
+  },
+  {
+   "i": 2260,
+   "msgid": "Liberation Serif",
+   "translation": "Liberation Serif"
+  },
+  {
+   "i": 2261,
+   "msgid": "DejaVu Serif",
+   "translation": "DejaVu Serif"
+  },
+  {
+   "i": 2262,
+   "msgid": "HALL  OF  HEROES",
+   "translation": "HALL  OF  HEROES"
+  },
+  {
+   "i": 2263,
+   "msgid": "WALL  %d / %d",
+   "translation": "PAREDE  %d / %d"
+  },
+  {
+   "i": 2264,
+   "msgid": "click a name: bring their plate up     wheel / A D: along the wall     F: find a name     ESC: leave",
+   "translation": "clique num nome: exibir a placa     roda do mouse / A D: ao longo da parede     F: encontrar um nome     ESC: sair"
+  },
+  {
+   "i": 2266,
+   "msgid": "SHIRASAGI",
+   "translation": "SHIRASAGI"
+  },
+  {
+   "i": 2267,
+   "msgid": "KOGARASHI",
+   "translation": "KOGARASHI"
+  },
+  {
+   "i": 2268,
+   "msgid": "IBUKI",
+   "translation": "IBUKI"
+  },
+  {
+   "i": 2269,
+   "msgid": "SHIGURE",
+   "translation": "SHIGURE"
+  },
+  {
+   "i": 2270,
+   "msgid": "Stay close to me in the simulator if you're not sure what to do. Nobody will laugh. Well, Hayabusa will.",
+   "translation": "Fique perto de mim no simulador se não souber o que fazer. Ninguém vai rir. Bom, a Hayabusa vai."
+  },
+  {
+   "i": 2271,
+   "msgid": "Have you eaten? Ibuki will ask you. Ibuki always asks.",
+   "translation": "Você já comeu? A Ibuki vai perguntar. A Ibuki sempre pergunta."
+  },
+  {
+   "i": 2272,
+   "msgid": "I'm reading. That wasn't an invitation.",
+   "translation": "Estou lendo. Isso não foi um convite."
+  },
+  {
+   "i": 2273,
+   "msgid": "You're still here. I've made a note of it.",
+   "translation": "Você ainda está aqui. Anotei isso."
+  },
+  {
+   "i": 2274,
+   "msgid": "Rule one of the simulator: never believe a word Kogarashi says. Rule two: that's it, that's the whole of it.",
+   "translation": "Primeira regra do simulador: nunca acredite em nada do que Kogarashi diz. Segunda regra: é isso, só isso."
+  },
+  {
+   "i": 2275,
+   "msgid": "I fly fast and I shoot first. It works about half of the time, and I remember that half.",
+   "translation": "Eu voo rápido e atiro primeiro. Funciona mais ou menos metade das vezes, e eu lembro dessa metade."
+  },
+  {
+   "i": 2276,
+   "msgid": "My family has served for six generations. I mention it only because people ask. They don't, as a rule, but I mention it.",
+   "translation": "Minha família serve há seis gerações. Menciono isso apenas porque as pessoas perguntam. Via de regra, não perguntam, mas eu menciono."
+  },
+  {
+   "i": 2277,
+   "msgid": "Good luck this afternoon. I do mean that, it's so much duller when it's easy.",
+   "translation": "Boa sorte esta tarde. Estou falando sério, fica muito mais entediante quando é fácil."
+  },
+  {
+   "i": 2278,
+   "msgid": "Have you looked at the jump units on these trainers? Somebody's been treating them like furniture! It's criminal!",
+   "translation": "Você viu as unidades de salto nessas aeronaves de treino? Alguém anda tratando elas como móveis! É um crime!"
+  },
+  {
+   "i": 2279,
+   "msgid": "I'm going to run straight at you, you know. Just so you know. It's not a trick, I really am.",
+   "translation": "Vou vir reto na sua direção, sabia. Só para você saber. Não é truque, eu vou mesmo."
+  },
+  {
+   "i": 2280,
+   "msgid": "The canteen does a rice ball on Thursdays that's nearly a real rice ball. I'll save you one if you remind me. I won't remember otherwise, I'll have eaten it.",
+   "translation": "A cantina faz um bolinho de arroz na quinta-feira que é quase um bolinho de arroz de verdade. Eu guardo um para você se você me lembrar. Se não, não vou lembrar, vou ter comido."
+  },
+  {
+   "i": 2281,
+   "msgid": "Are you settling in all right? It gets easier after the first week, or at least you stop noticing.",
+   "translation": "Você está se adaptando bem? Fica mais fácil depois da primeira semana, ou pelo menos você para de notar."
+  },
+  {
+   "i": 2282,
+   "msgid": "I... I can lend you my notes, if the lieutenant's are too neat. Mine have got diagrams in them.",
+   "translation": "Eu... eu posso emprestar minhas anotações para você, se as da tenente forem organizadas demais. As minhas têm diagramas."
+  },
+  {
+   "i": 2283,
+   "msgid": "I always freeze up for the first few seconds in the pods. Please don't tell Hayabusa. She knows. Please don't tell her anyway.",
+   "translation": "Eu sempre travo nos primeiros segundos nas cabines. Por favor, não conte para Hayabusa. Ela sabe. Por favor, não conte para ela mesmo assim."
+  }
+ ]
+}
