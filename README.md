@@ -9,7 +9,7 @@ Everything lives here: the runner, the language workspaces (`translations/ndiv_t
 1. Drop the new template as `pot/ndiv-<game-version>.pot` (e.g. `pot/ndiv-0.7.8.pot`) on `main`.
 2. The **Localise** workflow runs:
    - **plan** — runs `build` in a scratch copy of every workspace, counts pending player entries per language; a language with 0 pending is validated in the scratch copy so old validator errors still schedule a repair run. A language with pending entries or validation errors is scheduled when it already has existing translations and is enabled. A **completely new language** (no translated player entries yet) is never scheduled automatically on a POT push — it requires a manual start (see [New languages require a manual start](#new-languages-require-a-manual-start)).
-   - **translate** — one job per scheduled language (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja`, `zh_TW`, `la`, and `ru`; `pt_BR` is scaffolded but has no translated entries yet):
+   - **translate** — one job per scheduled language (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja`, `zh_TW`, `la`, `ru`, and `pt_BR`):
      1. archive the outgoing `data/source.pot` to `data/archive/ndiv-<sha12>.pot`, install the new POT
      2. `build` → `chunks` (only new/changed msgids are pending; unchanged ones keep their translations)
      3. per chunk: LLM batch → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds, with the rejected translation and error message)
@@ -138,9 +138,8 @@ available language — an enabled workspace with a translated catalogue:
 `runner/release.py` builds the notes, title and assets (dry run:
 `python -m runner.release prepare --repo . --tag 1700000000 --out-dir .release`), and the workflow
 passes them to `gh release create`. A new language needs `.github/release_notes/<lang>.md` before
-its first release. Note that `pt_BR` is enabled but has no translated catalogue yet, so it is skipped
-until its first translated run is merged. `ru` has a translated catalogue but no release note yet, so
-the release will fail until `.github/release_notes/ru.md` is added.
+its first release. Both `ru` and `pt_BR` have translated catalogues but no release notes yet, so the
+release will fail until `.github/release_notes/ru.md` and `.github/release_notes/pt_BR.md` are added.
 
 ## Languages
 
@@ -152,7 +151,7 @@ A language exists if `translations/ndiv_translation_<lang>/work/config.json` exi
 | Traditional Chinese (`zh_TW`) | `translations/ndiv_translation_zh_TW/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
 | Latin (`la`) | `translations/ndiv_translation_la/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
 | Russian (`ru`) | `translations/ndiv_translation_ru/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
-| Brazilian Portuguese (`pt_BR`) | `translations/ndiv_translation_pt_BR/` | **enabled, awaiting first manual start** — glossary, profile and term checks ready; no translated entries yet |
+| Brazilian Portuguese (`pt_BR`) | `translations/ndiv_translation_pt_BR/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
 
 To add a new language, use the project skill in `.opencode/skills/ndiv-add-language/` (OpenCode loads it
 automatically when asked to add a language). `scripts/new_language.py` scaffolds the workspace from bundled
@@ -233,7 +232,7 @@ translations/
   ndiv_translation_zh_TW/ Traditional Chinese workspace
   ndiv_translation_la/    Latin workspace
   ndiv_translation_ru/    Russian workspace
-  ndiv_translation_pt_BR/ Brazilian Portuguese workspace (scaffold; awaiting first manual start)
+  ndiv_translation_pt_BR/ Brazilian Portuguese workspace
 .github/ISSUE_TEMPLATE/
   localisation-fix.yml    user fix-request issue form (screenshot + optional correction; human-reviewed intake)
 .github/release_notes/
@@ -266,4 +265,4 @@ tests/                pytest suite: fixture POTs, fixture workspace, fake provid
   built separately from the Muv-Luv Codex; only the distilled, cited bank would be committed here.
 - **LLM QA/fix pass** generating `zz_fixes` batches from consistency findings before publishing.
 - Reuse hints for changed msgids (previous translation suggested to the model).
-- Start Brazilian Portuguese (`pt_BR`) with its first manual run, and add `.github/release_notes/ru.md` and `.github/release_notes/pt_BR.md`.
+- Add the missing release notes for `ru` and `pt_BR`.
