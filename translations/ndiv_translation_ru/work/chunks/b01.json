@@ -1,0 +1,2623 @@
+{
+ "chunk": "b01",
+ "count": 174,
+ "chars": 22872,
+ "main": "briefing",
+ "note": "briefing lines and briefing UI",
+ "entries": [
+  {
+   "i": 7002,
+   "msgid": "Alright, eyes on me. Shiranui wing, you're all looking good today.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.0.en"
+   ],
+   "comment": "briefing\nJapanese in the game: はーい、注目。シラヌイ中隊、今日もいい顔してるわね。"
+  },
+  {
+   "i": 7003,
+   "msgid": "Your objective: four Laser-class, buried at the heart of the BETA herd.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.1.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 作戦目標は、BETA群の中心に潜むレーザー級、四体。"
+  },
+  {
+   "i": 7004,
+   "msgid": "Head north along the highway in NOE. Fly low. The sky belongs to them.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.2.en"
+   ],
+   "comment": "briefing\nJapanese in the game: ハイウェイ沿いに北上。NOEで低く飛びなさい。空は、あいつらのものよ。"
+  },
+  {
+   "i": 7005,
+   "msgid": "Jump the Destroyer line. Your rounds won't get through their frontal armour.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.3.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 前衛の突撃級は飛び越えること。正面装甲には弾が通らないわ。"
+  },
+  {
+   "i": 7006,
+   "msgid": "At the main herd, switch to jump mode and push in. Find the Laser-class, and crush them.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.4.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 主力群に着いたら跳躍モードで突入。レーザー級を見つけて、叩き潰しなさい。"
+  },
+  {
+   "i": 7007,
+   "msgid": "Once the lasers fall, the bombers come in. You'll have thirty seconds to climb. Don't get caught under them.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.5.en"
+   ],
+   "comment": "briefing\nJapanese in the game: レーザー級が落ちたら爆撃隊が来る。三十秒で高度を取って、巻き込まれないこと。"
+  },
+  {
+   "i": 7008,
+   "msgid": "...And one more thing. Every one of you comes back. That's an order.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.6.en"
+   ],
+   "comment": "briefing\nJapanese in the game: ……それと。誰一人欠けずに帰ってきなさい。これは命令よ。"
+  },
+  {
+   "i": 7009,
+   "msgid": "That's all. Off you go, my precious pilots.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.7.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 以上。いってらっしゃい、私の可愛い衛士たち。"
+  },
+  {
+   "i": 7010,
+   "msgid": "Three advance waves on the way. Beyond them, the main herd: about two thousand three hundred. They'll come at you with numbers.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.8.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 途中で前衛の群れが三つ。その先に主力群、約二千三百。数で押してくるわよ。"
+  },
+  {
+   "i": 7011,
+   "msgid": "Watch the laser ceiling. A few hundred metres at launch, ninety a kilometre out from the herd, and under ten near the Laser-class. Hug the ground.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.9.en"
+   ],
+   "comment": "briefing\nJapanese in the game: レーザー照射高度に注意。出撃地点では数百メートルあるけど、主力群の一キロ手前で九十、レーザー級の近くでは十メートルを切るわ。地面を這いなさい。"
+  },
+  {
+   "i": 7012,
+   "msgid": "One chaff load each. Pick your moment. ...And don't be stingy with it.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.10.en"
+   ],
+   "comment": "briefing\nJapanese in the game: チャフは一人一回分。使いどころを間違えないこと。……ケチらずにね。"
+  },
+  {
+   "i": 7013,
+   "msgid": "No live fire today. We're running the simulator: the basics of TSF flight.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.11.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 今日は実戦じゃないわ。シミュレーターで、戦術機の基本操縦をおさらいするわよ。"
+  },
+  {
+   "i": 7014,
+   "msgid": "Walking, jumping, hover, boost, NOE flight, then gunnery. One step at a time from the ground up, with me on the radio.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.12.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 歩行、跳躍、ホバー、ブースト、NOE飛行、そして射撃。地上から一つずつ、私が無線で指示するわ。"
+  },
+  {
+   "i": 7015,
+   "msgid": "You can't die in the simulator... but that's no excuse to fly sloppy. Understood?",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.13.en"
+   ],
+   "comment": "briefing\nJapanese in the game: シミュレーターでは死なないけど……だからって、雑に飛ばないこと。いいわね？"
+  },
+  {
+   "i": 7016,
+   "msgid": "Today's going to be a long one. Listen carefully.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.14.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 今日は長い一日になるわよ。よく聞きなさい。"
+  },
+  {
+   "i": 7017,
+   "msgid": "Your objective: three Laser-class groups along the northern route. Eight in each.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.15.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 作戦目標は、北のルート上にいるレーザー級の群れ、三つ。それぞれに八体。"
+  },
+  {
+   "i": 7018,
+   "msgid": "Past the advance waves, Group One sits on the highway. Jump mode in, and crush all eight.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.16.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 前衛を抜けたら、ハイウェイの上に第一群。跳躍モードで突入して、八体全部、叩き潰しなさい。"
+  },
+  {
+   "i": 7019,
+   "msgid": "Then Group Two, five kilometres north-east, out on the open flats. Nowhere to hide. Don't let your guard down.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.17.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 次は北東の平地、第二群。そこまで五キロ。隠れる場所はないわ。気を抜かないこと。"
+  },
+  {
+   "i": 7020,
+   "msgid": "Last is Group Three, up on the plateau, looking down over the whole valley. Crawl in under the rim and get in close.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.18.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 最後が第三群。台地の上で、谷全体を見下ろしてる。崖の下を這って、懐に飛び込みなさい。"
+  },
+  {
+   "i": 7021,
+   "msgid": "Kill one group and the next one is still watching the sky. Even in transit, stay under a hundred and fifty metres.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.19.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 一つ潰しても、次の群れはまだ空を見てる。移動中も、高度は百五十メートル以下。"
+  },
+  {
+   "i": 7022,
+   "msgid": "There's no resupply. One tank of propellant, one load of ammo. Walk when you can, hover only when you must.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.20.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 補給はないわ。推進剤も弾も一回分。歩ける時は歩いて、ホバーは必要な時だけ。"
+  },
+  {
+   "i": 7023,
+   "msgid": "When the last group is down, pull back to the rally point in the south-east. The bombers will clean up the rest. Don't be under them.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.21.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 最後の群れを潰したら、南東の集結地点まで後退。残りは爆撃隊が片付ける。その下にいないこと。"
+  },
+  {
+   "i": 7024,
+   "msgid": "...It'll be a long fight. But tonight, all four of you come back to this room. That's an order.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.22.en"
+   ],
+   "comment": "briefing\nJapanese in the game: ……長い戦いになる。でも今夜、四人全員、この部屋に戻ってきなさい。これは命令よ。"
+  },
+  {
+   "i": 7025,
+   "msgid": "Alright, everyone, take a seat. Hotaru Flight, today's the day: your first live patrol.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.23.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: はい、みんな座って。ホタル小隊、今日はいよいよ、初めての実戦哨戒よ。"
+  },
+  {
+   "i": 7026,
+   "msgid": "The route itself is simple. We leave the base, go round checkpoints Asahi and Midori, and come straight home again.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.24.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: ルート自体は単純よ。基地を出て、チェックポイントのアサヒとミドリを回ったら、そのまま帰ってくる。"
+  },
+  {
+   "i": 7027,
+   "msgid": "Next, the enemy. There's no Laser-class reported in this sector. But if BETA do show up, you follow my orders, and nobody charges in on their own. ...Especially you, Ogata.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.25.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: 次に、敵の話。この区域に、レーザー級の報告はない。でも、もしBETAが出たら、私の指示に従うこと。勝手に突っ込まない。……特に、緒方。"
+  },
+  {
+   "i": 7028,
+   "msgid": "As for Tank-class: they're small, but they come in numbers. If they latch on, shake them off, whatever it takes. Grappler-class... if you see one, keep your distance.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.26.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: それと、戦車級。小さいけど、数で来るわ。取り付かれたら、とにかく振り落として。要撃級は……見かけたら、距離を取りなさい。"
+  },
+  {
+   "i": 7029,
+   "msgid": "One last thing. Being scared is normal; I was too, the first time. ...Even if your hands shake, don't let go of the stick.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.27.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: 最後に、一つだけ。怖いのは当たり前よ。私も最初はそうだった。……手が震えても、操縦桿だけは離さないこと。"
+  },
+  {
+   "i": 7030,
+   "msgid": "That's all. Come on, let's go, my fireflies. We'll be back before dinner.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.28.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: 以上。さあ、行くわよ、私のホタルたち。夕飯までには帰ってくるからね。"
+  },
+  {
+   "i": 7031,
+   "msgid": "Alright, eyes up. Today's a training flight. Tomorrow's the patrol, so before that I want you to get a feel for this valley's sky.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.29.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: はい、注目。今日は訓練飛行よ。明日はいよいよ哨戒だから、その前に、この谷の空に慣れておきましょう。"
+  },
+  {
+   "i": 7032,
+   "msgid": "First, check your legs and jumps on the pad. Once that's done, we form up and go through Asahi, Midori and Bravo, in that order, low in NOE. And nobody wanders off from me, understood?",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.30.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: まずはパッドで、脚とジャンプの確認。それが済んだら編隊を組んで、アサヒ、ミドリ、ブラボーの順に回る。高度はNOE。私から離れないこと、いいわね。"
+  },
+  {
+   "i": 7033,
+   "msgid": "We come home by HAF: High Altitude Flight. You get to try it this once, because just for today, there are no Laser-class in this sky.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.31.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: 帰りはHAF、高高度飛行で戻る。体験させるのは、今回一度だけよ。今日だけは、この谷の空にレーザー級がいないから。"
+  },
+  {
+   "i": 7034,
+   "msgid": "And we finish with a landing on the pad. ...Fujimura, actually on the pad this time. That's all. Let's go!",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.32.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: 最後はパッドに着陸して終わり。……藤村、今日こそは、ちゃんとパッドの上にね。以上、行くわよ！"
+  },
+  {
+   "i": 7035,
+   "msgid": "Then there's a bonus at Bravo. The ground crew have lined up plywood targets for us, so it's paint rounds, two teams against each other. As for what the losers owe... apparently Ogata and Asakura are deciding.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.33.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: それから、ブラボーではおまけがあるの。整備班がベニヤの的を並べてくれたから、ペイント弾で、二チームに分かれて対抗戦。負けた方が何をするかは……緒方と朝倉が決めるらしいわ。"
+  },
+  {
+   "i": 7036,
+   "msgid": "Alright, eyes up. Today's the day: your first training in the real machines. You've graduated from the simulator, so from here on it's the real thing. Treat it that way.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.34.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: はい、注目。今日はいよいよ、初めての実機訓練よ。シミュレーターはもう卒業。ここから先は本物の機体だから、そのつもりでね。"
+  },
+  {
+   "i": 7037,
+   "msgid": "We'll be on the apron and the field north of the runway. First you walk, to get a feel for the legs; once you're comfortable, run, then jump, then hover. When that's done, take it out in NOE to the marker in the north, turn around and come back.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.35.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: 場所は飛行場のエプロンと、滑走路の北側。まずは歩いて、脚の感覚をつかむ。慣れてきたら走って、跳んで、ホバーまで。それができたら、NOEで北のマーカーまで飛んで、折り返して戻ってくること。"
+  },
+  {
+   "i": 7038,
+   "msgid": "And to finish, the range. There's a line of plywood BETA set up for you to shoot. ...Fujimura painted them, by the way, so nobody laughs. That's all. Mount up!",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.36.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: 最後は射撃場。ベニヤ板のBETAを並べてあるから、それを撃ってもらう。……ちなみに、描いたのは藤村。だから、笑わないこと。以上、乗機！"
+  },
+  {
+   "i": 7039,
+   "msgid": "First, this is the Kitayama Valley. Our forward airfield sits at the south end, and from there the national road and the Kitagawa run north along the valley floor. This is our sector.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.37.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: まず、ここが北山渓谷。南の端にあるのが、うちの前進飛行場で、そこから国道と北川が、谷底を北へ走ってる。ここが、私たちの担当区域。"
+  },
+  {
+   "i": 7040,
+   "msgid": "We launch from the pad and head north up the river in NOE, at fifty metres. Put your formation lock on, and nobody leaves my wing.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.38.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: パッドから発進したら、川沿いにNOEで北へ向かう。高度は五十。編隊ロックを入れて、私の翼から離れないこと。"
+  },
+  {
+   "i": 7041,
+   "msgid": "Our first stop, Asahi, is the village of Minamida. The civilians were evacuated last week, so we check the outskirts and move straight on.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.39.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: 最初のアサヒは、南田の村。住民の避難は先週のうちに終わってるから、外周を確認したら、すぐ次へ移る。"
+  },
+  {
+   "i": 7042,
+   "msgid": "Next is Midori, the paddies south of Kamiyama. Last night the northern post picked up ground tremors. ...Probably nothing. We take a look and we come home. That's all.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.40.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: 次のミドリは、上山の南の田んぼ。昨夜、北の観測所が地鳴りを拾ったの。……たぶん、何でもない。見て、帰ってくる。それだけよ。"
+  },
+  {
+   "i": 7043,
+   "msgid": "We're back on the pad by sixteen hundred. Until then, watch your propellant: nobody hovers for the scenery.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.41.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: 帰投は十六時。それまで、推進剤には気をつけて。観光でホバーしてる余裕なんて、ないからね。"
+  },
+  {
+   "i": 7044,
+   "msgid": "Eyes front, all of you. Taka Flight: Operation Laserjagd. Three flights hit three Laser-class groups, all at once.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.42.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 全員、注目。タカ小隊、作戦名レーザーヤークト。三個小隊で、レーザー級の群れ三つを同時に叩く。"
+  },
+  {
+   "i": 7045,
+   "msgid": "Valkyrie takes the west, Kiji the east. Taka, you take the centre: the group on the highway.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.43.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 西はヴァルキリー、東はキジ。タカ、あなたたちは中央。ハイウェイの上の群れよ。"
+  },
+  {
+   "i": 7046,
+   "msgid": "The bombers only come once all three groups are dead. Their commit point is thirteen minutes in. Miss it and the strike is off.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.44.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 爆撃隊が来るのは、三つの群れを全部潰した時だけ。作戦開始から十三分が限界点。過ぎたら爆撃は中止よ。"
+  },
+  {
+   "i": 7047,
+   "msgid": "Whatever you hear on the radio on the way in... the lasers come first. Is that clear?",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.45.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 道中、無線で何を聞いても……レーザー級が最優先。いいわね。"
+  },
+  {
+   "i": 7048,
+   "msgid": "That's all. Taka Flight, to your machines. Time to hunt.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.46.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 以上。タカ小隊、機体へ。狩りの時間よ。"
+  },
+  {
+   "i": 7049,
+   "msgid": "Eyes front, everyone. Today we're walking the Minamida Line, and, rookie, as of today you're one of mine.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.47.en"
+   ],
+   "comment": "briefing\nJapanese in the game: はい、注目。今日は南田防衛線の巡回よ。それと新人、今日からあなたも、私の小隊の一員だからね。"
+  },
+  {
+   "i": 7050,
+   "msgid": "The Minamida Line is a four-kilometre trench the army dug across the mouth of the valley after Nakamura fell, and Major Oba's 2nd Battalion holds it.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.48.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 南田防衛線は、ナカムラが落ちてから陸軍が谷の出口に掘った、四キロの塹壕よ。そこを守っているのが、大庭少佐の第二大隊。"
+  },
+  {
+   "i": 7051,
+   "msgid": "We go from the west anchor to the road, then the east strongpoint, and finish on overwatch on the high ground at the east end. The Okumura Laser-class group is twenty kilometres north, so even over the line the ceiling is only about a hundred metres. Fly low.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.49.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 順番は西の錨点、道路、東の拠点で、最後は東の端の高台で待機するわ。奥村のレーザー級の群れは北に二十キロだから、線の上でも照射限界は百メートル前後しかない。低く飛びなさい。"
+  },
+  {
+   "i": 7052,
+   "msgid": "Seismic sensors are picking up movement to the north, so expect a light probe. Probes are the army's job, though, and nobody engages until I say so.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.50.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 北で震動反応が出ているから、小規模な偵察の群れが来るかもしれない。でも、偵察を相手にするのは陸軍の仕事よ。私が言うまで、誰も手を出さないこと。"
+  },
+  {
+   "i": 7053,
+   "msgid": "That's all. We'll be home by lunch. Off you go, my precious pilots.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.51.en"
+   ],
+   "comment": "briefing\nJapanese in the game: 以上。昼までには帰るわよ。行ってらっしゃい、私の大事なパイロットたち。"
+  },
+  {
+   "i": 7054,
+   "msgid": "And west of Midori, at the mouth of the Nishi-sawa, is the Kamiyama depot. All the fuel and ammunition for the sector's defence line comes out of there. It's not our job today, but if you lose the flight, remember: those big tanks are friendly.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.52.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: それと、ミドリの西、西沢の出口にあるのが上山デポ。この一帯の防衛線の燃料と弾薬は、全部あそこから出てる。今日の担当じゃないけど、もしはぐれたら、あのでかいタンクは味方だって覚えておいて。"
+  },
+  {
+   "i": 7055,
+   "msgid": "And Ogata, Kirishima: this is a patrol, not a contest. Nobody's keeping score.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.53.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: それから緒方、霧島。これは哨戒であって、競争じゃないからね。誰も点数なんか数えてないわよ。"
+  },
+  {
+   "i": 7056,
+   "msgid": "Why a depot that far north? It feeds the Okuyama line, the regiment's forward line at the head of the valley. BETA come up the valleys, they always have, so that's where its guns face. Back here, the Midori line is the last one: nothing behind it but our base. Nothing's got through Okuyama all year. Today we just patrol in between.",
+   "main": "briefing",
+   "speaker": "S1",
+   "speaker_name": "1LT. TACHIBANA — 1st Lt. Tachibana (female)",
+   "cats": [
+    "briefing. Speaker: S1"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.54.en"
+   ],
+   "comment": "briefing. Speaker: S1\nJapanese in the game: なんであんな北にデポがあるか。谷の奥、連隊の前線の奥山線に補給してるから。BETAは谷を上がってくる、昔からね。だから線の砲は全部、谷を向いてる。手前の緑線が最終防衛線で、その後ろは基地だけ。奥山線は一年、一度も抜かれてない。今日の私たちは、その間を見回るだけよ。"
+  },
+  {
+   "i": 7057,
+   "msgid": "First — welcome to our new pilot.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.55.en",
+    "data/briefing_lines.json:lines.56.en"
+   ],
+   "comment": "briefing\nJapanese in the game: まずは——新しい仲間を紹介するわ。\nJapanese in the game: まずは——新任のパイロットを紹介するわ。"
+  },
+  {
+   "i": 7058,
+   "msgid": "First — welcome to our new pilot: {names}.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.55.en_tpl",
+    "data/briefing_lines.json:lines.56.en_tpl"
+   ],
+   "comment": "briefing\nJapanese in the game: まずは——新しい仲間を紹介するわ。\nJapanese in the game: まずは——新任のパイロットを紹介するわ。"
+  },
+  {
+   "i": 7059,
+   "msgid": "First — welcome to our new pilots.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.57.en",
+    "data/briefing_lines.json:lines.58.en"
+   ],
+   "comment": "briefing\nJapanese in the game: まずは——新しい仲間たちを紹介するわ。\nJapanese in the game: まずは——新任のパイロットたちを紹介するわ。"
+  },
+  {
+   "i": 7060,
+   "msgid": "First — welcome to our new pilots: {names}.",
+   "main": "briefing",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "briefing"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.57.en_tpl",
+    "data/briefing_lines.json:lines.58.en_tpl"
+   ],
+   "comment": "briefing\nJapanese in the game: まずは——新しい仲間たちを紹介するわ。\nJapanese in the game: まずは——新任のパイロットたちを紹介するわ。"
+  },
+  {
+   "i": 7061,
+   "msgid": "Taka Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.59.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: タカ小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7062,
+   "msgid": "Zero Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.60.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: ゼロ小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7063,
+   "msgid": "Hayate Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.61.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: ハヤテ小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7064,
+   "msgid": "Shiden Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.62.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: シデン小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7065,
+   "msgid": "Shigure Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.63.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: シグレ小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7066,
+   "msgid": "Oboro Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.64.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: オボロ小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7067,
+   "msgid": "Homura Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.65.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: ホムラ小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7068,
+   "msgid": "Tsurugi Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.66.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: ツルギ小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7069,
+   "msgid": "Mozu Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.67.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: モズ小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7070,
+   "msgid": "Fukuro Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.68.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: フクロウ小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7071,
+   "msgid": "Viper Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.69.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: バイパー小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7072,
+   "msgid": "Wraith Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.70.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: レイス小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7073,
+   "msgid": "Banshee Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.71.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: バンシー小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7074,
+   "msgid": "Halberd Flight, your orders are a Laserjagd against the Laser-class wave to the north, and it's yours to destroy.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.72.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: ハルバード小隊、お前たちにレーザーヤークトを命じる。目標は北にいるレーザー級の群れだ。お前たちで潰せ。"
+  },
+  {
+   "i": 7075,
+   "msgid": "Taka Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.73.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: タカ小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7076,
+   "msgid": "Zero Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.74.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: ゼロ小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7077,
+   "msgid": "Hayate Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.75.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: ハヤテ小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7078,
+   "msgid": "Shiden Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.76.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: シデン小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7079,
+   "msgid": "Shigure Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.77.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: シグレ小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7080,
+   "msgid": "Oboro Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.78.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: オボロ小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7081,
+   "msgid": "Homura Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.79.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: ホムラ小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7082,
+   "msgid": "Tsurugi Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.80.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: ツルギ小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7083,
+   "msgid": "Mozu Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.81.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: モズ小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7084,
+   "msgid": "Fukuro Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.82.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: フクロウ小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7085,
+   "msgid": "Viper Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.83.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: バイパー小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7086,
+   "msgid": "Wraith Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.84.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: レイス小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7087,
+   "msgid": "Banshee Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.85.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: バンシー小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7088,
+   "msgid": "Halberd Flight, command has ordered a Laserjagd. There's a Laser-class wave on the move in the north, and you are going in to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.86.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: ハルバード小隊、司令部からレーザーヤークトの命令が出た。北でレーザー級の群れが動いている。お前たちが入って、それを潰してこい。"
+  },
+  {
+   "i": 7089,
+   "msgid": "Eyes front, Taka Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.87.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、タカ小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7090,
+   "msgid": "Eyes front, Zero Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.88.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、ゼロ小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7091,
+   "msgid": "Eyes front, Hayate Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.89.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、ハヤテ小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7092,
+   "msgid": "Eyes front, Shiden Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.90.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、シデン小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7093,
+   "msgid": "Eyes front, Shigure Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.91.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、シグレ小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7094,
+   "msgid": "Eyes front, Oboro Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.92.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、オボロ小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7095,
+   "msgid": "Eyes front, Homura Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.93.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、ホムラ小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7096,
+   "msgid": "Eyes front, Tsurugi Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.94.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、ツルギ小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7097,
+   "msgid": "Eyes front, Mozu Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.95.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、モズ小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7098,
+   "msgid": "Eyes front, Fukuro Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.96.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、フクロウ小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7099,
+   "msgid": "Eyes front, Viper Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.97.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、バイパー小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7100,
+   "msgid": "Eyes front, Wraith Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.98.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、レイス小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7101,
+   "msgid": "Eyes front, Banshee Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.99.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、バンシー小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7102,
+   "msgid": "Eyes front, Halberd Flight. Nothing of ours can fly while that Laser-class wave to the north is still alive, so you're going on a Laserjagd to destroy it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.100.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 注目しろ、ハルバード小隊。北のレーザー級の群れが生きている限り、我々は空に何も上げられん。だからレーザーヤークトを行う。お前たちで潰せ。"
+  },
+  {
+   "i": 7103,
+   "msgid": "Standard procedure applies: the satellite fixes their position while you're on the way in, and the exact coordinates will reach you in flight.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.101.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 手順は通常通りだ。進出中に衛星が奴らの位置を特定するので、正確な座標は飛行中に送る。"
+  },
+  {
+   "i": 7104,
+   "msgid": "We don't have them pinned down yet. A satellite will pass overhead while you're in transit, and we'll send you the exact coordinates as soon as it has them.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.102.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 正確な位置は、まだ掴めていない。進出中に衛星が上空を通過するから、座標が出たら飛行中に送る。"
+  },
+  {
+   "i": 7105,
+   "msgid": "The satellites are tracking the Laser-class wave, though they can't pin down each group inside it. That doesn't matter, because the guns will hit the whole area, and the moment the Laser-class fire on the shells, they give away where they are.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.103.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 衛星がレーザー級の群れを追尾しているが、一群ごとの位置までは絞れん。それで構わん、砲兵はその一帯ごと叩くからだ。奴らが砲弾を撃てば、その瞬間に居場所が割れる。"
+  },
+  {
+   "i": 7106,
+   "msgid": "The satellites are keeping track of the wave. They can't tell us where each group is, but that's no problem, because the guns are firing on the whole area, and every group that shoots at the shells gives its position away.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.104.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 群れの位置は衛星が追い続けている。一群ずつまでは分からんが、砲撃は区域全体に撃ち込むので問題はない。砲弾を撃った群れから、順に居場所が割れていく。"
+  },
+  {
+   "i": 7107,
+   "msgid": "Intelligence expects a small-scale attack this time, but as long as there are Laser-class out there, you can't afford to be careless.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.105.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 情報部の見積もりでは、今回の襲来は小規模だ。だが、レーザー級がいる以上、油断は禁物だ。"
+  },
+  {
+   "i": 7108,
+   "msgid": "The wave is thought to be a small one this time, but don't take that to mean this will be an easy job.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.106.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 今回の群れは小規模だと見られている。だからといって、楽な任務になるとは思うな。"
+  },
+  {
+   "i": 7109,
+   "msgid": "Intelligence expects a wave of moderate size. Go into it as you would any Laserjagd, and stay sharp.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.107.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 情報部は中規模の群れを予想している。通常のレーザーヤークトと同様、気を引き締めて臨め。"
+  },
+  {
+   "i": 7110,
+   "msgid": "By our estimate the enemy force is moderate in size. It isn't large, but it isn't small either.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.108.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 見積もりでは、敵の規模は中程度だ。多くはないが、少なくもない。"
+  },
+  {
+   "i": 7111,
+   "msgid": "Intelligence expects a large-scale attack this time, so be prepared to face more of them than usual.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.109.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 情報部の見積もりでは、今回は大規模な襲来になる。普段以上の数を相手にする覚悟をしておけ。"
+  },
+  {
+   "i": 7112,
+   "msgid": "A large wave is expected this time. They'll try to overwhelm you with sheer numbers, so keep moving.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.110.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 今回は大規模な群れが予想されている。数で押してくるだろうから、足を止めるな。"
+  },
+  {
+   "i": 7113,
+   "msgid": "Intelligence is expecting a wave bigger than anything we've seen. I'll be honest with you: not all of you may come back.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.111.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 情報部は、これまでにない規模の群れを予想している。正直に言おう、全員が帰れるとは限らん。"
+  },
+  {
+   "i": 7114,
+   "msgid": "By our estimate the enemy force is exceptionally large. If you want to come home alive, don't let your guard down for a moment.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.112.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 見積もりでは、敵は極めて大規模だ。生きて帰りたければ、一瞬たりとも気を抜くな。"
+  },
+  {
+   "i": 7115,
+   "msgid": "You launch from the forward airfield, which leaves thirteen kilometres of NOE to the line, so don't burn your propellant before you even get there.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.113.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 発進は前進飛行場からだ。前線まで十三キロ、NOEで飛ぶことになる。着く前に推進剤を使い果たすようなことはするな。"
+  },
+  {
+   "i": 7116,
+   "msgid": "You go from the Hill 512 post on the western ridge. It's a short run, but the Laser-class can see that ridge, so get down into the valley the moment you're off the pad.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.114.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 出撃は西の稜線、五一二高地の補給所からだ。距離は短いが、あの稜線はレーザー級から見えている。発進したら、すぐに谷へ降りろ。"
+  },
+  {
+   "i": 7117,
+   "msgid": "You go from the forward point at Kamiyama. The line is right on top of it, so you'll cross with full tanks.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.115.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 出撃は上山の前進補給点からだ。前線は目と鼻の先だから、満タンのまま線を越えられる。"
+  },
+  {
+   "i": 7118,
+   "msgid": "The Nakamura Line is quiet for now, but the seismic sensors are picking up movement and the army is waiting for what's coming. You go over their heads, and you don't stop.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.116.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 中村防衛線は今のところ静かだが、地震計は動きを拾っていて、陸軍は来るものを待ち構えている。お前たちはその頭上を越えて、止まらずに行け。"
+  },
+  {
+   "i": 7119,
+   "msgid": "The Nakamura Line is under attack as we speak, and the BETA are already at the wire. Go straight over the top of it, and leave the army's fight to the army.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.117.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 中村防衛線は今まさに交戦中で、BETAは鉄条網の前まで来ている。その上をまっすぐ越えて行け。陸軍の戦いは、陸軍に任せろ。"
+  },
+  {
+   "i": 7120,
+   "msgid": "Past the line, it's their country. There's one advance wave in your way: punch straight through it, and don't stop to fight.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.118.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 線の向こうはBETAの土地だ。前衛の群れが一つ道を塞いでいるが、まっすぐ突き抜けろ。足を止めて戦うな。"
+  },
+  {
+   "i": 7121,
+   "msgid": "Once you're over the line, you're in their country, with one advance wave between you and the Laser-class. Go through it, not around it, and don't stop to fight.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.119.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 線を越えたら、そこはBETAの土地だ。レーザー級までの間に、前衛の群れが一つある。回り込まずに突き抜けろ。止まって戦うな。"
+  },
+  {
+   "i": 7122,
+   "msgid": "Past the line, it's their country. Two advance waves stand in your way, so punch through them both and save your rounds for the Laser-class.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.120.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 線の向こうはBETAの土地だ。前衛の群れが二つ道を塞いでいる。両方とも突き抜けて、弾はレーザー級のために取っておけ。"
+  },
+  {
+   "i": 7123,
+   "msgid": "Once you're over the line, there are two advance waves between you and the Laser-class. Go straight through them, because every round you spend there is one you won't have at the end.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.121.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 線を越えたら、レーザー級までの間に前衛の群れが二つある。まっすぐ突き抜けろ。そこで使った弾は、最後には残らんからな。"
+  },
+  {
+   "i": 7124,
+   "msgid": "There are three advance waves on your route, and there's no easy way past them. Punch through and keep moving, because any machine that stops gets left behind.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.122.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 経路上には前衛の群れが三つあって、楽な道はない。突き抜けて、止まるな。止まった機体は、置いていく。"
+  },
+  {
+   "i": 7125,
+   "msgid": "You'll have three advance waves to get through before you even see the Laser-class. Don't stop for any of them: a machine that stops out there is a machine we leave behind.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.123.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: レーザー級が見える前に、前衛の群れを三つ抜けることになる。どれにも足を止めるな。あそこで止まった機体は、置いていくしかない。"
+  },
+  {
+   "i": 7126,
+   "msgid": "There's no artillery for you this time. The corps guns have been sent to another sector, so you go in alone.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.124.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 今回は砲兵の支援はない。軍団の砲は別の区域に回されたから、お前たちだけで行くことになる。"
+  },
+  {
+   "i": 7127,
+   "msgid": "Don't expect any artillery. The corps has moved its guns to another sector, which means you're going in alone.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.125.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 砲兵は当てにするな。軍団は砲を別の区域に回した。つまり、行くのはお前たちだけだ。"
+  },
+  {
+   "i": 7128,
+   "msgid": "Corps artillery will fire on the Laser-class wave. Most of the shells will be burned out of the sky, but after they fire, the Laser-class have to recharge, and that's when you go in.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.126.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 軍団砲兵がレーザー級の群れに射撃する。砲弾の大半は撃ち落とされるだろうが、撃った直後の奴らには再充填が要る。その隙に入れ。"
+  },
+  {
+   "i": 7129,
+   "msgid": "The corps guns will fire for you. Don't expect the shells to land, because the Laser-class will burn most of them down, but every shot forces them to recharge, and that's when you go in.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.127.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 軍団の砲が、お前たちのために撃つ。砲弾が届くとは思うな、大半はレーザー級に焼かれる。だが撃てば、奴らは再充填が要る。お前たちはその隙に入るんだ。"
+  },
+  {
+   "i": 7130,
+   "msgid": "The guns fire AL rounds first to blind them, then follow up with high explosive. The ceiling rises under that cloud, but it won't last long.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.128.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 砲はまずAL弾で奴らの目を潰し、続いて榴弾を撃ち込む。雲の下では照射限界が上がるが、長くは持たん。"
+  },
+  {
+   "i": 7131,
+   "msgid": "You'll get AL rounds ahead of the high explosive. The heavy-metal cloud blinds them and lifts the ceiling while it hangs there, so use it quickly, because it thins out fast.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.129.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 榴弾の前に、AL弾を撃ち込む。重金属雲が奴らの目を潰し、漂っている間は照射限界が上がる。すぐに薄れるから、手早く使え。"
+  },
+  {
+   "i": 7132,
+   "msgid": "There won't be any AL rounds. That's the prefecture's farmland down there, and nobody will sign off on spreading heavy metals over it. ...So it's high explosive only.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.130.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: AL弾は使えん。下は県の農地で、重金属を撒く許可は誰も出さない。…だから、榴弾だけだ。"
+  },
+  {
+   "i": 7133,
+   "msgid": "The use of AL rounds was denied. The prefecture won't allow heavy metals to be spread over its farmland, ...so the guns will fire high explosive and nothing else.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.131.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: AL弾の使用は却下された。県が、農地に重金属を撒くことを認めない。…だから砲は、榴弾だけで撃つ。"
+  },
+  {
+   "i": 7134,
+   "msgid": "When you reach the wave, switch to jump mode and kill every Laser-class you find. Leave even one alive, and the sky stays shut.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.132.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 群れに着いたら跳躍モードで入り、レーザー級を一体残らず潰せ。一体でも残れば、空は閉じたままだ。"
+  },
+  {
+   "i": 7135,
+   "msgid": "When you reach them, switch to jump mode, go in, and don't come out until every Laser-class is dead, because a single survivor keeps the sky closed to everyone.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.133.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 奴らに着いたら跳躍モードで突入し、レーザー級が全て死ぬまで出てくるな。一体でも生き残れば、空は誰にも開かん。"
+  },
+  {
+   "i": 7136,
+   "msgid": "Once the Laser-class are dead, the bombers come in. Get south of the safe line before they do, because anyone who's late ends up under the bombs.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.134.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: レーザー級を潰したら、爆撃機が来る。その前に安全線の南まで下がれ。遅れた者は、爆弾の下だ。"
+  },
+  {
+   "i": 7137,
+   "msgid": "Kill the Laser-class, and the bombers will follow. When they do, you need to be south of the safe line, because nobody will hold the strike for a pilot who isn't clear in time.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.135.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: レーザー級を潰せば、爆撃機が続いて来る。その時には、安全線の南にいろ。間に合わん者のために、爆撃を待つことはない。"
+  },
+  {
+   "i": 7138,
+   "msgid": "There are no bombers this time. When the Laser-class are dead, fall back to the line and hold a position there until you're relieved.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.136.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 今回は爆撃機は出ない。レーザー級を潰したら防衛線まで戻り、交代が来るまで陣地を守れ。"
+  },
+  {
+   "i": 7139,
+   "msgid": "There's no resupply: you have one tank of propellant and one load of ammunition. When that runs out, you withdraw, and your flight leader makes that call.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.137.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 補給はない。推進剤も弾も一回分だけだ。それが尽きたら撤退だが、その判断は編隊長がする。"
+  },
+  {
+   "i": 7140,
+   "msgid": "You get one tank and one load, and nothing comes up behind you. When you're dry, you pull out, but it's your flight leader who says when.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.138.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 推進剤も弾も一回分で、後から届くものは何もない。尽きたら撤退だ。ただし、それを決めるのは編隊長だ。"
+  },
+  {
+   "i": 7141,
+   "msgid": "That's all. Get to your machines.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.139.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 以上だ。機体に乗れ。"
+  },
+  {
+   "i": 7142,
+   "msgid": "I've told you everything you need. Now go.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.140.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 必要なことは、全て話した。行け。"
+  },
+  {
+   "i": 7143,
+   "msgid": "That's all. Dismissed, and don't come back here to make excuses.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.141.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 以上だ。解散。言い訳をしに戻ってくるなよ。"
+  },
+  {
+   "i": 7144,
+   "msgid": "You launch from the airfield in the rear, so it's a long NOE run to the line. Don't burn your propellant before you even get there.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.142.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 発進は後方の飛行場からだ。前線までは長い距離をNOEで飛ぶことになる。着く前に推進剤を使い果たすようなことはするな。"
+  },
+  {
+   "i": 7145,
+   "msgid": "You'll go from the airfield in the rear, so it's a long run on the deck before you reach the line, and you'll need every drop of propellant on the far side of it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.143.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 出撃は後方の飛行場からだ。前線までの長い距離を、地を這って飛ぶことになる。推進剤は、線の向こうで一滴残らず要るぞ。"
+  },
+  {
+   "i": 7146,
+   "msgid": "You'll go from the forward airfield, so that's thirteen kilometres on the deck before you reach the line, and you'll need every drop of propellant on the far side of it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.144.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 出撃は前進飛行場からだ。前線までの十三キロを、地を這って飛ぶことになる。推進剤は、線の向こうで一滴残らず要るぞ。"
+  },
+  {
+   "i": 7147,
+   "msgid": "You go from the hilltop resupply post. It's a short run, but the Laser-class can see that high ground, so get low the moment you're off the pad.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.145.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 出撃は高地の補給所からだ。距離は短いが、あの高さはレーザー級から見えている。発進したら、すぐに低く降りろ。"
+  },
+  {
+   "i": 7148,
+   "msgid": "You'll launch from the resupply post up on the high ground. It's a shorter run, but it's in the Laser-class's line of sight, so get down low straight away.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.146.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 高地の補給所から出てもらう。距離は短くなるが、あそこはレーザー級の視界に入っている。すぐに低く降りろ。"
+  },
+  {
+   "i": 7149,
+   "msgid": "You'll launch from the Hill 512 post up on the western ridge. It's a shorter run, but the ridge is in the Laser-class's line of sight, so drop into the valley straight away.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.147.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 五一二高地、西の稜線の補給所から出てもらう。距離は短くなるが、あの稜線はレーザー級の視界に入っている。すぐに谷へ降りろ。"
+  },
+  {
+   "i": 7150,
+   "msgid": "You go from the forward point. The line is right on top of it, so you'll cross with full tanks.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.148.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 出撃は前進補給点からだ。前線は目と鼻の先だから、満タンのまま線を越えられる。"
+  },
+  {
+   "i": 7151,
+   "msgid": "You'll launch from the forward point, close enough to the line that your tanks will still be full when you cross it. Don't waste that.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.149.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 前進補給点から出てもらう。前線に近いから、線を越える時もタンクは満タンのはずだ。それを無駄にするな。"
+  },
+  {
+   "i": 7152,
+   "msgid": "You'll launch from the Kamiyama forward point, close enough to the line that your tanks will still be full when you cross it. Don't waste that.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.150.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 上山の前進補給点から出てもらう。前線に近いから、線を越える時もタンクは満タンのはずだ。それを無駄にするな。"
+  },
+  {
+   "i": 7153,
+   "msgid": "The line is quiet for now, but the seismic sensors are picking up movement and the army is waiting for what's coming. You go over their heads, and you don't stop.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.151.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 前線は今のところ静かだが、地震計は動きを拾っていて、陸軍は来るものを待ち構えている。お前たちはその頭上を越えて、止まらずに行け。"
+  },
+  {
+   "i": 7154,
+   "msgid": "It's quiet on the line for the moment, but the seismic readings say that won't last, and the army is dug in waiting for it. You fly over them and you keep going.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.152.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 前線は、今はまだ静かだ。だが地震計を見る限り、長くは続かん。陸軍は塹壕で待ち構えている。お前たちは上を越えて、そのまま進め。"
+  },
+  {
+   "i": 7155,
+   "msgid": "It's quiet on the Nakamura Line for the moment, but the seismic readings say that won't last, and the army is dug in waiting for it. You fly over them and you keep going.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.153.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 中村防衛線は、今はまだ静かだ。だが地震計を見る限り、長くは続かん。陸軍は塹壕で待ち構えている。お前たちは上を越えて、そのまま進め。"
+  },
+  {
+   "i": 7156,
+   "msgid": "The line is under attack as we speak, and the BETA are already at the wire. Go straight over the top of it, and leave the army's fight to the army.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.154.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 前線は今まさに交戦中で、BETAは鉄条網の前まで来ている。その上をまっすぐ越えて行け。陸軍の戦いは、陸軍に任せろ。"
+  },
+  {
+   "i": 7157,
+   "msgid": "The line is being hit right now, with the BETA up against the wire. You fly over that fight without joining it, because the Laser-class won't wait for you.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.155.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 前線は現在攻撃を受けていて、BETAは鉄条網に取りついている。その戦いには加わらず、上を越えて行け。レーザー級は、お前たちを待ってはくれん。"
+  },
+  {
+   "i": 7158,
+   "msgid": "The Nakamura Line is being hit right now, with the BETA up against the wire. You fly over that fight without joining it, because the Laser-class won't wait for you.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.156.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 中村防衛線は現在攻撃を受けていて、BETAは鉄条網に取りついている。その戦いには加わらず、上を越えて行け。レーザー級は、お前たちを待ってはくれん。"
+  },
+  {
+   "i": 7159,
+   "msgid": "Listen, all of you. This is an evacuation: there's a town that isn't empty yet, and it has to be cleared before the BETA get there. Your job is to buy them the time.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.157.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 全員、聞け。今回は避難支援だ。まだ空になっていない町が一つあるが、BETAが着く前に空にしなければならん。お前たちは、その時間を稼ぐ。"
+  },
+  {
+   "i": 7160,
+   "msgid": "There's a town that still has people in it, and the BETA are on their way there. This is an evacuation, and you're going to hold them off long enough for everyone to get out.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.158.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: まだ人が残っている町があって、BETAがそこへ向かっている。今回は避難支援だ。全員が逃げ出せるまで、お前たちが奴らを食い止める。"
+  },
+  {
+   "i": 7161,
+   "msgid": "Your orders today are to support an evacuation. The people in that town need time to get out before the BETA arrive, and you're the ones who are going to buy it for them.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.159.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 今日の命令は避難支援だ。町の住民には、BETAが来る前に逃げる時間が要る。その時間を稼ぐのが、お前たちだ。"
+  },
+  {
+   "i": 7162,
+   "msgid": "You launch from the airfield, and it's a long way to the town, so save your propellant for when you get there.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.160.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 発進は飛行場からで、町までは遠い。推進剤は、着いてからのために取っておけ。"
+  },
+  {
+   "i": 7163,
+   "msgid": "You'll go from the airfield. It's a long flight out to the town, and the time you'll need your propellant most is once you're over it.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.161.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 出撃は飛行場からだ。町までは長い飛行になるが、推進剤が一番要るのは、上空に着いてからだぞ。"
+  },
+  {
+   "i": 7164,
+   "msgid": "You go from the forward point. It's close, so you'll reach the town with full tanks.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.162.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 出撃は前進補給点からだ。近いから、満タンのまま町に着ける。"
+  },
+  {
+   "i": 7165,
+   "msgid": "You'll launch from the forward point, which is close enough that your tanks will still be full when you reach the town.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.163.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 前進補給点から出てもらう。町に近いから、着いた時もタンクは満タンのままだ。"
+  },
+  {
+   "i": 7166,
+   "msgid": "You're already over the town, but your tanks aren't full, and the BETA are already moving.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.164.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: お前たちは既に町の上空にいるが、燃料は減っていて、BETAはもう動き出している。"
+  },
+  {
+   "i": 7167,
+   "msgid": "You're already on station over the town. You've burned some of your propellant getting there, and the BETA have started moving, so there's no time to waste.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.165.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: お前たちはもう町の上空で待機している。推進剤はすでに減っているし、BETAも動き出した。無駄にする時間はない。"
+  },
+  {
+   "i": 7168,
+   "msgid": "It's a big town, with eighteen hundred people still in it, and buses and army trucks are loading them in the square.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.166.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 大きな町で、まだ千八百人が残っている。広場では、バスと陸軍のトラックが人を乗せているところだ。"
+  },
+  {
+   "i": 7169,
+   "msgid": "This one's a large town. There are still eighteen hundred people there, and they're being loaded onto buses and army trucks in the square.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.167.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 今回は大きな町だ。まだ千八百人が残っていて、広場でバスと陸軍のトラックに乗せている。"
+  },
+  {
+   "i": 7170,
+   "msgid": "Shiomi has fifteen thousand people, and they're all down in the shelters. If the wall goes, buses and one road south are all we have to get them out.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.168.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 潮見には一万五千人がいる。全員、地下のシェルターに入った。壁が破られれば、バスと南へ抜ける道一本で逃がすしかない。"
+  },
+  {
+   "i": 7171,
+   "msgid": "It's a small town with about a thousand people left, and the convoys leave from the square.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.169.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 小さな町で、残っているのは千人ほどだ。車列は、広場から出る。"
+  },
+  {
+   "i": 7172,
+   "msgid": "It's a small town. About a thousand people are still there, and they'll leave by convoy from the square.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.170.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 小さな町だ。まだ千人ほどが残っていて、広場から車列で出ていく。"
+  },
+  {
+   "i": 7173,
+   "msgid": "It's a port, with two thousand four hundred people, and the road is no good, so every one of them goes out by ship from the quay, one ship at a time. The BETA will come overland, so hold the streets down to the quay.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.171.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 港町で、残っているのは二千四百人だ。道路が使えないから、全員を岸壁から船で出す。一隻ずつだ。BETAは陸から来る。岸壁へ下りる道を、守り抜け。"
+  },
+  {
+   "i": 7174,
+   "msgid": "This one's a port town with two thousand four hundred people in it. The roads are cut, so they'll all leave by ship from the quay, one ship at a time, and the BETA will be coming at them overland, so don't let them through to the quay.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.172.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: 今回は港町で、二千四百人が残っている。道路は使えないので、全員が岸壁から一隻ずつ船で出る。BETAは陸側から来る。岸壁までの道を、絶対に通すな。"
+  },
+  {
+   "i": 7175,
+   "msgid": "The BETA come from one direction, in waves at first and then without stopping, and the Destroyer-class will go for the road.",
+   "main": "briefing",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "briefing. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "data/briefing_lines.json:lines.173.en"
+   ],
+   "comment": "briefing. Speaker: HQ\nJapanese in the game: BETAは一方向から来る。初めは波状に押し寄せ、その後は途切れなくなる。突撃級は、道路を狙ってくるぞ。"
+  }
+ ]
+}

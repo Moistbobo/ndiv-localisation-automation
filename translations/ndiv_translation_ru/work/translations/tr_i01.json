@@ -1,0 +1,2070 @@
+{
+ "batch": "i01",
+ "entries": [
+  {
+   "i": 0,
+   "msgid": "30 MM ROTARY",
+   "translation": "30-ММ РОТАЦИОННАЯ ПУШКА"
+  },
+  {
+   "i": 1,
+   "msgid": "EATEN ALIVE",
+   "translation": "СОЖРАЛИ ЗАЖИВО"
+  },
+  {
+   "i": 2,
+   "msgid": "SELF-DESTRUCT",
+   "translation": "САМОПОДРЫВ"
+  },
+  {
+   "i": 3,
+   "msgid": "OVERRUN",
+   "translation": "ПРОРЫВ"
+  },
+  {
+   "i": 5,
+   "msgid": "OUT OF PROPELLANT",
+   "translation": "БЕЗ ТОПЛИВА"
+  },
+  {
+   "i": 6,
+   "msgid": "JUMP UNIT LOST",
+   "translation": "ПРЫЖКОВЫЙ БЛОК ПОТЕРЯН"
+  },
+  {
+   "i": 7,
+   "msgid": "PRESSED ON",
+   "translation": "ПРОДОЛЖАЛИ АТАКУ"
+  },
+  {
+   "i": 8,
+   "msgid": "BROKE OFF",
+   "translation": "ВЫШЛИ ИЗ БОЯ"
+  },
+  {
+   "i": 9,
+   "msgid": "OBJECTIVE COMPLETED BY THE WING",
+   "translation": "ЦЕЛЬ ВЫПОЛНЕНА КРЫЛОМ"
+  },
+  {
+   "i": 10,
+   "msgid": "objective NOT done",
+   "translation": "цель НЕ выполнена"
+  },
+  {
+   "i": 11,
+   "msgid": "WITHDRAWING",
+   "translation": "ОТХОДИТ"
+  },
+  {
+   "i": 12,
+   "msgid": "PRESSING THE ATTACK",
+   "translation": "АТАКУЕТ"
+  },
+  {
+   "i": 13,
+   "msgid": "EXTRACTED",
+   "translation": "ЭВАКУИРОВАНЫ"
+  },
+  {
+   "i": 14,
+   "msgid": "IN CONTACT",
+   "translation": "В СОПРИКОСНОВЕНИИ"
+  },
+  {
+   "i": 15,
+   "msgid": "SIGNAL LOST - %s",
+   "translation": "СВЯЗЬ ПОТЕРЯНА - %s"
+  },
+  {
+   "i": 16,
+   "msgid": "AFTER-ACTION: the flight %s",
+   "translation": "ПОСЛЕ БОЯ: звено %s"
+  },
+  {
+   "i": 17,
+   "msgid": "%02d KIA %.0f%%",
+   "translation": "%02d ПОГИБШИХ %.0f%%"
+  },
+  {
+   "i": 18,
+   "msgid": "One key for many companies' models. Get a key at openrouter.ai.",
+   "translation": "Один ключ для моделей многих компаний. Получите ключ на openrouter.ai."
+  },
+  {
+   "i": 19,
+   "msgid": "Uses the Ollama app on this PC. No key needed. Start Ollama, then press FIND MODELS. A model running on this PC shares your graphics card with the game.",
+   "translation": "Использует приложение Ollama на этом ПК. Ключ не нужен. Запустите Ollama, затем нажмите НАЙТИ МОДЕЛИ. Модель, работающая на этом ПК, делит видеокарту с игрой."
+  },
+  {
+   "i": 20,
+   "msgid": "Models on Ollama's own servers. Get a key from your account at ollama.com.",
+   "translation": "Модели на собственных серверах Ollama. Получите ключ в своём аккаунте на ollama.com."
+  },
+  {
+   "i": 21,
+   "msgid": "Any service with an OpenAI-style API. Type its address, your key if it needs one, and the model's name. What you type in the chat goes to that address.",
+   "translation": "Любой сервис с API в стиле OpenAI. Введите его адрес, ваш ключ, если он нужен, и название модели. Всё, что вы пишете в чате, отправляется на этот адрес."
+  },
+  {
+   "i": 22,
+   "msgid": "AI CHAT SERVICE",
+   "translation": "СЕРВИС AI-ЧАТА"
+  },
+  {
+   "i": 23,
+   "msgid": "The lounge's characters answer through an AI service. With your own they answer on your account. Without one, a host who shares AI chat answers for you on theirs, or the characters fall back to set lines.\nYour key is stored only on this PC (in the game's settings file). It is never sent to other players, never put in bug or crash reports, and you can clear it at any time.",
+   "translation": "Персонажи лаунжа отвечают через AI-сервис. Со своим сервисом они отвечают через ваш аккаунт. Без него за вас отвечает через свой аккаунт хост, который делится AI-чатом, либо персонажи переходят на заданные реплики.\nВаш ключ хранится только на этом ПК (в файле настроек игры). Он никогда не отправляется другим игрокам, не попадает в отчёты об ошибках и сбоях, и вы можете очистить его в любой момент."
+  },
+  {
+   "i": 24,
+   "msgid": "SERVICE",
+   "translation": "СЕРВИС"
+  },
+  {
+   "i": 25,
+   "msgid": "ADDRESS",
+   "translation": "АДРЕС"
+  },
+  {
+   "i": 26,
+   "msgid": "KEY",
+   "translation": "КЛЮЧ"
+  },
+  {
+   "i": 27,
+   "msgid": "PASTE",
+   "translation": "ВСТАВИТЬ"
+  },
+  {
+   "i": 28,
+   "msgid": "MODEL",
+   "translation": "МОДЕЛЬ"
+  },
+  {
+   "i": 29,
+   "msgid": "FIND MODELS",
+   "translation": "НАЙТИ МОДЕЛИ"
+  },
+  {
+   "i": 30,
+   "msgid": "TEST",
+   "translation": "ПРОВЕРИТЬ"
+  },
+  {
+   "i": 31,
+   "msgid": "SAVE",
+   "translation": "СОХРАНИТЬ"
+  },
+  {
+   "i": 32,
+   "msgid": "CLEAR",
+   "translation": "ОЧИСТИТЬ"
+  },
+  {
+   "i": 33,
+   "msgid": "CLOSE",
+   "translation": "ЗАКРЫТЬ"
+  },
+  {
+   "i": 34,
+   "msgid": "the model's name",
+   "translation": "название модели"
+  },
+  {
+   "i": 35,
+   "msgid": "paste your OpenRouter key (sk-or-...)",
+   "translation": "вставьте свой ключ OpenRouter (sk-or-...)"
+  },
+  {
+   "i": 36,
+   "msgid": "paste your key, if it needs one",
+   "translation": "вставьте ключ, если он нужен"
+  },
+  {
+   "i": 37,
+   "msgid": "saved: %s  (paste a new key to replace it)",
+   "translation": "сохранён: %s  (вставьте новый ключ, чтобы заменить его)"
+  },
+  {
+   "i": 38,
+   "msgid": "Saved key: %s",
+   "translation": "Сохранённый ключ: %s"
+  },
+  {
+   "i": 39,
+   "msgid": "   (the OPENROUTER_API_KEY environment variable is used)",
+   "translation": "   (используется переменная окружения OPENROUTER_API_KEY)"
+  },
+  {
+   "i": 40,
+   "msgid": "Now: %s",
+   "translation": "Сейчас: %s"
+  },
+  {
+   "i": 41,
+   "msgid": "That doesn't look like a key: copy the whole key (no spaces).",
+   "translation": "Это не похоже на ключ: скопируйте ключ целиком (без пробелов)."
+  },
+  {
+   "i": 42,
+   "msgid": "Looking for models...",
+   "translation": "Поиск моделей…"
+  },
+  {
+   "i": 43,
+   "msgid": "%d model%s found: pick one.",
+   "translation": "Найдено моделей: %d%s. Выберите одну."
+  },
+  {
+   "i": 44,
+   "msgid": "Nothing to save: paste a key, or CLEAR to remove the saved one.",
+   "translation": "Сохранять нечего: вставьте ключ или нажмите CLEAR, чтобы удалить сохранённый."
+  },
+  {
+   "i": 45,
+   "msgid": "Saved on this PC.",
+   "translation": "Сохранено на этом ПК."
+  },
+  {
+   "i": 46,
+   "msgid": "Key cleared from this PC.",
+   "translation": "Ключ удалён с этого ПК."
+  },
+  {
+   "i": 47,
+   "msgid": "Cleared from this PC.",
+   "translation": "Удалено с этого ПК."
+  },
+  {
+   "i": 48,
+   "msgid": "OPENROUTER",
+   "translation": "OPENROUTER"
+  },
+  {
+   "i": 49,
+   "msgid": "OLLAMA (THIS PC)",
+   "translation": "OLLAMA (ЭТОТ ПК)"
+  },
+  {
+   "i": 50,
+   "msgid": "OLLAMA CLOUD",
+   "translation": "OLLAMA CLOUD"
+  },
+  {
+   "i": 51,
+   "msgid": "OTHER",
+   "translation": "ДРУГОЕ"
+  },
+  {
+   "i": 52,
+   "msgid": "Type the service's address first.",
+   "translation": "Сначала введите адрес сервиса."
+  },
+  {
+   "i": 53,
+   "msgid": "Paste a key first.",
+   "translation": "Сначала вставьте ключ."
+  },
+  {
+   "i": 54,
+   "msgid": "Pick a model first.",
+   "translation": "Сначала выберите модель."
+  },
+  {
+   "i": 55,
+   "msgid": "That address doesn't look right. It should be like https://api.example.com/v1",
+   "translation": "Адрес выглядит неправильно. Он должен быть вроде https://api.example.com/v1"
+  },
+  {
+   "i": 56,
+   "msgid": "That address must start with https:// (http:// is only for your own network).",
+   "translation": "Адрес должен начинаться с https:// (http:// — только для вашей локальной сети)."
+  },
+  {
+   "i": 62,
+   "msgid": "No answer in time. A model on your own PC can be slow the first time: try again.",
+   "translation": "Ответ не получен вовремя. Модель на вашем ПК в первый раз может работать медленно: попробуйте ещё раз."
+  },
+  {
+   "i": 63,
+   "msgid": "Couldn't reach Ollama. Is it running?",
+   "translation": "Не удалось связаться с Ollama. Сервис запущен?"
+  },
+  {
+   "i": 64,
+   "msgid": "Couldn't reach %s (check the address and your connection).",
+   "translation": "Не удалось связаться с %s (проверьте адрес и подключение)."
+  },
+  {
+   "i": 65,
+   "msgid": "That address sends the game on to another one. Use the final address.",
+   "translation": "Этот адрес перенаправляет игру на другой. Используйте конечный адрес."
+  },
+  {
+   "i": 66,
+   "msgid": "INVALID: the service refused the key.",
+   "translation": "НЕВЕРНО: сервис отклонил ключ."
+  },
+  {
+   "i": 67,
+   "msgid": "This service needs a key.",
+   "translation": "Этому сервису нужен ключ."
+  },
+  {
+   "i": 68,
+   "msgid": "Not found: check the model's name%s.  (%s)",
+   "translation": "Не найдено: проверьте название модели%s.  (%s)"
+  },
+  {
+   "i": 69,
+   "msgid": "The service says you've reached its limit.  (%s)",
+   "translation": "Сервис сообщает, что достигнут лимит.  (%s)"
+  },
+  {
+   "i": 70,
+   "msgid": "The service answered HTTP %d.  (%s)",
+   "translation": "Сервис ответил HTTP %d.  (%s)"
+  },
+  {
+   "i": 71,
+   "msgid": "AI: ",
+   "translation": "AI: "
+  },
+  {
+   "i": 72,
+   "msgid": "Ollama Cloud",
+   "translation": "Ollama Cloud"
+  },
+  {
+   "i": 73,
+   "msgid": "AI: your key",
+   "translation": "AI: ваш ключ"
+  },
+  {
+   "i": 74,
+   "msgid": "AI: host's key",
+   "translation": "AI: ключ хоста"
+  },
+  {
+   "i": 75,
+   "msgid": "AI: offline",
+   "translation": "AI: не в сети"
+  },
+  {
+   "i": 76,
+   "msgid": "a10 test",
+   "translation": "a10 test"
+  },
+  {
+   "i": 77,
+   "msgid": "%s at tick %d (%.1f s): %s",
+   "translation": "%s at tick %d (%.1f s): %s"
+  },
+  {
+   "i": 78,
+   "msgid": "ALLY PARITY %s: compared %s; %d different%s",
+   "translation": "ALLY PARITY %s: compared %s; %d different%s"
+  },
+  {
+   "i": 79,
+   "msgid": "PASS",
+   "translation": "PASS"
+  },
+  {
+   "i": 80,
+   "msgid": "FAIL",
+   "translation": "FAIL"
+  },
+  {
+   "i": 81,
+   "msgid": "ALPHA TANK-CLASS: ",
+   "translation": "ALPHA ТАНК-КЛАСС: "
+  },
+  {
+   "i": 82,
+   "msgid": "ALPHA TANK-CLASS",
+   "translation": "ALPHA ТАНК-КЛАСС"
+  },
+  {
+   "i": 83,
+   "msgid": "GLOSS",
+   "translation": "ГЛЯНЕЦ"
+  },
+  {
+   "i": 84,
+   "msgid": "DEBUG",
+   "translation": "ОТЛАДКА"
+  },
+  {
+   "i": 85,
+   "msgid": "YOUR CURRENT SETTINGS (%s)",
+   "translation": "ВАШИ ТЕКУЩИЕ НАСТРОЙКИ (%s)"
+  },
+  {
+   "i": 86,
+   "msgid": "%s'S GPU SETTINGS AT MOST (YOURS: %s)",
+   "translation": "НЕ ВЫШЕ НАСТРОЕК GPU %s (ВАШИ: %s)"
+  },
+  {
+   "i": 87,
+   "msgid": "THE NEW SETTINGS (VERIFYING)",
+   "translation": "НОВЫЕ НАСТРОЙКИ (ПРОВЕРКА)"
+  },
+  {
+   "i": 88,
+   "msgid": "THE NEW SETTINGS (CHECKING)",
+   "translation": "НОВЫЕ НАСТРОЙКИ (КОНТРОЛЬ)"
+  },
+  {
+   "i": 89,
+   "msgid": "this window",
+   "translation": "это окно"
+  },
+  {
+   "i": 90,
+   "msgid": "WINDOW MODE %s: the whole screen",
+   "translation": "РЕЖИМ ОКНА %s: весь экран"
+  },
+  {
+   "i": 91,
+   "msgid": "your window, maximized",
+   "translation": "ваше окно, развёрнутое"
+  },
+  {
+   "i": 92,
+   "msgid": "your window maximized: the most it can be, a smaller window only runs faster",
+   "translation": "ваше окно, развёрнутое: максимум возможного, окно поменьше лишь работает быстрее"
+  },
+  {
+   "i": 93,
+   "msgid": "your window",
+   "translation": "ваше окно"
+  },
+  {
+   "i": 94,
+   "msgid": "Integrated graphics (%s): the test flies %s's GPU settings at most before it checks its pick, so the chip isn't overloaded by the test.%s",
+   "translation": "Встроенная графика (%s): тест летает не выше настроек GPU %s, прежде чем проверить свой выбор, чтобы чип не перегрузился от теста.%s"
+  },
+  {
+   "i": 95,
+   "msgid": " Your own settings weren't flown: their BEFORE is predicted.",
+   "translation": " На ваших собственных настройках не летали: их значение «ДО» предсказано."
+  },
+  {
+   "i": 96,
+   "msgid": "The game crashed or froze in an earlier test on this graphics card, at %s (pass %d): this one, and the pick, stay at %s's GPU settings or lighter.%s",
+   "translation": "Игра вылетела или зависла в прошлом тесте на этой видеокарте, на %s (проход %d): этот тест и выбор остаются на настройках GPU %s или легче.%s"
+  },
+  {
+   "i": 97,
+   "msgid": "PASS 1 flies your current settings (%s).",
+   "translation": "ПРОХОД 1 летает на ваших текущих настройках (%s)."
+  },
+  {
+   "i": 98,
+   "msgid": "this PC has integrated graphics",
+   "translation": "на этом ПК встроенная графика"
+  },
+  {
+   "i": 99,
+   "msgid": "PASS 1 flies %s's GPU settings, lighter than yours (%s): %s.",
+   "translation": "ПРОХОД 1 летает на настройках GPU %s, более лёгких, чем ваши (%s): %s."
+  },
+  {
+   "i": 100,
+   "msgid": "LIGHT GPU SETTINGS (MEASURING THE CPU)",
+   "translation": "ЛЁГКИЕ НАСТРОЙКИ GPU (ИЗМЕРЕНИЕ CPU)"
+  },
+  {
+   "i": 101,
+   "msgid": "HEAVY GPU SETTINGS (MEASURING THE GPU)",
+   "translation": "ТЯЖЁЛЫЕ НАСТРОЙКИ GPU (ИЗМЕРЕНИЕ GPU)"
+  },
+  {
+   "i": 102,
+   "msgid": "This PC's CPU could hold %d fps, but its GPU can't draw a clear picture that fast: the target is %d fps%s.",
+   "translation": "CPU этого ПК мог бы держать %d fps, но его GPU не успевает рисовать чёткую картинку с такой скоростью: цель — %d fps%s."
+  },
+  {
+   "i": 103,
+   "msgid": "%.0f ms of each frame was spent waiting, on neither the CPU nor the GPU, so the new pick is lighter on the GPU",
+   "translation": "%.0f мс в каждом кадре ушло на ожидание, не связанное ни с CPU, ни с GPU, поэтому новый выбор легче по GPU"
+  },
+  {
+   "i": 104,
+   "msgid": "the CPU side ran slower than predicted, so the target is lower",
+   "translation": "сторона CPU отработала медленнее предсказанного, поэтому цель ниже"
+  },
+  {
+   "i": 105,
+   "msgid": "CHECKED IN FLIGHT: the first pick (%s) flew at %.0f fps where %.0f was predicted: %s.",
+   "translation": "ПРОВЕРЕНО В ПОЛЁТЕ: первый выбор (%s) показал %.0f fps там, где предсказывалось %.0f: %s."
+  },
+  {
+   "i": 106,
+   "msgid": "The settings picked for this PC (%s) ran at %.0f fps in the check. Your own ran at %.0f, so yours stay.",
+   "translation": "Настройки, выбранные для этого ПК (%s), показали %.0f fps на проверке. Ваши собственные — %.0f, поэтому остаются ваши."
+  },
+  {
+   "i": 107,
+   "msgid": "Something held the game up during the check: %.0f ms of each frame was spent waiting, on neither the CPU nor the GPU. Full video memory, another program or a laptop on battery can do that. Close other programs, plug in, and run the test again.",
+   "translation": "Что-то тормозило игру во время проверки: %.0f мс в каждом кадре ушло на ожидание, не связанное ни с CPU, ни с GPU. Так бывает при заполненной видеопамяти, другой запущенной программе или ноутбуке на батарее. Закройте другие программы, подключите питание и запустите тест снова."
+  },
+  {
+   "i": 108,
+   "msgid": "Measured in a %dx%d window, predicted for %dx%d%s: the GPU's work grows with the pixels, the CPU's with the picture's height (more machines animated in full).",
+   "translation": "Измерено в окне %dx%d, предсказано для %dx%d%s: работа GPU растёт с числом пикселей, а CPU — с высотой картинки (больше машин анимируется полностью)."
+  },
+  {
+   "i": 109,
+   "msgid": "Measured and predicted at %dx%d%s.",
+   "translation": "Измерено и предсказано при %dx%d%s."
+  },
+  {
+   "i": 110,
+   "msgid": "CPU side of a frame: %.1f ms (a physics tick %.1f ms, %.1f a frame; the rest %.1f ms a frame) at EFFECTS & ANIMATION %s.",
+   "translation": "Сторона CPU в кадре: %.1f мс (такт физики %.1f мс, %.1f в кадре; остальное %.1f мс в кадре) при значении ЭФФЕКТЫ И АНИМАЦИЯ %s."
+  },
+  {
+   "i": 111,
+   "msgid": "Target: a steady %d fps (%s%s).",
+   "translation": "Цель: стабильные %d fps (%s%s)."
+  },
+  {
+   "i": 112,
+   "msgid": "monitor refresh unknown: 60 Hz assumed",
+   "translation": "частота монитора неизвестна: принято 60 Гц"
+  },
+  {
+   "i": 113,
+   "msgid": ", your FPS CAP %d",
+   "translation": ", ваш ОГРАНИЧИТЕЛЬ FPS %d"
+  },
+  {
+   "i": 114,
+   "msgid": "This PC's CPU can't hold 30 fps in the heaviest fight even at the lightest settings: everything set to its lightest.",
+   "translation": "CPU этого ПК не держит 30 fps в самом тяжёлом бою даже на самых лёгких настройках: всё выставлено на минимум."
+  },
+  {
+   "i": 115,
+   "msgid": "EFFECTS & ANIMATION (CPU) POTATO: even LOW can't hold 30 fps here, so the CPU's visual work is cut furthest (animations further apart, fewer sounds, the HUD redrawn less often; the fight itself is identical).",
+   "translation": "ЭФФЕКТЫ И АНИМАЦИЯ (CPU) КАРТОШКА: здесь даже НИЗКИЕ не держат 30 fps, поэтому визуальная работа CPU урезана сильнее всего (анимации реже, меньше звуков, HUD перерисовывается реже; сам бой не меняется)."
+  },
+  {
+   "i": 116,
+   "msgid": "EFFECTS & ANIMATION (CPU) LOW: fewer close-up animations and sounds at once, to keep the frame rate (the fight itself is identical).",
+   "translation": "ЭФФЕКТЫ И АНИМАЦИЯ (CPU) НИЗКИЕ: меньше анимаций крупным планом и звуков одновременно, чтобы удержать частоту кадров (сам бой не меняется)."
+  },
+  {
+   "i": 117,
+   "msgid": "EFFECTS & ANIMATION (CPU) HIGH: the CPU has room to spare.",
+   "translation": "ЭФФЕКТЫ И АНИМАЦИЯ (CPU) ВЫСОКИЕ: у CPU есть запас."
+  },
+  {
+   "i": 118,
+   "msgid": "TREE DESTRUCTION RANGE (CPU) 300 M: the CPU holds %d fps with it too.",
+   "translation": "ДАЛЬНОСТЬ РАЗРУШЕНИЯ ДЕРЕВЬЕВ (CPU) 300 М: CPU держит %d fps и при ней."
+  },
+  {
+   "i": 119,
+   "msgid": "TREE DESTRUCTION RANGE (CPU) 160 M: the CPU can't spare the extra for 300 M.",
+   "translation": "ДАЛЬНОСТЬ РАЗРУШЕНИЯ ДЕРЕВЬЕВ (CPU) 160 М: у CPU нет запаса, чтобы выставить 300 М."
+  },
+  {
+   "i": 120,
+   "msgid": "The CPU sets the frame rate here, and MODEL DETAIL, SWARM ZOOM, BUILDING DETAIL, VIEW DISTANCE, VEGETATION and COCKPIT SCREENS cost CPU too: they get %.1f ms of it over their lightest (they take %.1f).",
+   "translation": "Здесь частоту кадров задаёт CPU, а ДЕТАЛИЗАЦИЯ МОДЕЛЕЙ, МАСШТАБ РОЯ, ДЕТАЛИЗАЦИЯ ЗДАНИЙ, ДАЛЬНОСТЬ ВИДИМОСТИ, РАСТИТЕЛЬНОСТЬ и ЭКРАНЫ КАБИНЫ тоже стоят CPU: им достаётся %.1f мс сверх минимальных настроек (они занимают %.1f)."
+  },
+  {
+   "i": 121,
+   "msgid": "GPU measured %s ms a frame; at %dx%d it may take up to %.1f ms without costing frames -> %s.",
+   "translation": "GPU показал %s мс на кадр; при %dx%d он может занять до %.1f мс без потери кадров -> %s."
+  },
+  {
+   "i": 122,
+   "msgid": "%s GPU settings",
+   "translation": "%s: настройки GPU"
+  },
+  {
+   "i": 123,
+   "msgid": "the lightest GPU settings (POTATO)",
+   "translation": "самые лёгкие настройки GPU (КАРТОШКА)"
+  },
+  {
+   "i": 124,
+   "msgid": "The GPU couldn't be timed here (read off the frame times instead) -> %s GPU settings.",
+   "translation": "GPU здесь не удалось замерить (вместо этого считано по временам кадров) -> %s: настройки GPU."
+  },
+  {
+   "i": 125,
+   "msgid": "Spare time spent on: %s.",
+   "translation": "Запас времени потрачен на: %s."
+  },
+  {
+   "i": 126,
+   "msgid": "CONTACT SHADING",
+   "translation": "КОНТАКТНЫЕ ТЕНИ"
+  },
+  {
+   "i": 127,
+   "msgid": "SKY QUALITY",
+   "translation": "КАЧЕСТВО НЕБА"
+  },
+  {
+   "i": 128,
+   "msgid": "%s off: the GPU can't fit %s's picture with %s on, and off costs less of the picture than the next step down.",
+   "translation": "%s выкл.: GPU не вытягивает картинку %s с включённым %s, а без него картинка теряет меньше, чем на следующей ступени вниз."
+  },
+  {
+   "i": 129,
+   "msgid": "SKY / WEATHER FX left as it is (part of your LOOK ORIGINAL).",
+   "translation": "ЭФФЕКТЫ НЕБА / ПОГОДЫ оставлены как есть (часть вашего ВНЕШНЕГО ВИДА ORIGINAL)."
+  },
+  {
+   "i": 130,
+   "msgid": "RENDER THREAD SEPARATE: on one thread the CPU side can't reach %d fps; the renderer on its own thread takes the drawing work off it. Applies the next time the game starts.",
+   "translation": "ОТДЕЛЬНЫЙ ПОТОК РЕНДЕРА: на одном потоке сторона CPU не дотягивает до %d fps; рендер в собственном потоке снимает с неё работу отрисовки. Применится при следующем запуске игры."
+  },
+  {
+   "i": 131,
+   "msgid": "Left alone: LOOK and every style, VSYNC / FPS CAP / WINDOW / FOV, SHADOWS%s.",
+   "translation": "Не тронуто: ВНЕШНИЙ ВИД и все стили, VSYNC / FPS CAP / ОКНО / FOV, ТЕНИ%s."
+  },
+  {
+   "i": 132,
+   "msgid": ", CROWD DENSITY",
+   "translation": ", ПЛОТНОСТЬ ТОЛПЫ"
+  },
+  {
+   "i": 133,
+   "msgid": "POTATO all round: CROWD DENSITY %s too (fewer figures drawn for the same refugees).",
+   "translation": "POTATO по всем пунктам: ПЛОТНОСТЬ ТОЛПЫ %s тоже (меньше фигур рисуется для тех же беженцев)."
+  },
+  {
+   "i": 134,
+   "msgid": "// AUTO-CONFIGURE GRAPHICS",
+   "translation": "// АВТОНАСТРОЙКА ГРАФИКИ"
+  },
+  {
+   "i": 135,
+   "msgid": "A short test flight, about 3 minutes: your machine flies itself through the heaviest fight in the game (the FPS benchmark's fly-through) while you watch. Then it picks the graphics settings for this PC: the best picture that keeps a steady frame rate.",
+   "translation": "Короткий тестовый вылет, около 3 минут: ваша машина сама пролетит через самый тяжёлый бой в игре (пролёт из FPS-бенчмарка), пока вы смотрите. Затем она подберёт настройки графики для этого ПК: лучшую картинку при стабильной частоте кадров."
+  },
+  {
+   "i": 136,
+   "msgid": "%s PASS 2 flies a probe: lighter or heavier GPU settings, to tell what your CPU and your graphics card each cost. PASS 3 flies the settings it picked, to check them: if they run slower than predicted, it picks lighter ones. All run uncapped.",
+   "translation": "%s ПРОХОД 2 — пробный: более лёгкие или более тяжёлые настройки GPU, чтобы понять, сколько стоят ваш CPU и ваша видеокарта по отдельности. ПРОХОД 3 летит на выбранных настройках, чтобы проверить их: если они идут медленнее прогноза, выбираются более лёгкие. Все проходы идут без ограничения."
+  },
+  {
+   "i": 137,
+   "msgid": "It only touches quality settings: resolution, anti-aliasing, detail and range, sky effects, EFFECTS & ANIMATION (CPU), gore and particles. Never your LOOK or styles, VSYNC, FPS CAP, WINDOW or FOV. Nothing is saved until you press APPLY on the results. Esc during a pass cancels.",
+   "translation": "Оно трогает только настройки качества: разрешение, сглаживание, детализацию и дальность, эффекты неба, ЭФФЕКТЫ И АНИМАЦИЯ (CPU), кровь и частицы. Никогда — ваш ВНЕШНИЙ ВИД или стили, VSYNC, FPS CAP, ОКНО или FOV. Ничего не сохраняется, пока вы не нажмёте ПРИМЕНИТЬ на экране результатов. Esc во время прохода отменяет."
+  },
+  {
+   "i": 138,
+   "msgid": "START TEST FLIGHT",
+   "translation": "НАЧАТЬ ТЕСТОВЫЙ ВЫЛЕТ"
+  },
+  {
+   "i": 139,
+   "msgid": "CANCEL",
+   "translation": "ОТМЕНА"
+  },
+  {
+   "i": 140,
+   "msgid": "// AUTO-CONFIGURE GRAPHICS: RESULTS",
+   "translation": "// АВТОНАСТРОЙКА ГРАФИКИ: РЕЗУЛЬТАТЫ"
+  },
+  {
+   "i": 141,
+   "msgid": "KEEP YOUR CURRENT SETTINGS: they ran faster than the ones picked",
+   "translation": "ОСТАВИТЬ ТЕКУЩИЕ НАСТРОЙКИ: они работали быстрее подобранных"
+  },
+  {
+   "i": 142,
+   "msgid": "TARGET  a steady %d fps",
+   "translation": "ЦЕЛЬ  стабильные %d fps"
+  },
+  {
+   "i": 143,
+   "msgid": "TARGET  as smooth as this PC goes (it can't hold 30 fps in the heaviest fight)",
+   "translation": "ЦЕЛЬ  максимально плавно для этого ПК (он не держит 30 fps в самом тяжёлом бою)"
+  },
+  {
+   "i": 144,
+   "msgid": "FPS AVERAGE",
+   "translation": "СРЕДНИЙ FPS"
+  },
+  {
+   "i": 145,
+   "msgid": "1% LOW",
+   "translation": "1% МИН."
+  },
+  {
+   "i": 146,
+   "msgid": "BEFORE  your settings (%s), %s",
+   "translation": "ДО  ваши настройки (%s), %s"
+  },
+  {
+   "i": 147,
+   "msgid": "PICKED (%s)  measured: slower than yours",
+   "translation": "ПОДОБРАНО (%s)  замер: медленнее ваших"
+  },
+  {
+   "i": 148,
+   "msgid": "FIRST PICK (%s)  measured: slower than predicted, so lighter settings below",
+   "translation": "ПЕРВЫЙ ВЫБОР (%s)  замер: медленнее предсказанного, поэтому ниже настройки легче"
+  },
+  {
+   "i": 149,
+   "msgid": "AFTER  predicted",
+   "translation": "ПОСЛЕ  прогноз"
+  },
+  {
+   "i": 150,
+   "msgid": "AFTER  measured",
+   "translation": "ПОСЛЕ  замер"
+  },
+  {
+   "i": 151,
+   "msgid": "The heaviest fight in the game, uncapped. With VSYNC on you see at most your monitor's %s.",
+   "translation": "Самый тяжёлый бой в игре, без ограничения. С включённым VSYNC вы увидите максимум %s вашего монитора."
+  },
+  {
+   "i": 152,
+   "msgid": "%d Hz",
+   "translation": "%d Гц"
+  },
+  {
+   "i": 153,
+   "msgid": "refresh rate",
+   "translation": "частота обновления"
+  },
+  {
+   "i": 154,
+   "msgid": "MEASURED  %dx%d   PREDICTED FOR  %dx%d",
+   "translation": "ЗАМЕР  %dx%d   ПРОГНОЗ ДЛЯ  %dx%d"
+  },
+  {
+   "i": 155,
+   "msgid": "MEASURED AND PREDICTED AT  %dx%d",
+   "translation": "ЗАМЕР И ПРОГНОЗ ПРИ  %dx%d"
+  },
+  {
+   "i": 156,
+   "msgid": "RESOLUTION  ",
+   "translation": "РАЗРЕШЕНИЕ  "
+  },
+  {
+   "i": 157,
+   "msgid": "CHANGES  (%d)",
+   "translation": "ИЗМЕНЕНИЯ  (%d)"
+  },
+  {
+   "i": 158,
+   "msgid": "NO CHANGES",
+   "translation": "БЕЗ ИЗМЕНЕНИЙ"
+  },
+  {
+   "i": 159,
+   "msgid": "NO CHANGES: your settings already fit this PC",
+   "translation": "БЕЗ ИЗМЕНЕНИЙ: ваши настройки уже подходят этому ПК"
+  },
+  {
+   "i": 160,
+   "msgid": "RUN THE TEST AGAIN",
+   "translation": "ЗАПУСТИТЬ ТЕСТ СНОВА"
+  },
+  {
+   "i": 161,
+   "msgid": "APPLY",
+   "translation": "ПРИМЕНИТЬ"
+  },
+  {
+   "i": 162,
+   "msgid": "RUN AGAIN TO VERIFY",
+   "translation": "ЗАПУСТИТЬ СНОВА ДЛЯ ПРОВЕРКИ"
+  },
+  {
+   "i": 163,
+   "msgid": "One more pass (under a minute) at the new settings, to measure the AFTER. Still nothing saved.",
+   "translation": "Ещё один проход (меньше минуты) на новых настройках, чтобы замерить ПОСЛЕ. Ничего по-прежнему не сохранено."
+  },
+  {
+   "i": 164,
+   "msgid": "KEEP MY CURRENT SETTINGS",
+   "translation": "ОСТАВИТЬ МОИ ТЕКУЩИЕ НАСТРОЙКИ"
+  },
+  {
+   "i": 165,
+   "msgid": "CUSTOM",
+   "translation": "ПОЛЬЗОВАТЕЛЬСКИЕ"
+  },
+  {
+   "i": 166,
+   "msgid": "OPERATION: ",
+   "translation": "ОПЕРАЦИЯ: "
+  },
+  {
+   "i": 167,
+   "msgid": "%s Ribbon",
+   "translation": "Лента %s"
+  },
+  {
+   "i": 168,
+   "msgid": ", %d sorties",
+   "translation": ", %d вылетов"
+  },
+  {
+   "i": 169,
+   "msgid": "Took part in %s.",
+   "translation": "Участие в %s."
+  },
+  {
+   "i": 170,
+   "msgid": "Took part in %d sorties of %s.",
+   "translation": "Участие в %d вылетах операции %s."
+  },
+  {
+   "i": 171,
+   "msgid": "2ND LT.",
+   "translation": "МЛ. ЛЕЙТ."
+  },
+  {
+   "i": 172,
+   "msgid": "KAGARI",
+   "translation": "KAGARI"
+  },
+  {
+   "i": 173,
+   "msgid": "TSUKIKAGE",
+   "translation": "TSUKIKAGE"
+  },
+  {
+   "i": 174,
+   "msgid": "HAYABUSA",
+   "translation": "HAYABUSA"
+  },
+  {
+   "i": 175,
+   "msgid": "%d kills",
+   "translation": "%d уничтожено"
+  },
+  {
+   "i": 176,
+   "msgid": "%d Laser-class",
+   "translation": "%d Лазер-класс"
+  },
+  {
+   "i": 177,
+   "msgid": "%d Destroyer-class",
+   "translation": "%d Разрушитель-класс"
+  },
+  {
+   "i": 178,
+   "msgid": "AWARDED: %s  (%s)  -  the captain will present it in the hangar corridor",
+   "translation": "НАГРАДА: %s  (%s)  —  капитан вручит награду в коридоре ангара"
+  },
+  {
+   "i": 179,
+   "msgid": "RIBBONS:  ",
+   "translation": "ЛЕНТЫ:  "
+  },
+  {
+   "i": 180,
+   "msgid": "BADGES:  ",
+   "translation": "ЗНАЧКИ:  "
+  },
+  {
+   "i": 181,
+   "msgid": "(see them on the uniform display in your quarters)",
+   "translation": "(смотрите их на стенде с формой в вашей каюте)"
+  },
+  {
+   "i": 182,
+   "msgid": "AOI SAEKI",
+   "translation": "AOI SAEKI"
+  },
+  {
+   "i": 183,
+   "msgid": "REAPER",
+   "translation": "REAPER"
+  },
+  {
+   "i": 184,
+   "msgid": "Second Lieutenant",
+   "translation": "Младший лейтенант"
+  },
+  {
+   "i": 185,
+   "msgid": "First Lieutenant",
+   "translation": "Старший лейтенант"
+  },
+  {
+   "i": 186,
+   "msgid": "CAPT. KURENAI",
+   "translation": "КАП. KURENAI"
+  },
+  {
+   "i": 187,
+   "msgid": "UNIT CITATION",
+   "translation": "БЛАГОДАРНОСТЬ ЧАСТИ"
+  },
+  {
+   "i": 188,
+   "msgid": "COMMENDATION",
+   "translation": "ПООЩРЕНИЕ"
+  },
+  {
+   "i": 189,
+   "msgid": "Space: skip",
+   "translation": "Space: пропустить"
+  },
+  {
+   "i": 190,
+   "msgid": "DRESS UNIFORM  /  礼装   -   %s",
+   "translation": "ПАРАДНАЯ ФОРМА  /  礼装   —   %s"
+  },
+  {
+   "i": 191,
+   "msgid": "Nothing on it yet. Ribbons, badges and commendations are earned on sorties and shown here.",
+   "translation": "Пока ничего нет. Ленты, значки и поощрения выдаются за вылеты и отображаются здесь."
+  },
+  {
+   "i": 192,
+   "msgid": "COMMENDATIONS  /  賞詞",
+   "translation": "ПООЩРЕНИЯ  /  賞詞"
+  },
+  {
+   "i": 193,
+   "msgid": "RIBBONS  /  記章",
+   "translation": "ЛЕНТЫ  /  記章"
+  },
+  {
+   "i": 194,
+   "msgid": "BADGES  /  徽章",
+   "translation": "ЗНАЧКИ  /  徽章"
+  },
+  {
+   "i": 195,
+   "msgid": "CLOSE  (Esc)",
+   "translation": "ЗАКРЫТЬ  (Esc)"
+  },
+  {
+   "i": 196,
+   "msgid": "NEVER DIED",
+   "translation": "НЕ ПОГИБ"
+  },
+  {
+   "i": 197,
+   "msgid": "GIDS: %d EPISODE%s",
+   "translation": "GIDS: %d ЭПИЗОД%s"
+  },
+  {
+   "i": 198,
+   "msgid": "Remembers dying: %s, %s",
+   "translation": "Помнит о смерти: %s, %s"
+  },
+  {
+   "i": 199,
+   "msgid": "Killed in action",
+   "translation": "Погиб в бою"
+  },
+  {
+   "i": 200,
+   "msgid": "%s, %s (sortie %d)",
+   "translation": "%s, %s (вылет %d)"
+  },
+  {
+   "i": 201,
+   "msgid": "Awarded: ;  ",
+   "translation": "Награды: ;  "
+  },
+  {
+   "i": 202,
+   "msgid": "DATALINK  BEACH FEED",
+   "translation": "КАНАЛ ДАННЫХ  ТРАНСЛЯЦИЯ С ПЛЯЖА"
+  },
+  {
+   "i": 203,
+   "msgid": "LIVE",
+   "translation": "ЭФИР"
+  },
+  {
+   "i": 204,
+   "msgid": "EDIT MODE  -  click a piece to move it, R turn, Del store, click a frame to change its poster, Tab done",
+   "translation": "РЕЖИМ РЕДАКТИРОВАНИЯ  —  кликните по предмету, чтобы переместить его, R — повернуть, Del — убрать, кликните по рамке, чтобы сменить постер, Tab — готово"
+  },
+  {
+   "i": 205,
+   "msgid": "MY QUARTERS  -  WASD walk, Shift run, F sit, Tab edit the room, N light: ",
+   "translation": "МОЯ КАЮТА  —  WASD — идти, Shift — бежать, F — сесть, Tab — редактировать комнату, N — свет: "
+  },
+  {
+   "i": 206,
+   "msgid": ", Esc quit",
+   "translation": ", Esc — выход"
+  },
+  {
+   "i": 207,
+   "msgid": "\n[E] the computer: TSF-NET",
+   "translation": "\n[E] компьютер: TSF-NET"
+  },
+  {
+   "i": 208,
+   "msgid": "\n[E] the wardrobe",
+   "translation": "\n[E] шкаф"
+  },
+  {
+   "i": 209,
+   "msgid": "\n[E] your BETA-BASH cards",
+   "translation": "\n[E] ваши карты BETA-BASH"
+  },
+  {
+   "i": 210,
+   "msgid": "\n[F] get up",
+   "translation": "\n[F] встать"
+  },
+  {
+   "i": 211,
+   "msgid": "    [L] lie down",
+   "translation": "    [L] лечь"
+  },
+  {
+   "i": 212,
+   "msgid": "    [E] the computer",
+   "translation": "    [E] компьютер"
+  },
+  {
+   "i": 213,
+   "msgid": "\n[F] sit ",
+   "translation": "\n[F] сесть "
+  },
+  {
+   "i": 214,
+   "msgid": "[L] lie on the bed",
+   "translation": "[L] лечь на кровать"
+  },
+  {
+   "i": 215,
+   "msgid": "\nCOMMISSARY CREDITS  %d",
+   "translation": "\nКРЕДИТЫ ВОЕНТОРГА  %d"
+  },
+  {
+   "i": 216,
+   "msgid": "It won't go there.",
+   "translation": "Сюда не встанет."
+  },
+  {
+   "i": 217,
+   "msgid": "STORAGE:",
+   "translation": "ХРАНИЛИЩЕ:"
+  },
+  {
+   "i": 218,
+   "msgid": "  (empty - buy more at the COMMISSARY on your computer)",
+   "translation": "  (пусто — купите ещё в ВОЕНТОРГЕ на компьютере)"
+  },
+  {
+   "i": 219,
+   "msgid": "(empty frame)",
+   "translation": "(пустая рамка)"
+  },
+  {
+   "i": 220,
+   "msgid": "Your BETA-BASH collection: the box opens the card collection in the game.",
+   "translation": "Ваша коллекция BETA-BASH: коробка открывает коллекцию карт в игре."
+  },
+  {
+   "i": 221,
+   "msgid": "Changed into: ",
+   "translation": "Новый наряд: "
+  },
+  {
+   "i": 222,
+   "msgid": "POSTERS",
+   "translation": "ПОСТЕРЫ"
+  },
+  {
+   "i": 223,
+   "msgid": "FURNITURE",
+   "translation": "МЕБЕЛЬ"
+  },
+  {
+   "i": 224,
+   "msgid": "RUGS",
+   "translation": "КОВРЫ"
+  },
+  {
+   "i": 225,
+   "msgid": "Bought: %s. %s",
+   "translation": "Куплено: %s. %s"
+  },
+  {
+   "i": 226,
+   "msgid": "Hang it in EDIT MODE (Tab).",
+   "translation": "Повесьте в РЕЖИМЕ РЕДАКТИРОВАНИЯ (Tab)."
+  },
+  {
+   "i": 227,
+   "msgid": "It's in storage: place it in EDIT MODE (Tab).",
+   "translation": "Оно в хранилище: разместите его в РЕЖИМЕ РЕДАКТИРОВАНИЯ (Tab)."
+  },
+  {
+   "i": 228,
+   "msgid": "%s waits.",
+   "translation": "%s ждёт."
+  },
+  {
+   "i": 229,
+   "msgid": "OVERTIME! The PEEPMASTER is out of COFEFE: every hit +%d.",
+   "translation": "СВЕРХУРОЧНЫЕ! В PEEPMASTER кончился COFEFE: каждый удар +%d."
+  },
+  {
+   "i": 230,
+   "msgid": "CHARGED",
+   "translation": "ЗАРЯЖЕНО"
+  },
+  {
+   "i": 231,
+   "msgid": "LATCHED",
+   "translation": "СЦЕПЛЕНО"
+  },
+  {
+   "i": 232,
+   "msgid": "DODGE",
+   "translation": "УКЛОНЕНИЕ"
+  },
+  {
+   "i": 233,
+   "msgid": "GUARD %d",
+   "translation": "ЗАЩИТА %d"
+  },
+  {
+   "i": 234,
+   "msgid": "-%d NEXT",
+   "translation": "-%d ДАЛЕЕ"
+  },
+  {
+   "i": 235,
+   "msgid": "BLIND",
+   "translation": "СЛЕПОТА"
+  },
+  {
+   "i": 236,
+   "msgid": "BURN",
+   "translation": "ОЖОГ"
+  },
+  {
+   "i": 237,
+   "msgid": "STUN",
+   "translation": "ОГЛУШЕНИЕ"
+  },
+  {
+   "i": 238,
+   "msgid": "too puffed to dodge",
+   "translation": "не хватает дыхалки, чтобы уклониться"
+  },
+  {
+   "i": 239,
+   "msgid": "guard %d",
+   "translation": "защита %d"
+  },
+  {
+   "i": 240,
+   "msgid": "Snatched a +%d boost!",
+   "translation": "Схвачено усиление +%d!"
+  },
+  {
+   "i": 241,
+   "msgid": "%s goes off. K, K.",
+   "translation": "%s срабатывает. K, K."
+  },
+  {
+   "i": 242,
+   "msgid": "-%d next attack",
+   "translation": "-%d к следующей атаке"
+  },
+  {
+   "i": 243,
+   "msgid": "latched: can't swap",
+   "translation": "сцеплено: смена невозможна"
+  },
+  {
+   "i": 244,
+   "msgid": "Lights out! Most HP left on the table wins.",
+   "translation": "Свет гаснет! Побеждает тот, у кого больше HP на столе."
+  },
+  {
+   "i": 245,
+   "msgid": "%s folds.",
+   "translation": "%s сдаётся."
+  },
+  {
+   "i": 246,
+   "msgid": "%d HP",
+   "translation": "%d HP"
+  },
+  {
+   "i": 247,
+   "msgid": "LOCKED",
+   "translation": "ЗАБЛОКИРОВАНО"
+  },
+  {
+   "i": 248,
+   "msgid": "LOCKED  /  a grade %s sortie reward",
+   "translation": "ЗАБЛОКИРОВАНО  /  награда за вылет ранга %s"
+  },
+  {
+   "i": 249,
+   "msgid": "FOLD",
+   "translation": "ПАС"
+  },
+  {
+   "i": 250,
+   "msgid": "%s %s %s out, %s in.",
+   "translation": "%s %s %s выбывает, %s вступает."
+  },
+  {
+   "i": 251,
+   "msgid": "is shoved:",
+   "translation": "вытеснен:"
+  },
+  {
+   "i": 252,
+   "msgid": "%s's %s is knocked out!",
+   "translation": "У %s %s выбит!"
+  },
+  {
+   "i": 253,
+   "msgid": "KNOCKED OUT!",
+   "translation": "ВЫБИТ!"
+  },
+  {
+   "i": 254,
+   "msgid": "%s sends out %s.",
+   "translation": "%s выпускает %s."
+  },
+  {
+   "i": 255,
+   "msgid": "BOOST +%d",
+   "translation": "УСИЛЕНИЕ +%d"
+  },
+  {
+   "i": 256,
+   "msgid": "%s's %s burns.",
+   "translation": "У %s %s горит."
+  },
+  {
+   "i": 257,
+   "msgid": "%s's %s is stunned and loses the turn!",
+   "translation": "У %s %s оглушён и пропускает ход!"
+  },
+  {
+   "i": 258,
+   "msgid": "STUNNED!",
+   "translation": "ОГЛУШЁН!"
+  },
+  {
+   "i": 259,
+   "msgid": "%s WINS!",
+   "translation": "%s ПОБЕЖДАЕТ!"
+  },
+  {
+   "i": 260,
+   "msgid": "%s wins the match.",
+   "translation": "%s побеждает в матче."
+  },
+  {
+   "i": 261,
+   "msgid": "MISS",
+   "translation": "МИМО"
+  },
+  {
+   "i": 262,
+   "msgid": "DODGED",
+   "translation": "УКЛОНЕНИЕ"
+  },
+  {
+   "i": 263,
+   "msgid": "WEAK SPOT! x2",
+   "translation": "СЛАБОЕ МЕСТО! x2"
+  },
+  {
+   "i": 264,
+   "msgid": "GUARDED",
+   "translation": "ЗАЩИЩЁН"
+  },
+  {
+   "i": 265,
+   "msgid": "%d  SWAP: %s",
+   "translation": "%d  ЗАМЕНА: %s"
+  },
+  {
+   "i": 266,
+   "msgid": "Swap your active with this bench monster (uses your turn).",
+   "translation": "Поменяйте активного на этого монстра из запаса (тратит ваш ход)."
+  },
+  {
+   "i": 267,
+   "msgid": "YOU WIN!  Esc / FOLD to leave the table",
+   "translation": "ВЫ ПОБЕДИЛИ!  Esc / ПАС — покинуть стол"
+  },
+  {
+   "i": 268,
+   "msgid": "YOU LOSE.  Esc / FOLD to leave the table",
+   "translation": "ВЫ ПРОИГРАЛИ.  Esc / ПАС — покинуть стол"
+  },
+  {
+   "i": 269,
+   "msgid": "MATCH OVER",
+   "translation": "МАТЧ ОКОНЧЕН"
+  },
+  {
+   "i": 270,
+   "msgid": "YOUR TURN:  1 / 2 attack    3 / 4 swap",
+   "translation": "ВАШ ХОД:  1 / 2 атака    3 / 4 замена"
+  },
+  {
+   "i": 271,
+   "msgid": "BETA-BASH  /  ベータバッシュ",
+   "translation": "BETA-BASH  /  ベータバッシュ"
+  },
+  {
+   "i": 272,
+   "msgid": "deck %d",
+   "translation": "колода %d"
+  },
+  {
+   "i": 273,
+   "msgid": "%d / %d HP   %s   weak: %s",
+   "translation": "%d / %d HP   %s   слабость: %s"
+  },
+  {
+   "i": 279,
+   "msgid": "RECRUITMENT  /  補充",
+   "translation": "НАБОР  /  補充"
+  },
+  {
+   "i": 280,
+   "msgid": "FLIGHT 2  /  第2小隊",
+   "translation": "ЗВЕНО 2  /  第2小隊"
+  },
+  {
+   "i": 281,
+   "msgid": "THE WING: %d OF %d AI PILOTS   FLIGHT 1: %d / %d  +  YOU   FLIGHT 2 (%s): %d / %d   VACANCIES: %d",
+   "translation": "КРЫЛО: %d ИЗ %d ПИЛОТОВ AI   ЗВЕНО 1: %d / %d  +  ВЫ   ЗВЕНО 2 (%s): %d / %d   ВАКАНСИИ: %d"
+  },
+  {
+   "i": 282,
+   "msgid": "Captain Kurenai's wing: two flights of four, you the fourth of flight 1. Command keeps at least %d generated pilots on the roster and assigns a flight lead when nobody is fit to lead; every other vacancy is yours to fill from the candidates below. The list changes after every sortie: the ones you pass over are posted to other units.",
+   "translation": "Крыло капитана Kurenai: два звена по четыре машины, вы — на четвёртом месте в звене 1. Командование держит в списке как минимум %d сгенерированных пилотов и назначает ведущего звена, если вести некому; все остальные вакансии заполняете вы из кандидатов ниже. Список обновляется после каждого вылета: тех, кого вы пропустили, переводят в другие части."
+  },
+  {
+   "i": 283,
+   "msgid": "ASSIGNED BY COMMAND",
+   "translation": "НАЗНАЧЕНИЕ КОМАНДОВАНИЯ"
+  },
+  {
+   "i": 284,
+   "msgid": "ASSIGNED BY COMMAND: FLIGHT LEAD",
+   "translation": "НАЗНАЧЕНИЕ КОМАНДОВАНИЯ: ВЕДУЩИЙ ЗВЕНА"
+  },
+  {
+   "i": 285,
+   "msgid": "A replacement: the wing fell below its floor.",
+   "translation": "Пополнение: крыло опустилось ниже минимальной численности."
+  },
+  {
+   "i": 286,
+   "msgid": "CANDIDATES",
+   "translation": "КАНДИДАТЫ"
+  },
+  {
+   "i": 287,
+   "msgid": "No candidates listed: the wing is at full strength.",
+   "translation": "Кандидатов нет: крыло укомплектовано полностью."
+  },
+  {
+   "i": 288,
+   "msgid": "No candidates yet: the list is drawn when the host opens this board.",
+   "translation": "Кандидатов пока нет: список формируется, когда хост открывает эту доску."
+  },
+  {
+   "i": 289,
+   "msgid": "THE HOST RECRUITS",
+   "translation": "ХОСТ НАБИРАЕТ"
+  },
+  {
+   "i": 290,
+   "msgid": "   (TRANSFER)",
+   "translation": "   (ПЕРЕВОД)"
+  },
+  {
+   "i": 291,
+   "msgid": "%s   %s   %s   AGE %d   FROM %s%s",
+   "translation": "%s   %s   %s   ВОЗРАСТ %d   ОТКУДА %s%s"
+  },
+  {
+   "i": 292,
+   "msgid": "   %d SORTIES  %d KILLS",
+   "translation": "   %d ВЫЛЕТОВ  %d УНИЧТОЖЕНО"
+  },
+  {
+   "i": 293,
+   "msgid": "RECRUIT",
+   "translation": "НАБРАТЬ"
+  },
+  {
+   "i": 294,
+   "msgid": "NO VACANCY",
+   "translation": "МЕСТ НЕТ"
+  },
+  {
+   "i": 295,
+   "msgid": "RECRUIT  (%s)",
+   "translation": "НАБРАТЬ  (%s)"
+  },
+  {
+   "i": 296,
+   "msgid": "VOICE SAMPLE",
+   "translation": "ОБРАЗЕЦ ГОЛОСА"
+  },
+  {
+   "i": 297,
+   "msgid": "THE ROSTER",
+   "translation": "СОСТАВ КРЫЛА"
+  },
+  {
+   "i": 298,
+   "msgid": " (NEW)",
+   "translation": " (НОВЫЙ)"
+  },
+  {
+   "i": 299,
+   "msgid": "FLIGHT 1 (YOURS)",
+   "translation": "ЗВЕНО 1 (ВАШЕ)"
+  },
+  {
+   "i": 300,
+   "msgid": "FLIGHT 2 (%s)",
+   "translation": "ЗВЕНО 2 (%s)"
+  },
+  {
+   "i": 301,
+   "msgid": "Asked the host to recruit them.",
+   "translation": "Хосту отправлен запрос набрать их."
+  },
+  {
+   "i": 302,
+   "msgid": "FLIGHT 2: %s  /  第2小隊",
+   "translation": "ЗВЕНО 2: %s  /  第2小隊"
+  },
+  {
+   "i": 303,
+   "msgid": "The other flight of Captain Kurenai's wing. It flies its own sorties when it's its turn: after yours, never on top of each other.",
+   "translation": "Второе звено крыла капитана Kurenai. Оно совершает собственные вылеты, когда приходит его очередь: после ваших и никогда одновременно с вашими."
+  },
+  {
+   "i": 304,
+   "msgid": "  LEAD",
+   "translation": "  ВЕДУЩИЙ"
+  },
+  {
+   "i": 305,
+   "msgid": "Nobody: RECRUITMENT has candidates.",
+   "translation": "Никого: в НАБОРЕ есть кандидаты."
+  },
+  {
+   "i": 306,
+   "msgid": "SEND THEM",
+   "translation": "ОТПРАВИТЬ ИХ"
+  },
+  {
+   "i": 307,
+   "msgid": "NOT THIS TIME",
+   "translation": "НЕ СЕЙЧАС"
+  },
+  {
+   "i": 308,
+   "msgid": "SEND THEM NOW",
+   "translation": "ОТПРАВИТЬ ИХ СЕЙЧАС"
+  },
+  {
+   "i": 309,
+   "msgid": "DEBRIEFS",
+   "translation": "ДЕБРИФИНГИ"
+  },
+  {
+   "i": 310,
+   "msgid": "%s hasn't flown a sortie of its own yet.",
+   "translation": "%s ещё не совершало собственного вылета."
+  },
+  {
+   "i": 312,
+   "msgid": "everyone came home",
+   "translation": "все вернулись домой"
+  },
+  {
+   "i": 313,
+   "msgid": "   %d KILLS",
+   "translation": "   %d УНИЧТОЖЕНО"
+  },
+  {
+   "i": 314,
+   "msgid": "SCHEDULE",
+   "translation": "ГРАФИК"
+  },
+  {
+   "i": 315,
+   "msgid": "FLIGHT 2 SORTIES   ",
+   "translation": "ВЫЛЕТЫ ЗВЕНА 2   "
+  },
+  {
+   "i": 316,
+   "msgid": "     ASK ME FIRST   ",
+   "translation": "     СНАЧАЛА СПРОСИТЬ МЕНЯ   "
+  },
+  {
+   "i": 317,
+   "msgid": "OFF",
+   "translation": "ВЫКЛ"
+  },
+  {
+   "i": 318,
+   "msgid": "OFF: flight 2 stays at base.",
+   "translation": "ВЫКЛ: звено 2 остаётся на базе."
+  },
+  {
+   "i": 319,
+   "msgid": "Their turn comes after every %s; due %d min after you're back, at least %d min after their last landing; out %d-%d min.",
+   "translation": "Их очередь приходит после %s; срок — через %d мин после вашего возвращения, не раньше чем через %d мин после их последней посадки; вылет — %d-%d мин."
+  },
+  {
+   "i": 320,
+   "msgid": "sortie of yours",
+   "translation": "вашего вылета"
+  },
+  {
+   "i": 321,
+   "msgid": "%d sorties of yours",
+   "translation": "%d ваших вылетов"
+  },
+  {
+   "i": 322,
+   "msgid": "  (the host's setting)",
+   "translation": "  (настройка хоста)"
+  },
+  {
+   "i": 323,
+   "msgid": "STATUS: AT BASE.   ",
+   "translation": "СТАТУС: НА БАЗЕ.   "
+  },
+  {
+   "i": 324,
+   "msgid": "Stood down until the flight is back to strength: RECRUITMENT has candidates.",
+   "translation": "Отстранено от вылетов до восстановления численности звена: в НАБОРЕ есть кандидаты."
+  },
+  {
+   "i": 325,
+   "msgid": "ON SORTIE:  %s   [%s TIER]   MAP: %s",
+   "translation": "В ВЫЛЕТЕ:  %s   [УРОВЕНЬ %s]   КАРТА: %s"
+  },
+  {
+   "i": 326,
+   "msgid": "FLYING: %s",
+   "translation": "ЛЕТИТ: %s"
+  },
+  {
+   "i": 327,
+   "msgid": "LAUNCHED %d MIN AGO   ETA %s",
+   "translation": "ВЫЛЕТЕЛИ %d МИН НАЗАД   ПРИБЫТИЕ %s"
+  },
+  {
+   "i": 328,
+   "msgid": "%d MIN",
+   "translation": "%d МИН"
+  },
+  {
+   "i": 329,
+   "msgid": "NOW",
+   "translation": "СЕЙЧАС"
+  },
+  {
+   "i": 330,
+   "msgid": "STATUS:  ",
+   "translation": "СТАТУС:  "
+  },
+  {
+   "i": 331,
+   "msgid": "RADIO LOG",
+   "translation": "РАДИОЖУРНАЛ"
+  },
+  {
+   "i": 332,
+   "msgid": "FLEET BOMBARDMENT  camera: %s%s   %s   t %.1f   salvos %d  landed %d  shot down %d  BETA %d\n0 director  1 fleet  2 broadside  3 barrels  4 overhead  5 shore  6 lasers  7 carrier  8 orbit   R restart  T time of day  Esc menu",
+   "translation": "FLEET BOMBARDMENT  camera: %s%s   %s   t %.1f   salvos %d  landed %d  shot down %d  BETA %d\n0 director  1 fleet  2 broadside  3 barrels  4 overhead  5 shore  6 lasers  7 carrier  8 orbit   R restart  T time of day  Esc menu"
+  },
+  {
+   "i": 333,
+   "msgid": "CARPET BOMBING",
+   "translation": "КОВРОВАЯ БОМБАРДИРОВКА"
+  },
+  {
+   "i": 334,
+   "msgid": "ZERO",
+   "translation": "НОЛЬ"
+  },
+  {
+   "i": 335,
+   "msgid": ", +%.0f dB",
+   "translation": ", +%.0f дБ"
+  },
+  {
+   "i": 336,
+   "msgid": "MUTED",
+   "translation": "БЕЗ ЗВУКА"
+  },
+  {
+   "i": 337,
+   "msgid": "VISUAL first bite (%s, jaw snaps)",
+   "translation": "ВИЗУАЛ: первый укус (%s, пасть смыкается)"
+  },
+  {
+   "i": 338,
+   "msgid": "VISUAL eaten: the figure gone, %s",
+   "translation": "ВИЗУАЛ: съедено — фигура исчезла, %s"
+  },
+  {
+   "i": 339,
+   "msgid": "black (HatchCam)",
+   "translation": "чёрный (HatchCam)"
+  },
+  {
+   "i": 340,
+   "msgid": "DATALINK - %s",
+   "translation": "КАНАЛ ДАННЫХ - %s"
+  },
+  {
+   "i": 341,
+   "msgid": "REC",
+   "translation": "ЗАПИСЬ"
+  },
+  {
+   "i": 344,
+   "msgid": "HATCH BREACHED",
+   "translation": "ЛЮК ПРОБИТ"
+  },
+  {
+   "i": 345,
+   "msgid": "PILOT EXTRACTED BY BETA",
+   "translation": "ПИЛОТ ВЫТАЩЕН BETA"
+  },
+  {
+   "i": 346,
+   "msgid": "FLIGHT LEAD",
+   "translation": "ВЕДУЩИЙ ЗВЕНА"
+  },
+  {
+   "i": 347,
+   "msgid": "TACTICAL BRIEFING  作戦説明",
+   "translation": "ТАКТИЧЕСКИЙ БРИФИНГ  作戦説明"
+  },
+  {
+   "i": 348,
+   "msgid": "SIMULATOR  演習",
+   "translation": "СИМУЛЯТОР  演習"
+  },
+  {
+   "i": 349,
+   "msgid": "STEP %02d/%02d",
+   "translation": "ШАГ %02d/%02d"
+  },
+  {
+   "i": 350,
+   "msgid": "MISSION PARAMETERS  作戦諸元",
+   "translation": "ПАРАМЕТРЫ МИССИИ  作戦諸元"
+  },
+  {
+   "i": 351,
+   "msgid": "SORTIE PHASES  作戦段階",
+   "translation": "ЭТАПЫ ВЫЛЕТА  作戦段階"
+  },
+  {
+   "i": 352,
+   "msgid": "OVERVIEW",
+   "translation": "ОБЗОР"
+  },
+  {
+   "i": 353,
+   "msgid": "PHASE  ",
+   "translation": "ЭТАП  "
+  },
+  {
+   "i": 355,
+   "msgid": "WING: %s",
+   "translation": "КРЫЛО: %s"
+  },
+  {
+   "i": 356,
+   "msgid": "%d KM",
+   "translation": "%d КМ"
+  },
+  {
+   "i": 357,
+   "msgid": "%s  %+.1fE %+.1fN  %.1f KM",
+   "translation": "%s  %+.1fE %+.1fN  %.1f КМ"
+  },
+  {
+   "i": 358,
+   "msgid": "CORRIDOR SECTOR",
+   "translation": "СЕКТОР КОРИДОРА"
+  },
+  {
+   "i": 359,
+   "msgid": "DATALINK ............ OK",
+   "translation": "КАНАЛ ДАННЫХ ............ OK"
+  },
+  {
+   "i": 360,
+   "msgid": "TERRAIN %s ...... OK",
+   "translation": "РЕЛЬЕФ %s ...... OK"
+  },
+  {
+   "i": 361,
+   "msgid": "THREAT DATABASE ..... OK",
+   "translation": "БАЗА УГРОЗ ..... OK"
+  },
+  {
+   "i": 362,
+   "msgid": "DECRYPT ............. OK",
+   "translation": "РАСШИФРОВКА ............. OK"
+  },
+  {
+   "i": 363,
+   "msgid": "VOICE LINK  音声回線",
+   "translation": "ГОЛОСОВОЙ КАНАЛ  音声回線"
+  },
+  {
+   "i": 364,
+   "msgid": "TRANSMITTING",
+   "translation": "ПЕРЕДАЧА"
+  },
+  {
+   "i": 365,
+   "msgid": "STANDING BY",
+   "translation": "ОЖИДАНИЕ"
+  },
+  {
+   "i": 366,
+   "msgid": "BRIEFING  作戦説明",
+   "translation": "БРИФИНГ  作戦説明"
+  },
+  {
+   "i": 367,
+   "msgid": "◀ BACK  (←)",
+   "translation": "◀ НАЗАД  (←)"
+  },
+  {
+   "i": 368,
+   "msgid": "NEXT ▶ (SPACE)",
+   "translation": "ДАЛЕЕ ▶ (SPACE)"
+  },
+  {
+   "i": 369,
+   "msgid": "SKIP BRIEFING  (ESC)",
+   "translation": "ПРОПУСТИТЬ БРИФИНГ  (ESC)"
+  },
+  {
+   "i": 370,
+   "msgid": "R  READY TO SORTIE: %s",
+   "translation": "R  ГОТОВНОСТЬ К ВЫЛЕТУ: %s"
+  },
+  {
+   "i": 371,
+   "msgid": "YES",
+   "translation": "ДА"
+  },
+  {
+   "i": 372,
+   "msgid": "X  CANCEL SORTIE",
+   "translation": "X  ОТМЕНА ВЫЛЕТА"
+  },
+  {
+   "i": 373,
+   "msgid": "STEP %d / %d",
+   "translation": "ШАГ %d / %d"
+  },
+  {
+   "i": 375,
+   "msgid": "OBJECTIVE",
+   "translation": "ЦЕЛЬ"
+  },
+  {
+   "i": 376,
+   "msgid": "LASER-CLASS (EST.)",
+   "translation": "ЛАЗЕР-КЛАСС (ОЦЕНКА)"
+  },
+  {
+   "i": 377,
+   "msgid": "SAT PASS %d/%d  0%d:%02d  RES LOW",
+   "translation": "СПУТНИК %d/%d  0%d:%02d  РАЗР. НИЗКОЕ"
+  },
+  {
+   "i": 378,
+   "msgid": "RECON: SATELLITE",
+   "translation": "РАЗВЕДКА: СПУТНИК"
+  },
+  {
+   "i": 397,
+   "msgid": "OPEN FOLDER",
+   "translation": "ОТКРЫТЬ ПАПКУ"
+  },
+  {
+   "i": 398,
+   "msgid": "DONE",
+   "translation": "ГОТОВО"
+  },
+  {
+   "i": 437,
+   "msgid": "PLAYER",
+   "translation": "ИГРОК"
+  },
+  {
+   "i": 438,
+   "msgid": "VIEW",
+   "translation": "ВИД"
+  },
+  {
+   "i": 442,
+   "msgid": "BETA",
+   "translation": "BETA"
+  },
+  {
+   "i": 445,
+   "msgid": "LOUNGE",
+   "translation": "ЛАУНЖ"
+  },
+  {
+   "i": 460,
+   "msgid": "HOLD",
+   "translation": "ДЕРЖАТЬ"
+  },
+  {
+   "i": 461,
+   "msgid": "FREE",
+   "translation": "СВОБОДНО"
+  },
+  {
+   "i": 473,
+   "msgid": "DEAD (%s)",
+   "translation": "НЕТ В ЖИВЫХ (%s)"
+  },
+  {
+   "i": 491,
+   "msgid": "HIDDEN",
+   "translation": "СКРЫТО"
+  },
+  {
+   "i": 500,
+   "msgid": "ALL",
+   "translation": "ВСЕ"
+  },
+  {
+   "i": 557,
+   "msgid": "QUIT",
+   "translation": "ВЫХОД"
+  },
+  {
+   "i": 572,
+   "msgid": "SEND",
+   "translation": "ОТПРАВИТЬ"
+  },
+  {
+   "i": 577,
+   "msgid": "NDBC",
+   "translation": "NDBC"
+  },
+  {
+   "i": 578,
+   "msgid": "MILITARY",
+   "translation": "ВОЕННЫЕ"
+  },
+  {
+   "i": 579,
+   "msgid": "GRIM",
+   "translation": "МРАЧНЫЕ"
+  },
+  {
+   "i": 580,
+   "msgid": "JAPANESE",
+   "translation": "ЯПОНСКИЕ"
+  },
+  {
+   "i": 581,
+   "msgid": "ANIMAL",
+   "translation": "ЖИВОТНЫЕ"
+  },
+  {
+   "i": 582,
+   "msgid": "FOOD",
+   "translation": "ЕДА"
+  },
+  {
+   "i": 583,
+   "msgid": "MEME",
+   "translation": "МЕМЫ"
+  },
+  {
+   "i": 584,
+   "msgid": "CALLSIGN",
+   "translation": "ПОЗЫВНОЙ"
+  },
+  {
+   "i": 585,
+   "msgid": "RANDOM",
+   "translation": "СЛУЧАЙНЫЙ"
+  },
+  {
+   "i": 586,
+   "msgid": "OR TYPE YOUR OWN",
+   "translation": "ИЛИ ВВЕДИТЕ СВОЙ"
+  },
+  {
+   "i": 587,
+   "msgid": "12 letters max",
+   "translation": "Не более 12 символов"
+  },
+  {
+   "i": 588,
+   "msgid": "Another pilot already flies as %s.",
+   "translation": "Другой пилот уже летает под позывным %s."
+  },
+  {
+   "i": 589,
+   "msgid": "On the list: your wingmates will call you %s on the radio.",
+   "translation": "Из списка: товарищи по звену будут звать вас %s по радио."
+  },
+  {
+   "i": 590,
+   "msgid": "Custom callsign: on your tag and records; on the radio you're called by your slot (\"Zero-4\").",
+   "translation": "Свой позывной: на бирке и в документах; по радио вас называют по номеру в строю («Zero-4»)."
+  },
+  {
+   "i": 591,
+   "msgid": "Taken by another pilot",
+   "translation": "Занят другим пилотом"
+  },
+  {
+   "i": 592,
+   "msgid": "Kurenai not leading",
+   "translation": "Kurenai не ведущая"
+  },
+  {
+   "i": 594,
+   "msgid": "%d BETA through the line, %.0f m behind it",
+   "translation": "%d BETA прошли через линию, %.0f м за ней"
+  },
+  {
+   "i": 595,
+   "msgid": "%d Grappler-class, the nearest %.0f m off the post",
+   "translation": "%d Захватчик-класс, ближайший — %.0f м от поста"
+  },
+  {
+   "i": 596,
+   "msgid": "%.0f s on it",
+   "translation": "%.0f с на это"
+  },
+  {
+   "i": 597,
+   "msgid": "the second element back on Kurenai",
+   "translation": "второе звено снова идёт за Kurenai"
+  },
+  {
+   "i": 598,
+   "msgid": "TSF CARRIER  camera: %s%s   %s   t %.1f\n0 director  1 hangar  2 elevator  3 deck  4 island  5 lift-off  6 chase  9 orbit   R restart  T time of day  Esc menu",
+   "translation": "АВИАНОСЕЦ TSF  камера: %s%s   %s   t %.1f\n0 режиссёр  1 ангар  2 лифт  3 палуба  4 надстройка  5 взлёт  6 преследование  9 орбита   R заново  T время суток  Esc меню"
+  },
+  {
+   "i": 599,
+   "msgid": "SPACE / I : SKIP",
+   "translation": "SPACE / I : ПРОПУСТИТЬ"
+  },
+  {
+   "i": 600,
+   "msgid": "I : POWER UP",
+   "translation": "I : ЗАПУСК"
+  },
+  {
+   "i": 601,
+   "msgid": "STAND BY OFF THE SHIP - TAKA FLIGHT IS LAUNCHING",
+   "translation": "ДЕРЖИТЕСЬ В СТОРОНЕ ОТ КОРАБЛЯ — ЗВЕНО TAKA ВЗЛЕТАЕТ"
+  },
+  {
+   "i": 602,
+   "msgid": "YOUR TSF - LAUNCH WHEN YOU'RE READY - STAY LOW OVER THE WATER",
+   "translation": "ВАШ TSF — ВЗЛЁТ ПО ГОТОВНОСТИ — ДЕРЖИТЕСЬ НИЗКО НАД ВОДОЙ"
+  },
+  {
+   "i": 603,
+   "msgid": "YOU ONLY",
+   "translation": "ТОЛЬКО ВЫ"
+  },
+  {
+   "i": 604,
+   "msgid": "WINGMATES ONLY",
+   "translation": "ТОЛЬКО ТОВАРИЩИ ПО ЗВЕНУ"
+  },
+  {
+   "i": 605,
+   "msgid": "EVERYONE",
+   "translation": "ВСЕ"
+  },
+  {
+   "i": 606,
+   "msgid": "GIDS (facts about your state of mind, not instructions to recite). The flight surgeon wrote it up as a mild case of GIDS, G-Element Induced Dissociative Syndrome: false memories, lost time. To everyone on the base it is a medical matter and nothing else. Nobody knows why it happens; never explain it, never call it anything but that.\n\n",
+   "translation": "GIDS (факты о вашем состоянии сознания, а не инструкции для зачитывания). Авиационный врач описал это как лёгкий случай GIDS, G-Element Induced Dissociative Syndrome: ложные воспоминания, потерянное время. Для всех на базе это медицинский вопрос и ничего больше. Никто не знает, почему это происходит; никогда не объясняйте это, никогда не называйте это никак иначе.\n\n"
+  },
+  {
+   "i": 607,
+   "msgid": "OPTIONS",
+   "translation": "ОПЦИИ"
+  },
+  {
+   "i": 608,
+   "msgid": "LOG",
+   "translation": "ЖУРНАЛ"
+  },
+  {
+   "i": 609,
+   "msgid": "PROFILE",
+   "translation": "ПРОФИЛЬ"
+  },
+  {
+   "i": 610,
+   "msgid": "[COMMS] The host's AI relay is closed: they've stopped sharing. Canned lines only (or add your own key: SETTINGS > AI CHAT).",
+   "translation": "[COMMS] AI-ретранслятор хоста закрыт: с вами перестали делиться. Только заготовленные реплики (или добавьте свой ключ: НАСТРОЙКИ > AI-ЧАТ)."
+  },
+  {
+   "i": 611,
+   "msgid": "[COMMS] Your allowance on the host's AI relay is spent for this session. Canned lines only (or add your own key: SETTINGS > AI CHAT).",
+   "translation": "[COMMS] Ваш лимит на AI-ретрансляторе хоста на эту сессию исчерпан. Только заготовленные реплики (или добавьте свой ключ: НАСТРОЙКИ > AI-ЧАТ)."
+  },
+  {
+   "i": 612,
+   "msgid": "[COMMS] The host's AI relay is throttling you. Give it a minute, then try again.",
+   "translation": "[COMMS] AI-ретранслятор хоста ограничивает частоту ваших запросов. Подождите минуту и попробуйте снова."
+  },
+  {
+   "i": 613,
+   "msgid": "[COMMS] The host's AI relay is still on your last message. Try again in a moment.",
+   "translation": "[COMMS] AI-ретранслятор хоста всё ещё обрабатывает ваше последнее сообщение. Попробуйте ещё раз через мгновение."
+  },
+  {
+   "i": 614,
+   "msgid": "[COMMS] The host's AI relay couldn't take that message (too long?). Try something shorter.",
+   "translation": "[COMMS] AI-ретранслятор хоста не смог принять это сообщение (слишком длинное?). Попробуйте что-нибудь покороче."
+  }
+ ]
+}
