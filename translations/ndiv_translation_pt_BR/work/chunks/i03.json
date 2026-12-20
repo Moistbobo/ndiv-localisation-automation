@@ -1,47 +1,13 @@
 {
  "chunk": "i03",
- "count": 250,
- "chars": 13673,
+ "count": 218,
+ "chars": 7971,
  "main": "interface",
  "note": "interface and UI text",
  "entries": [
   {
-   "i": 1419,
-   "msgid": "%s IS GOING DOWN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/fleet_damage.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1420,
-   "msgid": "HEAVY LASER-CLASS CHARGING ON THE %s - HIT IT!",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/fleet_damage.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1421,
-   "msgid": "CARRIER",
+   "i": 1935,
+   "msgid": "Operation unavailable.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -50,14 +16,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/fleet_damage.gd",
-    "scripts/ground_ride.gd"
+    "scripts/custom_missions/operations_page.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1422,
-   "msgid": "BATTLESHIP",
+   "i": 1936,
+   "msgid": "This sortie cannot apply a timed hold.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -66,13 +31,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/fleet_damage.gd"
+    "scripts/custom_missions/operations_page.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1423,
-   "msgid": "DESTROYER",
+   "i": 1937,
+   "msgid": "An intact wall needs a hold time or NO END.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -81,14 +46,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/fleet_damage.gd",
-    "scripts/lore_graphic.gd"
+    "scripts/custom_missions/operations_page.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1424,
-   "msgid": "HEAVY LASER-CLASS SHOT DISRUPTED",
+   "i": 1938,
+   "msgid": "This sortie requires Laser-class targets.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -97,13 +61,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/fleet_damage.gd"
+    "scripts/custom_missions/operations_page.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1425,
-   "msgid": "the BETA are on the supply",
+   "i": 1939,
+   "msgid": "The operation could not be launched.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -112,115 +76,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/flight_nav.gd"
+    "scripts/custom_missions/operations_page.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1426,
-   "msgid": "%s %.0f m behind at t %.1f",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_nav.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1427,
-   "msgid": "%s for %.0f s (%s, t %.1f)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_nav.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1428,
-   "msgid": "%.0f° STOP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_plan.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1429,
-   "msgid": "%.0f° skipped",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_plan.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1430,
-   "msgid": "%.0f° over r%.0fm",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_plan.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1431,
-   "msgid": "%.0f° straight",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_plan.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1432,
-   "msgid": "FLIGHT RECORDER - LOADING",
+   "i": 1940,
+   "msgid": "FINAL APPROACH",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -229,30 +91,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/flight_replay.gd"
+    "scripts/custom_missions/orbital_start.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1433,
-   "msgid": "FLIGHT RECORDER - %s",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_replay.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1435,
-   "msgid": "PLAY",
+   "i": 1941,
+   "msgid": "TACTICAL PAUSE    /    ",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -261,401 +106,28 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/flight_replay.gd",
-    "scripts/lobby_music.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1436,
-   "msgid": "KIA  -  %s",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_replay.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1437,
-   "msgid": "MISSION T+%d:%02d",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_replay.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1438,
-   "msgid": "[L] CLOSE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_replay.gd"
-   ],
-   "comment": "interface\nThe [word] at the start picks the face: leave it in English."
-  },
-  {
-   "i": 1439,
-   "msgid": "[L] / CLICK / ESC  CLOSE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_replay.gd"
-   ],
-   "comment": "interface\nThe [word] at the start picks the face: leave it in English."
-  },
-  {
-   "i": 1440,
-   "msgid": "RARELY",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1441,
-   "msgid": "NORMAL",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1442,
-   "msgid": "OFTEN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1443,
-   "msgid": "LAUNCHED",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1444,
-   "msgid": "TRANSIT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1445,
-   "msgid": "CROSSING THE LINE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface",
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd",
-    "data/sorties/laserjagd_horde/sortie.json:pack_briefing.push_contested.0.title"
-   ],
-   "comment": "interface, mission"
-  },
-  {
-   "i": 1446,
-   "msgid": "TAKA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface",
-    "mission"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd",
-    "scripts/operation.gd",
-    "scripts/radio.gd",
-    "scripts/resupply.gd",
-    "data/sorties/hive_landing/sortie.json:story.flight_name",
-    "data/sorties/incursion/sortie.json:story.flight_name"
-   ],
-   "comment": "interface, mission"
-  },
-  {
-   "i": 1448,
-   "msgid": "FLIGHT 2 SORTIES: OFF",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1449,
-   "msgid": "NOT THEIR TURN (after %d more sortie%s of yours)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1450,
-   "msgid": "THEIR TURN: AWAITING YOUR ORDER",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1451,
-   "msgid": "THEIR TURN: STOOD DOWN - %s",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1452,
-   "msgid": "THEIR TURN: DUE NOW",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1453,
-   "msgid": "THEIR TURN: DUE IN %d MIN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1454,
-   "msgid": "UNDERSTRENGTH (%d OF %d AT BASE)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1455,
-   "msgid": "LANDING",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1457,
-   "msgid": "NO CONTACT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1458,
-   "msgid": "OBJECTIVE COMPLETE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1459,
-   "msgid": "FLIGHT 2 (%s) - %s - %s",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1460,
-   "msgid": "%s back from %s: %s.\n",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1461,
-   "msgid": "%s %s, KIA - %s.\n",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd",
-    "scripts/lobby_news.gd"
+    "scripts/custom_missions/orders_map.gd"
    ],
    "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1462,
-   "msgid": "Promoted: %s, now %s.\n",
+   "i": 1942,
+   "msgid": "Click unit    •    Right click replaces route    •    Shift + right click withdraws    •    H hold    •    Middle drag to pan    •    Space resume",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/orders_map.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1943,
+   "msgid": "Unknown part of \"place\": %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -666,65 +138,783 @@
     "c-format"
    ],
    "refs": [
-    "scripts/flight_two.gd",
-    "scripts/lobby_news.gd"
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1944,
+   "msgid": "At most %d placed items",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1945,
+   "msgid": "A placed item's name can't contain \":\" (%s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1946,
+   "msgid": "No such item to change: %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1947,
+   "msgid": "\"%s\" is a share of the herd, 0 to %.1f",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1948,
+   "msgid": "the Grappler-, Warrior- and Destroyer-class shares add up to more than the herd",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1949,
+   "msgid": "\"spread\" is %.1f to %.1f",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1950,
+   "msgid": "RUNNING OUT OF TIME",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1951,
+   "msgid": "RUNNING OUT OF TIME (II)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1952,
+   "msgid": "LAST STAND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1953,
+   "msgid": "LAST STAND (II)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1954,
+   "msgid": "BRASS AND STEEL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1955,
+   "msgid": "BREAK THE HEAVENS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1956,
+   "msgid": "WE'RE GOING UNDER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1957,
+   "msgid": "DECISIVE FINAL HIT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1958,
+   "msgid": "THE CITY IS BREACHED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1959,
+   "msgid": "BURN THE HORIZON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1960,
+   "msgid": "THE SHORE IS BURNING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1961,
+   "msgid": "LANDFALL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1962,
+   "msgid": "DREAD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1963,
+   "msgid": "SIEGE PULSE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1964,
+   "msgid": "RESCUE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1965,
+   "msgid": "RESCUE (II)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1966,
+   "msgid": "LE POIDS DU SILENCE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1968,
+   "msgid": "BATTLE I",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1969,
+   "msgid": "BATTLE II",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1970,
+   "msgid": "BATTLE III",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1971,
+   "msgid": "PHRYGIAN ASSAULT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1972,
+   "msgid": "At most %d events",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1973,
+   "msgid": "Every event needs an id",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1974,
+   "msgid": "Two events called %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1975,
+   "msgid": "%s: no BETA group %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/placements.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1976,
+   "msgid": "Cannot open the mission file.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1977,
+   "msgid": "Mission files must be under 1 MiB.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1978,
+   "msgid": "Maximum size is 1 MiB.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1979,
+   "msgid": "Line %d • %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1980,
+   "msgid": "Expected a mission object.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1981,
+   "msgid": "Expected a single mission package.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1982,
+   "msgid": "Packaged plan exceeds 1 MiB.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1983,
+   "msgid": "Repeated key '%s'.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1984,
+   "msgid": " must be an object.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
    ],
    "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1463,
-   "msgid": "Assigned by command (at the next briefing): %s %s, %s.\n",
+   "i": 1985,
+   "msgid": "Choose a supported surface map and ndiv.plan.1 plan.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [
-    "c-format"
-   ],
+   "flags": [],
    "refs": [
-    "scripts/flight_two.gd"
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1986,
+   "msgid": "Keep the briefing to 500 characters.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1987,
+   "msgid": "Give the mission a title of 1–100 characters.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1988,
+   "msgid": "Seed must be an integer from 0 to 2147483647.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1989,
+   "msgid": "Choose ground or orbital insertion.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1990,
+   "msgid": "Orbital insertion requires Ashfall.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1991,
+   "msgid": "Start in spectator view with a takeover list.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1992,
+   "msgid": "Provide at least one group and an objectives list.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1993,
+   "msgid": "Group IDs use lower-case letters, digits and underscores.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1994,
+   "msgid": " has an unknown unit or starting point.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
    ],
    "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1464,
-   "msgid": "%s is out: %s (%s), %s.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1465,
-   "msgid": "%s is back from %s: %s.%s",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1466,
-   "msgid": " Lost: , ",
+   "i": 1995,
+   "msgid": "This build lacks the ",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -733,308 +923,238 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1467,
-   "msgid": "%s's turn: the host decides whether they go.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1469,
-   "msgid": "%s Flight (flight 2) came back from %s not long ago: %s.%s",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1470,
-   "msgid": " They lost , ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/flight_two.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1472,
-   "msgid": "ANOTHER WINDOW HAS THE KEYBOARD  -  CLICK HERE TO TAKE IT BACK",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/focus_grab.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1473,
-   "msgid": "NO FLIGHT LEAD - FORMATION LINK DOWN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/formation.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1474,
-   "msgid": "FORMATION LOCK ENABLED   [F]",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/formation.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1475,
-   "msgid": "FORMATION LOCK DISABLED   [F]",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/formation.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1476,
-   "msgid": "FORMATION RELEASED - %s AHEAD",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/formation.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1477,
-   "msgid": "FORT-CLASS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface",
-    "mission",
-    "archive"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/fort_class.gd",
-    "data/sorties/hive_landing/push_counter.json:beats.11.marker_label",
-    "data/sorties/hive_landing/push_flank.json:beats.11.marker_label",
-    "data/sorties/hive_landing/push_front.json:beats.11.marker_label",
-    "data/sorties/laserjagd_v2/sortie.json:hardship.reasons.5.en",
-    "data/terminal_lore.json:entries.7.title"
-   ],
-   "comment": "interface, mission, archive"
-  },
-  {
-   "i": 1478,
-   "msgid": "UNIT %s",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/fort_class.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1479,
-   "msgid": "STINGER  %d m",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/fort_class.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1480,
-   "msgid": "STINGER %d m",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/fort_class.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1481,
-   "msgid": "STRIKE IMMINENT  打撃警報",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/fort_class.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1482,
-   "msgid": "KNEE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/fort_class.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1483,
-   "msgid": "%s -> %s: GDScript %s, native %s",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/fort_class.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1484,
-   "msgid": "-- FPS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/fps_counter.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1485,
-   "msgid": "%d FPS  %.1f ms  (worst %.1f)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/fps_counter.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1486,
-   "msgid": "\nCPU process %.1f  physics %.1f ms   GPU %.1f ms   draws %d  objects %d",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/fps_counter.gd"
+    "scripts/custom_missions/plan.gd"
    ],
    "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1487,
-   "msgid": "\nGRAPHICS %s",
+   "i": 1996,
+   "msgid": " has an invalid arrival or heading.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1997,
+   "msgid": " within 8 km.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1998,
+   "msgid": "All herd limits and reserved Laser-class slots must fit within the 10000 BETA pool.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1999,
+   "msgid": " needs an orders list.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2000,
+   "msgid": " is unsupported.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2001,
+   "msgid": " must be a final hold.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2002,
+   "msgid": " needs a duration in seconds.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2003,
+   "msgid": " needs a valid destination and route.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2004,
+   "msgid": " contains an unknown waypoint.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2005,
+   "msgid": "Choose a supply drop point on the map and an interval of 60–86400 seconds.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2006,
+   "msgid": "Leave 80 m around the drop zone for incoming rockets.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2007,
+   "msgid": "Battlefield max alive must allow every group's starting count, including reserves, up to 10000.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2008,
+   "msgid": "Takeover must list distinct F-4 or F-15 groups.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2009,
+   "msgid": "Check objective IDs, protection type and group.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2010,
+   "msgid": " needs an allied group present at launch, a feasible minimum and a duration.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plan.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2011,
+   "msgid": "%d groups selected   /   Ctrl + C copies, Ctrl + D duplicates",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1045,13 +1165,1146 @@
     "c-format"
    ],
    "refs": [
-    "scripts/fps_counter.gd"
+    "scripts/custom_missions/plot.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2012,
+   "msgid": "Place points inside the map boundary.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plot.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2013,
+   "msgid": "SUPPLY   /   %d:%02d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/plot.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2014,
+   "msgid": "X  %d     Z  %d     Elev.  %d m",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/plot.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2015,
+   "msgid": "    WATER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plot.gd"
    ],
    "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1488,
-   "msgid": "T+%d:%02d  %s\nFREE CAMERA  WASD move  E/Q up/down  mouse look  wheel zoom  Shift fast  F6 off",
+   "i": 2016,
+   "msgid": "    FOREST",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plot.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2017,
+   "msgid": "    FARMLAND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/plot.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2018,
+   "msgid": "Sandbox",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2019,
+   "msgid": "Laserjagd",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2020,
+   "msgid": "Defensive line",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2021,
+   "msgid": "Fighting retreat",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2022,
+   "msgid": "Hive assault",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2023,
+   "msgid": "Convoy escort",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2024,
+   "msgid": "Search and rescue",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2025,
+   "msgid": "Survival",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2026,
+   "msgid": "Place any forces. The battle continues until you leave.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2027,
+   "msgid": "Eliminate the Laser-class in the marked herd. Keep at least one machine operational.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2028,
+   "msgid": "Hold the line for three minutes. At half strength the reserve deploys.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2029,
+   "msgid": "Hold for 30 seconds, then withdraw. Get one tank through the exit.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2030,
+   "msgid": "Destroy the screen, then reach the marked perimeter with a surviving TSF.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2031,
+   "msgid": "Get the convoy to the northern checkpoint. At least one vehicle must arrive.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2032,
+   "msgid": "Reach the isolated section to release it. Cover its withdrawal to the rally point.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2033,
+   "msgid": "Survive repeated assaults for four minutes. Keep at least one TSF operational.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2034,
+   "msgid": "Cover Steel until the tanks reach the rally point.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2035,
+   "msgid": "Reach the perimeter.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2036,
+   "msgid": "Get the survivors to the rally point.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/presets.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2047,
+   "msgid": "%s    /    %s TO RETURN TO AI",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/sortie.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2048,
+   "msgid": "BETA %d alive   %d in swarm   %d active AI",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/sortie.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2049,
+   "msgid": "LASER  %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/sortie.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2050,
+   "msgid": "Protect %s   •   %02d:%02d left",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/sortie.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2051,
+   "msgid": "Further warnings hidden.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/terrain_review.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2052,
+   "msgid": "No placement or route warnings at the sampled points.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/terrain_review.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2053,
+   "msgid": "Select a group with a route.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/terrain_review.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2054,
+   "msgid": "No dry route found for movement leg %d. Try another crossing or move the endpoints.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/terrain_review.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2055,
+   "msgid": "Draw a route on the map first.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/terrain_review.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2056,
+   "msgid": "Updated %d legs. Check the route and use Undo to revert.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/terrain_review.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2057,
+   "msgid": "%s: HOLD OUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2058,
+   "msgid": "Not a game operation file (format %s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2059,
+   "msgid": "No such mission in this version of the game: %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2060,
+   "msgid": "Unknown field \"%s\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2061,
+   "msgid": "the Laser-class",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2062,
+   "msgid": "the Fort-class",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2063,
+   "msgid": "Moving or removing the mission's own units needs a fixed seed",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2064,
+   "msgid": "Choose a hold time or no end, not both",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2065,
+   "msgid": "No end needs the scripted breach off",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2066,
+   "msgid": "Hold time must be %d to %d minutes",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2067,
+   "msgid": "A set hold time needs the scripted breach off",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2068,
+   "msgid": "No weather called %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2069,
+   "msgid": "Unknown change \"%s\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2070,
+   "msgid": "The waves' Grappler-, Warrior- and Destroyer-class shares add up to more than the wave",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2071,
+   "msgid": "With the scripted breach off, choose a hold time or no end",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2072,
+   "msgid": "The title must be 1 to 60 characters",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2073,
+   "msgid": "Hold %d min",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2074,
+   "msgid": "no Laser-class",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2075,
+   "msgid": "no Fort-class",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2076,
+   "msgid": "%s   /   %s   /   GRADE %s\n%s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2077,
+   "msgid": "As the game flies it",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/variant.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2078,
+   "msgid": "Mixed herd",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/waves.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2079,
+   "msgid": "Warriors and Tanks",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/waves.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2080,
+   "msgid": "Tank-class only",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/waves.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2081,
+   "msgid": " needs Endless BETA waves before it can ramp up.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/waves.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2082,
+   "msgid": " needs a live limit at least as high as Units, a non-negative increase and a positive wave interval.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/waves.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2083,
+   "msgid": " has an unknown BETA mix.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/waves.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2084,
+   "msgid": " needs 0–16 Laser-class, 0–4 Fort-class and first waves of 2 or later.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/waves.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2085,
+   "msgid": " needs room for its combined special units within Max alive.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/waves.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2384,
+   "msgid": "BACKFLIP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/evac_scooter.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2385,
+   "msgid": "FRONTFLIP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/evac_scooter.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2386,
+   "msgid": "LEFT 360",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/evac_scooter.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2387,
+   "msgid": "RIGHT 360",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/evac_scooter.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2388,
+   "msgid": "TAILWHIP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/evac_scooter.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2389,
+   "msgid": "JUMP NEEDS %d%% BOOST",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/evac_scooter.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2390,
+   "msgid": "DRIFT   %.1f m    +%d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/evac_scooter.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2391,
+   "msgid": "BAILED   /   ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/evac_scooter.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 2392,
+   "msgid": "WEEV   04",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/evac_scooter_model.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2536,
+   "msgid": "  FOLLOWING %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1067,8 +2320,25 @@
    "comment": "interface"
   },
   {
-   "i": 1489,
-   "msgid": "front flights: far TSF LOD",
+   "i": 2537,
+   "msgid": "T+%d:%02d  %s%s\n%s  WASD move  E/Q up/down  mouse look  wheel zoom  Shift fast  %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/free_cam.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2538,
+   "msgid": "WATCHING",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1077,13 +2347,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/front_flights.gd"
+    "scripts/free_cam.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1490,
-   "msgid": "\"Hotaru Flight. Flight leader, First Lieutenant Ayane Tachibana: promoted posthumously to Captain.\"",
+   "i": 2539,
+   "msgid": "TAB follow a TSF  F6 take its place",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1092,13 +2362,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/free_cam.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1491,
-   "msgid": "\"The following seven cadets are promoted posthumously to Second Lieutenant.\"",
+   "i": 2540,
+   "msgid": "TAB follow a TSF  F6 take the controls",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1107,13 +2377,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/free_cam.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1492,
-   "msgid": "\"Second Lieutenant Hinata Asakura.\"",
+   "i": 2541,
+   "msgid": "F6 off",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1122,13 +2392,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/free_cam.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1493,
-   "msgid": "\"Second Lieutenant Shun Ogata.\"",
+   "i": 3397,
+   "msgid": "%s's game is running scripts that aren't part of the game (added through an override.cfg). The game's checks can't see what they change.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/iso_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3600,
+   "msgid": "LAND FIRST",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1137,13 +2424,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/last_resort.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1494,
-   "msgid": "\"Second Lieutenant Haruto Iwasaki.\"",
+   "i": 3601,
+   "msgid": "BRAKE FIRST",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1152,13 +2439,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/last_resort.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1495,
-   "msgid": "\"Second Lieutenant Daichi Fujimura.\"",
+   "i": 3602,
+   "msgid": "W.E.E.V. deployed. Keep both wheels on the ground.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1167,13 +2454,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/last_resort.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1496,
-   "msgid": "\"Second Lieutenant Kaede Morishita.\"",
+   "i": 3794,
+   "msgid": "BUBBLE DANCE",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1182,13 +2469,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/lobby_dance.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1497,
-   "msgid": "\"Second Lieutenant Rin Kurosawa.\"",
+   "i": 3795,
+   "msgid": "POP DANCE",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1197,13 +2484,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/lobby_dance.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1498,
-   "msgid": "\"Second Lieutenant Yuma Kirishima.\"",
+   "i": 3796,
+   "msgid": "FUNNY DANCE",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1212,13 +2499,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/lobby_dance.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1499,
-   "msgid": "\"They were given their orders. They held their ground, and not one of them fell back.\"",
+   "i": 3797,
+   "msgid": "BASS BEATS",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1227,13 +2514,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/lobby_dance.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1500,
-   "msgid": "\"They paid for that duty with their lives.\"",
+   "i": 3953,
+   "msgid": "BWS",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1242,13 +2529,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/lounge_amenities.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1501,
-   "msgid": "\"...In war, no death is in vain.\"",
+   "i": 4394,
+   "msgid": "%s JOINED WITH A CODE MOD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/main_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4486,
+   "msgid": "RESTART NOW",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -1257,1496 +2561,57 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/funeral.gd"
+    "scripts/menu.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1502,
-   "msgid": "HOTARU-1",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1503,
-   "msgid": "CAPT. AYANE TACHIBANA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1504,
-   "msgid": "HOTARU-2",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1505,
-   "msgid": "2LT. KAEDE MORISHITA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1506,
-   "msgid": "HOTARU-3",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1507,
-   "msgid": "2LT. SHUN OGATA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1508,
-   "msgid": "HOTARU-4",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd",
-    "scripts/pilots.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1509,
-   "msgid": "2LT. YUMA KIRISHIMA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1510,
-   "msgid": "HOTARU-5",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1511,
-   "msgid": "2LT. RIN KUROSAWA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1512,
-   "msgid": "HOTARU-6",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1513,
-   "msgid": "2LT. HARUTO IWASAKI",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1514,
-   "msgid": "HOTARU-7",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1515,
-   "msgid": "2LT. DAICHI FUJIMURA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1516,
-   "msgid": "HOTARU-8",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1517,
-   "msgid": "2LT. HINATA ASAKURA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1518,
-   "msgid": "HOTARU FLIGHT   ホタル小隊",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd",
-    "scripts/funeral_3d.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1519,
-   "msgid": "THE KAMIYAMA DEPOT AND THE NISHI-SAWA, KITAYAMA VALLEY",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd",
-    "scripts/funeral_3d.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1520,
-   "msgid": "KILLED IN ACTION - PROMOTED POSTHUMOUSLY",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd",
-    "scripts/funeral_3d.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1521,
-   "msgid": "NEVER DIE IN VAIN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral.gd",
-    "scripts/funeral_3d.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1522,
-   "msgid": "drill/Attention",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral_figure.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1523,
-   "msgid": "drill/Salute",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/funeral_figure.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1524,
-   "msgid": "POTATO",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1525,
-   "msgid": "for very weak PCs (integrated graphics, old CPUs): ~480x270, the least of everything, the CPU's visual work cut furthest; the same fight",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1526,
-   "msgid": "LOW",
+   "i": 4496,
+   "msgid": "ASHFALL",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface",
-    "chat"
+    "mission",
+    "place name"
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd",
-    "scripts/swarm_state.gd",
-    "data/pilot_moods.json:labels.sad.word"
+    "scripts/menu.gd",
+    "data/missions/ashfall_city.json:name",
+    "data/sorties/ashfall_city/sortie.json:objective.en",
+    "data/sorties/ashfall_city/sortie.json:story.title",
+    "data/sorties/ashfall_city/sortie.json:story.debrief_title",
+    "data/sorties/ashfall_city/start_avenue.json:beats.0.objective"
    ],
-   "comment": "interface, chat"
+   "comment": "interface, mission, place name\nJapanese in the game: 灰燼都市"
   },
   {
-   "i": 1527,
-   "msgid": "for weaker PCs and older laptops: 640x360, less of everything, the lightest CPU effects",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1528,
-   "msgid": "RETRO",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1529,
-   "msgid": "SHARP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1530,
-   "msgid": "2/3 res, MSAA 2x + SMAA, more detail at range",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1531,
-   "msgid": "NATIVE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1532,
-   "msgid": "full res, MSAA 4x, the most detail (close-up animation the furthest out)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1533,
-   "msgid": "RENDER RESOLUTION",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1534,
-   "msgid": "The world view's resolution: the biggest GPU cost. The pixel modes keep the hard-pixel retro look. FSR 2 QUALITY: drawn at 2/3 and rebuilt to the window's size over several frames: steady thin lines, does its own anti-aliasing (ANTI-ALIASING set aside), but trails and grain on moving BETA and no faster than FULL WINDOW here (the upscale costs about what it saves). FSR 1: drawn at 2/3 and sharpened up to the window: SHARP's cost, crisper, edges a little harder.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1535,
-   "msgid": "~480x270 PIXELS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1536,
-   "msgid": "640x360 PIXELS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1537,
-   "msgid": "854x480 PIXELS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1538,
-   "msgid": "2/3 WINDOW",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1539,
-   "msgid": "FULL WINDOW",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1540,
-   "msgid": "FSR 1 (2/3, SHARPENED)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1541,
-   "msgid": "FSR 2 QUALITY (2/3)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1542,
-   "msgid": "ANTI-ALIASING",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1543,
-   "msgid": "Smooths jagged edges. MSAA costs GPU (4x the most) and only smooths the edges of shapes; FXAA is nearly free but softer; SMAA is nearly free and sharper than FXAA; MSAA 2X + SMAA (SHARP's): MSAA on the shapes' edges, SMAA on what it misses (wires, thin rails), at next to no extra cost. TAA blends over several frames: steady when still, but soft, and the BETA smear when they or you move fast. The cockpit keeps MSAA 2x with SMAA and TAA.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1544,
-   "msgid": "FXAA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1545,
-   "msgid": "MSAA 2X",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1546,
-   "msgid": "MSAA 4X",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1547,
-   "msgid": "SMAA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1548,
-   "msgid": "MSAA 2X + SMAA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1549,
-   "msgid": "TAA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1550,
-   "msgid": "SHADOWS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1551,
-   "msgid": "Sun shadows from the machines. Costs GPU and draw calls; OFF is the original look.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1552,
-   "msgid": "LOW (150 M)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1553,
-   "msgid": "HIGH (500 M)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1554,
-   "msgid": "VIEW DISTANCE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1555,
-   "msgid": "How far the world is drawn (distance fog hides the edge). Shorter saves GPU on big vistas; every BETA is still there.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1556,
-   "msgid": "8 KM",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1557,
-   "msgid": "14 KM",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1558,
-   "msgid": "24 KM",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1559,
-   "msgid": "MODEL DETAIL",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1560,
-   "msgid": "How far TSFs and BETA keep their full meshes before simpler ones. Further costs GPU (triangles). SHORT up: the TSFs, their guns and shields lit per pixel (smooth, no triangles showing); STANDARD up: the army's vehicles and the props too. SHORTEST: lit per vertex, the cheapest.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1561,
-   "msgid": "SHORTEST",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1562,
-   "msgid": "SHORT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1563,
-   "msgid": "STANDARD",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd",
-    "scripts/quick_menu.gd",
-    "scripts/quick_setup.gd",
-    "scripts/settings_rows.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1564,
-   "msgid": "FAR",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1565,
-   "msgid": "FARTHEST",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1566,
-   "msgid": "SWARM ZOOM DETAIL",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1567,
-   "msgid": "Extra BETA detail inside the optical zoom inset (Z): walking meshes far off. Costs GPU while zoomed.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1569,
-   "msgid": "BUILDING DETAIL",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1570,
-   "msgid": "How far facades keep their windows, signs and wear. Costs GPU in towns.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1571,
-   "msgid": "SHORTEST (160 M)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1572,
-   "msgid": "SHORT (260 M)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1573,
-   "msgid": "STANDARD (520 M)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1574,
-   "msgid": "FAR (900 M)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1575,
-   "msgid": "GORE & DEBRIS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1576,
-   "msgid": "Chunks, blood and ichor from kills and hits. Fewer: less GPU in big fights.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1577,
-   "msgid": "LOWEST",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1578,
-   "msgid": "MINIMAL",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1579,
-   "msgid": "REDUCED",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1580,
-   "msgid": "FULL",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1581,
-   "msgid": "PARTICLES",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1582,
-   "msgid": "Sparks, dirt, scraps, BETA dust, chaff glitter. Fewer: less overdraw. Chaff blocks beams the same.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1583,
-   "msgid": "CROWD DENSITY",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1584,
-   "msgid": "Civilian figures drawn in refugee missions (the same people, fewer figures). Applies next mission.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1585,
-   "msgid": "QUARTER",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1586,
-   "msgid": "HALF",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1587,
-   "msgid": "VEGETATION",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1588,
-   "msgid": "How far trees are drawn (and, with GROUND PAINTERLY, how far ahead its grass and bushes reach). Trees still stop rounds at any range. 1.4 KM (POTATO) also leaves out GROUND DETAIL's scatter and the GRASS (looks only).",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1589,
-   "msgid": "1.4 KM (NO SCATTER)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1590,
-   "msgid": "2 KM",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1591,
-   "msgid": "2.6 KM",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1592,
-   "msgid": "3.5 KM",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1593,
-   "msgid": "COCKPIT SCREENS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1594,
-   "msgid": "The side and chin sensor screens' resolution and refresh: three extra views, GPU.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1595,
-   "msgid": "LOWEST (10 HZ)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1596,
-   "msgid": "LOW (20 HZ)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1597,
-   "msgid": "MAX",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1598,
-   "msgid": "SKY / WEATHER FX",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1599,
-   "msgid": "LOW: the original plain sky. MEDIUM: drifting clouds and their shadows, war smoke, a colour grade per weather, glow, rain on the screens, puddles, lightning, ash at the front. HIGH: more cloud layers, more ash. Small GPU cost.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1600,
-   "msgid": "MEDIUM",
+   "i": 4497,
+   "msgid": "SADO ISLAND",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface",
-    "mission"
+    "mission",
+    "place name"
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd",
-    "data/missions/incursion.json:difficulty_name"
+    "scripts/menu.gd",
+    "data/missions/sado_island.json:name",
+    "data/sorties/sado_island/sortie.json:objective.en",
+    "data/sorties/sado_island/sortie.json:story.title",
+    "data/sorties/sado_island/sortie.json:story.debrief_title",
+    "data/sorties/sado_island/start_pad.json:beats.0.objective"
    ],
-   "comment": "interface, mission"
+   "comment": "interface, mission, place name\nJapanese in the game: 佐渡島"
   },
   {
-   "i": 1601,
-   "msgid": "With SKY / WEATHER FX MEDIUM or HIGH. HIGH: volumetric cumulus, lit toward the sun (bright tops, darker bases, a silver lining round the sun), drifting with the wind over their own shadows; a heavy lumpy deck in grey weather; high cirrus; the sun hidden by the clouds that cross it. GPU only (drawn at half resolution), no CPU. STANDARD: the painted sky as before.",
+   "i": 4550,
+   "msgid": "   CODE MOD",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2755,13 +2620,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/menu.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1602,
-   "msgid": "BETA CLARITY",
+   "i": 4553,
+   "msgid": "This PC has integrated graphics, so the game starts on the LOW preset.\nAUTO-CONFIGURE in GRAPHICS can find what this PC runs well.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2770,13 +2635,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/menu.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1603,
-   "msgid": "Helps the BETA stand out from the ground and the air: darker living BETA, a soft contact shadow under the big ones (Grappler, Destroyer, Fort-class), under a grey sky a low sun direction behind the cloud (a lit and a shaded side) and a thinner ground haze, big cloud shadows drifting over the land (SKY / WEATHER FX MEDIUM or HIGH), darker smoother wet sand by the sea. No shadow maps; next to no cost. OFF: as before.",
+   "i": 4555,
+   "msgid": "\nVULKAN failed too, so the game will go back to DIRECTX 12 from the next start\nand won't switch by itself again (SETTINGS > GRAPHICS > RENDERER).",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2785,58 +2650,64 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/menu.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1604,
-   "msgid": "LIGHT SHAFTS",
+   "i": 4732,
+   "msgid": "  + CODE MOD (%s)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/game.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1605,
-   "msgid": "Under a grey sky, a few faint beams of light falling through breaks in the cloud onto the land and the sea, slanting with the sun and drifting with the clouds. Small GPU cost. OFF: none.",
+   "i": 4772,
+   "msgid": "FILE CLASH: %s and %s both change %s%s. %s's version is used because it's lower in the list.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/game.gd"
+    "scripts/mods_page.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1606,
-   "msgid": "Screen-space ambient occlusion and bounce light (SSAO + SSIL): soft shade where things meet the ground and each other (under the machines, in the trenches, round the buildings), and a little of the lit ground's colour bounced back up onto them. GPU only, no CPU. OFF: as before.",
+   "i": 4773,
+   "msgid": " and %d more file%s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/game.gd"
+    "scripts/mods_page.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1607,
-   "msgid": "VOLUMETRIC HAZE",
+   "i": 4781,
+   "msgid": "ANY",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2845,13 +2716,14 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/mp_view.gd",
+    "scripts/server_browser.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1608,
-   "msgid": "A thin lit haze in the air near you: the sun glows through it, and muzzle flashes, blasts, flares and the laser kills light the dust and smoke around them (thicker at the front and in bad weather). GPU only, no CPU. OFF (every preset): the plain distance fog alone.",
+   "i": 4782,
+   "msgid": "FIRST PERSON ONLY",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2860,13 +2732,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/mp_view.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1609,
-   "msgid": "HEAT HAZE",
+   "i": 4783,
+   "msgid": "THIRD PERSON ONLY",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2875,13 +2747,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/mp_view.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1610,
-   "msgid": "The air shimmering behind the jump units' plumes while they fire (every machine) and for a moment round a Laser-class's beam: a faint refraction of what's behind. GPU only, no CPU. OFF: none.",
+   "i": 4784,
+   "msgid": "VIEW: FIRST PERSON ONLY (THE HOST'S RULE)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2890,28 +2762,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/mp_view.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1611,
-   "msgid": "LIT GROUND",
+   "i": 4804,
+   "msgid": "Mods differ: everyone needs the same mods that change the game's data (MODS in the menu). The host's: %s.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/game.gd"
+    "scripts/net.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1612,
-   "msgid": "The painted ground drawn through the engine's lighting (GROUND PAINTERLY): CONTACT SHADING's soft shade reaches it round the machines' and the BETA's feet and under walls, blasts and muzzle flashes light it, and SHADOWS fall on it. Same colours. GPU only. OFF: the ground lit by its own shader, as before.",
+   "i": 5045,
+   "msgid": "▶ PREVIEW",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2920,13 +2794,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pilot_enlist.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1613,
-   "msgid": "EFFECTS & ANIMATION (CPU)",
+   "i": 5098,
+   "msgid": "They fly the offline sorties and multiplayer, each with their own record and TSF. Your room, clothing and cards are shared by all of them. The campaign has a character of its own.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2935,13 +2809,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pilots_page.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1614,
-   "msgid": "The CPU spent on what you see and hear, never on what happens: how often and how far out the BETA's close-up animations (reaching, biting, idling, a herd's walk) are updated, how small a far TSF must be on screen before it's animated less often, and how many explosions, sounds and hull thumps play at once. LOW frees CPU in big fights on weaker PCs; POTATO goes further (the HUD's gauges and the radio box redrawn less often, the tank crews' idle motions, fewer BETA ground shadows, gore lying half as long). The fight itself (every BETA, hit and decision) is identical at every setting.",
+   "i": 5100,
+   "msgid": "RETIRE: they leave the service for good. Their slot is free again. Your other pilots keep the room.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2950,13 +2824,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pilots_page.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1615,
-   "msgid": "TSF ANIMATION RANGE (CPU)",
+   "i": 5147,
+   "msgid": "POD OUT OF REACH",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2965,13 +2839,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1616,
-   "msgid": "How near another TSF must be before its limbs are animated every frame. NEAR: every frame inside about 60 m, then every 2nd, 3rd, 4th and 8th frame as it gets further off (a little steppy on machines in the middle distance): about a quarter less CPU spent animating TSFs, most in a fight with many of them. FAR: every frame out to about 170 m, smoother, more CPU. (Distances at 1440p; EFFECTS & ANIMATION scales them.) Looks only: the machines fly and fight the same. NATIVE sets FAR, the other presets NEAR.",
+   "i": 5148,
+   "msgid": "SETTING THE POD DOWN",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2980,13 +2854,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1617,
-   "msgid": "NEAR",
+   "i": 5149,
+   "msgid": "PICKING UP THE POD",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2995,58 +2869,64 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1618,
-   "msgid": "TREE DESTRUCTION RANGE (CPU)",
+   "i": 5150,
+   "msgid": "HOLD %s  SET THE POD DOWN",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1619,
-   "msgid": "How far from you trees can be shot down. 300 M lets you bring down woods further out, but costs more CPU in big fights. 160 M is how it worked before 0.7.8. SHARP and NATIVE use 300 M, the other presets 160 M. Unlike the other CPU options, this one changes the fight, not just the look.",
+   "i": 5151,
+   "msgid": "HOLD %s  PICK UP THE POD",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1620,
-   "msgid": "VSYNC",
+   "i": 5152,
+   "msgid": "POD %d m  -  GET BESIDE IT",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1621,
-   "msgid": "Locks to the monitor's refresh: no tearing, a little more input latency. ADAPTIVE: locked while the game keeps up, but a frame that runs a little long is shown at once (a brief tear) instead of waiting a whole refresh: no drops from 60 straight to 30-40.",
+   "i": 5153,
+   "msgid": "POD  -  COME LOW AND SLOW",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3055,13 +2935,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1622,
-   "msgid": "ADAPTIVE",
+   "i": 5154,
+   "msgid": "SET IT DOWN LOW AND SLOW",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3070,13 +2950,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1623,
-   "msgid": "FPS CAP",
+   "i": 5155,
+   "msgid": "POD SET DOWN - PILOT SAFE",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3085,13 +2965,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1624,
-   "msgid": "Highest frame rate. Lower saves power and heat; UNLIMITED for the least latency.",
+   "i": 5156,
+   "msgid": "POD SET DOWN - PILOT WAITS FOR PICKUP",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3100,13 +2980,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1625,
-   "msgid": "UNLIMITED",
+   "i": 5404,
+   "msgid": "picked in SETTINGS",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3115,13 +2995,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/render_api.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1626,
-   "msgid": "WINDOW MODE",
+   "i": 5588,
+   "msgid": "1ST PERSON ONLY",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3130,13 +3010,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/server_browser.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1627,
-   "msgid": "Windowed, borderless (fills the screen) or exclusive fullscreen (can be a little faster).",
+   "i": 5589,
+   "msgid": "3RD PERSON ONLY",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3145,13 +3025,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/server_browser.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1628,
-   "msgid": "WINDOWED",
+   "i": 5590,
+   "msgid": "Every pilot switches views as they like.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3160,13 +3040,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/server_browser.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1629,
-   "msgid": "BORDERLESS",
+   "i": 5591,
+   "msgid": "Everyone flies from the cockpit.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3175,13 +3055,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/server_browser.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1630,
-   "msgid": "FULLSCREEN",
+   "i": 5592,
+   "msgid": "Everyone flies from the outside views.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3190,13 +3070,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/server_browser.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1631,
-   "msgid": "COCKPIT FOV",
+   "i": 5600,
+   "msgid": "CODE MOD",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3205,13 +3085,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/server_browser.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1632,
-   "msgid": "The pilot's field of view in the cockpit (the sensor pictures are the same).",
+   "i": 5601,
+   "msgid": "The host's game is running scripts that aren't part of the game (added through an override.cfg). The game's checks can't see what they change.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3220,13 +3100,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/server_browser.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1633,
-   "msgid": "74 (DEFAULT)",
+   "i": 5606,
+   "msgid": "Your mods that change the game's data aren't the same as the host's, so you can't join yet. Press JOIN to see which ones they have.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3235,13 +3115,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/server_browser.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1634,
-   "msgid": "SCREEN LOOK",
+   "i": 5718,
+   "msgid": "VIEW IN MULTIPLAYER",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3250,257 +3130,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd",
-    "scripts/quick_menu.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1635,
-   "msgid": "How the cockpit's display panels (and the zoom inset) show the sensor picture. CURRENT is the original greyed picture; the rest show it clear, with a touch of screen. No GPU difference.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1636,
-   "msgid": "CURRENT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1637,
-   "msgid": "CLEAR + SCANLINES",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1638,
-   "msgid": "CLEAR + PIXEL GRID",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1639,
-   "msgid": "CLEAR + COOL BEZEL",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1640,
-   "msgid": "CLEAR + GLASS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1641,
-   "msgid": "COCKPIT VIEW",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1642,
-   "msgid": "CLASSIC: the head sensor sees a fixed cone; side and chin sensors fill the rest at 20-30 Hz, and the screens stretch what none of them sees. NEW: the head sensor is fitted to your view every frame: nothing stretched or torn at the edges, and no extra sensor views to draw.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1643,
-   "msgid": "CLASSIC",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd",
-    "scripts/quick_setup.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1644,
-   "msgid": "COCKPIT LAYOUT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1645,
-   "msgid": "CLASSIC: the armoured cockpit with its framed screens, consoles and walls. LORE: the Codex's control unit: the connect seat and its console arms in a sealed pod, the outside projected all round you with nothing framing it. Takes effect on the next sortie.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1646,
-   "msgid": "LORE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd",
-    "scripts/quick_setup.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1647,
-   "msgid": "LORE: TSF BODY (TRIAL)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1648,
-   "msgid": "COCKPIT MOTION",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1649,
-   "msgid": "How the pilot's head moves with the machine. SUBTLE: strafes and side kicks (A / D) ease the view over instead of jerking it, and NOE leans the view forward 3 degrees. FULL: the original sharp sideways response, and a 5 degree lean in NOE. The machine, its aim and the reticle are the same either way. No cost.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1650,
-   "msgid": "SUBTLE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd",
     "scripts/settings_rows.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1651,
-   "msgid": "CAMERA SHAKE",
+   "i": 5719,
+   "msgid": "For the games you host. ANY: every pilot switches views as they like (F3, F4). FIRST PERSON ONLY: everyone flies from the cockpit. THIRD PERSON ONLY: everyone flies from the outside views. The host's setting counts, as it stood when the session was made.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3509,13 +3145,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/settings_rows.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1652,
-   "msgid": "Every shake and jolt of the view, cockpit and chase cameras alike: hits, landings, dashes, the guns, the hull shuddering low and fast. OFF: a steady view (the machine flies the same). No cost.",
+   "i": 5757,
+   "msgid": "SAVE CHAT LOGS",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3524,13 +3160,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/settings_rows.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1653,
-   "msgid": "MOTION BLUR",
+   "i": 5758,
+   "msgid": "ON: every chat with a character is saved as a text file on this PC, and the characters can look back through your earlier chats with them. OFF: nothing is saved and they only remember what's in their memory of you.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3539,13 +3175,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/settings_rows.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1654,
-   "msgid": "The speed effects on the view: the air streaks and vapour rushing past, the field of view widening on boost, and the sensor pictures smearing (SPEED SMEAR sets how). OFF: a clear, steady picture at any speed. No cost.",
+   "i": 5759,
+   "msgid": "OPEN CHAT LOGS FOLDER",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3554,13 +3190,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/settings_rows.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1655,
-   "msgid": "SPEED SMEAR",
+   "i": 5760,
+   "msgid": "One folder per pilot, one text file per character.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3569,28 +3205,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/settings_rows.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1656,
-   "msgid": "The sensor pictures smearing toward the edges at speed (and a colour split on boost). STRONG is the original, with the scanline tear. No GPU difference.",
+   "i": 6021,
+   "msgid": "%s RIFLE %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/game.gd"
+    "scripts/sword_cqb.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1657,
-   "msgid": "STRONG",
+   "i": 6040,
+   "msgid": "PARRIED   COUNTER-SLASH",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3599,13 +3237,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/sword_cqb.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1658,
-   "msgid": "SPEED FX",
+   "i": 6041,
+   "msgid": "DUAL TYPE-79   LMB ALTERNATE   FIFTH CUT BOTH   RMB PARRY / HOLD GUARD   [5 + LMB / RMB] SHEATHE ONE   [5] SHEATHE BOTH",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3614,13 +3252,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/sword_cqb.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1659,
-   "msgid": "Low and fast: grass, leaves and grit streaking past in the first metres over the ground, the hull shuddering, the chase view banking into turns and buffeting. OFF: none of that (the jump units' dust and spray and the machines' contact shadows stay: they tell you you're on the units). Next to no cost.",
+   "i": 6060,
+   "msgid": "POD IN HAND   ONE-HANDED ONLY",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3629,28 +3267,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/sword_cqb.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1660,
-   "msgid": "ANIME LOOK",
+   "i": 6062,
+   "msgid": "%s RIFLE IN HAND   [H + %s] HOLSTER FOR TWO HANDS",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/game.gd"
+    "scripts/sword_cqb.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1661,
-   "msgid": "A test look: thin ink lines and softly banded light on the machines, vehicles, buildings and the cockpit (never the BETA, the ground or the HUD). LIGHT costs a little GPU; STRONG is heavier ink for comparing. OFF is the normal look.",
+   "i": 6275,
+   "msgid": "MATERIALS: the livery paints it (by its material names), or it wears the model's own materials and textures.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3659,13 +3299,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/tsf_builder.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1662,
-   "msgid": "LIGHT",
+   "i": 6276,
+   "msgid": "MODEL'S OWN",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3674,28 +3314,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/tsf_builder.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1663,
-   "msgid": "MISSION STYLE",
+   "i": 6298,
+   "msgid": "%d piece%s inside out (faces pointing in), turned the right way out: %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/game.gd"
+    "scripts/tsf_custom.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1664,
-   "msgid": "Retired: its pixel-art clutter, the little cone cedars and round bushes, is gone. The painterly layers replace it: GROUND, SKY STYLE, TREES, PROPS STYLE.",
+   "i": 6299,
+   "msgid": "s were",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3704,13 +3346,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/tsf_custom.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1665,
-   "msgid": "SKY STYLE",
+   "i": 6378,
+   "msgid": "Earn credits on sorties. Equipment stays with your account.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3719,13 +3361,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
+    "scripts/tsf_net.gd"
    ],
-   "comment": "interface"
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1666,
-   "msgid": "The sky and the far land (graphics layer 2). CLASSIC: the original. PAINTERLY: big painted cumulus lit on the sun's side and cool blue in the shade, a deeper blue overhead, a bank of cloud along the horizon (at SKY / WEATHER FX MEDIUM or HIGH), and three blue mountain ranges round the map, in a softer blue haze. AFTERNOON: the same under a low golden late-afternoon sun (long shadows, warm light, cool shade; fair weather). Small GPU cost.",
+   "i": 6423,
+   "msgid": "Preview only. Buy at the Commissary.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3734,127 +3376,7 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1667,
-   "msgid": "PAINTERLY",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1668,
-   "msgid": "PAINTERLY AFTERNOON",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1669,
-   "msgid": "GRASS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1670,
-   "msgid": "With GROUND PAINTERLY: 3D grass tufts, bushes and blades over the painted ground. OFF (default): the painted ground alone (no pop-in at speed).",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1671,
-   "msgid": "GROUND DETAIL",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1672,
-   "msgid": "With GROUND PAINTERLY: something every few hundred metres so the land isn't empty: boulders (more on the hills), old fences, dry-stone walls, stumps and logs, roadside shrines and jizo, signposts, utility poles, a broken-down car, ruined walls. Each one dissolves in and out with distance (no pop-in). Looks only: nothing to collide with. Small GPU cost.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1673,
-   "msgid": "The look of the land itself (graphics layer 1). CLASSIC: the original. PAINTERLY: the same land repainted by hand: painted grass with straw tones, warm brown earth, soft brushwork and soft blends between them (no camo blotches, no pixel noise), an overgrown old country road. Paint only: the ground's shape and everything on it are the same. Next to no GPU cost.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1674,
-   "msgid": "TREES",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/game.gd"
+    "scripts/wardrobe.gd"
    ],
    "comment": "interface"
   }
