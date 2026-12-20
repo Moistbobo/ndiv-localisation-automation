@@ -1,13 +1,13 @@
 {
  "chunk": "i01_hud01",
- "count": 14,
- "chars": 214,
+ "count": 18,
+ "chars": 498,
  "main": "interface",
  "note": "HUD/cockpit labels; keep them short",
  "entries": [
   {
-   "i": 1955,
-   "msgid": "LEAD: %s",
+   "i": 3164,
+   "msgid": "[%s]  OPEN POD / LEAVE",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -23,8 +23,25 @@
    "comment": "interface"
   },
   {
-   "i": 1980,
-   "msgid": "%d%% LEAKING",
+   "i": 3165,
+   "msgid": "       [%s]  DEPLOY W.E.E.V. SCOOTER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 3172,
+   "msgid": "TANK IMPACT  /  THROWN FROM W.E.E.V.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -38,8 +55,8 @@
    "comment": "interface"
   },
   {
-   "i": 1999,
-   "msgid": "%s: return to base",
+   "i": 3175,
+   "msgid": "W.E.E.V.    /    %d PTS",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -55,8 +72,8 @@
    "comment": "interface"
   },
   {
-   "i": 2104,
-   "msgid": "KNOCKED DOWN - %s",
+   "i": 3176,
+   "msgid": "BATTERY    %d:%02d",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -72,8 +89,38 @@
    "comment": "interface"
   },
   {
-   "i": 2113,
-   "msgid": "DOWNED - %s",
+   "i": 3177,
+   "msgid": "EMPTY   /   ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 3178,
+   "msgid": "BRAKE TO STOP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3179,
+   "msgid": "%s  GET OFF",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -89,8 +136,8 @@
    "comment": "interface"
   },
   {
-   "i": 2144,
-   "msgid": "%s: return to base now   (%d)",
+   "i": 3180,
+   "msgid": "NEAREST BETA   %d m",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -106,8 +153,8 @@
    "comment": "interface"
   },
   {
-   "i": 2153,
-   "msgid": "%s: return to lobby (enlist a new pilot)    %s: menu",
+   "i": 3181,
+   "msgid": "%s/%s  DRIVE / BRAKE     %s/%s  STEER",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -123,8 +170,8 @@
    "comment": "interface"
   },
   {
-   "i": 2157,
-   "msgid": "%s: skip to the debrief",
+   "i": 3182,
+   "msgid": "%s BOOST    %s JUMP (1 BAR)    %s GET OFF",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -140,38 +187,42 @@
    "comment": "interface"
   },
   {
-   "i": 5409,
-   "msgid": "(+ DIRECTION)",
+   "i": 3183,
+   "msgid": "%s/%s  BACK / FRONT FLIP     %s  DRIFT",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "data/controls_card.json:caps.dodge.1"
+    "scripts/hud.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 5422,
-   "msgid": "(HOLD +",
+   "i": 3184,
+   "msgid": "%s/%s SPIN    %s TAILWHIP    HOLD %s LOOK BACK",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "data/controls_card.json:caps.holster.1"
+    "scripts/hud.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 5429,
-   "msgid": "(HOLD)",
+   "i": 3185,
+   "msgid": "WARTIME EMERGENCY EGRESS VEHICLE",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -180,44 +231,64 @@
    ],
    "flags": [],
    "refs": [
-    "data/controls_card.json:caps.freelook.1",
-    "data/controls_card.json:caps.tactical_map.1"
+    "scripts/hud.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 5441,
-   "msgid": "(LEAD)",
+   "i": 3186,
+   "msgid": "REAR VIEW    /    RELEASE %s TO RETURN",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "data/controls_card.json:caps.weapons_order.2"
+    "scripts/hud.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 5455,
-   "msgid": "(SOLO)",
+   "i": 3187,
+   "msgid": "AIR   %.1f m",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "data/controls_card.json:caps.pause.1"
+    "scripts/hud.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 5457,
-   "msgid": "(HOST)",
+   "i": 3188,
+   "msgid": "DRIFT   %.1f m    %d°",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6622,
+   "msgid": "by a landed pod: hold to pick up / set down",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -226,7 +297,7 @@
    ],
    "flags": [],
    "refs": [
-    "data/controls_card.json:caps.skip_debrief.1"
+    "data/controls_card.json:combos.2.0.rows.3.1"
    ],
    "comment": "interface"
   }
