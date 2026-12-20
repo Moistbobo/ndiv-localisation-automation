@@ -2,1439 +2,2084 @@
  "batch": "i01",
  "entries": [
   {
-   "i": 36,
-   "msgid": "paste your key, if it needs one",
-   "translation": "キーが必要な場合は貼り付けてください"
+   "i": 380,
+   "msgid": "LINE",
+   "translation": "ライン"
   },
   {
-   "i": 86,
-   "msgid": "%s'S GPU SETTINGS AT MOST (YOURS: %s)",
-   "translation": "%s の GPU 設定を上限（あなた: %s）"
+   "i": 382,
+   "msgid": "MIX",
+   "translation": "ミックス"
   },
   {
-   "i": 94,
-   "msgid": "Integrated graphics (%s): the test flies %s's GPU settings at most before it checks its pick, so the chip isn't overloaded by the test.%s",
-   "translation": "内蔵グラフィック（%s）：テストは選択を確認する前に最大でも %s の GPU 設定で実行されるため、チップがテストで過負荷になりません。%s"
+   "i": 690,
+   "msgid": "written lines (no AI service)",
+   "translation": "あらかじめ用意された台詞（AI サービスなし）"
   },
   {
-   "i": 95,
-   "msgid": " Your own settings weren't flown: their BEFORE is predicted.",
-   "translation": " あなた自身の設定は実行されていません。その BEFORE は予測値です。"
+   "i": 691,
+   "msgid": "the host's AI service",
+   "translation": "ホストの AI サービス"
   },
   {
-   "i": 96,
-   "msgid": "The game crashed or froze in an earlier test on this graphics card, at %s (pass %d): this one, and the pick, stay at %s's GPU settings or lighter.%s",
-   "translation": "このグラフィックカードでの以前のテストで、%s（パス %d）でゲームがクラッシュまたはフリーズしました。今回と選択は %s の GPU 設定かそれ以下に抑えられます。%s"
+   "i": 773,
+   "msgid": "WASD walk     SHIFT sprint     E use / sit / talk     G dance     mouse wheel zoom     B rearrange your room     ESC menu",
+   "translation": "WASD 移動     SHIFT ダッシュ     E 使用 / 座る / 話す     G ダンス     マウスホイール ズーム     B 部屋の模様替え     ESC メニュー"
   },
   {
-   "i": 97,
-   "msgid": "PASS 1 flies your current settings (%s).",
-   "translation": "パス 1 は現在の設定（%s）で実行します。"
+   "i": 799,
+   "msgid": "DANCE: %s      G  next      walk to stop",
+   "translation": "ダンス：%s      G  次へ      歩くと停止"
   },
   {
-   "i": 98,
-   "msgid": "this PC has integrated graphics",
-   "translation": "この PC は内蔵グラフィックです"
-  },
-  {
-   "i": 99,
-   "msgid": "PASS 1 flies %s's GPU settings, lighter than yours (%s): %s.",
-   "translation": "パス 1 は %s の GPU 設定（あなたの設定 %s より軽い）で実行します：%s。"
-  },
-  {
-   "i": 118,
-   "msgid": "TREE DESTRUCTION RANGE (CPU) 300 M: the CPU holds %d fps with it too.",
-   "translation": "樹木破壊範囲（CPU）300 M：これでも CPU は %d fps を維持します。"
-  },
-  {
-   "i": 119,
-   "msgid": "TREE DESTRUCTION RANGE (CPU) 160 M: the CPU can't spare the extra for 300 M.",
-   "translation": "樹木破壊範囲（CPU）160 M：300 M に割く余力が CPU にありません。"
-  },
-  {
-   "i": 136,
-   "msgid": "%s PASS 2 flies a probe: lighter or heavier GPU settings, to tell what your CPU and your graphics card each cost. PASS 3 flies the settings it picked, to check them: if they run slower than predicted, it picks lighter ones. All run uncapped.",
-   "translation": "%s パス 2 はプローブを実行します。GPU 設定を軽くしたり重くしたりして、CPU とグラフィックカードがそれぞれどれだけ負荷になるかを調べます。パス 3 は選んだ設定で実行して確認し、予測より遅ければもっと軽い設定を選びます。すべて上限なしで実行します。"
-  },
-  {
-   "i": 146,
-   "msgid": "BEFORE  your settings (%s), %s",
-   "translation": "BEFORE  あなたの設定（%s）、%s"
-  },
-  {
-   "i": 168,
-   "msgid": ", %d sorties",
-   "translation": "、出撃 %d 回"
-  },
-  {
-   "i": 175,
-   "msgid": "%d kills",
-   "translation": "%d 機撃破"
-  },
-  {
-   "i": 181,
-   "msgid": "(see them on the uniform display in your quarters)",
-   "translation": "（自室の制服ディスプレイで確認できます）"
-  },
-  {
-   "i": 200,
-   "msgid": "%s, %s (sortie %d)",
-   "translation": "%s、%s（出撃 %d）"
-  },
-  {
-   "i": 654,
-   "msgid": "%s (%d left)",
-   "translation": "%s（残り %d）"
-  },
-  {
-   "i": 835,
-   "msgid": "*crushes the empty can*",
-   "translation": "*空き缶を潰す*"
-  },
-  {
-   "i": 836,
-   "msgid": "*crumples the empty packet*",
-   "translation": "*空き袋をくしゃくしゃにする*"
-  },
-  {
-   "i": 966,
-   "msgid": "%s after the sortie: new sortie     %s: close",
-   "translation": "%s 出撃後：新しい出撃     %s：閉じる"
-  },
-  {
-   "i": 980,
-   "msgid": "return cut",
-   "translation": "返し斬り"
-  },
-  {
-   "i": 983,
-   "msgid": "TYPE-65 KNIFE   [%s] SLASH / SLASH / STAB   [5] SHEATHE",
-   "translation": "TYPE-65 KNIFE   [%s] 斬り / 斬り / 突き   [5] 納刀"
-  },
-  {
-   "i": 1042,
-   "msgid": "couldn't copy it into %s",
-   "translation": "%s にコピーできませんでした"
-  },
-  {
-   "i": 1044,
-   "msgid": "couldn't save it as %s",
-   "translation": "%s として保存できませんでした"
-  },
-  {
-   "i": 1045,
-   "msgid": "there's a mistake in %s: fix or delete it first",
-   "translation": "%s に誤りがあります。先に修正するか削除してください"
-  },
-  {
-   "i": 1046,
-   "msgid": "couldn't save it in %s",
-   "translation": "%s に保存できませんでした"
-  },
-  {
-   "i": 1054,
-   "msgid": "custom pilot",
-   "translation": "カスタムパイロット"
-  },
-  {
-   "i": 1056,
-   "msgid": "left upper arm",
-   "translation": "左上腕"
-  },
-  {
-   "i": 1057,
-   "msgid": "left forearm",
-   "translation": "左前腕"
-  },
-  {
-   "i": 1058,
-   "msgid": "left hand",
-   "translation": "左手"
-  },
-  {
-   "i": 1059,
-   "msgid": "right upper arm",
-   "translation": "右上腕"
-  },
-  {
-   "i": 1060,
-   "msgid": "right forearm",
-   "translation": "右前腕"
-  },
-  {
-   "i": 1061,
-   "msgid": "right hand",
-   "translation": "右手"
+   "i": 960,
+   "msgid": "ESCAPE POD",
+   "translation": "脱出ポッド"
   },
   {
    "i": 1062,
-   "msgid": "left thigh",
-   "translation": "左太もも"
+   "msgid": "First Contact",
+   "translation": "初接触"
   },
   {
    "i": 1063,
-   "msgid": "left shin",
-   "translation": "左すね"
+   "msgid": "Hold the Line",
+   "translation": "戦線を維持"
   },
   {
    "i": 1064,
-   "msgid": "left foot",
-   "translation": "左足"
+   "msgid": "Operation Evacuation",
+   "translation": "避難作戦"
   },
   {
    "i": 1065,
-   "msgid": "right thigh",
-   "translation": "右太もも"
+   "msgid": "Start from an empty map. Place a pair of TSFs, direct a herd and fly the battle.",
+   "translation": "空のマップから始める。TSF を 2 機配置し、群れに進路を指示して戦闘を飛ぶ。"
   },
   {
    "i": 1066,
-   "msgid": "right shin",
-   "translation": "右すね"
+   "msgid": "Give a defence depth. Set a formation, bring up reserves and hold for 30 minutes.",
+   "translation": "防御の縦深を設定する。陣形を組み、予備兵力を投入し、30 分間持ちこたえる。"
   },
   {
    "i": 1067,
-   "msgid": "right foot",
-   "translation": "右足"
+   "msgid": "Script a convoy extraction. Chain a CP call to a victory condition and test the balance.",
+   "translation": "輸送隊の救出をスクリプト化する。CP コールを勝利条件に連結し、バランスをテストする。"
   },
   {
    "i": 1068,
-   "msgid": "the file can't be opened",
-   "translation": "ファイルを開けません"
+   "msgid": "Choose F-4 Phantom on the left. Click near the bottom of the map to place two TSFs. Leave Allow player takeover on.",
+   "translation": "左側で F-4 Phantom を選択する。マップ下部付近をクリックして TSF を 2 機配置する。「プレイヤーの引き継ぎを許可」はオンのままにする。"
   },
   {
    "i": 1069,
-   "msgid": "the file is over %d MB",
-   "translation": "ファイルが %d MB を超えています"
+   "msgid": "Choose Mixed BETA herd and click north of the flight. Drag the symbol to reposition it. Keep the groups apart.",
+   "translation": "混成 BETA 群れを選び、小隊の北側をクリックする。シンボルをドラッグして位置を調整する。グループ同士は離しておく。"
   },
   {
    "i": 1070,
-   "msgid": "it's compressed (%s): export it without",
-   "translation": "圧縮されています（%s）：圧縮せずにエクスポートしてください"
+   "msgid": "Select the herd. Choose Draw advance on the right, click near your flight and right-click to finish the order.",
+   "translation": "群れを選択する。右側で「進軍を描く」を選び、自小隊の近くをクリックして右クリックで命令を確定する。"
   },
   {
    "i": 1071,
-   "msgid": "there's no model in it",
-   "translation": "モデルが入っていません"
+   "msgid": "Test flight",
+   "translation": "テスト飛行"
   },
   {
    "i": 1072,
-   "msgid": "it has no skeleton (it has to be rigged as a person)",
-   "translation": "スケルトンがありません（人型としてリグ付けする必要があります）"
+   "msgid": "Press F5. In spectator mode use Tab and hold T to take a seat. Backspace hands it back. Press Esc then Enter to return to the editor.",
+   "translation": "F5 を押す。観戦モードでは Tab で機体を選び、T を長押しして搭乗する。Backspace で観戦に戻る。Esc に続けて Enter を押すとエディターに戻る。"
   },
   {
    "i": 1073,
-   "msgid": "no bone found for: %s",
-   "translation": "次のボーンが見つかりません：%s"
+   "msgid": "Select steel in the group list. Change Formation from Line to Wedge. Zoom in with Formation above the map to check the spacing.",
+   "translation": "グループ一覧で steel を選択する。陣形を横隊から楔形に変更する。マップ上部の陣形でズームインして間隔を確認する。"
   },
   {
    "i": 1074,
-   "msgid": "it isn't standing upright in its rest pose",
-   "translation": "レストポーズで直立していません"
+   "msgid": "Select raven. Choose Draw route and click two points around steel. Right-click to finish. Drag a numbered point to adjust it.",
+   "translation": "raven を選択する。「経路を描く」を選び、steel の周囲で 2 点をクリックする。右クリックで確定する。番号付きの点をドラッグして調整できる。"
   },
   {
    "i": 1075,
-   "msgid": "it has %d triangles: %d is the most",
-   "translation": "三角形が %d あります：最大は %d です"
+   "msgid": "Select relief. In the inspector set Arrival (s) to 45. This flight joins the battle 45 seconds after it starts.",
+   "translation": "relief を選択する。インスペクターで到着 (s) を 45 に設定する。この小隊は戦闘開始から 45 秒後に参戦する。"
+  },
+  {
+   "i": 1076,
+   "msgid": "Select steel and choose Protect this group. Scroll down and use 30 min to keep at least one tank alive for 1800 seconds.",
+   "translation": "steel を選択し、「このグループを防衛」を選ぶ。下にスクロールして 30 分を選び、少なくとも 1 両の戦車を 1800 秒間生存させる。"
+  },
+  {
+   "i": 1077,
+   "msgid": "Endless waves",
+   "translation": "無限ウェーブ"
+  },
+  {
+   "i": 1078,
+   "msgid": "Select assault and open Group setup. Enable Endless BETA waves. Leave the interval at 60 seconds and close the panel. Only casualties return. Try Progressive waves later to raise the limit.",
+   "translation": "assault を選択してグループ設定を開く。BETA の無限ウェーブを有効にする。間隔は 60 秒のままにしてパネルを閉じる。戻ってくるのは損害分のみ。上限を上げたい場合は後で漸増ウェーブを試す。"
+  },
+  {
+   "i": 1079,
+   "msgid": "Steel has two waypoints. Select steel and add Wait. Set the final wait to 24 seconds to represent loading at the far end.",
+   "translation": "Steel には 2 つのウェイポイントがある。Steel を選択して待機を追加する。最後の待機を 24 秒に設定し、終点での積み込みを表現する。"
+  },
+  {
+   "i": 1080,
+   "msgid": "In Events add an event. When Last waypoint reached by steel, choose New objective, enter the evacuation order and select the evacuate CP line. Apply event.",
+   "translation": "イベントでイベントを追加する。「steel が最終ウェイポイントに到達したとき」を選び、「新しい目標」を選択して避難命令を入力し、避難の CP 行を選択する。イベントを適用する。"
+  },
+  {
+   "i": 1081,
+   "msgid": "Add a second event. Set After to your new objective, When to Seconds elapsed, delay to 1, Then to Win mission. Apply event. The loading wait is already part of the route.",
+   "translation": "2 つ目のイベントを追加する。After を新しい目標に、When を「経過秒数」に、遅延を 1 に、Then を「任務勝利」に設定する。イベントを適用する。積み込みの待機はすでに経路に含まれている。"
   },
   {
    "i": 1082,
-   "msgid": "can't be used: %s",
-   "translation": "使用できません：%s"
+   "msgid": "Close Events. In Review choose Run AI trial. The accelerated battle returns here with a casualty report. A failed evacuation also teaches you about balance.",
+   "translation": "イベントを閉じる。レビューで「AI テストを実行」を選ぶ。加速された戦闘が損害報告とともにここへ戻る。避難の失敗もバランスの教訓になる。"
+  },
+  {
+   "i": 1083,
+   "msgid": "In Review, use Apply balance suggestion or change BETA strength by 20%. Close Review. Save your draft or rerun the test to compare outcomes.",
+   "translation": "レビューで「バランス提案を適用」を使うか、BETA 戦力を 20% 変更する。レビューを閉じる。草稿を保存するか、テストを再実行して結果を比較する。"
+  },
+  {
+   "i": 1084,
+   "msgid": "Show me",
+   "translation": "見せる"
+  },
+  {
+   "i": 1085,
+   "msgid": "Perform this step on your draft. You can undo the edit.",
+   "translation": "草稿上でこの手順を行ってください。編集は元に戻せます。"
+  },
+  {
+   "i": 1086,
+   "msgid": "Next",
+   "translation": "次へ"
+  },
+  {
+   "i": 1087,
+   "msgid": "End lesson",
+   "translation": "レッスンを終了"
+  },
+  {
+   "i": 1088,
+   "msgid": "Stop guidance and keep editing this mission.",
+   "translation": "ガイダンスを停止し、この任務の編集を続ける。"
+  },
+  {
+   "i": 1089,
+   "msgid": "MISSION BUILDER ACADEMY",
+   "translation": "任務ビルダー・アカデミー"
+  },
+  {
+   "i": 1090,
+   "msgid": "‹   Academy",
+   "translation": "‹   アカデミー"
+  },
+  {
+   "i": 1091,
+   "msgid": "Player manual",
+   "translation": "プレイヤーマニュアル"
+  },
+  {
+   "i": 1092,
+   "msgid": "Previous",
+   "translation": "前へ"
+  },
+  {
+   "i": 1093,
+   "msgid": "Chapter %d of %d    /    Scroll to read. Press F1 or Esc to return.",
+   "translation": "第 %d 章 / 全 %d 章    /    スクロールして読む。F1 または Esc で戻る。"
+  },
+  {
+   "i": 1094,
+   "msgid": "Learn on the map",
+   "translation": "マップで学ぶ"
+  },
+  {
+   "i": 1095,
+   "msgid": "Resume lesson",
+   "translation": "レッスンを再開"
+  },
+  {
+   "i": 1096,
+   "msgid": "Try each step yourself or use Show me to apply it. Next checks the actual mission. End lesson leaves the draft open.",
+   "translation": "各手順は自分で行うか、「見本」で適用してください。「次へ」で実際の任務を検証します。「レッスン終了」でドラフトを開いたままにします。"
+  },
+  {
+   "i": 1097,
+   "msgid": "Restart",
+   "translation": "リスタート"
+  },
+  {
+   "i": 1098,
+   "msgid": "Start lesson",
+   "translation": "レッスンを開始"
+  },
+  {
+   "i": 1099,
+   "msgid": "Each lesson starts a new draft on Kitayama. Save your current mission first. F1 opens Help.",
+   "translation": "各レッスンは Kitayama で新しいドラフトを開始します。現在の任務は先に保存してください。F1 でヘルプが開きます。"
+  },
+  {
+   "i": 1100,
+   "msgid": "Escort Steel to the north checkpoint and hold while the crews load. At least one tank must survive.",
+   "translation": "Steel を北のチェックポイントまで護衛し、クルーの積み込みが終わるまで持ちこたえてください。戦車は最低 1 両生き残る必要があります。"
+  },
+  {
+   "i": 1101,
+   "msgid": "Escort Steel to the northern loading point.",
+   "translation": "Steel を北の積み込み地点まで護衛してください。"
+  },
+  {
+   "i": 1102,
+   "msgid": "ACADEMY    %d / %d\n%s",
+   "translation": "アカデミー    %d / %d\n%s"
+  },
+  {
+   "i": 1103,
+   "msgid": "Finish",
+   "translation": "終了"
+  },
+  {
+   "i": 1104,
+   "msgid": "Play",
+   "translation": "プレイ"
+  },
+  {
+   "i": 1105,
+   "msgid": "Run trial",
+   "translation": "テスト実行"
+  },
+  {
+   "i": 1106,
+   "msgid": " complete. Save to keep this draft or open Help for another lesson.",
+   "translation": " 完了。このドラフトを残すには保存し、別のレッスンはヘルプから開いてください。"
+  },
+  {
+   "i": 1107,
+   "msgid": "Restore the missing group with Undo or restart the lesson in Help.",
+   "translation": "欠落したグループを「元に戻す」で復元するか、ヘルプでレッスンを再開してください。"
+  },
+  {
+   "i": 1108,
+   "msgid": "Restore the lesson groups with Undo or restart in Help.",
+   "translation": "レッスンのグループを「元に戻す」で復元するか、ヘルプから再開してください。"
+  },
+  {
+   "i": 1109,
+   "msgid": "Restore the convoy or the stage event with Undo, or restart in Help.",
+   "translation": "輸送隊またはステージイベントを「元に戻す」で復元するか、ヘルプから再開してください。"
+  },
+  {
+   "i": 1110,
+   "msgid": "Loading complete. Release the convoy.",
+   "translation": "積み込み完了。輸送隊を出発させてください。"
+  },
+  {
+   "i": 1111,
+   "msgid": "AWAITING DEPLOYMENT",
+   "translation": "出撃待機"
+  },
+  {
+   "i": 1112,
+   "msgid": "MISSION BRIEFING     /     ",
+   "translation": "任務説明     /     "
+  },
+  {
+   "i": 1113,
+   "msgid": "F-15 EAGLE",
+   "translation": "F-15 EAGLE"
+  },
+  {
+   "i": 1114,
+   "msgid": "F-4 PHANTOM",
+   "translation": "F-4 PHANTOM"
+  },
+  {
+   "i": 1115,
+   "msgid": "Watch the battle and issue orders from the tactical map.",
+   "translation": "戦況を観戦し、戦術マップから命令を出します。"
+  },
+  {
+   "i": 1116,
+   "msgid": "Lead your flight and follow the orders on your display.",
+   "translation": "小隊を指揮し、ディスプレイの指示に従ってください。"
+  },
+  {
+   "i": 1117,
+   "msgid": "Follow CP orders",
+   "translation": "CP の命令に従う"
+  },
+  {
+   "i": 1118,
+   "msgid": "Free engagement",
+   "translation": "自由交戦"
+  },
+  {
+   "i": 1119,
+   "msgid": "Protect %s for %02d:%02d    /    %d must survive",
+   "translation": "%s を %02d:%02d 防衛    /    %d 以上生存"
+  },
+  {
+   "i": 1120,
+   "msgid": "PRIMARY OBJECTIVE",
+   "translation": "主目標"
+  },
+  {
+   "i": 1121,
+   "msgid": "Space   Tactical map",
+   "translation": "Space   戦術マップ"
+  },
+  {
+   "i": 1122,
+   "msgid": "Tab   Select TSF       Hold T   Take control",
+   "translation": "Tab   TSF を選択       T を長押し   操縦を引き継ぐ"
+  },
+  {
+   "i": 1123,
+   "msgid": "F1   Flight controls       ",
+   "translation": "F1   飛行操作       "
+  },
+  {
+   "i": 1124,
+   "msgid": "   Return to spectator",
+   "translation": "   観戦者に戻る"
+  },
+  {
+   "i": 1125,
+   "msgid": "ORBITAL DROP       V   Pod camera       Enter   Skip to touchdown",
+   "translation": "軌道降下       V   ポッドカメラ       Enter   着地までスキップ"
+  },
+  {
+   "i": 1126,
+   "msgid": "OPENING POSITIONS",
+   "translation": "初期配置"
+  },
+  {
+   "i": 1127,
+   "msgid": "●  ALLIES",
+   "translation": "●  味方"
+  },
+  {
+   "i": 1128,
+   "msgid": "●  BETA",
+   "translation": "●  BETA"
+  },
+  {
+   "i": 1129,
+   "msgid": "◎  YOUR FLIGHT",
+   "translation": "◎  自小隊"
+  },
+  {
+   "i": 1130,
+   "msgid": "Back from test flight. Your plan is unchanged.",
+   "translation": "テスト飛行から復帰。計画は変更されていません。"
+  },
+  {
+   "i": 1131,
+   "msgid": "‹  Menu",
+   "translation": "‹  メニュー"
+  },
+  {
+   "i": 1132,
+   "msgid": "MISSION BUILDER",
+   "translation": "任務ビルダー"
+  },
+  {
+   "i": 1133,
+   "msgid": "Mission title",
+   "translation": "任務名"
+  },
+  {
+   "i": 1134,
+   "msgid": "New",
+   "translation": "新規"
+  },
+  {
+   "i": 1135,
+   "msgid": "Open",
+   "translation": "開く"
+  },
+  {
+   "i": 1136,
+   "msgid": "Undo",
+   "translation": "元に戻す"
+  },
+  {
+   "i": 1137,
+   "msgid": "Ctrl + Z",
+   "translation": "Ctrl + Z"
+  },
+  {
+   "i": 1138,
+   "msgid": "Redo",
+   "translation": "やり直し"
+  },
+  {
+   "i": 1139,
+   "msgid": "Ctrl + Y",
+   "translation": "Ctrl + Y"
+  },
+  {
+   "i": 1140,
+   "msgid": "Save",
+   "translation": "保存"
+  },
+  {
+   "i": 1141,
+   "msgid": "Ctrl + S    /    Save to My Missions",
+   "translation": "Ctrl + S    /    マイ任務に保存"
+  },
+  {
+   "i": 1142,
+   "msgid": "Save as…",
+   "translation": "別名で保存…"
+  },
+  {
+   "i": 1143,
+   "msgid": "Watch",
+   "translation": "観戦"
+  },
+  {
+   "i": 1144,
+   "msgid": "Shift + F5    /    Start in spectator mode",
+   "translation": "Shift + F5    /    観戦モードで開始"
+  },
+  {
+   "i": 1145,
+   "msgid": "▶   PLAY",
+   "translation": "▶   プレイ"
+  },
+  {
+   "i": 1146,
+   "msgid": "F5    /    Fly the lead TSF if one is available",
+   "translation": "F5    /    先頭 TSF が利用可能なら搭乗して操縦"
+  },
+  {
+   "i": 1147,
+   "msgid": "Templates",
+   "translation": "テンプレート"
+  },
+  {
+   "i": 1148,
+   "msgid": "Events",
+   "translation": "イベント"
+  },
+  {
+   "i": 1149,
+   "msgid": "Help   F1",
+   "translation": "ヘルプ   F1"
+  },
+  {
+   "i": 1150,
+   "msgid": "Help",
+   "translation": "ヘルプ"
+  },
+  {
+   "i": 1151,
+   "msgid": "Mission Builder Academy and player manual",
+   "translation": "ミッションビルダー講座とプレイヤーマニュアル"
+  },
+  {
+   "i": 1152,
+   "msgid": "Duplicate",
+   "translation": "複製"
+  },
+  {
+   "i": 1153,
+   "msgid": "Ctrl + D   •   Ctrl drag to select several groups",
+   "translation": "Ctrl + D   •   Ctrl ドラッグで複数グループを選択"
+  },
+  {
+   "i": 1154,
+   "msgid": "Copy",
+   "translation": "コピー"
+  },
+  {
+   "i": 1155,
+   "msgid": "Ctrl + C",
+   "translation": "Ctrl + C"
+  },
+  {
+   "i": 1156,
+   "msgid": "Paste",
+   "translation": "貼り付け"
+  },
+  {
+   "i": 1157,
+   "msgid": "Ctrl + V at the cursor",
+   "translation": "Ctrl + V でカーソル位置に貼り付け"
+  },
+  {
+   "i": 1158,
+   "msgid": "DEPLOY UNITS",
+   "translation": "ユニット配置"
+  },
+  {
+   "i": 1159,
+   "msgid": "F-4    Phantom",
+   "translation": "F-4    Phantom"
+  },
+  {
+   "i": 1160,
+   "msgid": "F-15    Eagle",
+   "translation": "F-15    Eagle"
+  },
+  {
+   "i": 1161,
+   "msgid": "A-10    TSA",
+   "translation": "A-10    TSA"
+  },
+  {
+   "i": 1162,
+   "msgid": "Type 9X    Tank",
+   "translation": "Type 9X    戦車"
+  },
+  {
+   "i": 1163,
+   "msgid": "Mixed BETA herd",
+   "translation": "混成 BETA の群れ"
+  },
+  {
+   "i": 1164,
+   "msgid": "   /   Click to place on the map",
+   "translation": "   /   クリックしてマップに配置"
+  },
+  {
+   "i": 1165,
+   "msgid": "Seed",
+   "translation": "シード"
+  },
+  {
+   "i": 1166,
+   "msgid": "Random seed for this battle",
+   "translation": "この戦闘のランダムシード"
+  },
+  {
+   "i": 1167,
+   "msgid": "Formation",
+   "translation": "陣形"
+  },
+  {
+   "i": 1168,
+   "msgid": "Zoom in to see individual unit positions",
+   "translation": "ズームインするとユニットごとの位置を表示"
+  },
+  {
+   "i": 1169,
+   "msgid": "Fit",
+   "translation": "全体表示"
+  },
+  {
+   "i": 1170,
+   "msgid": "Frame all groups and routes",
+   "translation": "全グループとルートを画面内に表示"
+  },
+  {
+   "i": 1171,
+   "msgid": "Zone",
+   "translation": "ゾーン"
+  },
+  {
+   "i": 1172,
+   "msgid": "See the whole 32 km map",
+   "translation": "32 km のマップ全体を表示"
+  },
+  {
+   "i": 1173,
+   "msgid": "Select",
+   "translation": "選択"
+  },
+  {
+   "i": 1174,
+   "msgid": "Leave placement and route drawing    /    Esc",
+   "translation": "配置とルート描画を終了    /    Esc"
+  },
+  {
+   "i": 1175,
+   "msgid": "GROUP INSPECTOR",
+   "translation": "グループ詳細"
+  },
+  {
+   "i": 1176,
+   "msgid": "Delete",
+   "translation": "削除"
+  },
+  {
+   "i": 1177,
+   "msgid": "Delete the selected group and its objectives    /    Del",
+   "translation": "選択したグループと目標を削除    /    Del"
+  },
+  {
+   "i": 1178,
+   "msgid": "Plan a battle",
+   "translation": "戦闘を計画"
+  },
+  {
+   "i": 1179,
+   "msgid": "1    Choose a unit, then click the map.",
+   "translation": "1    ユニットを選択し、マップをクリック。"
+  },
+  {
+   "i": 1180,
+   "msgid": "2    Set its formation and heading.",
+   "translation": "2    編隊と方位を設定。"
+  },
+  {
+   "i": 1181,
+   "msgid": "3    Draw a route and add orders.",
+   "translation": "3    経路を描き、命令を追加。"
+  },
+  {
+   "i": 1182,
+   "msgid": "4    Save your plan or press Play.",
+   "translation": "4    計画を保存するか、Play を押す。"
+  },
+  {
+   "i": 1183,
+   "msgid": "MAP CONTROLS",
+   "translation": "マップ操作"
+  },
+  {
+   "i": 1184,
+   "msgid": "Wheel    Zoom at cursor\nMiddle drag    Pan\nShift    Place multiple groups\nRight click    Finish drawing",
+   "translation": "ホイール    カーソル位置でズーム\n中ドラッグ    パン\nShift    複数グループを配置\n右クリック    描画終了"
+  },
+  {
+   "i": 1185,
+   "msgid": "No objectives? Play as a sandbox.",
+   "translation": "目標なし？サンドボックスとしてプレイ。"
+  },
+  {
+   "i": 1186,
+   "msgid": "Group ID",
+   "translation": "グループ ID"
+  },
+  {
+   "i": 1187,
+   "msgid": "Spacing (m)",
+   "translation": "間隔 (m)"
+  },
+  {
+   "i": 1188,
+   "msgid": "Heading (°)",
+   "translation": "方位 (°)"
+  },
+  {
+   "i": 1189,
+   "msgid": "Arrival (s)",
+   "translation": "到着 (s)"
+  },
+  {
+   "i": 1190,
+   "msgid": "Allow player takeover",
+   "translation": "プレイヤーの操作を許可"
+  },
+  {
+   "i": 1192,
+   "msgid": "Draw route",
+   "translation": "経路を描く"
+  },
+  {
+   "i": 1193,
+   "msgid": "Withdraw",
+   "translation": "撤退"
+  },
+  {
+   "i": 1194,
+   "msgid": "Draw advance",
+   "translation": "進撃路を描く"
+  },
+  {
+   "i": 1195,
+   "msgid": "+  Wait",
+   "translation": "+  待機"
+  },
+  {
+   "i": 1196,
+   "msgid": "+  Hold",
+   "translation": "+  保持"
+  },
+  {
+   "i": 1197,
+   "msgid": "+  Protect this group",
+   "translation": "+  このグループを保護"
+  },
+  {
+   "i": 1198,
+   "msgid": "GROUPS    %d",
+   "translation": "グループ    %d"
+  },
+  {
+   "i": 1199,
+   "msgid": "%d allies     %d BETA     %d seats      /      %s",
+   "translation": "%d 味方     %d BETA     %d 席      /      %s"
+  },
+  {
+   "i": 1200,
+   "msgid": "Width (m)",
+   "translation": "幅 (m)"
+  },
+  {
+   "i": 1201,
+   "msgid": "Protection requires arrival at 0 seconds.",
+   "translation": "保護には到着 0 秒が必要です。"
+  },
+  {
+   "i": 1202,
+   "msgid": "Add a timed survival objective",
+   "translation": "時間制限付きの生存目標を追加"
+  },
+  {
+   "i": 1203,
+   "msgid": "ORDERS    %d",
+   "translation": "命令    %d"
+  },
+  {
+   "i": 1204,
+   "msgid": "Stays at spawn until given a route.",
+   "translation": "経路を指定するまで出現地点に留まる。"
+  },
+  {
+   "i": 1205,
+   "msgid": "Center waypoint   /   X %d   Z %d",
+   "translation": "中央ウェイポイント   /   X %d   Z %d"
+  },
+  {
+   "i": 1206,
+   "msgid": "Move up",
+   "translation": "上へ移動"
+  },
+  {
+   "i": 1207,
+   "msgid": "Move down",
+   "translation": "下へ移動"
+  },
+  {
+   "i": 1208,
+   "msgid": "Remove order",
+   "translation": "命令を削除"
+  },
+  {
+   "i": 1209,
+   "msgid": "Keep alive",
+   "translation": "生存維持"
+  },
+  {
+   "i": 1210,
+   "msgid": "Duration (s)",
+   "translation": "継続時間 (s)"
+  },
+  {
+   "i": 1211,
+   "msgid": "Remove objective",
+   "translation": "目標を削除"
+  },
+  {
+   "i": 1212,
+   "msgid": "30 min",
+   "translation": "30 分"
+  },
+  {
+   "i": 1213,
+   "msgid": "Set the protection timer to 1800 seconds",
+   "translation": "保護タイマーを 1800 秒に設定"
   },
   {
    "i": 1214,
-   "msgid": "\"calibre\" must be millimetres, over 0 and under 1000: left out",
-   "translation": "「calibre」はミリメートル単位で 0 より大きく 1000 未満でなければなりません：除外されました"
+   "msgid": "Drag to move  ·  Gold arrow to rotate  ·  Wheel to zoom",
+   "translation": "ドラッグで移動  ·  金色の矢印で回転  ·  ホイールでズーム"
   },
   {
    "i": 1215,
-   "msgid": "\"calibre\" must be a number of millimetres or a few letters: left out",
-   "translation": "「calibre」はミリメートルの数値か数文字でなければなりません：除外されました"
+   "msgid": "Click the event position on the map   /   Esc cancels",
+   "translation": "マップ上でイベント位置をクリック   /   Esc でキャンセル"
+  },
+  {
+   "i": 1216,
+   "msgid": "Place %s   /   Shift to repeat   ·   Right click to finish",
+   "translation": "%s を配置   /   Shift で繰り返し   ·   右クリックで終了"
+  },
+  {
+   "i": 1217,
+   "msgid": "%s   /   Click or drag a path   ·   Right click to finish",
+   "translation": "%s   /   クリックまたはドラッグで経路を指定   ·   右クリックで終了"
+  },
+  {
+   "i": 1218,
+   "msgid": "Select a group first.",
+   "translation": "先にグループを選択。"
+  },
+  {
+   "i": 1219,
+   "msgid": "Copied %d groups with routes. Ctrl + V pastes at the cursor.",
+   "translation": "%d 個のグループを経路ごとコピーしました。Ctrl + V でカーソル位置に貼り付けます。"
+  },
+  {
+   "i": 1220,
+   "msgid": "Copy a group first.",
+   "translation": "先にグループをコピー。"
+  },
+  {
+   "i": 1221,
+   "msgid": "Use a unique group ID starting with a letter. Letters, numbers and _ are allowed.",
+   "translation": "グループ ID は英字で始まる一意のものにしてください。使用できる文字は英字、数字、_ です。"
+  },
+  {
+   "i": 1222,
+   "msgid": "▶   FLY",
+   "translation": "▶   飛行"
+  },
+  {
+   "i": 1223,
+   "msgid": "Modified",
+   "translation": "変更あり"
+  },
+  {
+   "i": 1224,
+   "msgid": "Saved",
+   "translation": "保存済み"
+  },
+  {
+   "i": 1225,
+   "msgid": "Draft",
+   "translation": "下書き"
+  },
+  {
+   "i": 1226,
+   "msgid": "Middle drag to pan    ·    Drag a numbered waypoint to reroute    ·    F5 to test",
+   "translation": "中ボタンドラッグでパン    ·    番号付きウェイポイントをドラッグして経路変更    ·    F5 でテスト"
+  },
+  {
+   "i": 1227,
+   "msgid": "Unsaved mission",
+   "translation": "未保存の任務"
+  },
+  {
+   "i": 1228,
+   "msgid": "Discard the changes to this mission?",
+   "translation": "この任務への変更を破棄しますか？"
+  },
+  {
+   "i": 1229,
+   "msgid": "Discard changes",
+   "translation": "変更を破棄"
+  },
+  {
+   "i": 1230,
+   "msgid": "Open mission",
+   "translation": "任務を開く"
+  },
+  {
+   "i": 1231,
+   "msgid": "Save mission as",
+   "translation": "任務を別名で保存"
+  },
+  {
+   "i": 1232,
+   "msgid": "*.json ; NDIV mission plans",
+   "translation": "*.json ; NDIV 任務計画"
+  },
+  {
+   "i": 1233,
+   "msgid": "Saved   /   ",
+   "translation": "保存済み   /   "
+  },
+  {
+   "i": 1234,
+   "msgid": "Loading ",
+   "translation": "読み込み中 "
+  },
+  {
+   "i": 1235,
+   "msgid": "Stand by. I'm waiting on the word to send you in.",
+   "translation": "待機せよ。出撃許可の連絡を待っている。"
+  },
+  {
+   "i": 1236,
+   "msgid": "Radio check. Can you hear me?",
+   "translation": "無線確認。聞こえるか？"
+  },
+  {
+   "i": 1237,
+   "msgid": "You've got the go-ahead. Move out.",
+   "translation": "許可が出た。出発せよ。"
+  },
+  {
+   "i": 1238,
+   "msgid": "Get into position.",
+   "translation": "配置につけ。"
+  },
+  {
+   "i": 1239,
+   "msgid": "Hold that line. Don't let them through to the units behind you.",
+   "translation": "その線を維持しろ。後方の部隊まで通すな。"
+  },
+  {
+   "i": 1240,
+   "msgid": "Find those Laser-class and take them out.",
+   "translation": "光線級を探して排除しろ。"
+  },
+  {
+   "i": 1241,
+   "msgid": "We're pulling back a section at a time. Cover them.",
+   "translation": "順次後退している。援護しろ。"
+  },
+  {
+   "i": 1242,
+   "msgid": "Punch through to the Hive entrance.",
+   "translation": "巣の入口まで突破しろ。"
+  },
+  {
+   "i": 1243,
+   "msgid": "Stay with the convoy. Don't let anything get between you and them.",
+   "translation": "輸送隊と行動しろ。輸送隊との間に何者も入れるな。"
+  },
+  {
+   "i": 1244,
+   "msgid": "One of ours is cut off. Go get them.",
+   "translation": "味方が孤立した。回収に向かえ。"
+  },
+  {
+   "i": 1245,
+   "msgid": "Help's on the way. I need you to hold till they get there.",
+   "translation": "援軍が向かっている。到着まで持ちこたえてくれ。"
+  },
+  {
+   "i": 1246,
+   "msgid": "Cut them off before they reach the line.",
+   "translation": "敵が線に到達する前に遮断しろ。"
+  },
+  {
+   "i": 1247,
+   "msgid": "Have a look at the spot I've marked. Tell me what you see.",
+   "translation": "マークした地点を見てくれ。何が見えるか報告せよ。"
+  },
+  {
+   "i": 1248,
+   "msgid": "I'll leave this one to you.",
+   "translation": "これは任せる。"
+  },
+  {
+   "i": 1249,
+   "msgid": "There. I've marked it for you.",
+   "translation": "そこだ。マークしておいた。"
+  },
+  {
+   "i": 1250,
+   "msgid": "You're clear to head for the next waypoint.",
+   "translation": "次のウェイポイントへ向かってよし。"
+  },
+  {
+   "i": 1251,
+   "msgid": "That's the waypoint.",
+   "translation": "そこがウェイポイントだ。"
+  },
+  {
+   "i": 1252,
+   "msgid": "Get everyone back to the rally point.",
+   "translation": "全員を集合地点へ戻せ。"
+  },
+  {
+   "i": 1253,
+   "msgid": "That's far enough. Stand by.",
+   "translation": "そこまででいい。待機せよ。"
+  },
+  {
+   "i": 1254,
+   "msgid": "I've sent you a new route. Take a look.",
+   "translation": "新しい経路を送った。確認しろ。"
+  },
+  {
+   "i": 1255,
+   "msgid": "You won't get through that way. Take the other route.",
+   "translation": "そのルートでは突破できない。別の経路を行け。"
+  },
+  {
+   "i": 1256,
+   "msgid": "There's a crossing up ahead. Keep it clear.",
+   "translation": "この先に分岐点がある。確保しておけ。"
+  },
+  {
+   "i": 1257,
+   "msgid": "The crossing's clear. Go while you can.",
+   "translation": "分岐点は空いた。今のうちに行け。"
+  },
+  {
+   "i": 1258,
+   "msgid": "You're in the area now.",
+   "translation": "作戦区域に入った。"
+  },
+  {
+   "i": 1259,
+   "msgid": "You're leaving the area.",
+   "translation": "作戦区域から離脱している。"
+  },
+  {
+   "i": 1260,
+   "msgid": "Check your heading. You're going the wrong way.",
+   "translation": "進路を確認しろ。方向が違う。"
+  },
+  {
+   "i": 1261,
+   "msgid": "Bring it home.",
+   "translation": "帰投しろ。"
+  },
+  {
+   "i": 1262,
+   "msgid": "Head for the pickup point.",
+   "translation": "回収地点へ向かえ。"
+  },
+  {
+   "i": 1263,
+   "msgid": "We've got a way out. The evac route's open.",
+   "translation": "脱出経路がある。避難ルートは開いた。"
+  },
+  {
+   "i": 1264,
+   "msgid": "Something's come up. Check your display.",
+   "translation": "状況に変化があった。ディスプレイを確認しろ。"
+  },
+  {
+   "i": 1265,
+   "msgid": "Change of plan. Listen up.",
+   "translation": "計画変更だ。聞け。"
+  },
+  {
+   "i": 1266,
+   "msgid": "Whatever you're doing, this comes first.",
+   "translation": "何をしていても、これが優先だ。"
+  },
+  {
+   "i": 1267,
+   "msgid": "If you can spare anyone, I've got one more job.",
+   "translation": "人手が余っているなら、もう一つ仕事がある。"
+  },
+  {
+   "i": 1268,
+   "msgid": "Scratch that last order.",
+   "translation": "直前の命令は取り消す。"
+  },
+  {
+   "i": 1269,
+   "msgid": "Back to what you were doing.",
+   "translation": "元の作業に戻れ。"
+  },
+  {
+   "i": 1270,
+   "msgid": "Right. Let's move on to the next phase.",
+   "translation": "よし。次の段階に移る。"
+  },
+  {
+   "i": 1271,
+   "msgid": "Stay put until I give you the word.",
+   "translation": "指示があるまで動くな。"
+  },
+  {
+   "i": 1272,
+   "msgid": "Go! Go now!",
+   "translation": "行け！今すぐだ！"
+  },
+  {
+   "i": 1273,
+   "msgid": "That's it. You're clear to move on.",
+   "translation": "よし。進んでいい。"
+  },
+  {
+   "i": 1274,
+   "msgid": "That takes care of the second job.",
+   "translation": "二つ目の仕事は片付いた。"
+  },
+  {
+   "i": 1275,
+   "msgid": "Leave it. We still have the main job to do.",
+   "translation": "放っておけ。本命の仕事が残っている。"
+  },
+  {
+   "i": 1276,
+   "msgid": "That's one part done. Keep going.",
+   "translation": "一つ片付いた。続けろ。"
+  },
+  {
+   "i": 1277,
+   "msgid": "Just one more to go.",
+   "translation": "あと一つだ。"
+  },
+  {
+   "i": 1278,
+   "msgid": "That's the lot. We're done here.",
+   "translation": "これで全部だ。ここは終わりだ。"
+  },
+  {
+   "i": 1279,
+   "msgid": "We didn't get it.",
+   "translation": "取り逃がした。"
+  },
+  {
+   "i": 1280,
+   "msgid": "We're going to the backup plan.",
+   "translation": "予備計画に移行する。"
+  },
+  {
+   "i": 1281,
+   "msgid": "Contact. I've got BETA moving in.",
+   "translation": "接敵。BETA が接近中。"
+  },
+  {
+   "i": 1282,
+   "msgid": "Here comes another wave.",
+   "translation": "次の波状攻撃が来る。"
+  },
+  {
+   "i": 1283,
+   "msgid": "I've got a lot of BETA up ahead. A lot.",
+   "translation": "前方に大量の BETA がいる。かなりの数だ。"
+  },
+  {
+   "i": 1284,
+   "msgid": "They're coming in from the north.",
+   "translation": "北から来ている。"
+  },
+  {
+   "i": 1285,
+   "msgid": "I've got movement to the south.",
+   "translation": "南に動きがある。"
+  },
+  {
+   "i": 1286,
+   "msgid": "More coming in from the east.",
+   "translation": "東からも来ている。"
+  },
+  {
+   "i": 1287,
+   "msgid": "Watch the west. Here they come.",
+   "translation": "西を警戒しろ。来たぞ。"
+  },
+  {
+   "i": 1288,
+   "msgid": "They're coming round your flank!",
+   "translation": "側面に回り込まれるぞ！"
+  },
+  {
+   "i": 1289,
+   "msgid": "Behind you!",
+   "translation": "後ろだ！"
+  },
+  {
+   "i": 1290,
+   "msgid": "They're through! They've broken the line!",
+   "translation": "突破された！防衛線を破られた！"
+  },
+  {
+   "i": 1291,
+   "msgid": "We've got BETA inside the perimeter!",
+   "translation": "防衛区域内に BETA が侵入した！"
+  },
+  {
+   "i": 1292,
+   "msgid": "Laser-class! Get down!",
+   "translation": "光線級だ！伏せろ！"
+  },
+  {
+   "i": 1293,
+   "msgid": "I've still got one Laser-class out there.",
+   "translation": "まだ光線級が一体残っている。"
+  },
+  {
+   "i": 1294,
+   "msgid": "That Laser-class is down.",
+   "translation": "光線級は沈黙した。"
+  },
+  {
+   "i": 1295,
+   "msgid": "I'm not picking up any more Laser-class in your sector.",
+   "translation": "担当区域に光線級の反応はもうない。"
+  },
+  {
+   "i": 1296,
+   "msgid": "Heavy Laser-class! Keep your heads down!",
+   "translation": "重光線級！頭を下げろ！"
+  },
+  {
+   "i": 1297,
+   "msgid": "Fort-class coming your way. Give it some room.",
+   "translation": "要塞級がそちらへ向かっている。距離を取れ。"
+  },
+  {
+   "i": 1298,
+   "msgid": "Destroyer-class coming straight at you!",
+   "translation": "要撃級が真っ直ぐそちらへ向かっている！"
+  },
+  {
+   "i": 1299,
+   "msgid": "They're on top of you!",
+   "translation": "敵がすぐ近くまで来ている！"
+  },
+  {
+   "i": 1300,
+   "msgid": "They're thinning out now.",
+   "translation": "敵の数が減ってきた。"
+  },
+  {
+   "i": 1301,
+   "msgid": "Sector looks clear. Check for stragglers.",
+   "translation": "セクターはクリアに見える。はぐれを確認しろ。"
+  },
+  {
+   "i": 1302,
+   "msgid": "Move up to the point I've marked.",
+   "translation": "指定した地点まで前進しろ。"
+  },
+  {
+   "i": 1303,
+   "msgid": "The line's moving up. Stay with them.",
+   "translation": "戦線が前進する。それに合わせて動け。"
+  },
+  {
+   "i": 1304,
+   "msgid": "Hold right there.",
+   "translation": "その場で維持しろ。"
+  },
+  {
+   "i": 1305,
+   "msgid": "Break contact. Pull back.",
+   "translation": "離脱しろ。後退しろ。"
+  },
+  {
+   "i": 1306,
+   "msgid": "Cover them while they pull out.",
+   "translation": "彼らが離脱する間、援護しろ。"
+  },
+  {
+   "i": 1307,
+   "msgid": "This is as far as we fall back. Hold here.",
+   "translation": "後退はここまでだ。ここを維持しろ。"
+  },
+  {
+   "i": 1308,
+   "msgid": "I'm sending in the reserves.",
+   "translation": "予備を投入する。"
+  },
+  {
+   "i": 1309,
+   "msgid": "We've got reinforcements coming your way.",
+   "translation": "増援がそちらに向かっている。"
+  },
+  {
+   "i": 1310,
+   "msgid": "Your support's here.",
+   "translation": "支援が到着した。"
+  },
+  {
+   "i": 1311,
+   "msgid": "Supply rockets are on the way. Stay clear till they land.",
+   "translation": "補給ロケットが向かっている。着弾まで離れろ。"
+  },
+  {
+   "i": 1312,
+   "msgid": "There's your relief. Let them take over.",
+   "translation": "交代部隊が来た。引き継がせろ。"
+  },
+  {
+   "i": 1313,
+   "msgid": "Get over to them and link up.",
+   "translation": "彼らのところへ行って合流しろ。"
+  },
+  {
+   "i": 1314,
+   "msgid": "Convoy's rolling.",
+   "translation": "輸送隊が動き出した。"
+  },
+  {
+   "i": 1315,
+   "msgid": "Hang on. The convoy's stopped.",
+   "translation": "待て。輸送隊が止まった。"
+  },
+  {
+   "i": 1316,
+   "msgid": "They're hitting the convoy!",
+   "translation": "輸送隊が攻撃を受けている！"
+  },
+  {
+   "i": 1317,
+   "msgid": "Last vehicle's through. They're clear.",
+   "translation": "最後の車両が通過した。これで無事だ。"
+  },
+  {
+   "i": 1318,
+   "msgid": "I've got a distress call. It's one of ours.",
+   "translation": "遭難信号を受信した。味方だ。"
+  },
+  {
+   "i": 1319,
+   "msgid": "There they are. Get them out of there.",
+   "translation": "見つけた。そこから救出しろ。"
+  },
+  {
+   "i": 1320,
+   "msgid": "They're getting people out now.",
+   "translation": "今、避難を進めている。"
+  },
+  {
+   "i": 1321,
+   "msgid": "They're clear. You got them out.",
+   "translation": "無事だ。救出できた。"
+  },
+  {
+   "i": 1322,
+   "msgid": "I had them a second ago. I've lost the signal.",
+   "translation": "ついさっきまで捉えていた。信号を見失った。"
+  },
+  {
+   "i": 1323,
+   "msgid": "Start the clock.",
+   "translation": "計時開始。"
+  },
+  {
+   "i": 1324,
+   "msgid": "You're halfway there.",
+   "translation": "半分経過。"
+  },
+  {
+   "i": 1325,
+   "msgid": "Five minutes to go.",
+   "translation": "残り5分。"
+  },
+  {
+   "i": 1326,
+   "msgid": "Two minutes left.",
+   "translation": "残り2分。"
+  },
+  {
+   "i": 1327,
+   "msgid": "One minute to go.",
+   "translation": "残り1分。"
+  },
+  {
+   "i": 1328,
+   "msgid": "Thirty seconds.",
+   "translation": "30秒。"
+  },
+  {
+   "i": 1329,
+   "msgid": "Ten seconds.",
+   "translation": "10秒。"
+  },
+  {
+   "i": 1330,
+   "msgid": "Five seconds.",
+   "translation": "5秒。"
+  },
+  {
+   "i": 1331,
+   "msgid": "Time's up.",
+   "translation": "時間切れだ。"
+  },
+  {
+   "i": 1332,
+   "msgid": "If you're going, go now. There's not much time left.",
+   "translation": "行くなら今だ。残り時間が少ない。"
+  },
+  {
+   "i": 1333,
+   "msgid": "We're running late. I need you to hang on a little longer.",
+   "translation": "こちらは遅れている。もう少し耐えてくれ。"
+  },
+  {
+   "i": 1334,
+   "msgid": "One of ours is getting hit hard.",
+   "translation": "味方の一機が激しく攻撃されている。"
+  },
+  {
+   "i": 1335,
+   "msgid": "We just lost one.",
+   "translation": "味方を一機失った。"
+  },
+  {
+   "i": 1336,
+   "msgid": "We've lost half our people.",
+   "translation": "戦力の半分を失った。"
+  },
+  {
+   "i": 1337,
+   "msgid": "Just one left. Stay with them.",
+   "translation": "残りは一機だ。掩護を続けろ。"
+  },
+  {
+   "i": 1338,
+   "msgid": "We've lost the unit we were covering.",
+   "translation": "掩護していた部隊を失った。"
+  },
+  {
+   "i": 1339,
+   "msgid": "I'm getting nothing from any of them. We've lost the flight.",
+   "translation": "どれからも応答がない。小隊は失った。"
+  },
+  {
+   "i": 1340,
+   "msgid": "Call it off. Get out of there.",
+   "translation": "中止だ。そこから離脱しろ。"
+  },
+  {
+   "i": 1341,
+   "msgid": "That's the job done. Come on home.",
+   "translation": "任務完了だ。帰投せよ。"
+  },
+  {
+   "i": 1342,
+   "msgid": "We got it done. Bring the rest of them home.",
+   "translation": "任務は果たした。残りを連れて帰れ。"
+  },
+  {
+   "i": 1343,
+   "msgid": "You held. That gave us the time we needed.",
+   "translation": "持ちこたえたな。必要な時間を稼げた。"
+  },
+  {
+   "i": 1344,
+   "msgid": "There they are. The tanks are moving up. You can pull back.",
+   "translation": "来たぞ。戦車が前進してくる。後退していい。"
+  },
+  {
+   "i": 1345,
+   "msgid": "That was the last one. You can come home.",
+   "translation": "今のが最後だ。帰投していい。"
+  },
+  {
+   "i": 1346,
+   "msgid": "Last one's out. You can pull back now.",
+   "translation": "最後の一機が離脱した。もう後退していい。"
+  },
+  {
+   "i": 1347,
+   "msgid": "We couldn't do it. Break off.",
+   "translation": "失敗した。離脱しろ。"
+  },
+  {
+   "i": 1348,
+   "msgid": "The line's gone. Everyone, fall back!",
+   "translation": "防衛線が破られた。全機、後退しろ！"
+  },
+  {
+   "i": 1349,
+   "msgid": "Too late. Break off and get clear.",
+   "translation": "手遅れだ。離脱して退避しろ。"
+  },
+  {
+   "i": 1350,
+   "msgid": "End of exercise. Stand down.",
+   "translation": "演習終了。警戒を解け。"
+  },
+  {
+   "i": 1351,
+   "msgid": "%s   /   Wave %d   +%d BETA",
+   "translation": "%s   /   第%d波   +%d BETA"
+  },
+  {
+   "i": 1352,
+   "msgid": "Seat unavailable",
+   "translation": "搭乗不可"
+  },
+  {
+   "i": 1354,
+   "msgid": "%d s    /    Allies lost %d of %d    •    BETA destroyed %d of %d",
+   "translation": "%d 秒    /    友軍損失 %d / %d    •    BETA 撃破 %d / %d"
+  },
+  {
+   "i": 1355,
+   "msgid": "Keep current strength",
+   "translation": "現在の戦力を維持"
+  },
+  {
+   "i": 1356,
+   "msgid": "Try 20% fewer BETA",
+   "translation": "BETA を 20% 減らす"
+  },
+  {
+   "i": 1357,
+   "msgid": "Try 20% more BETA",
+   "translation": "BETA を 20% 増やす"
+  },
+  {
+   "i": 1358,
+   "msgid": "   •   Single-run estimate",
+   "translation": "   •   1 回実行の推定値"
+  },
+  {
+   "i": 1359,
+   "msgid": "F-4",
+   "translation": "F-4"
+  },
+  {
+   "i": 1360,
+   "msgid": "F-15",
+   "translation": "F-15"
+  },
+  {
+   "i": 1361,
+   "msgid": "A-10",
+   "translation": "A-10"
+  },
+  {
+   "i": 1362,
+   "msgid": "Type 9X",
+   "translation": "Type 9X"
+  },
+  {
+   "i": 1363,
+   "msgid": "Untitled mission",
+   "translation": "無題の任務"
+  },
+  {
+   "i": 1364,
+   "msgid": "Choose a unit on the left, then click the map to place it.",
+   "translation": "左の一覧からユニットを選び、マップをクリックして配置する。"
+  },
+  {
+   "i": 1365,
+   "msgid": "This plan exceeds the 1 MiB mission limit.",
+   "translation": "この計画は任務の上限 1 MiB を超えている。"
+  },
+  {
+   "i": 1366,
+   "msgid": "NDIV - ",
+   "translation": "NDIV - "
+  },
+  {
+   "i": 1367,
+   "msgid": "Choose a .json filename.",
+   "translation": ".json のファイル名を指定してください。"
+  },
+  {
+   "i": 1368,
+   "msgid": "Can't write here. Choose a different folder with Save as.",
+   "translation": "ここには書き込めない。「名前を付けて保存」で別のフォルダーを選んでください。"
+  },
+  {
+   "i": 1369,
+   "msgid": "Save failed. Check the folder and free space.",
+   "translation": "保存に失敗した。フォルダーと空き容量を確認してください。"
+  },
+  {
+   "i": 1374,
+   "msgid": "FREE CAMERA",
+   "translation": "フリーカメラ"
+  },
+  {
+   "i": 1375,
+   "msgid": "WASD   Move      Q / E   Height      Shift   Fast",
+   "translation": "WASD   移動      Q / E   高さ      Shift   高速"
+  },
+  {
+   "i": 1376,
+   "msgid": "Wave %d   /   %d of %d alive   /   Refill in %ds",
+   "translation": "第%d波   /   生存 %d / %d   /   再補給まで %d 秒"
+  },
+  {
+   "i": 1377,
+   "msgid": "%s     ·     Fuel %d%%     ·     %d rounds     ·     %d alive",
+   "translation": "%s     ·     燃料 %d%%     ·     残弾 %d     ·     生存 %d"
+  },
+  {
+   "i": 1378,
+   "msgid": "LOST    /    Tab for next available pilot",
+   "translation": "喪失    /    Tab で次の搭乗可能なパイロットへ"
+  },
+  {
+   "i": 1379,
+   "msgid": "HOLD  T     /     Take control",
+   "translation": "HOLD  T     /     操作を引き継ぐ"
+  },
+  {
+   "i": 1380,
+   "msgid": "WATCH ONLY",
+   "translation": "観戦のみ"
+  },
+  {
+   "i": 1381,
+   "msgid": "SPECTATOR    /    ",
+   "translation": "観戦者    /    "
+  },
+  {
+   "i": 1382,
+   "msgid": "SANDBOX",
+   "translation": "サンドボックス"
+  },
+  {
+   "i": 1383,
+   "msgid": "Protect %s   ·   %d alive   /   need %d",
+   "translation": "%s を護衛   ·   生存 %d   /   必要 %d"
+  },
+  {
+   "i": 1384,
+   "msgid": "BETA    %d alive     /     %d in swarm     /     %d active",
+   "translation": "BETA    生存 %d     /     スウォーム内 %d     /     活動中 %d"
+  },
+  {
+   "i": 1385,
+   "msgid": "Tab TSF    G Group    V Member    F Free    C Auto    Space Orders    −/+ Speed    RMB Look    Wheel Zoom    H HUD    Esc Pause",
+   "translation": "Tab TSF    G グループ    V メンバー    F フリー    C オート    Space 命令    −/+ 速度    RMB 視点    Wheel ズーム    H HUD    Esc ポーズ"
+  },
+  {
+   "i": 1386,
+   "msgid": "Supply rockets   ",
+   "translation": "補給ロケット   "
+  },
+  {
+   "i": 1387,
+   "msgid": "Mission successful",
+   "translation": "任務成功"
+  },
+  {
+   "i": 1388,
+   "msgid": "Mission failed",
+   "translation": "任務失敗"
+  },
+  {
+   "i": 1389,
+   "msgid": "Battle paused",
+   "translation": "戦闘一時停止"
+  },
+  {
+   "i": 1390,
+   "msgid": "Mission builder",
+   "translation": "任務ビルダー"
+  },
+  {
+   "i": 1391,
+   "msgid": "Main menu",
+   "translation": "メインメニュー"
+  },
+  {
+   "i": 1392,
+   "msgid": "Esc   Resume      /      Enter   ",
+   "translation": "Esc   再開      /      Enter   "
+  },
+  {
+   "i": 1393,
+   "msgid": "Events   %d    •    Live orders   %d    •    Takeovers   %d",
+   "translation": "イベント   %d    •    ライブ命令   %d    •    乗っ取り   %d"
+  },
+  {
+   "i": 1394,
+   "msgid": "CUSTOM MISSIONS",
+   "translation": "カスタム任務"
+  },
+  {
+   "i": 1395,
+   "msgid": "// CUSTOM MISSIONS",
+   "translation": "// カスタム任務"
+  },
+  {
+   "i": 1396,
+   "msgid": "// MY MISSIONS",
+   "translation": "// 自分の任務"
+  },
+  {
+   "i": 1397,
+   "msgid": "MY MISSIONS",
+   "translation": "自分の任務"
+  },
+  {
+   "i": 1398,
+   "msgid": "OPEN MISSION JSON…",
+   "translation": "任務 JSON を開く…"
+  },
+  {
+   "i": 1399,
+   "msgid": "LAST LINE AT NAKAMURA",
+   "translation": "NAKAMURA の最終防衛線"
+  },
+  {
+   "i": 1400,
+   "msgid": "CONTACT AT THE CROSSING",
+   "translation": "交差点での接敵"
+  },
+  {
+   "i": 1401,
+   "msgid": "FIVE LANTERNS AT SAKAIGAWA",
+   "translation": "SAKAIGAWA の五つの灯籠"
+  },
+  {
+   "i": 1402,
+   "msgid": "ASHFALL   /   LAST WATCH",
+   "translation": "降灰   /   最後の見張り"
+  },
+  {
+   "i": 1403,
+   "msgid": "FLY MISSION",
+   "translation": "出撃"
+  },
+  {
+   "i": 1404,
+   "msgid": "WATCH BATTLE",
+   "translation": "戦闘を観戦"
+  },
+  {
+   "i": 1405,
+   "msgid": "EDIT SELECTED MISSION",
+   "translation": "選択した任務を編集"
+  },
+  {
+   "i": 1406,
+   "msgid": "Open an NDIV mission plan",
+   "translation": "NDIV 任務計画を開く"
+  },
+  {
+   "i": 1407,
+   "msgid": "CANNOT LOAD    /    ",
+   "translation": "読み込み不可    /    "
+  },
+  {
+   "i": 1408,
+   "msgid": "Protect %s for %02d:%02d",
+   "translation": "%s を %02d:%02d 護衛"
+  },
+  {
+   "i": 1409,
+   "msgid": "Spectator only",
+   "translation": "観戦専用"
+  },
+  {
+   "i": 1410,
+   "msgid": "Flyable reinforcements arrive later.",
+   "translation": "飛行可能な増援は後から到着する。"
+  },
+  {
+   "i": 1411,
+   "msgid": "FLY MISSION    /    ",
+   "translation": "出撃    /    "
+  },
+  {
+   "i": 1412,
+   "msgid": "%s   /   %s\n%s\nOpening forces   ·   %d allies   ·   %d BETA",
+   "translation": "%s   /   %s\n%s\n初期戦力   ·   味方 %d   ·   BETA %d"
+  },
+  {
+   "i": 1413,
+   "msgid": "Simulation timed out.",
+   "translation": "シミュレーションがタイムアウトした。"
+  },
+  {
+   "i": 1421,
+   "msgid": "Choose a group with destinations.",
+   "translation": "目的地のあるグループを選択。"
+  },
+  {
+   "i": 1422,
+   "msgid": ". Review the generated waypoints before playing.",
+   "translation": "。プレイ前に生成されたウェイポイントを確認。"
+  },
+  {
+   "i": 1423,
+   "msgid": " needs a human pilot and cannot fire in an unattended trial.",
+   "translation": " には人間のパイロットが必要で、無人での試行では発射できない。"
+  },
+  {
+   "i": 1426,
+   "msgid": "Unknown surface map. Use catalogue.",
+   "translation": "地表マップが不明。カタログを使用。"
+  },
+  {
+   "i": 1427,
+   "msgid": "Use [east,south] within +/-16000 metres.",
+   "translation": "+/-16000 メートル以内で [east,south] を使用。"
+  },
+  {
+   "i": 1428,
+   "msgid": "Unknown template. Use catalogue for mission names.",
+   "translation": "不明なテンプレート。任務名はカタログを参照。"
+  },
+  {
+   "i": 1429,
+   "msgid": "Local samples can miss narrow water. Check river segments and review every route. Check bridges and props in play.",
+   "translation": "局所サンプルでは狭い水域を見落とすことがある。河川区間を確認し、すべての経路を見直すこと。橋と設置物は実際のプレイで確認すること。"
+  },
+  {
+   "i": 1430,
+   "msgid": "Replacement requires install and an explicit mission key.",
+   "translation": "置き換えにはインストールと明示的な任務キーが必要です。"
+  },
+  {
+   "i": 1431,
+   "msgid": "Use a lowercase mod ID of 1 to 40 letters, digits, hyphens or internal underscores and a valid mission key.",
+   "translation": "MOD ID は英小文字 1～40 文字（英字、数字、ハイフン、内部アンダースコア）と、有効な任務キーを使用してください。"
+  },
+  {
+   "i": 1432,
+   "msgid": "Mod path already occupied. Choose another mod ID.",
+   "translation": "MOD のパスは既に使用されています。別の MOD ID を選択してください。"
+  },
+  {
+   "i": 1433,
+   "msgid": "Enable the pack in Mods and restart. Select Custom Missions > My Missions.",
+   "translation": "MOD でパックを有効にして再起動してください。カスタム任務 > マイ任務 を選択します。"
+  },
+  {
+   "i": 1434,
+   "msgid": "Choose a valid mod ID.",
+   "translation": "有効な MOD ID を選択してください。"
+  },
+  {
+   "i": 1435,
+   "msgid": "Mod did not load. ",
+   "translation": "MOD が読み込まれませんでした。 "
+  },
+  {
+   "i": 1436,
+   "msgid": "Unknown mod.",
+   "translation": "不明な MOD です。"
+  },
+  {
+   "i": 1437,
+   "msgid": "The loaded mod contains no mission files under its ID.",
+   "translation": "読み込まれた MOD の ID 配下に任務ファイルがありません。"
+  },
+  {
+   "i": 1438,
+   "msgid": "Use 1–3600 simulation seconds.",
+   "translation": "シミュレーション秒は 1～3600 を使用してください。"
+  },
+  {
+   "i": 1439,
+   "msgid": "Target allied loss ratio must be 0–1.",
+   "translation": "目標の味方損失率は 0～1 にしてください。"
+  },
+  {
+   "i": 1440,
+   "msgid": "Could not start sortie.",
+   "translation": "出撃を開始できませんでした。"
+  },
+  {
+   "i": 1441,
+   "msgid": "Custom sortie did not load.",
+   "translation": "カスタム出撃が読み込まれませんでした。"
+  },
+  {
+   "i": 1442,
+   "msgid": "Sortie failed to prepare.",
+   "translation": "出撃の準備に失敗しました。"
+  },
+  {
+   "i": 1444,
+   "msgid": "Cannot write ZIP in ",
+   "translation": "ZIP を書き込めない場所： "
+  },
+  {
+   "i": 1445,
+   "msgid": "Could not write and verify the ZIP. Check free space and try again.",
+   "translation": "ZIP の書き込みと検証に失敗しました。空き容量を確認して再試行してください。"
+  },
+  {
+   "i": 1446,
+   "msgid": "Could not save the ZIP. Choose an unused filename in a writable folder.",
+   "translation": "ZIP を保存できませんでした。書き込み可能なフォルダーで未使用のファイル名を選択してください。"
+  },
+  {
+   "i": 1447,
+   "msgid": "Choose a short lowercase file ID using letters, numbers, underscores or hyphens.",
+   "translation": "ファイル ID は英小文字の短い文字列（英字、数字、アンダースコア、ハイフン）で指定してください。"
+  },
+  {
+   "i": 1448,
+   "msgid": "Choose a compatible folder mod. ZIPs are read-only.",
+   "translation": "対応するフォルダー MOD を選択してください。ZIP は読み取り専用です。"
+  },
+  {
+   "i": 1449,
+   "msgid": "Choose a local folder mod.",
+   "translation": "ローカルのフォルダー MOD を選択してください。"
+  },
+  {
+   "i": 1450,
+   "msgid": "A linked path cannot be used for a mission pack.",
+   "translation": "リンクされたパスは任務パックに使用できません。"
+  },
+  {
+   "i": 1451,
+   "msgid": "Mission already installed. Use a fresh file ID or explicitly replace this mission.",
+   "translation": "任務は既にインストールされています。新しいファイル ID を使用するか、この任務を明示的に置き換えてください。"
+  },
+  {
+   "i": 1452,
+   "msgid": "Cannot save over a link.",
+   "translation": "リンクの上には保存できません。"
+  },
+  {
+   "i": 1453,
+   "msgid": "Couldn't verify the saved mission.",
+   "translation": "保存した任務を検証できませんでした。"
+  },
+  {
+   "i": 1454,
+   "msgid": "Group setup",
+   "translation": "グループ設定"
+  },
+  {
+   "i": 1455,
+   "msgid": "Review",
+   "translation": "確認"
+  },
+  {
+   "i": 1456,
+   "msgid": "AI planner",
+   "translation": "AI プランナー"
+  },
+  {
+   "i": 1457,
+   "msgid": "Share",
+   "translation": "共有"
+  },
+  {
+   "i": 1458,
+   "msgid": "Close    Esc",
+   "translation": "閉じる    Esc"
+  },
+  {
+   "i": 1459,
+   "msgid": "Show in Folder",
+   "translation": "フォルダーで表示"
+  },
+  {
+   "i": 1460,
+   "msgid": "Export mission package",
+   "translation": "任務パッケージをエクスポート"
+  },
+  {
+   "i": 1461,
+   "msgid": "Import mission package",
+   "translation": "任務パッケージをインポート"
+  },
+  {
+   "i": 1462,
+   "msgid": "*.ndiv ; NDIV mission package",
+   "translation": "*.ndiv ; NDIV 任務パッケージ"
+  },
+  {
+   "i": 1463,
+   "msgid": "Mission type",
+   "translation": "任務タイプ"
+  },
+  {
+   "i": 1464,
+   "msgid": "Create mission",
+   "translation": "任務を作成"
+  },
+  {
+   "i": 1465,
+   "msgid": "Create opens a new draft. You can change every group, route and event.",
+   "translation": "新規作成すると新しい草案が開きます。グループ、ルート、イベントはすべて変更できます。"
+  },
+  {
+   "i": 1466,
+   "msgid": "Select a group on the map, then open Group setup to edit members or assign a reserve.",
+   "translation": "マップ上でグループを選択し、グループ設定を開いてメンバーの編集や予備の割り当てを行ってください。"
+  },
+  {
+   "i": 1467,
+   "msgid": "Reserve • wait for a Deploy event",
+   "translation": "予備 • Deploy イベントを待機"
+  },
+  {
+   "i": 1468,
+   "msgid": "Set arrival to 0 and add a Deploy reserve event. This group will wait off the field.",
+   "translation": "到着を 0 に設定し、Deploy 予備イベントを追加します。このグループは戦場外で待機します。"
+  },
+  {
+   "i": 1469,
+   "msgid": "Battlefield max alive • all BETA",
+   "translation": "戦場の最大生存数 • 全 BETA"
+  },
+  {
+   "i": 1470,
+   "msgid": "Opening forces and reserves   %d",
+   "translation": "初期戦力と予備   %d"
+  },
+  {
+   "i": 1471,
+   "msgid": "The live limit includes distant swarms. Up close, the game aims for 200 individually active BETA across the battle. A crowded herd may wait for a later refill.",
+   "translation": "同時稼働の上限には遠方の群れも含まれます。近距離では、戦闘全体で個別に活動する BETA を 200 体目標としています。密集した群れは後からの補充まで待機することがあります。"
+  },
+  {
+   "i": 1472,
+   "msgid": "Endless BETA waves",
+   "translation": "無限 BETA 波状攻撃"
+  },
+  {
+   "i": 1473,
+   "msgid": "Laser-class within the herd",
+   "translation": "群れ内の光線級"
   },
   {
    "i": 1474,
-   "msgid": "FORMATION LOCK ENABLED   [F]",
-   "translation": "編隊ロック 有効   [F]"
+   "msgid": "Laser-class replace ordinary members. Set this to zero to enable endless waves.",
+   "translation": "光線級は通常個体と置き換わります。0 にすると無限波状攻撃が有効になります。"
   },
   {
    "i": 1475,
-   "msgid": "FORMATION LOCK DISABLED   [F]",
-   "translation": "編隊ロック 無効   [F]"
+   "msgid": "Formation member",
+   "translation": "編隊メンバー"
   },
   {
-   "i": 1618,
-   "msgid": "TREE DESTRUCTION RANGE (CPU)",
-   "translation": "樹木破壊範囲（CPU）"
+   "i": 1476,
+   "msgid": "Right of anchor (m)",
+   "translation": "基準点の右 (m)"
   },
   {
-   "i": 1619,
-   "msgid": "How far from you trees can be shot down. 300 M lets you bring down woods further out, but costs more CPU in big fights. 160 M is how it worked before 0.7.8. SHARP and NATIVE use 300 M, the other presets 160 M. Unlike the other CPU options, this one changes the fight, not just the look.",
-   "translation": "自分からどれだけ離れた樹木まで撃ち倒せるかの距離。300 M にするとより遠くの森も倒せるようになるが、大規模な戦闘では CPU 負荷が増える。160 M は 0.7.8 以前と同じ動作。SHARP と NATIVE は 300 M、その他のプリセットは 160 M。他の CPU オプションと違い、これは見た目だけでなく戦闘そのものを変える。"
+   "i": 1477,
+   "msgid": "Behind anchor (m)",
+   "translation": "基準点の後方 (m)"
   },
   {
-   "i": 1717,
-   "msgid": "VIEW ONLY",
-   "translation": "表示のみ"
+   "i": 1478,
+   "msgid": "Pilot call sign",
+   "translation": "パイロットのコールサイン"
   },
   {
-   "i": 1718,
-   "msgid": "VIEW + HUD",
-   "translation": "表示 + HUD"
+   "i": 1479,
+   "msgid": "Use group name and slot number",
+   "translation": "グループ名とスロット番号を使用"
   },
   {
-   "i": 1734,
-   "msgid": "PERFORMANCE: CPU  (looks only, except tree destruction)",
-   "translation": "パフォーマンス：CPU  （見た目のみ、樹木破壊を除く）"
+   "i": 1480,
+   "msgid": "Wing standard",
+   "translation": "編隊標準"
   },
   {
-   "i": 1742,
-   "msgid": "OPENGL, as this graphics card can start neither",
-   "translation": "OPENGL（このグラフィックカードではどちらも起動できないため）"
+   "i": 1481,
+   "msgid": "Striker • two rifles",
+   "translation": "ストライカー • ライフル 2 丁"
   },
   {
-   "i": 1812,
-   "msgid": "no password",
-   "translation": "パスワードなし"
+   "i": 1482,
+   "msgid": "Gunner • heavy",
+   "translation": "ガンナー • 重装"
   },
   {
-   "i": 1831,
-   "msgid": "set up",
-   "translation": "設定済み"
+   "i": 1483,
+   "msgid": "Vanguard • sword",
+   "translation": "ヴァンガード • 剣"
   },
   {
-   "i": 1832,
-   "msgid": "not set up",
-   "translation": "未設定"
+   "i": 1484,
+   "msgid": "Shoulder equipment",
+   "translation": "肩部装備"
   },
   {
-   "i": 1857,
-   "msgid": "the router refused (code %d)",
-   "translation": "ルーターが拒否しました（コード %d）"
+   "i": 1485,
+   "msgid": "Match weapons",
+   "translation": "武器を合わせる"
   },
   {
-   "i": 2206,
-   "msgid": "(click to hand the papers over)",
-   "translation": "（クリックして書類を渡す）"
-  },
-  {
-   "i": 2208,
-   "msgid": "the photo on the shelf",
-   "translation": "棚の上の写真"
-  },
-  {
-   "i": 2210,
-   "msgid": "the radio",
-   "translation": "ラジオ"
-  },
-  {
-   "i": 2229,
-   "msgid": "unpack your bag into the wardrobe",
-   "translation": "バッグの中身をクローゼットにしまう"
-  },
-  {
-   "i": 2230,
-   "msgid": "the view",
-   "translation": "景色"
-  },
-  {
-   "i": 2239,
-   "msgid": "go to bed",
-   "translation": "ベッドに入る"
-  },
-  {
-   "i": 2350,
-   "msgid": "QUARTERS %02d: ITS PILOT ISN'T ON THE BASE. CLEAR IT OUT?",
-   "translation": "居室 %02d：担当パイロットは基地に不在。片付ける？"
-  },
-  {
-   "i": 2351,
-   "msgid": "QUARTERS %02d: ANOTHER PILOT'S ROOM.",
-   "translation": "居室 %02d：別のパイロットの部屋。"
-  },
-  {
-   "i": 2362,
-   "msgid": "Quarters %02d: another pilot's room.",
-   "translation": "居室 %02d：別のパイロットの部屋。"
-  },
-  {
-   "i": 2506,
-   "msgid": "   (not bound)",
-   "translation": "   （未割り当て）"
-  },
-  {
-   "i": 2539,
-   "msgid": "%s BREACHED",
-   "translation": "%s 突破"
-  },
-  {
-   "i": 2540,
-   "msgid": "%s SEVERED - TANK LOST",
-   "translation": "%s 切断 - タンク喪失"
-  },
-  {
-   "i": 2541,
-   "msgid": "%s DESTROYED",
-   "translation": "%s 破壊"
-  },
-  {
-   "i": 2682,
-   "msgid": "MY LIVERIES",
-   "translation": "マイリバリー"
-  },
-  {
-   "i": 2683,
-   "msgid": "Delete this livery",
-   "translation": "このリバリーを削除"
-  },
-  {
-   "i": 2684,
-   "msgid": "name this livery",
-   "translation": "このリバリーに名前を付ける"
-  },
-  {
-   "i": 2685,
-   "msgid": "REPLACE",
-   "translation": "置き換え"
-  },
-  {
-   "i": 2686,
-   "msgid": "REPLACED:  %s",
-   "translation": "置き換えました：  %s"
-  },
-  {
-   "i": 2687,
-   "msgid": "SAVED:  %s",
-   "translation": "保存：  %s"
-  },
-  {
-   "i": 2688,
-   "msgid": "%d LIVERIES AT MOST: DELETE ONE FIRST",
-   "translation": "塗装は最大 %d 件：先に1つ削除"
-  },
-  {
-   "i": 2689,
-   "msgid": "PRESS X AGAIN TO DELETE:  %s",
-   "translation": "削除するには X をもう一度押す：  %s"
-  },
-  {
-   "i": 2690,
-   "msgid": "DELETED:  %s",
-   "translation": "削除：  %s"
-  },
-  {
-   "i": 2797,
-   "msgid": "slow, heavy,\nbuilt to soak",
-   "translation": "遅く、重く、\n耐えるための設計"
-  },
-  {
-   "i": 2800,
-   "msgid": "lighter,\ndodge, don't soak",
-   "translation": "軽く、\n回避して耐えない"
-  },
-  {
-   "i": 2803,
-   "msgid": "avionics, data link,\nclose combat",
-   "translation": "アビオニクス、データリンク、\n近接戦闘"
-  },
-  {
-   "i": 2827,
-   "msgid": "joint war effort",
-   "translation": "共同戦争遂行"
-  },
-  {
-   "i": 2829,
-   "msgid": "eastern front line",
-   "translation": "東部前線"
-  },
-  {
-   "i": 2833,
-   "msgid": "fighting in exile",
-   "translation": "亡命先での戦い"
-  },
-  {
-   "i": 2834,
-   "msgid": "fast, low, getting there",
-   "translation": "速く、低く、目的地へ"
-  },
-  {
-   "i": 2835,
-   "msgid": "legs, units, hops: fighting",
-   "translation": "脚、ユニット、跳躍：戦闘"
-  },
-  {
-   "i": 2845,
-   "msgid": "boost back on below a third",
-   "translation": "3分の1未満でブースト再開"
-  },
-  {
-   "i": 2847,
-   "msgid": "burned by: hover, pushing, dashes, climbs",
-   "translation": "消費：ホバー、押し込み、ダッシュ、上昇"
-  },
-  {
-   "i": 2854,
-   "msgid": "arms safe + pintles out",
-   "translation": "武装：安全装置 ON ＋ ピントル展開"
-  },
-  {
-   "i": 2855,
-   "msgid": "= pintles only",
-   "translation": "= ピントルのみ"
-  },
-  {
-   "i": 2870,
-   "msgid": "room sealed, name on the wall",
-   "translation": "部屋は封鎖され、壁に名が残る"
-  },
-  {
-   "i": 2977,
-   "msgid": "is busy at another game",
-   "translation": "別のゲームで対戦中"
-  },
-  {
-   "i": 3241,
-   "msgid": "the land: towns, farms, forests",
-   "translation": "大地：町、農場、森林"
-  },
-  {
-   "i": 3243,
-   "msgid": "the wing",
-   "translation": "編隊"
-  },
-  {
-   "i": 3244,
-   "msgid": "cockpit and weapons",
-   "translation": "コックピットと武装"
-  },
-  {
-   "i": 3245,
-   "msgid": "ground detail and farm fields",
-   "translation": "地上のディテールと農地"
-  },
-  {
-   "i": 3246,
-   "msgid": "waiting for the workers",
-   "translation": "ワーカーを待機中"
-  },
-  {
-   "i": 3247,
-   "msgid": "instruments and orders",
-   "translation": "計器と命令"
-  },
-  {
-   "i": 3248,
-   "msgid": "the sortie plan and the radio",
-   "translation": "出撃計画と無線"
-  },
-  {
-   "i": 3250,
-   "msgid": "PINTLE AUTO: ON, THEY PICK AND FIRE",
-   "translation": "ピントル自動：ON、自動選択して射撃"
-  },
-  {
-   "i": 3251,
-   "msgid": "PINTLE AUTO: OFF, ON THE TRIGGERS",
-   "translation": "ピントル自動：OFF、引き金は手動"
-  },
-  {
-   "i": 3256,
-   "msgid": "JUMP MODE: TSF FOREFRONT STYLE   [9]",
-   "translation": "跳躍モード：TSF FOREFRONT 方式   [9]"
-  },
-  {
-   "i": 3257,
-   "msgid": "JUMP MODE: STANDARD   [9]",
-   "translation": "跳躍モード：標準   [9]"
-  },
-  {
-   "i": 3318,
-   "msgid": "BACK TO THE MAIN MENU",
-   "translation": "メインメニューへ戻る"
-  },
-  {
-   "i": 3319,
-   "msgid": "RETURNING TO BASE",
-   "translation": "基地へ帰投"
-  },
-  {
-   "i": 3332,
-   "msgid": "SENSOR FEED OFF  映像停止   [%s]",
-   "translation": "センサー映像 OFF  映像停止   [%s]"
-  },
-  {
-   "i": 3333,
-   "msgid": "SENSOR FEED ON   [%s]",
-   "translation": "センサー映像 ON   [%s]"
-  },
-  {
-   "i": 3390,
-   "msgid": "CAMPAIGN",
-   "translation": "キャンペーン"
-  },
-  {
-   "i": 3391,
-   "msgid": "SORTIES",
-   "translation": "出撃"
-  },
-  {
-   "i": 3424,
-   "msgid": "\nIt was running on DIRECTX 12, so the game will use VULKAN from the next start\n(SETTINGS > GRAPHICS > RENDERER).",
-   "translation": "\nDIRECTX 12 で動作していたため、次回起動から VULKAN を使用します\n（設定 > グラフィック > レンダラー）。"
-  },
-  {
-   "i": 3466,
-   "msgid": "Needs your own pilot: make one on PILOT AND WING, or at the base (SORTIES). Scenes fly the standard fit.",
-   "translation": "自分のパイロットが必要：PILOT AND WING で作成するか、基地（出撃）で作成してください。シーンでは標準装備で飛行します。"
-  },
-  {
-   "i": 3469,
-   "msgid": "PILOT   %s",
-   "translation": "パイロット   %s"
-  },
-  {
-   "i": 3470,
-   "msgid": "(none yet)",
-   "translation": "（未登録）"
-  },
-  {
-   "i": 3472,
-   "msgid": "Slot %d is empty: SORTIES signs up a new pilot.",
-   "translation": "スロット %d は空き：出撃で新しいパイロットを登録します。"
-  },
-  {
-   "i": 3473,
-   "msgid": "No pilot of your own yet: SORTIES signs one up.",
-   "translation": "まだ自分のパイロットがいない：出撃で登録できる。"
-  },
-  {
-   "i": 3474,
-   "msgid": "// CAMPAIGN",
-   "translation": "// キャンペーン"
-  },
-  {
-   "i": 3475,
-   "msgid": "FLY THE PROLOGUE AGAIN",
-   "translation": "プロローグをもう一度プレイ"
-  },
-  {
-   "i": 3476,
-   "msgid": "CONTINUE",
-   "translation": "続きから"
-  },
-  {
-   "i": 3477,
-   "msgid": "PRESS AGAIN: START OVER",
-   "translation": "もう一度押す：最初からやり直し"
-  },
-  {
-   "i": 3478,
-   "msgid": "NEW GAME",
-   "translation": "はじめから"
-  },
-  {
-   "i": 3479,
-   "msgid": "Finished: the story goes as far as FIREFLIES for now. More of it comes in a later update.",
-   "translation": "クリア：ストーリーは今のところ FIREFLIES まで。続きは今後のアップデートで追加される。"
-  },
-  {
-   "i": 3480,
-   "msgid": "You are Cadet Yuma Kirishima of Hotaru Flight. Next: %s.",
-   "translation": "あなたは Hotaru 小隊の候補生 Yuma Kirishima。次：%s。"
-  },
-  {
-   "i": 3481,
-   "msgid": "You play Cadet Yuma Kirishima of Hotaru Flight. It has its own character and base: your sortie pilots aren't in it.",
-   "translation": "プレイするのは Hotaru 小隊の候補生 Yuma Kirishima。独自のキャラクターと基地があり、自分の出撃パイロットは登場しない。"
-  },
-  {
-   "i": 3487,
-   "msgid": "The game is running from inside its .zip.\nUnzip it to a folder first, or your RENDERER and RENDER THREAD choices won't be kept.",
-   "translation": "ゲームは .zip の中から実行されている。\n先にフォルダへ展開しないと、RENDERER と RENDER THREAD の設定は保存されない。"
-  },
-  {
-   "i": 3488,
-   "msgid": "Your graphics card stopped responding last time.\nA lower preset in GRAPHICS or a newer graphics driver may help.",
-   "translation": "前回、グラフィックカードが応答を停止した。\nGRAPHICS のプリセットを下げるか、新しいグラフィックドライバーにすると改善するかもしれない。"
-  },
-  {
-   "i": 3489,
-   "msgid": "On an AMD card, SETTINGS > GRAPHICS > RENDERER: VULKAN may help too.",
-   "translation": "AMD のカードでは、SETTINGS > GRAPHICS > RENDERER を VULKAN にすると効果があるかもしれない。"
-  },
-  {
-   "i": 3490,
-   "msgid": "Your graphics card (%s) can't run DIRECTX 12 or VULKAN,\nso the game is using OpenGL, where the world can look broken or black.\nA newer graphics driver may help. If not, the card is too old:\nthe game needs a GeForce GTX 600, Radeon HD 7000, Intel 2015 or newer.",
-   "translation": "グラフィックカード（%s）は DIRECTX 12 も VULKAN も実行できないため、\nゲームは OpenGL を使用している。OpenGL では世界が乱れて見えたり真っ黒になったりすることがある。\n新しいグラフィックドライバーで改善するかもしれない。それでもだめならカードが古すぎる：\nゲームには GeForce GTX 600、Radeon HD 7000、Intel 2015 以降が必要。"
-  },
-  {
-   "i": 3491,
-   "msgid": "AMD",
-   "translation": "AMD"
-  },
-  {
-   "i": 3492,
-   "msgid": "RADEON",
-   "translation": "RADEON"
-  },
-  {
-   "i": 3493,
-   "msgid": "ATI ",
-   "translation": "ATI "
-  },
-  {
-   "i": 3505,
-   "msgid": "%s OFF",
-   "translation": "%sオフ"
-  },
-  {
-   "i": 3509,
-   "msgid": "ASSIST OFF",
-   "translation": "アシストオフ"
-  },
-  {
-   "i": 3510,
-   "msgid": "ASSIST ON  %dm",
-   "translation": "アシストオン  %dm"
-  },
-  {
-   "i": 3541,
-   "msgid": "SORTIES  /  出撃",
-   "translation": "出撃"
-  },
-  {
-   "i": 3567,
-   "msgid": "   [%s's slot if they board]",
-   "translation": "   [%sが搭乗した場合の席]"
-  },
-  {
-   "i": 3575,
-   "msgid": "ストーリーはホスト専用。\nStory missions are host only for now: the lobby owner flies them.",
-   "translation": "ストーリーはホスト専用。\nストーリー任務は今のところホスト専用：ロビーのオーナーが飛ぶ。"
-  },
-  {
-   "i": 3579,
-   "msgid": "単独出撃は禁止。僚機を選べ。\nYou can't fly alone: pick at least one wingman in the WING.",
-   "translation": "単独出撃は禁止。僚機を選べ。\n単独では出撃できない：WING で僚機を少なくとも 1 機選ぶこと。"
-  },
-  {
-   "i": 3581,
-   "msgid": "SORTIE PILOTS ONLY",
-   "translation": "出撃パイロット専用"
-  },
-  {
-   "i": 3582,
-   "msgid": "CAMPAIGN ONLY",
-   "translation": "キャンペーン専用"
-  },
-  {
-   "i": 3592,
-   "msgid": "PROLOGUE: you are Cadet Yuma Kirishima, Hotaru-4. You've finished it: fly any part again.\nKurenai's simulator is always open. The sorties are for your own pilots: SORTIES on the main menu.",
-   "translation": "プロローグ：あなたは Hotaru-4、候補生 Yuma Kirishima。クリア済み：どの部分でも再飛行できる。\nKurenai のシミュレーターはいつでも開いている。出撃は自分のパイロット用：メインメニューの出撃から。"
-  },
-  {
-   "i": 3593,
-   "msgid": "PROLOGUE: you are Cadet Yuma Kirishima, Hotaru-4. Fly the prologue in order.\nKurenai's simulator is always open. The sorties are for your own pilots: SORTIES on the main menu.",
-   "translation": "プロローグ：あなたは Hotaru-4、候補生 Yuma Kirishima。プロローグを順番に飛ぼう。\nKurenai のシミュレーターはいつでも開いている。出撃は自分のパイロット用：メインメニューの出撃から。"
-  },
-  {
-   "i": 3597,
-   "msgid": "SORTIES  (repeatable operations)",
-   "translation": "出撃  （繰り返し可能な作戦）"
-  },
-  {
-   "i": 3663,
-   "msgid": "REFUSED: %s",
-   "translation": "拒否：%s"
-  },
-  {
-   "i": 3674,
-   "msgid": "(none given)",
-   "translation": "（指定なし）"
-  },
-  {
-   "i": 3675,
-   "msgid": "give the mod a name",
-   "translation": "MOD に名前を付けてください"
-  },
-  {
-   "i": 3676,
-   "msgid": "couldn't make the folder %s",
-   "translation": "フォルダ %s を作成できなかった"
-  },
-  {
-   "i": 3678,
-   "msgid": "no folder mod \"%s\"",
-   "translation": "フォルダ MOD「%s」は存在しない"
-  },
-  {
-   "i": 3679,
-   "msgid": "can't write %s into a mod",
-   "translation": "%s を MOD に書き込めない"
-  },
-  {
-   "i": 3680,
-   "msgid": "couldn't write %s",
-   "translation": "%s を書き込めなかった"
-  },
-  {
-   "i": 3682,
-   "msgid": "its folder couldn't be zipped",
-   "translation": "フォルダを zip にできなかった"
-  },
-  {
-   "i": 3683,
-   "msgid": "not a readable zip",
-   "translation": "読み取れる zip ではない"
-  },
-  {
-   "i": 3684,
-   "msgid": "a file outside the game's folder: %s",
-   "translation": "ゲームのフォルダ外のファイル：%s"
-  },
-  {
-   "i": 3685,
-   "msgid": "it carries code (%s): mods may only hold assets and data",
-   "translation": "コード（%s）が含まれている：MOD に置けるのはアセットとデータのみ"
-  },
-  {
-   "i": 3686,
-   "msgid": "it carries engine settings (%s)",
-   "translation": "エンジン設定（%s）が含まれている"
-  },
-  {
-   "i": 3687,
-   "msgid": "couldn't check the compressed resource %s",
-   "translation": "圧縮リソース %s を確認できませんでした"
-  },
-  {
-   "i": 3688,
-   "msgid": "a script inside %s: mods may only hold assets and data",
-   "translation": "%s 内のスクリプト：MOD に含められるのはアセットとデータのみです"
-  },
-  {
-   "i": 3689,
-   "msgid": "%s points outside the game (user://)",
-   "translation": "%s がゲーム外を指しています（user://）"
-  },
-  {
-   "i": 3690,
-   "msgid": "couldn't read the resource %s",
-   "translation": "リソース %s を読み込めませんでした"
-  },
-  {
-   "i": 3691,
-   "msgid": "%s points outside the game (%s)",
-   "translation": "%s がゲーム外を指しています（%s）"
-  },
-  {
-   "i": 3695,
-   "msgid": "%s uses a script that isn't the game's (%s)",
-   "translation": "%s はゲームのものではないスクリプトを使用しています（%s）"
-  },
-  {
-   "i": 3708,
-   "msgid": "LOADED (off from the next launch)",
-   "translation": "読み込み済み（次回起動時から無効）"
-  },
-  {
-   "i": 3715,
-   "msgid": "too big",
-   "translation": "サイズが大きすぎます"
-  },
-  {
-   "i": 3728,
-   "msgid": "not a readable %s",
-   "translation": "読み込み可能な %s ではありません"
-  },
-  {
-   "i": 3729,
-   "msgid": "under a second long",
-   "translation": "長さが 1 秒未満です"
-  },
-  {
-   "i": 3842,
-   "msgid": "%s: move   %s: aim",
-   "translation": "%s：移動   %s：照準"
-  },
-  {
-   "i": 3856,
-   "msgid": "COLOUR 4",
-   "translation": "カラー4"
-  },
-  {
-   "i": 3857,
-   "msgid": "COLOUR 5",
-   "translation": "カラー5"
-  },
-  {
-   "i": 3858,
-   "msgid": "COLOUR 6",
-   "translation": "カラー6"
-  },
-  {
-   "i": 3859,
-   "msgid": "COLOUR 7",
-   "translation": "カラー7"
-  },
-  {
-   "i": 3860,
-   "msgid": "COLOUR 8",
-   "translation": "カラー8"
-  },
-  {
-   "i": 3862,
-   "msgid": "PLATE",
-   "translation": "プレート"
-  },
-  {
-   "i": 3863,
-   "msgid": "WHOLE PART",
-   "translation": "パーツ全体"
-  },
-  {
-   "i": 3864,
-   "msgid": "PAINT GOES ON THE TSF, NOT ITS WEAPONS OR HANDS",
-   "translation": "塗装できるのは TSF 本体のみ。武器と手には塗れません"
-  },
-  {
-   "i": 3865,
-   "msgid": "LIGHTS AND INTAKES DON'T TAKE PAINT",
-   "translation": "ライトと吸気口には塗装できません"
-  },
-  {
-   "i": 3866,
-   "msgid": "%d PAINTED AREAS AT MOST ON ONE TSF",
-   "translation": "1 機の TSF の塗装範囲は最大 %d か所"
-  },
-  {
-   "i": 3867,
-   "msgid": "%d PALETTES AT MOST: DELETE ONE FIRST",
-   "translation": "パレットは最大 %d 個：先に 1 つ削除してください"
-  },
-  {
-   "i": 3868,
-   "msgid": "This TSF can't be painted by part.",
-   "translation": "この TSF はパーツ単位で塗装できません。"
-  },
-  {
-   "i": 3869,
-   "msgid": "PALETTE",
-   "translation": "パレット"
-  },
-  {
-   "i": 3870,
-   "msgid": "MY PALETTES",
-   "translation": "マイパレット"
-  },
-  {
-   "i": 3871,
-   "msgid": "name this palette",
-   "translation": "このパレットに名前を付ける"
-  },
-  {
-   "i": 3872,
-   "msgid": "BRUSH",
-   "translation": "ブラシ"
-  },
-  {
-   "i": 3873,
-   "msgid": "Click the TSF to paint what's lit up. Right click picks up the colour under the pointer.",
-   "translation": "TSF をクリックすると、ハイライトされた部分を塗装します。右クリックでポインター下の色を取得します。"
-  },
-  {
-   "i": 3874,
-   "msgid": "Change a colour on the left and everything painted with it changes too. Each TSF keeps its own paint.",
-   "translation": "左側で色を変更すると、その色で塗装した部分もすべて変わります。塗装は TSF ごとに保存されます。"
-  },
-  {
-   "i": 3875,
-   "msgid": "Delete this palette",
-   "translation": "このパレットを削除"
-  },
-  {
-   "i": 3876,
-   "msgid": "BOTH SIDES  [M]",
-   "translation": "両側  [M]"
-  },
-  {
-   "i": 3877,
-   "msgid": "ERASER  [X]",
-   "translation": "消しゴム  [X]"
-  },
-  {
-   "i": 3878,
-   "msgid": "UNDO  [Z]",
-   "translation": "元に戻す  [Z]"
-  },
-  {
-   "i": 3879,
-   "msgid": "CLEAR ALL",
-   "translation": "すべて消去"
-  },
-  {
-   "i": 3880,
-   "msgid": "PAINTED AREAS  %d / %d",
-   "translation": "塗装範囲  %d / %d"
-  },
-  {
-   "i": 3881,
-   "msgid": "Pick a colour, then click a part of the TSF",
-   "translation": "色を選び、TSF のパーツをクリック"
-  },
-  {
-   "i": 3882,
-   "msgid": "ERASER",
-   "translation": "消しゴム"
-  },
-  {
-   "i": 3883,
-   "msgid": "CLICK  paint      RIGHT CLICK  pick up a colour      DRAG  turn the TSF      WHEEL  zoom      1 - 8  colour      Q / E  tabs      ESC  done",
-   "translation": "クリック  塗装      右クリック  色を取得      ドラッグ  TSF を回転      ホイール  ズーム      1 - 8  色      Q / E  タブ      ESC  完了"
-  },
-  {
-   "i": 3913,
-   "msgid": "RETURN TO LOBBY on the pause menu, dead, the sortie flown on",
-   "translation": "ポーズメニュー、戦死、出撃完了のいずれかでロビーへ戻る"
-  },
-  {
-   "i": 3922,
-   "msgid": "ABANDON SORTIE on the pause menu",
-   "translation": "ポーズメニューで出撃を中止"
-  },
-  {
-   "i": 3923,
-   "msgid": "QUIT TO DESKTOP on the pause menu: the record first",
-   "translation": "ポーズメニューの「デスクトップへ戻る」：記録が先に保存される"
-  },
-  {
-   "i": 3924,
-   "msgid": "closing the game (QUIT TO DESKTOP on the pause menu)",
-   "translation": "ゲームを終了する（ポーズメニューの「デスクトップへ戻る」）"
-  },
-  {
-   "i": 3968,
-   "msgid": "That's the story so far. More of it comes in a later update. The MISSION BOARD in the ready room has the sorties, and Captain Kurenai's simulator is open.",
-   "translation": "これがここまでの物語だ。続きは今後のアップデートで追加される。待機室の作戦板に出撃任務があり、Kurenai 大尉のシミュレーターも使える。"
-  },
-  {
-   "i": 3969,
-   "msgid": "FLY ANOTHER PILOT",
-   "translation": "別のパイロットで飛ぶ"
-  },
-  {
-   "i": 3970,
-   "msgid": "YOUR PILOTS  /  衛士",
-   "translation": "自分のパイロット  /  衛士"
-  },
-  {
-   "i": 3971,
-   "msgid": "\"%s\"   %s   %s, %d sorties",
-   "translation": "\"%s\"   %s   %s、%d 出撃"
-  },
-  {
-   "i": 4023,
-   "msgid": "// PILOTS",
-   "translation": "// パイロット"
-  },
-  {
-   "i": 4024,
-   "msgid": "They fly the offline sorties and multiplayer, each with their own record, room and TSF. Clothing and cards are shared by all of them. The campaign has a character of its own.",
-   "translation": "オフラインの出撃とマルチプレイを飛ぶのは彼らで、記録・部屋・TSF はそれぞれ専用だ。衣装とカードは全員で共有する。キャンペーンには専用のキャラクターがいる。"
-  },
-  {
-   "i": 4025,
-   "msgid": "CALLSIGN: the one they go by everywhere, from the whole list or typed.",
-   "translation": "コールサイン：あらゆる場面で使われる名前。一覧から選ぶか、自分で入力する。"
-  },
-  {
-   "i": 4026,
-   "msgid": "RETIRE: they leave the service for good. Their slot and room are free again.",
-   "translation": "退役：除隊は恒久的。スロットと部屋が再び空く。"
-  },
-  {
-   "i": 4027,
-   "msgid": "FLY THIS PILOT: the one you walk the base with, offline and in multiplayer.",
-   "translation": "このパイロットで飛ぶ：オフラインでもマルチプレイでも、基地を共に歩くパイロット。"
-  },
-  {
-   "i": 4028,
-   "msgid": "NEW PILOT: to the base, to sign one up.",
-   "translation": "新規パイロット：基地へ行き、新たに登録する。"
-  },
-  {
-   "i": 4029,
-   "msgid": "SLOT %d   FLYING",
-   "translation": "スロット %d   搭乗中"
-  },
-  {
-   "i": 4030,
-   "msgid": "SLOT %d",
-   "translation": "スロット %d"
-  },
-  {
-   "i": 4031,
-   "msgid": "%d sorties   %d kills",
-   "translation": "%d 出撃   %d 撃破数"
-  },
-  {
-   "i": 4032,
-   "msgid": "NEW PILOT",
-   "translation": "新規パイロット"
-  },
-  {
-   "i": 4033,
-   "msgid": "FLY THIS PILOT",
-   "translation": "このパイロットで飛ぶ"
-  },
-  {
-   "i": 4034,
-   "msgid": "PRESS AGAIN: RETIRE",
-   "translation": "もう一度押すと退役"
-  },
-  {
-   "i": 4035,
-   "msgid": "RETIRE",
-   "translation": "退役"
-  },
-  {
-   "i": 4036,
-   "msgid": "%s has left the service.",
-   "translation": "%s は退役した。"
-  },
-  {
-   "i": 4037,
-   "msgid": "%s couldn't be retired: their file couldn't be moved.",
-   "translation": "%s を退役させられなかった：ファイルを移動できなかった。"
-  },
-  {
-   "i": 4038,
-   "msgid": "// CALLSIGN: %s",
-   "translation": "// コールサイン：%s"
-  },
-  {
-   "i": 4039,
-   "msgid": "Any callsign from the list (the wing's voices say it on the radio), or type your own (text only: the radio calls you by your slot). Online, the host turns away one another pilot there already holds.",
-   "translation": "一覧からコールサインを選ぶ（編隊の音声が無線で呼ぶ）、または自分で入力する（文字のみ：無線ではスロットで呼ばれる）。オンラインでは、他のパイロットが既に使っているコールサインはホストが拒否する。"
-  },
-  {
-   "i": 4151,
-   "msgid": "%s left the table",
-   "translation": "%s がテーブルを離れた"
-  },
-  {
-   "i": 4161,
-   "msgid": "%s left the lobby",
-   "translation": "%s がロビーを離れた"
-  },
-  {
-   "i": 4165,
-   "msgid": "%s left the lounge",
-   "translation": "%s がラウンジを離れた"
-  },
-  {
-   "i": 4173,
-   "msgid": "no ball hit",
-   "translation": "ボール未接触"
-  },
-  {
-   "i": 4174,
-   "msgid": "the 8 first on an open table",
-   "translation": "オープンテーブルで 8 番を先に"
-  },
-  {
-   "i": 4175,
-   "msgid": "not the 8 first",
-   "translation": "先に 8 番を当てず"
-  },
-  {
-   "i": 4176,
-   "msgid": "the wrong ball first",
-   "translation": "先に誤った球を当てた"
-  },
-  {
-   "i": 4177,
-   "msgid": "the 8 first",
-   "translation": "先に 8 番"
-  },
-  {
-   "i": 4178,
-   "msgid": "potted the 8",
-   "translation": "8 番を落とした"
-  },
-  {
-   "i": 4179,
-   "msgid": "the 8 on a foul (%s)",
-   "translation": "ファウルで 8 番（%s）"
-  },
-  {
-   "i": 4180,
-   "msgid": "the 8 potted early",
-   "translation": "8 番を早々に落とした"
-  },
-  {
-   "i": 4181,
-   "msgid": "the shot limit (fewer balls left)",
-   "translation": "ショット数上限（残り球が少ない）"
-  },
-  {
-   "i": 4189,
-   "msgid": "  (behind the line for the break)",
-   "translation": "  （ブレイクはラインの後方から）"
-  },
-  {
-   "i": 4323,
-   "msgid": "not on DIRECTX 12",
-   "translation": "DIRECTX 12 を使用していない"
-  },
-  {
-   "i": 4324,
-   "msgid": "an AMD card (AMD's Vulkan driver crashed mission loads)",
-   "translation": "AMD のカード（AMD の Vulkan ドライバが任務のロードでクラッシュする）"
-  },
-  {
-   "i": 4325,
-   "msgid": "the player picked DIRECTX 12 in SETTINGS",
-   "translation": "プレイヤーが設定で DIRECTX 12 を選んだ"
-  },
-  {
-   "i": 4431,
-   "msgid": "LIVERY",
-   "translation": "カラーリング"
-  },
-  {
-   "i": 4461,
-   "msgid": "lobby password",
-   "translation": "ロビーパスワード"
-  },
-  {
-   "i": 4476,
-   "msgid": "name not found",
-   "translation": "名前が見つからない"
-  },
-  {
-   "i": 4477,
-   "msgid": "no answer",
-   "translation": "応答なし"
-  },
-  {
-   "i": 4480,
-   "msgid": "PLAYERS ONLY",
-   "translation": "プレイヤーのみ"
-  },
-  {
-   "i": 4481,
-   "msgid": "Permadeath: a pilot who dies in a mission is gone.",
-   "translation": "永久死亡：任務で死亡したパイロットは帰還しない。"
-  },
-  {
-   "i": 4482,
-   "msgid": "Players who die in a mission are back alive at the base afterwards. Wingmates who die are gone.",
-   "translation": "任務で死亡したプレイヤーは、後で基地で生き返る。死亡した僚機は帰還しない。"
-  },
-  {
-   "i": 4483,
-   "msgid": "Wingmates who die in a mission are back alive at the base afterwards. Players who die are gone.",
-   "translation": "任務で死亡した僚機は、後で基地で生き返る。死亡したプレイヤーは帰還しない。"
-  },
-  {
-   "i": 4484,
-   "msgid": "Everyone who dies in a mission is back alive at the base afterwards.",
-   "translation": "任務で死亡した者は全員、後で基地で生き返る。"
-  },
-  {
-   "i": 4486,
-   "msgid": "on your network",
-   "translation": "あなたのネットワーク内"
-  },
-  {
-   "i": 4487,
-   "msgid": "address hidden",
-   "translation": "アドレス非公開"
-  },
-  {
-   "i": 4488,
-   "msgid": "on your network: can't be checked from here",
-   "translation": "あなたのネットワーク内：ここからは確認できない"
-  },
-  {
-   "i": 4490,
-   "msgid": "MODS DIFFER",
-   "translation": "MOD 不一致"
-  },
-  {
-   "i": 4492,
-   "msgid": "Your gun and shield mods aren't the same as the host's, so you can't join yet. Press JOIN to see which ones they have.",
-   "translation": "武器とシールドの MOD がホストと一致しないため、まだ参加できない。JOIN を押すとホストの MOD を確認できる。"
-  },
-  {
-   "i": 4609,
-   "msgid": "GROUND SKATE POSE",
-   "translation": "地上スケート姿勢"
-  },
-  {
-   "i": 4610,
-   "msgid": "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once.",
-   "translation": "ON：地面すれすれをブーストで進むと、TSF は低く広いスケート姿勢になる。OFF：元の姿勢。  即時適用される。"
-  },
-  {
-   "i": 4613,
-   "msgid": "HIT INTERFERENCE",
-   "translation": "被弾干渉"
-  },
-  {
-   "i": 4614,
-   "msgid": "LORE cockpit: the picture breaks up for a moment when your TSF is hit. VIEW ONLY: the HUD stays steady. OFF: none of it.  Applies at once.",
-   "translation": "LORE コックピット：TSF が被弾すると映像が一瞬乱れる。VIEW ONLY：HUD は安定したまま。OFF：どちらもなし。  即時適用される。"
-  },
-  {
-   "i": 4615,
-   "msgid": "SQUADMATE MARKERS",
-   "translation": "僚機マーカー"
-  },
-  {
-   "i": 4616,
-   "msgid": "SUBTLE: a small faint triangle over each of your flight, gone when you're close. BOLD: a bigger green one with the distance, always there, and they're green on the radar too.  Applies at once.",
-   "translation": "SUBTLE：小隊の各機の上に小さく薄い三角形。近づくと消える。BOLD：距離表示付きの大きめの緑の三角形が常に表示され、レーダー上でも緑になる。  即時適用される。"
-  },
-  {
-   "i": 4617,
-   "msgid": "BOLD",
-   "translation": "BOLD"
-  },
-  {
-   "i": 4618,
-   "msgid": "LORE COCKPIT SEAT",
-   "translation": "LORE コックピット座席"
-  },
-  {
-   "i": 4619,
-   "msgid": "LORE cockpit, with the sensor feed on. SHOWN: the seat, consoles and your pilot are half see-through. HIDDEN: none of them, just the world. With the feed off they're always there.  Applies at once.",
-   "translation": "LORE コックピットでセンサー映像をオンの状態。SHOWN：座席、コンソール、パイロットが半透明になる。HIDDEN：それらは消え、景色だけになる。映像がオフのときは常に表示される。  即時適用される。"
-  },
-  {
-   "i": 4620,
-   "msgid": "SHOWN",
-   "translation": "SHOWN"
-  },
-  {
-   "i": 4621,
-   "msgid": "DEATH SEQUENCES",
-   "translation": "死亡演出"
-  },
-  {
-   "i": 4622,
-   "msgid": "ON: your own death plays out in front of you. OFF: the picture just fades to static, then the mission info.  Applies at once.",
-   "translation": "ON：自分の死が目の前で展開される。OFF：画面が砂嵐にフェードし、任務情報へ切り替わる。  即時適用される。"
-  },
-  {
-   "i": 4626,
-   "msgid": "none plugged in",
-   "translation": "接続なし"
-  },
-  {
-   "i": 4689,
-   "msgid": "出撃の中止は編隊長のみ可能。\nOnly the sortie leader can cancel.",
-   "translation": "出撃の中止は編隊長のみ可能。\n出撃を中止できるのは編隊長のみ。"
-  },
-  {
-   "i": 4691,
-   "msgid": "ストーリーはホスト専用。\nStory missions are host only: you stay in the lobby for this one.",
-   "translation": "ストーリーはホスト専用。\nストーリー任務はホスト専用：この任務ではロビーに残ることになる。"
-  },
-  {
-   "i": 4692,
-   "msgid": "%s isn't seated in the briefing room: they'll stay at the base.",
-   "translation": "%s は作戦説明室にいないため、基地に残ることになる。"
-  },
-  {
-   "i": 4693,
-   "msgid": "%s aren't seated in the briefing room: they'll stay at the base.",
-   "translation": "%s は作戦説明室にいないため、基地に残ることになる。"
-  },
-  {
-   "i": 4695,
-   "msgid": "The wing is launching. Sit in the briefing room and press R to go with them.",
-   "translation": "編隊が出撃を開始する。作戦説明室に座って R を押すと同行できる。"
-  },
-  {
-   "i": 4931,
-   "msgid": "BRACED",
-   "translation": "踏ん張り"
-  },
-  {
-   "i": 4957,
-   "msgid": "SYSTEM VOICE ON   [B]",
-   "translation": "システム音声 ON   [B]"
-  },
-  {
-   "i": 4958,
-   "msgid": "SYSTEM VOICE OFF   [B]",
-   "translation": "システム音声 OFF   [B]"
-  },
-  {
-   "i": 5076,
-   "msgid": "5  off its pylon, two hands",
-   "translation": "5  両手でパイロンから外す"
-  },
-  {
-   "i": 5098,
-   "msgid": "%d targets left",
-   "translation": "残りの目標 %d"
-  },
-  {
-   "i": 5102,
-   "msgid": "%d left",
-   "translation": "残り %d"
-  },
-  {
-   "i": 5171,
-   "msgid": "%s: its base machine must be one of %s",
-   "translation": "%s：ベース機は %s のいずれかでなければならない"
-  },
-  {
-   "i": 5172,
-   "msgid": "its base machine %s isn't in this build: on the F-4",
-   "translation": "ベース機 %s はこのビルドに存在しない：F-4 に置き換え"
-  },
-  {
-   "i": 5174,
-   "msgid": "no file ",
-   "translation": "ファイルなし "
-  },
-  {
-   "i": 5177,
-   "msgid": "%d triangles: over the limit of %d",
-   "translation": "%d 個の三角形：上限 %d を超過"
-  },
-  {
-   "i": 5179,
-   "msgid": "its joints were found but no mesh hangs on one",
-   "translation": "関節は見つかったが、どの関節にもメッシュが付いていない"
-  },
-  {
-   "i": 5180,
-   "msgid": "%d triangles hang on no joint the game uses: left out",
-   "translation": "%d 個の三角形がゲームの使用するどの関節にも属していない：除外"
-  },
-  {
-   "i": 5181,
-   "msgid": "the upper arms",
-   "translation": "上腕"
-  },
-  {
-   "i": 5182,
-   "msgid": "the thighs",
-   "translation": "大腿"
-  },
-  {
-   "i": 5183,
-   "msgid": "the shins",
-   "translation": "下腿"
-  },
-  {
-   "i": 5354,
-   "msgid": "It takes you straight into a mission. Use that, not CAMPAIGN or SORTIES, which open the isometric base.",
-   "translation": "任務へ直接移動する。アイソメトリック基地を開く CAMPAIGN や SORTIES ではなく、こちらを使う。"
+   "i": 1486,
+   "msgid": "Twin Type 87",
+   "translation": "Type 87 双連"
   }
  ]
 }
