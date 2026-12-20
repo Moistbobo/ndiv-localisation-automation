@@ -2,974 +2,1094 @@
  "batch": "i03",
  "entries": [
   {
-   "i": 1427,
-   "msgid": "\nCPU process %.1f  physics %.1f ms   GPU %.1f ms   draws %d  objects %d",
-   "translation": "\nCPU 處理 %.1f  物理 %.1f ms   GPU %.1f ms   繪製 %d  物件 %d"
+   "i": 1935,
+   "msgid": "Operation unavailable.",
+   "translation": "作戰無法使用。"
   },
   {
-   "i": 1428,
-   "msgid": "\nGRAPHICS %s",
-   "translation": "\n圖形 %s"
+   "i": 1936,
+   "msgid": "This sortie cannot apply a timed hold.",
+   "translation": "此出擊無法套用限時固守。"
   },
   {
-   "i": 1429,
-   "msgid": "T+%d:%02d  %s\nFREE CAMERA  WASD move  E/Q up/down  mouse look  wheel zoom  Shift fast  F6 off",
-   "translation": "T+%d:%02d  %s\n自由鏡頭  WASD 移動  E/Q 升降  滑鼠 視角  滾輪 縮放  Shift 加速  F6 關閉"
+   "i": 1937,
+   "msgid": "An intact wall needs a hold time or NO END.",
+   "translation": "完整城牆需要設定固守時間或 NO END。"
   },
   {
-   "i": 1430,
-   "msgid": "front flights: far TSF LOD",
-   "translation": "前線小隊：遠距 TSF LOD"
+   "i": 1938,
+   "msgid": "This sortie requires Laser-class targets.",
+   "translation": "此出擊需要光線級目標。"
   },
   {
-   "i": 1431,
-   "msgid": "\"Hotaru Flight. Flight leader, First Lieutenant Ayane Tachibana: promoted posthumously to Captain.\"",
-   "translation": "「Hotaru 小隊。小隊長 Ayane Tachibana 中尉：追晉為上尉。」"
+   "i": 1939,
+   "msgid": "The operation could not be launched.",
+   "translation": "無法啟動作戰。"
   },
   {
-   "i": 1432,
-   "msgid": "\"The following seven cadets are promoted posthumously to Second Lieutenant.\"",
-   "translation": "「下列七名學員追晉為少尉。」"
+   "i": 1940,
+   "msgid": "FINAL APPROACH",
+   "translation": "最終進場"
   },
   {
-   "i": 1433,
-   "msgid": "\"Second Lieutenant Hinata Asakura.\"",
-   "translation": "「Hinata Asakura 少尉。」"
+   "i": 1941,
+   "msgid": "TACTICAL PAUSE    /    ",
+   "translation": "戰術暫停    /    "
   },
   {
-   "i": 1434,
-   "msgid": "\"Second Lieutenant Shun Ogata.\"",
-   "translation": "「Shun Ogata 少尉。」"
+   "i": 1942,
+   "msgid": "Click unit    •    Right click replaces route    •    Shift + right click withdraws    •    H hold    •    Middle drag to pan    •    Space resume",
+   "translation": "點選單位    •    右鍵變更路線    •    Shift + 右鍵撤退    •    H 固守    •    中鍵拖曳平移    •    Space 繼續"
   },
   {
-   "i": 1435,
-   "msgid": "\"Second Lieutenant Haruto Iwasaki.\"",
-   "translation": "「Haruto Iwasaki 少尉。」"
+   "i": 1943,
+   "msgid": "Unknown part of \"place\": %s",
+   "translation": "「place」的未知部分：%s"
   },
   {
-   "i": 1436,
-   "msgid": "\"Second Lieutenant Daichi Fujimura.\"",
-   "translation": "「Daichi Fujimura 少尉。」"
+   "i": 1944,
+   "msgid": "At most %d placed items",
+   "translation": "最多 %d 個放置物件"
   },
   {
-   "i": 1437,
-   "msgid": "\"Second Lieutenant Kaede Morishita.\"",
-   "translation": "「Kaede Morishita 少尉。」"
+   "i": 1945,
+   "msgid": "A placed item's name can't contain \":\" (%s)",
+   "translation": "放置物件的名稱不能包含「:」（%s）"
   },
   {
-   "i": 1438,
-   "msgid": "\"Second Lieutenant Rin Kurosawa.\"",
-   "translation": "「Rin Kurosawa 少尉。」"
+   "i": 1946,
+   "msgid": "No such item to change: %s",
+   "translation": "沒有可變更的物件：%s"
   },
   {
-   "i": 1439,
-   "msgid": "\"Second Lieutenant Yuma Kirishima.\"",
-   "translation": "「Yuma Kirishima 少尉。」"
+   "i": 1947,
+   "msgid": "\"%s\" is a share of the herd, 0 to %.1f",
+   "translation": "「%s」是獸群的比例，範圍 0 到 %.1f"
   },
   {
-   "i": 1440,
-   "msgid": "\"They were given their orders. They held their ground, and not one of them fell back.\"",
-   "translation": "「他們接獲命令。他們堅守陣地，無一人後退。」"
+   "i": 1948,
+   "msgid": "the Grappler-, Warrior- and Destroyer-class shares add up to more than the herd",
+   "translation": "突擊級、戰士級與要擊級的佔比合計超過獸群總數"
   },
   {
-   "i": 1441,
-   "msgid": "\"They paid for that duty with their lives.\"",
-   "translation": "「他們為履行職責，付出了生命。」"
+   "i": 1949,
+   "msgid": "\"spread\" is %.1f to %.1f",
+   "translation": "「spread」的範圍是 %.1f 到 %.1f"
   },
   {
-   "i": 1442,
-   "msgid": "\"...In war, no death is in vain.\"",
-   "translation": "「……在戰爭中，沒有誰的死是徒勞的。」"
+   "i": 1950,
+   "msgid": "RUNNING OUT OF TIME",
+   "translation": "時間無多"
   },
   {
-   "i": 1443,
-   "msgid": "HOTARU-1",
-   "translation": "HOTARU-1"
+   "i": 1951,
+   "msgid": "RUNNING OUT OF TIME (II)",
+   "translation": "時間無多（II）"
   },
   {
-   "i": 1444,
-   "msgid": "CAPT. AYANE TACHIBANA",
-   "translation": "AYANE TACHIBANA 上尉"
+   "i": 1952,
+   "msgid": "LAST STAND",
+   "translation": "背水一戰"
   },
   {
-   "i": 1445,
-   "msgid": "HOTARU-2",
-   "translation": "HOTARU-2"
+   "i": 1953,
+   "msgid": "LAST STAND (II)",
+   "translation": "背水一戰（II）"
   },
   {
-   "i": 1446,
-   "msgid": "2LT. KAEDE MORISHITA",
-   "translation": "KAEDE MORISHITA 少尉"
+   "i": 1954,
+   "msgid": "BRASS AND STEEL",
+   "translation": "銅與鋼"
   },
   {
-   "i": 1447,
-   "msgid": "HOTARU-3",
-   "translation": "HOTARU-3"
+   "i": 1955,
+   "msgid": "BREAK THE HEAVENS",
+   "translation": "衝破蒼穹"
   },
   {
-   "i": 1448,
-   "msgid": "2LT. SHUN OGATA",
-   "translation": "SHUN OGATA 少尉"
+   "i": 1956,
+   "msgid": "WE'RE GOING UNDER",
+   "translation": "我們要沉了"
   },
   {
-   "i": 1449,
-   "msgid": "HOTARU-4",
-   "translation": "HOTARU-4"
+   "i": 1957,
+   "msgid": "DECISIVE FINAL HIT",
+   "translation": "決定性的一擊"
   },
   {
-   "i": 1450,
-   "msgid": "2LT. YUMA KIRISHIMA",
-   "translation": "YUMA KIRISHIMA 少尉"
+   "i": 1958,
+   "msgid": "THE CITY IS BREACHED",
+   "translation": "城市已破"
   },
   {
-   "i": 1451,
-   "msgid": "HOTARU-5",
-   "translation": "HOTARU-5"
+   "i": 1959,
+   "msgid": "BURN THE HORIZON",
+   "translation": "點燃地平線"
   },
   {
-   "i": 1452,
-   "msgid": "2LT. RIN KUROSAWA",
-   "translation": "RIN KUROSAWA 少尉"
+   "i": 1960,
+   "msgid": "THE SHORE IS BURNING",
+   "translation": "海岸正在燃燒"
   },
   {
-   "i": 1453,
-   "msgid": "HOTARU-6",
-   "translation": "HOTARU-6"
+   "i": 1961,
+   "msgid": "LANDFALL",
+   "translation": "登陸"
   },
   {
-   "i": 1454,
-   "msgid": "2LT. HARUTO IWASAKI",
-   "translation": "HARUTO IWASAKI 少尉"
+   "i": 1962,
+   "msgid": "DREAD",
+   "translation": "恐懼"
   },
   {
-   "i": 1455,
-   "msgid": "HOTARU-7",
-   "translation": "HOTARU-7"
+   "i": 1963,
+   "msgid": "SIEGE PULSE",
+   "translation": "圍城脈衝"
   },
   {
-   "i": 1456,
-   "msgid": "2LT. DAICHI FUJIMURA",
-   "translation": "DAICHI FUJIMURA 少尉"
+   "i": 1964,
+   "msgid": "RESCUE",
+   "translation": "救援"
   },
   {
-   "i": 1457,
-   "msgid": "HOTARU-8",
-   "translation": "HOTARU-8"
+   "i": 1965,
+   "msgid": "RESCUE (II)",
+   "translation": "救援（II）"
   },
   {
-   "i": 1458,
-   "msgid": "2LT. HINATA ASAKURA",
-   "translation": "HINATA ASAKURA 少尉"
+   "i": 1966,
+   "msgid": "LE POIDS DU SILENCE",
+   "translation": "沉默的重量"
   },
   {
-   "i": 1459,
-   "msgid": "HOTARU FLIGHT   ホタル小隊",
-   "translation": "HOTARU 小隊   ホタル小隊"
+   "i": 1968,
+   "msgid": "BATTLE I",
+   "translation": "戰鬥 I"
   },
   {
-   "i": 1460,
-   "msgid": "THE KAMIYAMA DEPOT AND THE NISHI-SAWA, KITAYAMA VALLEY",
-   "translation": "Kamiyama 倉庫與 Nishi-Sawa，Kitayama 山谷"
+   "i": 1969,
+   "msgid": "BATTLE II",
+   "translation": "戰鬥 II"
   },
   {
-   "i": 1461,
-   "msgid": "KILLED IN ACTION - PROMOTED POSTHUMOUSLY",
-   "translation": "陣亡——追晉"
+   "i": 1970,
+   "msgid": "BATTLE III",
+   "translation": "戰鬥 III"
   },
   {
-   "i": 1462,
-   "msgid": "NEVER DIE IN VAIN",
-   "translation": "NEVER DIE IN VAIN"
+   "i": 1971,
+   "msgid": "PHRYGIAN ASSAULT",
+   "translation": "弗里吉亞攻勢"
   },
   {
-   "i": 1463,
-   "msgid": "drill/Attention",
-   "translation": "drill/Attention"
+   "i": 1972,
+   "msgid": "At most %d events",
+   "translation": "最多 %d 個事件"
   },
   {
-   "i": 1464,
-   "msgid": "drill/Salute",
-   "translation": "drill/Salute"
+   "i": 1973,
+   "msgid": "Every event needs an id",
+   "translation": "每個事件都需要 id"
   },
   {
-   "i": 1465,
-   "msgid": "POTATO",
-   "translation": "馬鈴薯"
+   "i": 1974,
+   "msgid": "Two events called %s",
+   "translation": "有兩個事件名為 %s"
   },
   {
-   "i": 1466,
-   "msgid": "for very weak PCs (integrated graphics, old CPUs): ~480x270, the least of everything, the CPU's visual work cut furthest; the same fight",
-   "translation": "適用於效能極弱的電腦（內顯、舊款 CPU）：約 480x270，所有效果降到最低，CPU 的畫面運算砍到最省；戰鬥內容完全相同"
+   "i": 1975,
+   "msgid": "%s: no BETA group %s",
+   "translation": "%s：找不到 BETA 群組 %s"
   },
   {
-   "i": 1467,
-   "msgid": "LOW",
-   "translation": "低"
+   "i": 1976,
+   "msgid": "Cannot open the mission file.",
+   "translation": "無法開啟任務檔案。"
   },
   {
-   "i": 1468,
-   "msgid": "for weaker PCs and older laptops: 640x360, less of everything, the lightest CPU effects",
-   "translation": "適用於效能較弱的電腦與舊筆電：640x360，各項效果減少，CPU 特效最輕量"
+   "i": 1977,
+   "msgid": "Mission files must be under 1 MiB.",
+   "translation": "任務檔案必須小於 1 MiB。"
   },
   {
-   "i": 1469,
-   "msgid": "RETRO",
-   "translation": "復古"
+   "i": 1978,
+   "msgid": "Maximum size is 1 MiB.",
+   "translation": "大小上限為 1 MiB。"
   },
   {
-   "i": 1470,
-   "msgid": "SHARP",
-   "translation": "銳利"
+   "i": 1979,
+   "msgid": "Line %d • %s",
+   "translation": "第 %d 行 • %s"
   },
   {
-   "i": 1471,
-   "msgid": "2/3 res, MSAA 2x + SMAA, more detail at range",
-   "translation": "2/3 解析度，MSAA 2x + SMAA，遠距細節更多"
+   "i": 1980,
+   "msgid": "Expected a mission object.",
+   "translation": "應為任務物件。"
   },
   {
-   "i": 1472,
-   "msgid": "NATIVE",
-   "translation": "原生"
+   "i": 1981,
+   "msgid": "Expected a single mission package.",
+   "translation": "應為單一任務套件。"
   },
   {
-   "i": 1473,
-   "msgid": "full res, MSAA 4x, the most detail (close-up animation the furthest out)",
-   "translation": "完整解析度，MSAA 4x，細節最多（特寫動畫的顯示距離最遠）"
+   "i": 1982,
+   "msgid": "Packaged plan exceeds 1 MiB.",
+   "translation": "封裝後的計畫超過 1 MiB。"
   },
   {
-   "i": 1474,
-   "msgid": "RENDER RESOLUTION",
-   "translation": "渲染解析度"
+   "i": 1983,
+   "msgid": "Repeated key '%s'.",
+   "translation": "重複的鍵「%s」。"
   },
   {
-   "i": 1475,
-   "msgid": "The world view's resolution: the biggest GPU cost. The pixel modes keep the hard-pixel retro look. FSR 2 QUALITY: drawn at 2/3 and rebuilt to the window's size over several frames: steady thin lines, does its own anti-aliasing (ANTI-ALIASING set aside), but trails and grain on moving BETA and no faster than FULL WINDOW here (the upscale costs about what it saves). FSR 1: drawn at 2/3 and sharpened up to the window: SHARP's cost, crisper, edges a little harder.",
-   "translation": "世界畫面的解析度：GPU 負擔最大的一項。像素模式保留硬像素的復古外觀。FSR 2 QUALITY：以 2/3 繪製，再花數個影格還原成視窗大小：細線穩定，自帶反鋸齒（ANTI-ALIASING 設定不生效），但移動中的 BETA 會有拖影與顆粒，速度在這台機器上不會比 FULL WINDOW 快（放大還原的成本大約抵掉省下的部分）。FSR 1：以 2/3 繪製並銳化到視窗大小：成本與 SHARP 相同，更清晰，邊緣稍硬。"
+   "i": 1984,
+   "msgid": " must be an object.",
+   "translation": " 必須為物件。"
   },
   {
-   "i": 1476,
-   "msgid": "~480x270 PIXELS",
-   "translation": "~480x270 像素"
+   "i": 1985,
+   "msgid": "Choose a supported surface map and ndiv.plan.1 plan.",
+   "translation": "選擇支援的地面地圖與 ndiv.plan.1 計畫。"
   },
   {
-   "i": 1477,
-   "msgid": "640x360 PIXELS",
-   "translation": "640x360 像素"
+   "i": 1986,
+   "msgid": "Keep the briefing to 500 characters.",
+   "translation": "簡報不得超過 500 字元。"
   },
   {
-   "i": 1478,
-   "msgid": "854x480 PIXELS",
-   "translation": "854x480 像素"
+   "i": 1987,
+   "msgid": "Give the mission a title of 1–100 characters.",
+   "translation": "任務標題長度須為 1–100 字元。"
   },
   {
-   "i": 1479,
-   "msgid": "2/3 WINDOW",
-   "translation": "2/3 視窗"
+   "i": 1988,
+   "msgid": "Seed must be an integer from 0 to 2147483647.",
+   "translation": "種子必須是 0 到 2147483647 之間的整數。"
   },
   {
-   "i": 1480,
-   "msgid": "FULL WINDOW",
-   "translation": "完整視窗"
+   "i": 1989,
+   "msgid": "Choose ground or orbital insertion.",
+   "translation": "選擇地面或軌道投送。"
   },
   {
-   "i": 1481,
-   "msgid": "FSR 1 (2/3, SHARPENED)",
-   "translation": "FSR 1（2/3，銳化）"
+   "i": 1990,
+   "msgid": "Orbital insertion requires Ashfall.",
+   "translation": "軌道投送需要 Ashfall。"
   },
   {
-   "i": 1482,
-   "msgid": "FSR 2 QUALITY (2/3)",
-   "translation": "FSR 2 QUALITY（2/3）"
+   "i": 1991,
+   "msgid": "Start in spectator view with a takeover list.",
+   "translation": "以觀戰視角開始並提供接管清單。"
   },
   {
-   "i": 1483,
-   "msgid": "ANTI-ALIASING",
-   "translation": "反鋸齒"
+   "i": 1992,
+   "msgid": "Provide at least one group and an objectives list.",
+   "translation": "至少提供一個群組與目標清單。"
   },
   {
-   "i": 1484,
-   "msgid": "Smooths jagged edges. MSAA costs GPU (4x the most) and only smooths the edges of shapes; FXAA is nearly free but softer; SMAA is nearly free and sharper than FXAA; MSAA 2X + SMAA (SHARP's): MSAA on the shapes' edges, SMAA on what it misses (wires, thin rails), at next to no extra cost. TAA blends over several frames: steady when still, but soft, and the BETA smear when they or you move fast. The cockpit keeps MSAA 2x with SMAA and TAA.",
-   "translation": "平滑鋸齒邊緣。MSAA 耗用 GPU（4x 最凶），且只平滑形狀邊緣；FXAA 幾乎免費但較模糊；SMAA 幾乎免費且比 FXAA 銳利；MSAA 2X + SMAA（SHARP 的模式）：形狀邊緣用 MSAA，漏掉的部分（電線、細欄杆）用 SMAA，幾乎不增加額外成本。TAA 混合數個影格：靜止時穩定，但偏模糊，且 BETA 或你高速移動時會產生殘影。座艙一律保留 MSAA 2x 搭配 SMAA 與 TAA。"
+   "i": 1993,
+   "msgid": "Group IDs use lower-case letters, digits and underscores.",
+   "translation": "群組 ID 只能使用小寫字母、數字與底線。"
   },
   {
-   "i": 1485,
-   "msgid": "FXAA",
-   "translation": "FXAA"
+   "i": 1994,
+   "msgid": " has an unknown unit or starting point.",
+   "translation": " 含有未知的單位或起始點。"
   },
   {
-   "i": 1486,
-   "msgid": "MSAA 2X",
-   "translation": "MSAA 2X"
+   "i": 1995,
+   "msgid": "This build lacks the ",
+   "translation": "此版本缺少 "
   },
   {
-   "i": 1487,
-   "msgid": "MSAA 4X",
-   "translation": "MSAA 4X"
+   "i": 1996,
+   "msgid": " has an invalid arrival or heading.",
+   "translation": " 的抵達設定或航向無效。"
   },
   {
-   "i": 1488,
-   "msgid": "SMAA",
-   "translation": "SMAA"
+   "i": 1997,
+   "msgid": " within 8 km.",
+   "translation": " 必須在 8 公里內。"
   },
   {
-   "i": 1489,
-   "msgid": "MSAA 2X + SMAA",
-   "translation": "MSAA 2X + SMAA"
+   "i": 1998,
+   "msgid": "All herd limits and reserved Laser-class slots must fit within the 10000 BETA pool.",
+   "translation": "所有獸群上限與預留的光線級名額，合計不得超過 10000 BETA 的總量。"
   },
   {
-   "i": 1490,
-   "msgid": "TAA",
-   "translation": "TAA"
+   "i": 1999,
+   "msgid": " needs an orders list.",
+   "translation": " 需要指令清單。"
   },
   {
-   "i": 1491,
-   "msgid": "SHADOWS",
-   "translation": "陰影"
+   "i": 2000,
+   "msgid": " is unsupported.",
+   "translation": " 不受支援。"
   },
   {
-   "i": 1492,
-   "msgid": "Sun shadows from the machines. Costs GPU and draw calls; OFF is the original look.",
-   "translation": "機體在陽光下投射的陰影。耗用 GPU 與繪製呼叫；OFF 為原始外觀。"
+   "i": 2001,
+   "msgid": " must be a final hold.",
+   "translation": " 必須是最終待命。"
   },
   {
-   "i": 1493,
-   "msgid": "LOW (150 M)",
-   "translation": "低（150 公尺）"
+   "i": 2002,
+   "msgid": " needs a duration in seconds.",
+   "translation": " 需要以秒為單位的持續時間。"
   },
   {
-   "i": 1494,
-   "msgid": "HIGH (500 M)",
-   "translation": "高（500 公尺）"
+   "i": 2003,
+   "msgid": " needs a valid destination and route.",
+   "translation": " 需要有效的目的地與路線。"
   },
   {
-   "i": 1495,
-   "msgid": "VIEW DISTANCE",
-   "translation": "視野距離"
+   "i": 2004,
+   "msgid": " contains an unknown waypoint.",
+   "translation": " 含有未知的航點。"
   },
   {
-   "i": 1496,
-   "msgid": "How far the world is drawn (distance fog hides the edge). Shorter saves GPU on big vistas; every BETA is still there.",
-   "translation": "世界繪製的距離（距離霧會遮住邊界）。調短可在開闊場景節省 GPU；所有 BETA 依然存在。"
+   "i": 2005,
+   "msgid": "Choose a supply drop point on the map and an interval of 60–86400 seconds.",
+   "translation": "在地圖上選擇補給空投點，間隔為 60–86400 秒。"
   },
   {
-   "i": 1497,
-   "msgid": "8 KM",
-   "translation": "8 公里"
+   "i": 2006,
+   "msgid": "Leave 80 m around the drop zone for incoming rockets.",
+   "translation": "空投區周圍保留 80 公尺，供來襲火箭使用。"
   },
   {
-   "i": 1498,
-   "msgid": "14 KM",
-   "translation": "14 公里"
+   "i": 2007,
+   "msgid": "Battlefield max alive must allow every group's starting count, including reserves, up to 10000.",
+   "translation": "戰場存活上限必須能容納每個群組的起始數量（含預備隊），最高 10000。"
   },
   {
-   "i": 1499,
-   "msgid": "24 KM",
-   "translation": "24 公里"
+   "i": 2008,
+   "msgid": "Takeover must list distinct F-4 or F-15 groups.",
+   "translation": "接管清單必須列出互不重複的 F-4 或 F-15 群組。"
   },
   {
-   "i": 1500,
-   "msgid": "MODEL DETAIL",
-   "translation": "模型細節"
+   "i": 2009,
+   "msgid": "Check objective IDs, protection type and group.",
+   "translation": "檢查目標 ID、保護類型與群組。"
   },
   {
-   "i": 1501,
-   "msgid": "How far TSFs and BETA keep their full meshes before simpler ones. Further costs GPU (triangles). SHORT up: the TSFs, their guns and shields lit per pixel (smooth, no triangles showing); STANDARD up: the army's vehicles and the props too. SHORTEST: lit per vertex, the cheapest.",
-   "translation": "TSF 與 BETA 維持完整網格的距離，超過後改用簡化網格。距離越遠越耗 GPU（三角形數量）。SHORT 以上：TSF 及其火砲、護盾採逐像素打光（平滑，看不出三角形）；STANDARD 以上：陸軍車輛與場景道具也比照。SHORTEST：逐頂點打光，最省。"
+   "i": 2010,
+   "msgid": " needs an allied group present at launch, a feasible minimum and a duration.",
+   "translation": " 需要一個開始時即存在的友軍群組、可達成的最低數量與持續時間。"
   },
   {
-   "i": 1502,
-   "msgid": "SHORTEST",
-   "translation": "最短"
+   "i": 2011,
+   "msgid": "%d groups selected   /   Ctrl + C copies, Ctrl + D duplicates",
+   "translation": "已選取 %d 個群組   /   Ctrl + C 複製，Ctrl + D 再製"
   },
   {
-   "i": 1503,
-   "msgid": "SHORT",
-   "translation": "短"
+   "i": 2012,
+   "msgid": "Place points inside the map boundary.",
+   "translation": "將點位放在地圖邊界內。"
   },
   {
-   "i": 1504,
-   "msgid": "STANDARD",
-   "translation": "標準"
+   "i": 2013,
+   "msgid": "SUPPLY   /   %d:%02d",
+   "translation": "補給   /   %d:%02d"
   },
   {
-   "i": 1505,
-   "msgid": "FAR",
-   "translation": "遠"
+   "i": 2014,
+   "msgid": "X  %d     Z  %d     Elev.  %d m",
+   "translation": "X  %d     Z  %d     高度  %d m"
   },
   {
-   "i": 1506,
-   "msgid": "FARTHEST",
-   "translation": "最遠"
+   "i": 2015,
+   "msgid": "    WATER",
+   "translation": "    水域"
   },
   {
-   "i": 1507,
-   "msgid": "SWARM ZOOM DETAIL",
-   "translation": "蟲群縮放細節"
+   "i": 2016,
+   "msgid": "    FOREST",
+   "translation": "    森林"
   },
   {
-   "i": 1508,
-   "msgid": "Extra BETA detail inside the optical zoom inset (Z): walking meshes far off. Costs GPU while zoomed.",
-   "translation": "光學縮放子畫面（Z）內額外的 BETA 細節：遠距離的行走網格。縮放時耗用 GPU。"
+   "i": 2017,
+   "msgid": "    FARMLAND",
+   "translation": "    農田"
   },
   {
-   "i": 1510,
-   "msgid": "BUILDING DETAIL",
-   "translation": "建築細節"
+   "i": 2018,
+   "msgid": "Sandbox",
+   "translation": "沙盒"
   },
   {
-   "i": 1511,
-   "msgid": "How far facades keep their windows, signs and wear. Costs GPU in towns.",
-   "translation": "建築外牆保留窗戶、招牌與磨損痕跡的距離。在城鎮中耗用 GPU。"
+   "i": 2019,
+   "msgid": "Laserjagd",
+   "translation": "Laserjagd"
   },
   {
-   "i": 1512,
-   "msgid": "SHORTEST (160 M)",
-   "translation": "最短（160 公尺）"
+   "i": 2020,
+   "msgid": "Defensive line",
+   "translation": "防線"
   },
   {
-   "i": 1513,
-   "msgid": "SHORT (260 M)",
-   "translation": "短（260 公尺）"
+   "i": 2021,
+   "msgid": "Fighting retreat",
+   "translation": "掩護撤退"
   },
   {
-   "i": 1514,
-   "msgid": "STANDARD (520 M)",
-   "translation": "標準（520 公尺）"
+   "i": 2022,
+   "msgid": "Hive assault",
+   "translation": "巢穴突擊"
   },
   {
-   "i": 1515,
-   "msgid": "FAR (900 M)",
-   "translation": "遠（900 公尺）"
+   "i": 2023,
+   "msgid": "Convoy escort",
+   "translation": "車隊護衛"
   },
   {
-   "i": 1516,
-   "msgid": "GORE & DEBRIS",
-   "translation": "血肉與殘骸"
+   "i": 2024,
+   "msgid": "Search and rescue",
+   "translation": "搜救"
   },
   {
-   "i": 1517,
-   "msgid": "Chunks, blood and ichor from kills and hits. Fewer: less GPU in big fights.",
-   "translation": "擊殺與命中時噴出的碎塊、血液與體液。數量越少：大規模戰鬥越省 GPU。"
+   "i": 2025,
+   "msgid": "Survival",
+   "translation": "生存"
   },
   {
-   "i": 1518,
-   "msgid": "LOWEST",
-   "translation": "最低"
+   "i": 2026,
+   "msgid": "Place any forces. The battle continues until you leave.",
+   "translation": "部署任意部隊。戰鬥會持續到你離開。"
   },
   {
-   "i": 1519,
-   "msgid": "MINIMAL",
-   "translation": "最少"
+   "i": 2027,
+   "msgid": "Eliminate the Laser-class in the marked herd. Keep at least one machine operational.",
+   "translation": "消滅標記獸群中的光線級。至少保留一台機體可作戰。"
   },
   {
-   "i": 1520,
-   "msgid": "REDUCED",
-   "translation": "減少"
+   "i": 2028,
+   "msgid": "Hold the line for three minutes. At half strength the reserve deploys.",
+   "translation": "守住防線三分鐘。兵力剩一半時預備隊會投入。"
   },
   {
-   "i": 1521,
-   "msgid": "FULL",
-   "translation": "完整"
+   "i": 2029,
+   "msgid": "Hold for 30 seconds, then withdraw. Get one tank through the exit.",
+   "translation": "堅守 30 秒後撤退。讓一輛戰車通過出口。"
   },
   {
-   "i": 1522,
-   "msgid": "PARTICLES",
-   "translation": "粒子"
+   "i": 2030,
+   "msgid": "Destroy the screen, then reach the marked perimeter with a surviving TSF.",
+   "translation": "摧毀掩護部隊，再以生還的 TSF 抵達標記外圍。"
   },
   {
-   "i": 1523,
-   "msgid": "Sparks, dirt, scraps, BETA dust, chaff glitter. Fewer: less overdraw. Chaff blocks beams the same.",
-   "translation": "火花、塵土、碎屑、BETA 粉塵、干擾箔閃光。數量越少：重疊繪製越少。干擾箔阻擋光束的效果不變。"
+   "i": 2031,
+   "msgid": "Get the convoy to the northern checkpoint. At least one vehicle must arrive.",
+   "translation": "讓車隊抵達北側檢查哨。至少一輛車輛必須到達。"
   },
   {
-   "i": 1524,
-   "msgid": "CROWD DENSITY",
-   "translation": "人群密度"
+   "i": 2032,
+   "msgid": "Reach the isolated section to release it. Cover its withdrawal to the rally point.",
+   "translation": "抵達被孤立的部隊使其脫困。掩護其撤往集結點。"
   },
   {
-   "i": 1525,
-   "msgid": "Civilian figures drawn in refugee missions (the same people, fewer figures). Applies next mission.",
-   "translation": "難民任務中繪製的平民數量（人物相同，只是數量較少）。下一項任務起生效。"
+   "i": 2033,
+   "msgid": "Survive repeated assaults for four minutes. Keep at least one TSF operational.",
+   "translation": "在連續攻勢中存活四分鐘。至少保留一台 TSF 可作戰。"
   },
   {
-   "i": 1526,
-   "msgid": "QUARTER",
-   "translation": "四分之一"
+   "i": 2034,
+   "msgid": "Cover Steel until the tanks reach the rally point.",
+   "translation": "掩護 Steel，直到戰車抵達集結點。"
   },
   {
-   "i": 1527,
-   "msgid": "HALF",
-   "translation": "一半"
+   "i": 2035,
+   "msgid": "Reach the perimeter.",
+   "translation": "抵達外圍。"
   },
   {
-   "i": 1528,
-   "msgid": "VEGETATION",
-   "translation": "植被"
+   "i": 2036,
+   "msgid": "Get the survivors to the rally point.",
+   "translation": "讓生還者抵達集結點。"
   },
   {
-   "i": 1529,
-   "msgid": "How far trees are drawn (and, with GROUND PAINTERLY, how far ahead its grass and bushes reach). Trees still stop rounds at any range. 1.4 KM (POTATO) also leaves out GROUND DETAIL's scatter and the GRASS (looks only).",
-   "translation": "樹木繪製的距離（若啟用 GROUND PAINTERLY，也是其草地與灌木延伸的距離）。無論距離多遠，樹木依然能阻擋彈藥。1.4 KM（POTATO）另外省略 GROUND DETAIL 的散佈物件與 GRASS（僅影響外觀）。"
+   "i": 2047,
+   "msgid": "%s    /    %s TO RETURN TO AI",
+   "translation": "%s    /    %s 返回 AI"
   },
   {
-   "i": 1530,
-   "msgid": "1.4 KM (NO SCATTER)",
-   "translation": "1.4 公里（無散佈）"
+   "i": 2048,
+   "msgid": "BETA %d alive   %d in swarm   %d active AI",
+   "translation": "BETA 存活 %d   蟲群 %d   活躍 AI %d"
   },
   {
-   "i": 1531,
-   "msgid": "2 KM",
-   "translation": "2 公里"
+   "i": 2049,
+   "msgid": "LASER  %d",
+   "translation": "光線級  %d"
   },
   {
-   "i": 1532,
-   "msgid": "2.6 KM",
-   "translation": "2.6 公里"
+   "i": 2050,
+   "msgid": "Protect %s   •   %02d:%02d left",
+   "translation": "保護 %s   •   剩餘 %02d:%02d"
   },
   {
-   "i": 1533,
-   "msgid": "3.5 KM",
-   "translation": "3.5 公里"
+   "i": 2051,
+   "msgid": "Further warnings hidden.",
+   "translation": "已隱藏其餘警告。"
   },
   {
-   "i": 1534,
-   "msgid": "COCKPIT SCREENS",
-   "translation": "座艙螢幕"
+   "i": 2052,
+   "msgid": "No placement or route warnings at the sampled points.",
+   "translation": "取樣點沒有部署或路線警告。"
   },
   {
-   "i": 1535,
-   "msgid": "The side and chin sensor screens' resolution and refresh: three extra views, GPU.",
-   "translation": "側面與下顎感測器螢幕的解析度與更新率：多出三個視圖，耗用 GPU。"
+   "i": 2053,
+   "msgid": "Select a group with a route.",
+   "translation": "選擇一個有路線的群組。"
   },
   {
-   "i": 1536,
-   "msgid": "LOWEST (10 HZ)",
-   "translation": "最低（10 HZ）"
+   "i": 2054,
+   "msgid": "No dry route found for movement leg %d. Try another crossing or move the endpoints.",
+   "translation": "移動路段 %d 找不到乾燥路線。試試其他過河點，或移動端點。"
   },
   {
-   "i": 1537,
-   "msgid": "LOW (20 HZ)",
-   "translation": "低（20 HZ）"
+   "i": 2055,
+   "msgid": "Draw a route on the map first.",
+   "translation": "先在地圖上畫出路線。"
   },
   {
-   "i": 1538,
-   "msgid": "MAX",
-   "translation": "最高"
+   "i": 2056,
+   "msgid": "Updated %d legs. Check the route and use Undo to revert.",
+   "translation": "已更新 %d 個路段。檢查路線，並用「復原」還原。"
   },
   {
-   "i": 1539,
-   "msgid": "SKY / WEATHER FX",
-   "translation": "天空／天氣特效"
+   "i": 2057,
+   "msgid": "%s: HOLD OUT",
+   "translation": "%s：堅守"
   },
   {
-   "i": 1540,
-   "msgid": "LOW: the original plain sky. MEDIUM: drifting clouds and their shadows, war smoke, a colour grade per weather, glow, rain on the screens, puddles, lightning, ash at the front. HIGH: more cloud layers, more ash. Small GPU cost.",
-   "translation": "低：原始的素淨天空。中：飄動的雲朵與雲影、戰場硝煙、依天氣變化的調色、輝光、螢幕上的雨滴、水窪、閃電、前線的落灰。高：更多雲層、更多落灰。GPU 負擔小。"
+   "i": 2058,
+   "msgid": "Not a game operation file (format %s)",
+   "translation": "不是遊戲作戰檔案（格式 %s）"
   },
   {
-   "i": 1541,
-   "msgid": "MEDIUM",
-   "translation": "中等"
+   "i": 2059,
+   "msgid": "No such mission in this version of the game: %s",
+   "translation": "此版本遊戲中沒有這項任務：%s"
   },
   {
-   "i": 1542,
-   "msgid": "With SKY / WEATHER FX MEDIUM or HIGH. HIGH: volumetric cumulus, lit toward the sun (bright tops, darker bases, a silver lining round the sun), drifting with the wind over their own shadows; a heavy lumpy deck in grey weather; high cirrus; the sun hidden by the clouds that cross it. GPU only (drawn at half resolution), no CPU. STANDARD: the painted sky as before.",
-   "translation": "需將 SKY / WEATHER FX 設為 MEDIUM 或 HIGH。HIGH：體積積雲，朝陽面受光（頂部明亮、底部較暗，太陽周圍有銀邊），隨風飄動並投下自身陰影；陰天時為厚重起伏的雲層；高空的捲雲；太陽會被飄過的雲遮住。僅耗用 GPU（以半解析度繪製），不耗 CPU。STANDARD：與先前相同的彩繪天空。"
+   "i": 2060,
+   "msgid": "Unknown field \"%s\"",
+   "translation": "未知欄位「%s」"
   },
   {
-   "i": 1543,
-   "msgid": "BETA CLARITY",
-   "translation": "BETA 清晰度"
+   "i": 2061,
+   "msgid": "the Laser-class",
+   "translation": "光線級"
   },
   {
-   "i": 1544,
-   "msgid": "Helps the BETA stand out from the ground and the air: darker living BETA, a soft contact shadow under the big ones (Grappler, Destroyer, Fort-class), under a grey sky a low sun direction behind the cloud (a lit and a shaded side) and a thinner ground haze, big cloud shadows drifting over the land (SKY / WEATHER FX MEDIUM or HIGH), darker smoother wet sand by the sea. No shadow maps; next to no cost. OFF: as before.",
-   "translation": "讓 BETA 更容易與地面和空氣區分：活體 BETA 顏色較深、大型個體（突擊級、要擊級、要塞級）下方有柔和接觸陰影、陰天時雲後有低角度太陽方向（分出受光面與背光面）且地面霧氣較淡、大片雲影飄過陸地（SKY / WEATHER FX 為 MEDIUM 或 HIGH）、海邊濕沙更深沉平滑。不使用陰影貼圖；幾乎沒有成本。OFF：與先前相同。"
+   "i": 2062,
+   "msgid": "the Fort-class",
+   "translation": "要塞級"
   },
   {
-   "i": 1545,
-   "msgid": "LIGHT SHAFTS",
-   "translation": "光柱"
+   "i": 2063,
+   "msgid": "Moving or removing the mission's own units needs a fixed seed",
+   "translation": "移動或移除任務自帶的單位需要固定種子。"
   },
   {
-   "i": 1546,
-   "msgid": "Under a grey sky, a few faint beams of light falling through breaks in the cloud onto the land and the sea, slanting with the sun and drifting with the clouds. Small GPU cost. OFF: none.",
-   "translation": "陰天時，幾道微弱光束穿過雲隙灑落陸地與海面，隨太陽角度傾斜並隨雲朵飄移。GPU 負擔小。OFF：無。"
+   "i": 2064,
+   "msgid": "Choose a hold time or no end, not both",
+   "translation": "堅守時間和無結束只能選一個。"
   },
   {
-   "i": 1547,
-   "msgid": "Screen-space ambient occlusion and bounce light (SSAO + SSIL): soft shade where things meet the ground and each other (under the machines, in the trenches, round the buildings), and a little of the lit ground's colour bounced back up onto them. GPU only, no CPU. OFF: as before.",
-   "translation": "螢幕空間環境光遮蔽與漫反射光（SSAO + SSIL）：物體與地面或彼此交接處的柔和陰影（機體下方、壕溝內、建築周圍），以及受光地面反彈回物體上的一點色彩。僅耗用 GPU，不耗 CPU。OFF：與先前相同。"
+   "i": 2065,
+   "msgid": "No end needs the scripted breach off",
+   "translation": "選擇無結束時，必須關閉腳本突破。"
   },
   {
-   "i": 1548,
-   "msgid": "VOLUMETRIC HAZE",
-   "translation": "體積霧"
+   "i": 2066,
+   "msgid": "Hold time must be %d to %d minutes",
+   "translation": "堅守時間必須為 %d 到 %d 分鐘"
   },
   {
-   "i": 1549,
-   "msgid": "A thin lit haze in the air near you: the sun glows through it, and muzzle flashes, blasts, flares and the laser kills light the dust and smoke around them (thicker at the front and in bad weather). GPU only, no CPU. OFF (every preset): the plain distance fog alone.",
-   "translation": "你附近空氣中一層薄薄的受光霧氣：陽光透過它發亮，砲口焰、爆炸、照明彈與雷射擊殺會照亮周圍的塵埃和煙霧（前線與惡劣天氣時更濃）。僅耗用 GPU，不耗 CPU。OFF（所有預設）：只保留單純的距離霧。"
+   "i": 2067,
+   "msgid": "A set hold time needs the scripted breach off",
+   "translation": "設定堅守時間時必須關閉腳本突破"
   },
   {
-   "i": 1550,
-   "msgid": "HEAT HAZE",
-   "translation": "熱浪扭曲"
+   "i": 2068,
+   "msgid": "No weather called %s",
+   "translation": "沒有名為 %s 的天氣"
   },
   {
-   "i": 1551,
-   "msgid": "The air shimmering behind the jump units' plumes while they fire (every machine) and for a moment round a Laser-class's beam: a faint refraction of what's behind. GPU only, no CPU. OFF: none.",
-   "translation": "跳躍單元噴焰時（所有機體）其後方空氣的熱扭曲，以及光線級光束周圍短暫的折射：後方景物微微變形。僅耗用 GPU，不耗 CPU。OFF：無。"
+   "i": 2069,
+   "msgid": "Unknown change \"%s\"",
+   "translation": "未知的變更「%s」"
   },
   {
-   "i": 1552,
-   "msgid": "LIT GROUND",
-   "translation": "地面受光"
+   "i": 2070,
+   "msgid": "The waves' Grappler-, Warrior- and Destroyer-class shares add up to more than the wave",
+   "translation": "各波次的突擊級、戰士級與要擊級比例加總超過波次總量"
   },
   {
-   "i": 1553,
-   "msgid": "The painted ground drawn through the engine's lighting (GROUND PAINTERLY): CONTACT SHADING's soft shade reaches it round the machines' and the BETA's feet and under walls, blasts and muzzle flashes light it, and SHADOWS fall on it. Same colours. GPU only. OFF: the ground lit by its own shader, as before.",
-   "translation": "彩繪地面改由引擎光照渲染（GROUND PAINTERLY）：CONTACT SHADING 的柔和陰影會覆蓋到機體與 BETA 腳邊及牆垣下方，爆炸與砲口焰會照亮地面，SHADOWS 也會投射其上。色彩不變。僅耗用 GPU。OFF：與先前相同，地面由自身著色器打光。"
+   "i": 2071,
+   "msgid": "With the scripted breach off, choose a hold time or no end",
+   "translation": "關閉腳本突破後，選擇堅守時間或不設結束"
   },
   {
-   "i": 1554,
-   "msgid": "EFFECTS & ANIMATION (CPU)",
-   "translation": "特效與動畫（CPU）"
+   "i": 2072,
+   "msgid": "The title must be 1 to 60 characters",
+   "translation": "標題必須為 1 到 60 個字元"
   },
   {
-   "i": 1555,
-   "msgid": "The CPU spent on what you see and hear, never on what happens: how often and how far out the BETA's close-up animations (reaching, biting, idling, a herd's walk) are updated, how small a far TSF must be on screen before it's animated less often, and how many explosions, sounds and hull thumps play at once. LOW frees CPU in big fights on weaker PCs; POTATO goes further (the HUD's gauges and the radio box redrawn less often, the tank crews' idle motions, fewer BETA ground shadows, gore lying half as long). The fight itself (every BETA, hit and decision) is identical at every setting.",
-   "translation": "CPU 只花在你看到與聽到的部分，絕不影響實際戰況：BETA 特寫動畫（伸手、撕咬、待機、獸群行走）的更新頻率與距離、遠處 TSF 在螢幕上小到什麼程度後降低動畫更新頻率，以及同時播放的爆炸、音效與機體悶響數量。LOW 可在效能較弱的電腦上為大規模戰鬥騰出 CPU；POTATO 更進一步（HUD 儀表與無線電框更新更慢、戰車乘員待機動作減少、BETA 地面陰影減少、血跡殘留時間減半）。戰鬥本身（每個 BETA、每次命中與判斷）在所有設定下都完全相同。"
+   "i": 2073,
+   "msgid": "Hold %d min",
+   "translation": "堅守 %d 分鐘"
   },
   {
-   "i": 1556,
-   "msgid": "TSF ANIMATION RANGE (CPU)",
-   "translation": "TSF 動畫範圍（CPU）"
+   "i": 2074,
+   "msgid": "no Laser-class",
+   "translation": "無光線級"
   },
   {
-   "i": 1557,
-   "msgid": "How near another TSF must be before its limbs are animated every frame. NEAR: every frame inside about 60 m, then every 2nd, 3rd, 4th and 8th frame as it gets further off (a little steppy on machines in the middle distance): about a quarter less CPU spent animating TSFs, most in a fight with many of them. FAR: every frame out to about 170 m, smoother, more CPU. (Distances at 1440p; EFFECTS & ANIMATION scales them.) Looks only: the machines fly and fight the same. NATIVE sets FAR, the other presets NEAR.",
-   "translation": "其他 TSF 必須多近，其四肢才會每個影格都更新動畫。NEAR：約 60 公尺內每個影格更新，之後隨距離改為每 2、3、4、8 個影格更新（中距離的機體動作會略顯卡頓）：TSF 動畫約省下四分之一的 CPU，機體眾多的戰鬥中省得最多。FAR：約 170 公尺內都每個影格更新，更流暢，但更耗 CPU。（距離以 1440p 為準；EFFECTS & ANIMATION 會按比例調整。）僅影響外觀：機體的飛行與戰鬥完全相同。NATIVE 設為 FAR，其他預設為 NEAR。"
+   "i": 2075,
+   "msgid": "no Fort-class",
+   "translation": "無要塞級"
   },
   {
-   "i": 1558,
-   "msgid": "NEAR",
-   "translation": "近"
+   "i": 2076,
+   "msgid": "%s   /   %s   /   GRADE %s\n%s",
+   "translation": "%s   /   %s   /   評級 %s\n%s"
   },
   {
-   "i": 1559,
-   "msgid": "VSYNC",
-   "translation": "垂直同步"
+   "i": 2077,
+   "msgid": "As the game flies it",
+   "translation": "依遊戲實際飛行"
   },
   {
-   "i": 1560,
-   "msgid": "Locks to the monitor's refresh: no tearing, a little more input latency. ADAPTIVE: locked while the game keeps up, but a frame that runs a little long is shown at once (a brief tear) instead of waiting a whole refresh: no drops from 60 straight to 30-40.",
-   "translation": "鎖定螢幕更新率：畫面不撕裂，輸入延遲略增。ADAPTIVE：遊戲跟得上時鎖定，但偶爾超時的影格會立即顯示（短暫撕裂），不必等滿一次更新：不會從 60 直接掉到 30-40。"
+   "i": 2078,
+   "msgid": "Mixed herd",
+   "translation": "混合獸群"
   },
   {
-   "i": 1561,
-   "msgid": "ADAPTIVE",
-   "translation": "自適應"
+   "i": 2079,
+   "msgid": "Warriors and Tanks",
+   "translation": "戰士級與戰車級"
   },
   {
-   "i": 1562,
-   "msgid": "FPS CAP",
-   "translation": "FPS 上限"
+   "i": 2080,
+   "msgid": "Tank-class only",
+   "translation": "僅戰車級"
   },
   {
-   "i": 1563,
-   "msgid": "Highest frame rate. Lower saves power and heat; UNLIMITED for the least latency.",
-   "translation": "最高影格率。調低可省電並降低發熱；UNLIMITED 延遲最低。"
+   "i": 2081,
+   "msgid": " needs Endless BETA waves before it can ramp up.",
+   "translation": " 需要無盡 BETA 波次才能逐步增強。"
   },
   {
-   "i": 1564,
-   "msgid": "UNLIMITED",
-   "translation": "無限制"
+   "i": 2082,
+   "msgid": " needs a live limit at least as high as Units, a non-negative increase and a positive wave interval.",
+   "translation": " 需要至少等於 Units 的存活上限、非負的增量，以及大於零的波次間隔。"
   },
   {
-   "i": 1565,
-   "msgid": "WINDOW MODE",
-   "translation": "視窗模式"
+   "i": 2083,
+   "msgid": " has an unknown BETA mix.",
+   "translation": " 有未知的 BETA 組合。"
   },
   {
-   "i": 1566,
-   "msgid": "Windowed, borderless (fills the screen) or exclusive fullscreen (can be a little faster).",
-   "translation": "視窗、無邊框（填滿螢幕）或獨占全螢幕（速度可能稍快）。"
+   "i": 2084,
+   "msgid": " needs 0–16 Laser-class, 0–4 Fort-class and first waves of 2 or later.",
+   "translation": " 需要 0–16 個光線級、0–4 個要塞級，且首波為第 2 波或之後。"
   },
   {
-   "i": 1567,
-   "msgid": "WINDOWED",
-   "translation": "視窗"
+   "i": 2085,
+   "msgid": " needs room for its combined special units within Max alive.",
+   "translation": " 需要在 Max alive 上限內留出容納其特殊單位合計的空間。"
   },
   {
-   "i": 1568,
-   "msgid": "BORDERLESS",
-   "translation": "無邊框"
+   "i": 2384,
+   "msgid": "BACKFLIP",
+   "translation": "後空翻"
   },
   {
-   "i": 1569,
-   "msgid": "FULLSCREEN",
-   "translation": "全螢幕"
+   "i": 2385,
+   "msgid": "FRONTFLIP",
+   "translation": "前空翻"
   },
   {
-   "i": 1570,
-   "msgid": "COCKPIT FOV",
-   "translation": "座艙視野"
+   "i": 2386,
+   "msgid": "LEFT 360",
+   "translation": "左轉 360"
   },
   {
-   "i": 1571,
-   "msgid": "The pilot's field of view in the cockpit (the sensor pictures are the same).",
-   "translation": "飛行員在座艙內的視野範圍（感測器畫面不變）。"
+   "i": 2387,
+   "msgid": "RIGHT 360",
+   "translation": "右轉 360"
   },
   {
-   "i": 1572,
-   "msgid": "74 (DEFAULT)",
-   "translation": "74（預設）"
+   "i": 2388,
+   "msgid": "TAILWHIP",
+   "translation": "甩尾"
   },
   {
-   "i": 1573,
-   "msgid": "SCREEN LOOK",
-   "translation": "螢幕外觀"
+   "i": 2389,
+   "msgid": "JUMP NEEDS %d%% BOOST",
+   "translation": "跳躍需要 %d%% 推進"
   },
   {
-   "i": 1574,
-   "msgid": "How the cockpit's display panels (and the zoom inset) show the sensor picture. CURRENT is the original greyed picture; the rest show it clear, with a touch of screen. No GPU difference.",
-   "translation": "座艙顯示面板（與縮放子畫面）呈現感測器畫面的方式。CURRENT 是原始的灰階畫面；其餘為清晰畫面，加上一點螢幕質感。不影響 GPU。"
+   "i": 2390,
+   "msgid": "DRIFT   %.1f m    +%d",
+   "translation": "漂移   %.1f m    +%d"
   },
   {
-   "i": 1575,
-   "msgid": "CURRENT",
-   "translation": "目前"
+   "i": 2391,
+   "msgid": "BAILED   /   ",
+   "translation": "已棄車   /   "
   },
   {
-   "i": 1576,
-   "msgid": "CLEAR + SCANLINES",
-   "translation": "清晰＋掃描線"
+   "i": 2392,
+   "msgid": "WEEV   04",
+   "translation": "WEEV   04"
   },
   {
-   "i": 1577,
-   "msgid": "CLEAR + PIXEL GRID",
-   "translation": "清晰＋像素網格"
+   "i": 2536,
+   "msgid": "  FOLLOWING %s",
+   "translation": "  跟隨 %s"
   },
   {
-   "i": 1578,
-   "msgid": "CLEAR + COOL BEZEL",
-   "translation": "清晰＋冷調邊框"
+   "i": 2537,
+   "msgid": "T+%d:%02d  %s%s\n%s  WASD move  E/Q up/down  mouse look  wheel zoom  Shift fast  %s",
+   "translation": "T+%d:%02d  %s%s\n%s  WASD 移動  E/Q 升降  滑鼠 視角  滾輪 縮放  Shift 加速  %s"
   },
   {
-   "i": 1579,
-   "msgid": "CLEAR + GLASS",
-   "translation": "清晰＋玻璃"
+   "i": 2538,
+   "msgid": "WATCHING",
+   "translation": "觀戰中"
   },
   {
-   "i": 1580,
-   "msgid": "COCKPIT VIEW",
-   "translation": "座艙畫面"
+   "i": 2539,
+   "msgid": "TAB follow a TSF  F6 take its place",
+   "translation": "TAB 跟隨 TSF  F6 取代其位置"
   },
   {
-   "i": 1581,
-   "msgid": "CLASSIC: the head sensor sees a fixed cone; side and chin sensors fill the rest at 20-30 Hz, and the screens stretch what none of them sees. NEW: the head sensor is fitted to your view every frame: nothing stretched or torn at the edges, and no extra sensor views to draw.",
-   "translation": "CLASSIC：頭部感測器只能看到固定錐形範圍；側面與下顎感測器以 20-30 Hz 補足其餘區域，螢幕再拉伸所有感測器都看不到的部分。NEW：頭部感測器每個影格都對齊你的視野：邊緣不會拉伸或撕裂，也不必額外繪製其他感測器畫面。"
+   "i": 2540,
+   "msgid": "TAB follow a TSF  F6 take the controls",
+   "translation": "TAB 跟隨 TSF  F6 接管操控"
   },
   {
-   "i": 1582,
-   "msgid": "CLASSIC",
-   "translation": "經典"
+   "i": 2541,
+   "msgid": "F6 off",
+   "translation": "F6 關閉"
   },
   {
-   "i": 1583,
-   "msgid": "COCKPIT LAYOUT",
-   "translation": "座艙配置"
+   "i": 3397,
+   "msgid": "%s's game is running scripts that aren't part of the game (added through an override.cfg). The game's checks can't see what they change.",
+   "translation": "%s 的遊戲正在執行不屬於遊戲本身的腳本（透過 override.cfg 加入）。遊戲的檢查無法看到它們改變了什麼。"
   },
   {
-   "i": 1584,
-   "msgid": "CLASSIC: the armoured cockpit with its framed screens, consoles and walls. LORE: the Codex's control unit: the connect seat and its console arms in a sealed pod, the outside projected all round you with nothing framing it. Takes effect on the next sortie.",
-   "translation": "CLASSIC：裝甲座艙，配有帶框螢幕、控制台與艙壁。LORE：Codex 的控制單元：密封艙內的連結座椅與控制台支架，外部景象直接投射在四周，沒有任何框架。下一場出擊起生效。"
+   "i": 3600,
+   "msgid": "LAND FIRST",
+   "translation": "先降落"
   },
   {
-   "i": 1585,
-   "msgid": "LORE",
-   "translation": "世界觀"
+   "i": 3601,
+   "msgid": "BRAKE FIRST",
+   "translation": "先煞車"
   },
   {
-   "i": 1586,
-   "msgid": "LORE: TSF BODY (TRIAL)",
-   "translation": "世界觀：TSF 機體（試驗）"
+   "i": 3602,
+   "msgid": "W.E.E.V. deployed. Keep both wheels on the ground.",
+   "translation": "W.E.E.V. 已部署。讓兩個車輪都保持在地面上。"
   },
   {
-   "i": 1587,
-   "msgid": "COCKPIT MOTION",
-   "translation": "座艙動態"
+   "i": 3794,
+   "msgid": "BUBBLE DANCE",
+   "translation": "泡泡舞"
   },
   {
-   "i": 1588,
-   "msgid": "How the pilot's head moves with the machine. SUBTLE: strafes and side kicks (A / D) ease the view over instead of jerking it, and NOE leans the view forward 3 degrees. FULL: the original sharp sideways response, and a 5 degree lean in NOE. The machine, its aim and the reticle are the same either way. No cost.",
-   "translation": "飛行員頭部隨機體移動的方式。SUBTLE：橫移與側踢（A / D）時視野平順偏移而不會猛甩，NOE 時視野前傾 3 度。FULL：原本靈敏的側向反應，NOE 時前傾 5 度。兩種設定下機體、瞄準與準星都相同。沒有額外成本。"
+   "i": 3795,
+   "msgid": "POP DANCE",
+   "translation": "流行舞"
   },
   {
-   "i": 1589,
-   "msgid": "SUBTLE",
-   "translation": "細微"
+   "i": 3796,
+   "msgid": "FUNNY DANCE",
+   "translation": "搞笑舞"
   },
   {
-   "i": 1590,
-   "msgid": "CAMERA SHAKE",
-   "translation": "鏡頭震動"
+   "i": 3797,
+   "msgid": "BASS BEATS",
+   "translation": "低音節拍"
   },
   {
-   "i": 1591,
-   "msgid": "Every shake and jolt of the view, cockpit and chase cameras alike: hits, landings, dashes, the guns, the hull shuddering low and fast. OFF: a steady view (the machine flies the same). No cost.",
-   "translation": "座艙與追尾鏡頭所有晃動與震動：受擊、落地、衝刺、開砲，以及低空高速時機體的顫抖。OFF：畫面穩定（機體飛行方式不變）。沒有額外成本。"
+   "i": 3953,
+   "msgid": "BWS",
+   "translation": "BWS"
   },
   {
-   "i": 1592,
-   "msgid": "MOTION BLUR",
-   "translation": "動態模糊"
+   "i": 4394,
+   "msgid": "%s JOINED WITH A CODE MOD",
+   "translation": "%s 透過程式模組加入"
   },
   {
-   "i": 1593,
-   "msgid": "The speed effects on the view: the air streaks and vapour rushing past, the field of view widening on boost, and the sensor pictures smearing (SPEED SMEAR sets how). OFF: a clear, steady picture at any speed. No cost.",
-   "translation": "畫面上的速度特效：掠過的氣流線與蒸氣、加速時視野變廣，以及感測器畫面的拖曳（由 SPEED SMEAR 決定方式）。OFF：任何速度下畫面都清晰穩定。沒有額外成本。"
+   "i": 4486,
+   "msgid": "RESTART NOW",
+   "translation": "立即重啟"
   },
   {
-   "i": 1594,
-   "msgid": "SPEED SMEAR",
-   "translation": "速度拖曳"
+   "i": 4496,
+   "msgid": "ASHFALL",
+   "translation": "灰燼都市"
   },
   {
-   "i": 1595,
-   "msgid": "The sensor pictures smearing toward the edges at speed (and a colour split on boost). STRONG is the original, with the scanline tear. No GPU difference.",
-   "translation": "高速時感測器畫面朝邊緣拖曳（加速時另有色彩分離）。STRONG 為原始效果，帶掃描線撕裂。不影響 GPU。"
+   "i": 4497,
+   "msgid": "SADO ISLAND",
+   "translation": "佐渡島"
   },
   {
-   "i": 1596,
-   "msgid": "STRONG",
-   "translation": "強"
+   "i": 4550,
+   "msgid": "   CODE MOD",
+   "translation": "   程式模組"
   },
   {
-   "i": 1597,
-   "msgid": "SPEED FX",
-   "translation": "速度特效"
+   "i": 4553,
+   "msgid": "This PC has integrated graphics, so the game starts on the LOW preset.\nAUTO-CONFIGURE in GRAPHICS can find what this PC runs well.",
+   "translation": "這台電腦使用內建顯示卡，遊戲會以 LOW 預設啟動。\n在 GRAPHICS 裡用 AUTO-CONFIGURE 可以找出這台電腦跑得順的設定。"
   },
   {
-   "i": 1598,
-   "msgid": "Low and fast: grass, leaves and grit streaking past in the first metres over the ground, the hull shuddering, the chase view banking into turns and buffeting. OFF: none of that (the jump units' dust and spray and the machines' contact shadows stay: they tell you you're on the units). Next to no cost.",
-   "translation": "低空高速時：離地最初幾公尺內掠過的草葉與砂礫、機體顫抖、追尾視角在轉彎時側傾並受氣流顛簸。OFF：以上皆無（跳躍單元的塵土與水花、機體的接觸陰影仍保留：它們能讓你判斷自己正貼著地面）。幾乎沒有成本。"
+   "i": 4555,
+   "msgid": "\nVULKAN failed too, so the game will go back to DIRECTX 12 from the next start\nand won't switch by itself again (SETTINGS > GRAPHICS > RENDERER).",
+   "translation": "\nVULKAN 也失敗了，因此遊戲從下次啟動起會改回 DIRECTX 12，\n而且不會再自動切換（SETTINGS > GRAPHICS > RENDERER）。"
   },
   {
-   "i": 1599,
-   "msgid": "ANIME LOOK",
-   "translation": "動畫風格"
+   "i": 4732,
+   "msgid": "  + CODE MOD (%s)",
+   "translation": "  + 程式模組 (%s)"
   },
   {
-   "i": 1600,
-   "msgid": "A test look: thin ink lines and softly banded light on the machines, vehicles, buildings and the cockpit (never the BETA, the ground or the HUD). LIGHT costs a little GPU; STRONG is heavier ink for comparing. OFF is the normal look.",
-   "translation": "試驗性外觀：機體、車輛、建築與座艙加上細墨線與柔和色階光影（BETA、地面與 HUD 不會）。LIGHT 耗用少量 GPU；STRONG 墨線較粗供比較。OFF 為一般外觀。"
+   "i": 4772,
+   "msgid": "FILE CLASH: %s and %s both change %s%s. %s's version is used because it's lower in the list.",
+   "translation": "檔案衝突：%s 和 %s 都改動了 %s%s。採用 %s 的版本，因為它在清單中排在較後面。"
   },
   {
-   "i": 1601,
-   "msgid": "LIGHT",
-   "translation": "輕"
+   "i": 4773,
+   "msgid": " and %d more file%s",
+   "translation": " 及其他 %d 個檔案%s"
   },
   {
-   "i": 1602,
-   "msgid": "MISSION STYLE",
-   "translation": "任務風格"
+   "i": 4781,
+   "msgid": "ANY",
+   "translation": "不限"
   },
   {
-   "i": 1603,
-   "msgid": "Retired: its pixel-art clutter, the little cone cedars and round bushes, is gone. The painterly layers replace it: GROUND, SKY STYLE, TREES, PROPS STYLE.",
-   "translation": "已停用：其像素藝術點綴物（小圓錐雪松與圓形灌木）已移除。改由彩繪圖層取代：GROUND、SKY STYLE、TREES、PROPS STYLE。"
+   "i": 4782,
+   "msgid": "FIRST PERSON ONLY",
+   "translation": "僅限第一人稱"
   },
   {
-   "i": 1604,
-   "msgid": "SKY STYLE",
-   "translation": "天空風格"
+   "i": 4783,
+   "msgid": "THIRD PERSON ONLY",
+   "translation": "僅限第三人稱"
   },
   {
-   "i": 1605,
-   "msgid": "The sky and the far land (graphics layer 2). CLASSIC: the original. PAINTERLY: big painted cumulus lit on the sun's side and cool blue in the shade, a deeper blue overhead, a bank of cloud along the horizon (at SKY / WEATHER FX MEDIUM or HIGH), and three blue mountain ranges round the map, in a softer blue haze. AFTERNOON: the same under a low golden late-afternoon sun (long shadows, warm light, cool shade; fair weather). Small GPU cost.",
-   "translation": "天空與遠方大地（圖形圖層 2）。CLASSIC：原始外觀。PAINTERLY：大型彩繪積雲，朝陽側受光、背光側冷藍，頭頂是更深的藍，地平線沿線有一道雲堤（SKY / WEATHER FX 為 MEDIUM 或 HIGH 時），地圖四周環繞三道藍色山脈，籠罩在柔和的藍色霧氣中。AFTERNOON：相同景色置於低垂的金色午後夕陽下（長影子、暖光、冷色陰影；晴朗天氣）。GPU 負擔小。"
+   "i": 4784,
+   "msgid": "VIEW: FIRST PERSON ONLY (THE HOST'S RULE)",
+   "translation": "視角：僅限第一人稱（房主的規則）"
   },
   {
-   "i": 1606,
-   "msgid": "PAINTERLY",
-   "translation": "彩繪"
+   "i": 4804,
+   "msgid": "Mods differ: everyone needs the same mods that change the game's data (MODS in the menu). The host's: %s.",
+   "translation": "模組不一致：會修改遊戲資料的模組，所有人都必須相同（選單中的「模組」）。房主的模組：%s。"
   },
   {
-   "i": 1607,
-   "msgid": "PAINTERLY AFTERNOON",
-   "translation": "彩繪午後"
+   "i": 5045,
+   "msgid": "▶ PREVIEW",
+   "translation": "▶ 預覽"
   },
   {
-   "i": 1608,
-   "msgid": "GRASS",
-   "translation": "草地"
+   "i": 5098,
+   "msgid": "They fly the offline sorties and multiplayer, each with their own record and TSF. Your room, clothing and cards are shared by all of them. The campaign has a character of its own.",
+   "translation": "他們各自有自己的紀錄和 TSF，用於離線出擊和多人遊戲。你的房間、服裝和卡牌由所有人共用。戰役則有專屬的角色。"
   },
   {
-   "i": 1609,
-   "msgid": "With GROUND PAINTERLY: 3D grass tufts, bushes and blades over the painted ground. OFF (default): the painted ground alone (no pop-in at speed).",
-   "translation": "啟用 GROUND PAINTERLY 時：在彩繪地面上加上 3D 草叢、灌木與草葉。OFF（預設）：僅有彩繪地面（高速移動時不會突然跳出）。"
+   "i": 5100,
+   "msgid": "RETIRE: they leave the service for good. Their slot is free again. Your other pilots keep the room.",
+   "translation": "退役：永久離開現役。該欄位會再次空出。你的其他飛行員仍保留房間。"
   },
   {
-   "i": 1610,
-   "msgid": "GROUND DETAIL",
-   "translation": "地面細節"
+   "i": 5147,
+   "msgid": "POD OUT OF REACH",
+   "translation": "逃生艙超出範圍"
   },
   {
-   "i": 1611,
-   "msgid": "With GROUND PAINTERLY: something every few hundred metres so the land isn't empty: boulders (more on the hills), old fences, dry-stone walls, stumps and logs, roadside shrines and jizo, signposts, utility poles, a broken-down car, ruined walls. Each one dissolves in and out with distance (no pop-in). Looks only: nothing to collide with. Small GPU cost.",
-   "translation": "啟用 GROUND PAINTERLY 時：每隔幾百公尺點綴一些物件，讓大地不至於空蕩：巨石（山丘上更多）、舊籬笆、乾砌石牆、樹樁與倒木、路邊神社與地藏、路標、電線桿、拋錨的汽車、殘破的牆垣。每樣物件都會隨距離淡入淡出（不會突然跳出）。僅影響外觀：沒有碰撞。GPU 負擔小。"
+   "i": 5148,
+   "msgid": "SETTING THE POD DOWN",
+   "translation": "正在放下逃生艙"
   },
   {
-   "i": 1612,
-   "msgid": "The look of the land itself (graphics layer 1). CLASSIC: the original. PAINTERLY: the same land repainted by hand: painted grass with straw tones, warm brown earth, soft brushwork and soft blends between them (no camo blotches, no pixel noise), an overgrown old country road. Paint only: the ground's shape and everything on it are the same. Next to no GPU cost.",
-   "translation": "大地本身的外觀（圖形圖層 1）。CLASSIC：原始外觀。PAINTERLY：同一片土地經手工重繪：帶麥稈色調的彩繪草地、暖棕色泥土、柔和筆觸與彼此間的柔和過渡（沒有迷彩斑塊、沒有像素雜訊），還有一條雜草叢生的舊鄉間道路。僅改變塗裝：地面形狀與其上的一切都不變。幾乎不耗 GPU。"
+   "i": 5149,
+   "msgid": "PICKING UP THE POD",
+   "translation": "正在吊起逃生艙"
   },
   {
-   "i": 1613,
-   "msgid": "TREES",
-   "translation": "樹木"
+   "i": 5150,
+   "msgid": "HOLD %s  SET THE POD DOWN",
+   "translation": "按住 %s  放下逃生艙"
   },
   {
-   "i": 1614,
-   "msgid": "The look of the trees (graphics). CLASSIC: the original. PAINTERLY: hand-painted cedars, broadleaf trees, pines and bamboo built from painted leafy cards, softly lit, swaying in the wind; far off each turns into one painted card in the same spot, and further still melts into the painted forest. Looks only: the same trees in the same places, stopping rounds the same. Small GPU cost.",
-   "translation": "樹木的外觀（圖形）。CLASSIC：原始外觀。PAINTERLY：手繪的杉木、闊葉樹、松樹與竹子，以彩繪葉片面片構成，受光柔和，隨風搖曳；遠處每棵樹會在同一位置轉為單一彩繪面片，更遠處則融入彩繪森林。僅影響外觀：相同位置有相同的樹，阻擋彈藥的效果也相同。GPU 負擔小。"
+   "i": 5151,
+   "msgid": "HOLD %s  PICK UP THE POD",
+   "translation": "按住 %s  吊起逃生艙"
   },
   {
-   "i": 1615,
-   "msgid": "STREET TREES",
-   "translation": "行道樹"
+   "i": 5152,
+   "msgid": "POD %d m  -  GET BESIDE IT",
+   "translation": "逃生艙 %d m  -  靠到它旁邊"
   },
   {
-   "i": 1616,
-   "msgid": "The trees along a city's streets, close to (KUNIHARA's cities for now). DETAILED: full trees with every branch and leaf modelled, a few willows, cedars and red maples among them, simpler at range. LIGHT: the lighter trees with leaves on painted cards: far fewer triangles and about 150 MB less video memory. Looks only: the same trees in the same places. Next sortie. MODEL DETAIL on POTATO always stands the light ones.",
-   "translation": "城市街道旁近處的樹木（目前僅限 KUNIHARA 的城市）。DETAILED：完整樹木，每根枝條與葉片都有建模，其中夾雜幾棵柳樹、杉木與紅楓，遠處改用簡化版。LIGHT：較輕量的樹木，葉片貼在彩繪面片上：三角形少得多，視訊記憶體約省 150 MB。僅影響外觀：相同位置有相同的樹。下一場出擊起生效。MODEL DETAIL 設為 POTATO 時一律使用輕量版。"
+   "i": 5153,
+   "msgid": "POD  -  COME LOW AND SLOW",
+   "translation": "逃生艙  -  低空慢速接近"
   },
   {
-   "i": 1617,
-   "msgid": "DETAILED",
-   "translation": "精細"
+   "i": 5154,
+   "msgid": "SET IT DOWN LOW AND SLOW",
+   "translation": "低空慢速放下"
   },
   {
-   "i": 1618,
-   "msgid": "ARMY & CIVILIAN MODELS",
-   "translation": "陸軍與平民模型"
+   "i": 5155,
+   "msgid": "POD SET DOWN - PILOT SAFE",
+   "translation": "逃生艙已放下 - 飛行員安全"
   },
   {
-   "i": 1619,
-   "msgid": "The soldiers, vehicle crews, civilians, army vehicles, evacuation ferries and landing craft. LIGHT: the simpler models, about half the triangles or fewer. DETAILED: the newer ones. Looks only. Next sortie. MODEL DETAIL on LOW or POTATO always uses the light ones.",
-   "translation": "士兵、車輛乘員、平民、陸軍車輛、撤離渡輪與登陸艇。LIGHT：較簡單的模型，三角形約為一半或更少。DETAILED：較新的模型。僅影響外觀。下一場出擊起生效。MODEL DETAIL 設為 LOW 或 POTATO 時一律使用輕量版。"
+   "i": 5156,
+   "msgid": "POD SET DOWN - PILOT WAITS FOR PICKUP",
+   "translation": "逃生艙已放下 - 飛行員等待接應"
   },
   {
-   "i": 1620,
-   "msgid": "PROPS STYLE",
-   "translation": "道具風格"
+   "i": 5404,
+   "msgid": "picked in SETTINGS",
+   "translation": "於設定中選擇"
   },
   {
-   "i": 1621,
-   "msgid": "Buildings and props (graphics layer 3). CLASSIC: the original. PAINTERLY: every house, barn, hangar, works, bridge, pylon, shrine and fence repainted from one hand-painted set (pale plaster, dark cedar, kawara and tin roofs, thatch, concrete, steel, vermilion shrine wood), soft warm sunlight and cool shade, and buildings fading smoothly between their levels of detail instead of popping. The same shapes; nothing else changes. Small GPU cost.",
-   "translation": "建築與道具（圖形圖層 3）。CLASSIC：原始外觀。PAINTERLY：每棟房屋、穀倉、機庫、工廠、橋梁、電塔、神社與籬笆，皆由同一套手繪素材重新繪製（淺色灰泥、深色杉木、瓦片與鐵皮屋頂、茅草、混凝土、鋼材、朱紅神社木料），柔和的溫暖陽光與冷色陰影，建築在各細節層級間平順淡入淡出而不會突然跳出。形狀相同；其他都不變。GPU 負擔小。"
+   "i": 5588,
+   "msgid": "1ST PERSON ONLY",
+   "translation": "僅限第一人稱"
+  },
+  {
+   "i": 5589,
+   "msgid": "3RD PERSON ONLY",
+   "translation": "僅限第三人稱"
+  },
+  {
+   "i": 5590,
+   "msgid": "Every pilot switches views as they like.",
+   "translation": "每位飛行員可自由切換視角。"
+  },
+  {
+   "i": 5591,
+   "msgid": "Everyone flies from the cockpit.",
+   "translation": "所有人都以座艙視角飛行。"
+  },
+  {
+   "i": 5592,
+   "msgid": "Everyone flies from the outside views.",
+   "translation": "所有人都以外部視角飛行。"
+  },
+  {
+   "i": 5600,
+   "msgid": "CODE MOD",
+   "translation": "程式模組"
+  },
+  {
+   "i": 5601,
+   "msgid": "The host's game is running scripts that aren't part of the game (added through an override.cfg). The game's checks can't see what they change.",
+   "translation": "房主的遊戲正在執行不屬於遊戲本身的腳本（透過 override.cfg 加入）。遊戲內建的檢查無法看出它們改動了什麼。"
+  },
+  {
+   "i": 5606,
+   "msgid": "Your mods that change the game's data aren't the same as the host's, so you can't join yet. Press JOIN to see which ones they have.",
+   "translation": "你那些會改動遊戲資料的模組與房主的模組不一致，所以目前無法加入。按 JOIN 查看對方有哪些模組。"
+  },
+  {
+   "i": 5718,
+   "msgid": "VIEW IN MULTIPLAYER",
+   "translation": "多人遊戲視角"
+  },
+  {
+   "i": 5719,
+   "msgid": "For the games you host. ANY: every pilot switches views as they like (F3, F4). FIRST PERSON ONLY: everyone flies from the cockpit. THIRD PERSON ONLY: everyone flies from the outside views. The host's setting counts, as it stood when the session was made.",
+   "translation": "適用於你主持的遊戲。ANY：每位飛行員可自由切換視角（F3、F4）。FIRST PERSON ONLY：所有人都在座艙內飛行。THIRD PERSON ONLY：所有人都使用外部視角飛行。以主持人的設定為準，依建立連線當時的設定。"
+  },
+  {
+   "i": 5757,
+   "msgid": "SAVE CHAT LOGS",
+   "translation": "儲存聊天紀錄"
+  },
+  {
+   "i": 5758,
+   "msgid": "ON: every chat with a character is saved as a text file on this PC, and the characters can look back through your earlier chats with them. OFF: nothing is saved and they only remember what's in their memory of you.",
+   "translation": "ON：與角色的每段對話都會以文字檔存到這台電腦，角色也能回顧你們先前的對話。OFF：不儲存任何內容，他們只記得對你的記憶。"
+  },
+  {
+   "i": 5759,
+   "msgid": "OPEN CHAT LOGS FOLDER",
+   "translation": "開啟聊天紀錄資料夾"
+  },
+  {
+   "i": 5760,
+   "msgid": "One folder per pilot, one text file per character.",
+   "translation": "每位飛行員一個資料夾，每個角色一個文字檔。"
+  },
+  {
+   "i": 6021,
+   "msgid": "%s RIFLE %s",
+   "translation": "%s 步槍 %s"
+  },
+  {
+   "i": 6040,
+   "msgid": "PARRIED   COUNTER-SLASH",
+   "translation": "格擋   反擊斬"
+  },
+  {
+   "i": 6041,
+   "msgid": "DUAL TYPE-79   LMB ALTERNATE   FIFTH CUT BOTH   RMB PARRY / HOLD GUARD   [5 + LMB / RMB] SHEATHE ONE   [5] SHEATHE BOTH",
+   "translation": "雙持 Type-79   LMB 交替   第五斬雙刀   RMB 格擋／長按防禦   [5 + LMB / RMB] 收刀一把   [5] 收刀雙把"
+  },
+  {
+   "i": 6060,
+   "msgid": "POD IN HAND   ONE-HANDED ONLY",
+   "translation": "手持補給艙   僅限單手"
+  },
+  {
+   "i": 6062,
+   "msgid": "%s RIFLE IN HAND   [H + %s] HOLSTER FOR TWO HANDS",
+   "translation": "%s 手持步槍   [H + %s] 收槍以雙手使用"
+  },
+  {
+   "i": 6275,
+   "msgid": "MATERIALS: the livery paints it (by its material names), or it wears the model's own materials and textures.",
+   "translation": "材質：塗裝會依材質名稱上色，或者使用模型本身的材質與貼圖。"
+  },
+  {
+   "i": 6276,
+   "msgid": "MODEL'S OWN",
+   "translation": "模型本身"
+  },
+  {
+   "i": 6298,
+   "msgid": "%d piece%s inside out (faces pointing in), turned the right way out: %s",
+   "translation": "%d 個部件%s內外翻轉（面朝內），已翻正：%s"
+  },
+  {
+   "i": 6299,
+   "msgid": "s were",
+   "translation": "已"
+  },
+  {
+   "i": 6378,
+   "msgid": "Earn credits on sorties. Equipment stays with your account.",
+   "translation": "在出擊中賺取點數。裝備會留在你的帳號中。"
+  },
+  {
+   "i": 6423,
+   "msgid": "Preview only. Buy at the Commissary.",
+   "translation": "僅供預覽。在福利社購買。"
   }
  ]
 }
