@@ -2,1554 +2,2084 @@
  "batch": "i01",
  "entries": [
   {
-   "i": 36,
-   "msgid": "paste your key, if it needs one",
-   "translation": "Insere clavem tuam, si ea opus est"
+   "i": 380,
+   "msgid": "LINE",
+   "translation": "ACIES"
   },
   {
-   "i": 86,
-   "msgid": "%s'S GPU SETTINGS AT MOST (YOURS: %s)",
-   "translation": "%s OPTIONES GPU AD SUMMUM (TUAE: %s)"
+   "i": 382,
+   "msgid": "MIX",
+   "translation": "MIXTURA"
   },
   {
-   "i": 94,
-   "msgid": "Integrated graphics (%s): the test flies %s's GPU settings at most before it checks its pick, so the chip isn't overloaded by the test.%s",
-   "translation": "Graphica integrata (%s): probatio optiones GPU %s ad summum volat antequam electionem suam examinat, ut circuitus a probatione non oneretur.%s"
+   "i": 690,
+   "msgid": "written lines (no AI service)",
+   "translation": "lineae scriptae (sine servitio AI)"
   },
   {
-   "i": 95,
-   "msgid": " Your own settings weren't flown: their BEFORE is predicted.",
-   "translation": " Optiones tuae non volatae sunt: earum ANTE praedicitur."
+   "i": 691,
+   "msgid": "the host's AI service",
+   "translation": "servitium AI hospitis"
   },
   {
-   "i": 96,
-   "msgid": "The game crashed or froze in an earlier test on this graphics card, at %s (pass %d): this one, and the pick, stay at %s's GPU settings or lighter.%s",
-   "translation": "Ludus in probatione priore in hac carta graphica cecidit aut haesit, ad %s (transitus %d): haec probatio, et electio, in optionibus GPU %s aut levioribus manent.%s"
+   "i": 773,
+   "msgid": "WASD walk     SHIFT sprint     E use / sit / talk     G dance     mouse wheel zoom     B rearrange your room     ESC menu",
+   "translation": "WASD ambula     SHIFT curre     E adhibe / sede / loquere     G salta     rota muris amplifica     B conclave tuum dispone     ESC menu"
   },
   {
-   "i": 97,
-   "msgid": "PASS 1 flies your current settings (%s).",
-   "translation": "TRANSITUS 1 optiones tuas nunc volat (%s)."
+   "i": 799,
+   "msgid": "DANCE: %s      G  next      walk to stop",
+   "translation": "SALTATIO: %s      G  sequens      ambula ut desinas"
   },
   {
-   "i": 98,
-   "msgid": "this PC has integrated graphics",
-   "translation": "hoc PC graphica integrata habet"
-  },
-  {
-   "i": 99,
-   "msgid": "PASS 1 flies %s's GPU settings, lighter than yours (%s): %s.",
-   "translation": "TRANSITUS 1 optiones GPU %s volat, leviores quam tuae (%s): %s."
-  },
-  {
-   "i": 118,
-   "msgid": "TREE DESTRUCTION RANGE (CPU) 300 M: the CPU holds %d fps with it too.",
-   "translation": "SPATIUM DIRUPTIONIS ARBORUM (CPU) 300 M: CPU %d fps cum eo quoque tenet."
-  },
-  {
-   "i": 119,
-   "msgid": "TREE DESTRUCTION RANGE (CPU) 160 M: the CPU can't spare the extra for 300 M.",
-   "translation": "SPATIUM DIRUPTIONIS ARBORUM (CPU) 160 M: CPU id extra ad 300 M praestare non potest."
-  },
-  {
-   "i": 136,
-   "msgid": "%s PASS 2 flies a probe: lighter or heavier GPU settings, to tell what your CPU and your graphics card each cost. PASS 3 flies the settings it picked, to check them: if they run slower than predicted, it picks lighter ones. All run uncapped.",
-   "translation": "%s TRANSITUS 2 explorationem volat: optiones GPU leviores aut graviores, ut discernat quantum CPU tua et carta graphica tua quaeque constent. TRANSITUS 3 optiones electas volat, ut eas examinet: si tardius quam praedictum currunt, leviores eligit. Omnia sine limite currunt."
-  },
-  {
-   "i": 146,
-   "msgid": "BEFORE  your settings (%s), %s",
-   "translation": "ANTE  optiones tuae (%s), %s"
-  },
-  {
-   "i": 168,
-   "msgid": ", %d sorties",
-   "translation": ", %d excursiones"
-  },
-  {
-   "i": 175,
-   "msgid": "%d kills",
-   "translation": "%d interfecti"
-  },
-  {
-   "i": 181,
-   "msgid": "(see them on the uniform display in your quarters)",
-   "translation": "(ea vide in ostensione vestium in cubiculo tuo)"
-  },
-  {
-   "i": 200,
-   "msgid": "%s, %s (sortie %d)",
-   "translation": "%s, %s (excursio %d)"
-  },
-  {
-   "i": 350,
-   "msgid": "MISSION PARAMETERS  作戦諸元",
-   "translation": "PARAMETRI MISSIONIS  作戦諸元"
-  },
-  {
-   "i": 370,
-   "msgid": "R  READY TO SORTIE: %s",
-   "translation": "R  PARATUM AD EXCURSIONEM: %s"
-  },
-  {
-   "i": 654,
-   "msgid": "%s (%d left)",
-   "translation": "%s (%d restant)"
-  },
-  {
-   "i": 835,
-   "msgid": "*crushes the empty can*",
-   "translation": "*pyxidem vacuam conterit*"
-  },
-  {
-   "i": 836,
-   "msgid": "*crumples the empty packet*",
-   "translation": "*involucrum inane corrugat*"
-  },
-  {
-   "i": 966,
-   "msgid": "%s after the sortie: new sortie     %s: close",
-   "translation": "%s post excursionem: nova excursio     %s: claudere"
-  },
-  {
-   "i": 980,
-   "msgid": "return cut",
-   "translation": "caesura rediens"
-  },
-  {
-   "i": 981,
-   "msgid": "TYPE-65 AWAY",
-   "translation": "TYPE-65 CONDITA"
-  },
-  {
-   "i": 983,
-   "msgid": "TYPE-65 KNIFE   [%s] SLASH / SLASH / STAB   [5] SHEATHE",
-   "translation": "TYPE-65 CULTER   [%s] CAEDERE / CAEDERE / PUNGERE   [5] CONDERE"
-  },
-  {
-   "i": 1042,
-   "msgid": "couldn't copy it into %s",
-   "translation": "id in %s exscribi non potuit"
-  },
-  {
-   "i": 1044,
-   "msgid": "couldn't save it as %s",
-   "translation": "id ut %s servari non potuit"
-  },
-  {
-   "i": 1045,
-   "msgid": "there's a mistake in %s: fix or delete it first",
-   "translation": "in %s error est: eum prius corrige aut dele"
-  },
-  {
-   "i": 1046,
-   "msgid": "couldn't save it in %s",
-   "translation": "id in %s servari non potuit"
-  },
-  {
-   "i": 1054,
-   "msgid": "custom pilot",
-   "translation": "Aviator personalis"
-  },
-  {
-   "i": 1056,
-   "msgid": "left upper arm",
-   "translation": "bracchium superius sinistrum"
-  },
-  {
-   "i": 1057,
-   "msgid": "left forearm",
-   "translation": "antebrachium sinistrum"
-  },
-  {
-   "i": 1058,
-   "msgid": "left hand",
-   "translation": "manus sinistra"
-  },
-  {
-   "i": 1059,
-   "msgid": "right upper arm",
-   "translation": "bracchium superius dextrum"
-  },
-  {
-   "i": 1060,
-   "msgid": "right forearm",
-   "translation": "antebrachium dextrum"
-  },
-  {
-   "i": 1061,
-   "msgid": "right hand",
-   "translation": "manus dextra"
+   "i": 960,
+   "msgid": "ESCAPE POD",
+   "translation": "CAPSULA EFFUGII"
   },
   {
    "i": 1062,
-   "msgid": "left thigh",
-   "translation": "femur sinistrum"
+   "msgid": "First Contact",
+   "translation": "Primus contactus"
   },
   {
    "i": 1063,
-   "msgid": "left shin",
-   "translation": "tibia sinistra"
+   "msgid": "Hold the Line",
+   "translation": "Tene aciem"
   },
   {
    "i": 1064,
-   "msgid": "left foot",
-   "translation": "pes sinister"
+   "msgid": "Operation Evacuation",
+   "translation": "Operatio Evacuatio"
   },
   {
    "i": 1065,
-   "msgid": "right thigh",
-   "translation": "femur dextrum"
+   "msgid": "Start from an empty map. Place a pair of TSFs, direct a herd and fly the battle.",
+   "translation": "Ex tabula vacua incipe. Pone par TSF, dirige gregem et pugnam vola."
   },
   {
    "i": 1066,
-   "msgid": "right shin",
-   "translation": "tibia dextra"
+   "msgid": "Give a defence depth. Set a formation, bring up reserves and hold for 30 minutes.",
+   "translation": "Da profunditatem defensionis. Constitue aciem, adduc subsidia et tene per 30 minuta."
   },
   {
    "i": 1067,
-   "msgid": "right foot",
-   "translation": "pes dexter"
+   "msgid": "Script a convoy extraction. Chain a CP call to a victory condition and test the balance.",
+   "translation": "Scribe evacuationem commeatus. Iunge vocationem CP condicioni victoriae et aequilibrium tempta."
   },
   {
    "i": 1068,
-   "msgid": "the file can't be opened",
-   "translation": "documentum aperiri non potest"
+   "msgid": "Choose F-4 Phantom on the left. Click near the bottom of the map to place two TSFs. Leave Allow player takeover on.",
+   "translation": "Elige F-4 Phantom a sinistra. Clica prope infimam tabulae partem ut duos TSF ponas. Relinque optionem 'Permitte lusori sumere' accensam."
   },
   {
    "i": 1069,
-   "msgid": "the file is over %d MB",
-   "translation": "documentum %d MB superat"
+   "msgid": "Choose Mixed BETA herd and click north of the flight. Drag the symbol to reposition it. Keep the groups apart.",
+   "translation": "Elige Grex BETA mixtus et clica ad septentrionem turmae. Trahe symbolum ut locum mutes. Tene greges separatos."
   },
   {
    "i": 1070,
-   "msgid": "it's compressed (%s): export it without",
-   "translation": "compressum est (%s): sine compressione exporta"
+   "msgid": "Select the herd. Choose Draw advance on the right, click near your flight and right-click to finish the order.",
+   "translation": "Elige gregem. Elige 'Delinea progressum' a dextra, clica prope turmam tuam et clica dextro ut iussum finias."
   },
   {
    "i": 1071,
-   "msgid": "there's no model in it",
-   "translation": "nullum exemplar inest"
+   "msgid": "Test flight",
+   "translation": "Volatus probationis"
   },
   {
    "i": 1072,
-   "msgid": "it has no skeleton (it has to be rigged as a person)",
-   "translation": "nullum sceletum habet (ut persona ossibus instruenda est)"
+   "msgid": "Press F5. In spectator mode use Tab and hold T to take a seat. Backspace hands it back. Press Esc then Enter to return to the editor.",
+   "translation": "Preme F5. In modo spectatoris adhibe Tab et tene T ut sedem capias. Backspace sedem reddit. Preme Esc deinde Enter ut ad editorem redeas."
   },
   {
    "i": 1073,
-   "msgid": "no bone found for: %s",
-   "translation": "nullum os repertum pro: %s"
+   "msgid": "Select steel in the group list. Change Formation from Line to Wedge. Zoom in with Formation above the map to check the spacing.",
+   "translation": "Elige steel in indice gregum. Muta Formationem ab Acie ad Cuneum. Amplifica cum Formatione supra tabulam ut intervalla inspicias."
   },
   {
    "i": 1074,
-   "msgid": "it isn't standing upright in its rest pose",
-   "translation": "in positura quieta non recte stat"
+   "msgid": "Select raven. Choose Draw route and click two points around steel. Right-click to finish. Drag a numbered point to adjust it.",
+   "translation": "Elige raven. Elige 'Delinea iter' et clica duo puncta circa steel. Clica dextro ut finias. Trahe punctum numeratum ut id accommodes."
   },
   {
    "i": 1075,
-   "msgid": "it has %d triangles: %d is the most",
-   "translation": "habet %d triangula: %d est maximum"
+   "msgid": "Select relief. In the inspector set Arrival (s) to 45. This flight joins the battle 45 seconds after it starts.",
+   "translation": "Elige relief. In inspectore statue Adventum (s) ad 45. Haec turma pugnae se adiungit 45 secundis post initium."
+  },
+  {
+   "i": 1076,
+   "msgid": "Select steel and choose Protect this group. Scroll down and use 30 min to keep at least one tank alive for 1800 seconds.",
+   "translation": "Elige steel et elige 'Protege hunc gregem'. Volve deorsum et adhibe 30 min ut saltem unus carrus per 1800 secunda vivat."
+  },
+  {
+   "i": 1077,
+   "msgid": "Endless waves",
+   "translation": "Undae infinitae"
+  },
+  {
+   "i": 1078,
+   "msgid": "Select assault and open Group setup. Enable Endless BETA waves. Leave the interval at 60 seconds and close the panel. Only casualties return. Try Progressive waves later to raise the limit.",
+   "translation": "Elige assault et aperi Constitutionem gregis. Activa Undas BETA infinitas. Relinque intervallum ad 60 secunda et claude panellum. Soli interfecti redeunt. Tempta postea Undas progressivas ut limitem augeas."
+  },
+  {
+   "i": 1079,
+   "msgid": "Steel has two waypoints. Select steel and add Wait. Set the final wait to 24 seconds to represent loading at the far end.",
+   "translation": "Steel duo puncta viae habet. Elige steel et adde Exspecta. Statue exspectationem finalem ad 24 secunda ut onerationem in fine repraesentes."
+  },
+  {
+   "i": 1080,
+   "msgid": "In Events add an event. When Last waypoint reached by steel, choose New objective, enter the evacuation order and select the evacuate CP line. Apply event.",
+   "translation": "In Eventibus adde eventum. Ubi 'Ultimum punctum viae attingitur a steel', elige Novum propositum, insere iussum evacuationis et elige lineam CP Evacua. Applica eventum."
+  },
+  {
+   "i": 1081,
+   "msgid": "Add a second event. Set After to your new objective, When to Seconds elapsed, delay to 1, Then to Win mission. Apply event. The loading wait is already part of the route.",
+   "translation": "Adde eventum secundum. Statue Post ad novum propositum tuum, Ubi ad Secunda elapsa, moram ad 1, Tum ad Vince missionem. Applica eventum. Exspectatio onerationis iam pars itineris est."
   },
   {
    "i": 1082,
-   "msgid": "can't be used: %s",
-   "translation": "adhiberi non potest: %s"
+   "msgid": "Close Events. In Review choose Run AI trial. The accelerated battle returns here with a casualty report. A failed evacuation also teaches you about balance.",
+   "translation": "Claude Eventus. In Recensione elige 'Curre probationem AI'. Pugna accelerata huc redit cum relatione casuum. Evacuatio quoque fallita aequilibrium te docet."
+  },
+  {
+   "i": 1083,
+   "msgid": "In Review, use Apply balance suggestion or change BETA strength by 20%. Close Review. Save your draft or rerun the test to compare outcomes.",
+   "translation": "In Recensione adhibe 'Applica suggestionem aequilibrii' vel muta vim BETA per 20%. Claude Recensionem. Serva schediasma tuum vel iterum curre probationem ut eventus compares."
+  },
+  {
+   "i": 1084,
+   "msgid": "Show me",
+   "translation": "Monstra mihi"
+  },
+  {
+   "i": 1085,
+   "msgid": "Perform this step on your draft. You can undo the edit.",
+   "translation": "Hunc gradum in schediasmate tuo perfice. Emendationem revocare potes."
+  },
+  {
+   "i": 1086,
+   "msgid": "Next",
+   "translation": "Proximum"
+  },
+  {
+   "i": 1087,
+   "msgid": "End lesson",
+   "translation": "Finire lectionem"
+  },
+  {
+   "i": 1088,
+   "msgid": "Stop guidance and keep editing this mission.",
+   "translation": "Siste ductionem et hanc missionem ulterius edita."
+  },
+  {
+   "i": 1089,
+   "msgid": "MISSION BUILDER ACADEMY",
+   "translation": "ACADEMIA EDITORIS MISSIONUM"
+  },
+  {
+   "i": 1090,
+   "msgid": "‹   Academy",
+   "translation": "‹   Academia"
+  },
+  {
+   "i": 1091,
+   "msgid": "Player manual",
+   "translation": "Manuale lusoris"
+  },
+  {
+   "i": 1092,
+   "msgid": "Previous",
+   "translation": "Superius"
+  },
+  {
+   "i": 1093,
+   "msgid": "Chapter %d of %d    /    Scroll to read. Press F1 or Esc to return.",
+   "translation": "Capitulum %d ex %d    /    Volve ut legas. Preme F1 vel Esc ut redeas."
+  },
+  {
+   "i": 1094,
+   "msgid": "Learn on the map",
+   "translation": "Disce in tabula"
+  },
+  {
+   "i": 1095,
+   "msgid": "Resume lesson",
+   "translation": "Perge lectionem"
+  },
+  {
+   "i": 1096,
+   "msgid": "Try each step yourself or use Show me to apply it. Next checks the actual mission. End lesson leaves the draft open.",
+   "translation": "Quemque gradum ipse tenta, aut 'Ostende mihi' adhibe ut eum efficias. 'Deinde' missionem ipsam probat. 'Finis lectionis' conscriptionem apertam relinquit."
+  },
+  {
+   "i": 1097,
+   "msgid": "Restart",
+   "translation": "Iterum incipe"
+  },
+  {
+   "i": 1098,
+   "msgid": "Start lesson",
+   "translation": "Lectionem incipe"
+  },
+  {
+   "i": 1099,
+   "msgid": "Each lesson starts a new draft on Kitayama. Save your current mission first. F1 opens Help.",
+   "translation": "Quaeque lectio novam conscriptionem in Kitayama incipit. Missionem tuam praesentem prius serva. F1 Auxilium aperit."
+  },
+  {
+   "i": 1100,
+   "msgid": "Escort Steel to the north checkpoint and hold while the crews load. At least one tank must survive.",
+   "translation": "Deduc Steel ad stationem septentrionalem, et tene dum manus onerant. Saltem unus carrus armatus superesse debet."
+  },
+  {
+   "i": 1101,
+   "msgid": "Escort Steel to the northern loading point.",
+   "translation": "Deduc Steel ad locum onerandi septentrionalem."
+  },
+  {
+   "i": 1102,
+   "msgid": "ACADEMY    %d / %d\n%s",
+   "translation": "ACADEMIA    %d / %d\n%s"
+  },
+  {
+   "i": 1103,
+   "msgid": "Finish",
+   "translation": "Finis"
+  },
+  {
+   "i": 1104,
+   "msgid": "Play",
+   "translation": "Lude"
+  },
+  {
+   "i": 1105,
+   "msgid": "Run trial",
+   "translation": "Experimentum age"
+  },
+  {
+   "i": 1106,
+   "msgid": " complete. Save to keep this draft or open Help for another lesson.",
+   "translation": " perfectum est. Serva ut hanc conscriptionem retineas, aut Auxilium aperi ut aliam lectionem accipias."
+  },
+  {
+   "i": 1107,
+   "msgid": "Restore the missing group with Undo or restart the lesson in Help.",
+   "translation": "Globum amissum per Rescinde restitue, aut lectionem in Auxilio iterum incipe."
+  },
+  {
+   "i": 1108,
+   "msgid": "Restore the lesson groups with Undo or restart in Help.",
+   "translation": "Globos lectionis per Rescinde restitue, aut in Auxilio iterum incipe."
+  },
+  {
+   "i": 1109,
+   "msgid": "Restore the convoy or the stage event with Undo, or restart in Help.",
+   "translation": "Commeatum aut eventum gradus per Rescinde restitue, aut in Auxilio iterum incipe."
+  },
+  {
+   "i": 1110,
+   "msgid": "Loading complete. Release the convoy.",
+   "translation": "Oneratio perfecta. Commeatum dimitte."
+  },
+  {
+   "i": 1111,
+   "msgid": "AWAITING DEPLOYMENT",
+   "translation": "EDUCTIO EXSPECTATUR"
+  },
+  {
+   "i": 1112,
+   "msgid": "MISSION BRIEFING     /     ",
+   "translation": "PRAELOCUTIO MISSIONIS     /     "
+  },
+  {
+   "i": 1113,
+   "msgid": "F-15 EAGLE",
+   "translation": "F-15 EAGLE"
+  },
+  {
+   "i": 1114,
+   "msgid": "F-4 PHANTOM",
+   "translation": "F-4 PHANTOM"
+  },
+  {
+   "i": 1115,
+   "msgid": "Watch the battle and issue orders from the tactical map.",
+   "translation": "Pugnam specta et iussa ex tabula tactica da."
+  },
+  {
+   "i": 1116,
+   "msgid": "Lead your flight and follow the orders on your display.",
+   "translation": "Turmae tuae dux esto, et iussa in conspectu tuo sequere."
+  },
+  {
+   "i": 1117,
+   "msgid": "Follow CP orders",
+   "translation": "Iussa CP sequere"
+  },
+  {
+   "i": 1118,
+   "msgid": "Free engagement",
+   "translation": "Proelium liberum"
+  },
+  {
+   "i": 1119,
+   "msgid": "Protect %s for %02d:%02d    /    %d must survive",
+   "translation": "Protege %s per %02d:%02d    /    %d superesse oportet"
+  },
+  {
+   "i": 1120,
+   "msgid": "PRIMARY OBJECTIVE",
+   "translation": "PROPOSITUM PRIMUM"
+  },
+  {
+   "i": 1121,
+   "msgid": "Space   Tactical map",
+   "translation": "Space   Tabula tactica"
+  },
+  {
+   "i": 1122,
+   "msgid": "Tab   Select TSF       Hold T   Take control",
+   "translation": "Tab   Selige TSF       Tene T   Imperium cape"
+  },
+  {
+   "i": 1123,
+   "msgid": "F1   Flight controls       ",
+   "translation": "F1   Imperia volatus       "
+  },
+  {
+   "i": 1124,
+   "msgid": "   Return to spectator",
+   "translation": "   Redi ad spectatorem"
+  },
+  {
+   "i": 1125,
+   "msgid": "ORBITAL DROP       V   Pod camera       Enter   Skip to touchdown",
+   "translation": "DESCENSUS ORBITALIS       V   Camera capsulae       Enter   Transili ad terram"
+  },
+  {
+   "i": 1126,
+   "msgid": "OPENING POSITIONS",
+   "translation": "POSITIONES INITIALES"
+  },
+  {
+   "i": 1127,
+   "msgid": "●  ALLIES",
+   "translation": "●  SOCII"
+  },
+  {
+   "i": 1128,
+   "msgid": "●  BETA",
+   "translation": "●  BETA"
+  },
+  {
+   "i": 1129,
+   "msgid": "◎  YOUR FLIGHT",
+   "translation": "◎  TURMA TUA"
+  },
+  {
+   "i": 1130,
+   "msgid": "Back from test flight. Your plan is unchanged.",
+   "translation": "Reditum ex volatu probatorio. Consilium tuum immutatum est."
+  },
+  {
+   "i": 1131,
+   "msgid": "‹  Menu",
+   "translation": "‹  Index"
+  },
+  {
+   "i": 1132,
+   "msgid": "MISSION BUILDER",
+   "translation": "EXSTRUCTOR MISSIONUM"
+  },
+  {
+   "i": 1133,
+   "msgid": "Mission title",
+   "translation": "Titulus missionis"
+  },
+  {
+   "i": 1134,
+   "msgid": "New",
+   "translation": "Novum"
+  },
+  {
+   "i": 1135,
+   "msgid": "Open",
+   "translation": "Aperi"
+  },
+  {
+   "i": 1136,
+   "msgid": "Undo",
+   "translation": "Rescinde"
+  },
+  {
+   "i": 1137,
+   "msgid": "Ctrl + Z",
+   "translation": "Ctrl + Z"
+  },
+  {
+   "i": 1138,
+   "msgid": "Redo",
+   "translation": "Refice"
+  },
+  {
+   "i": 1139,
+   "msgid": "Ctrl + Y",
+   "translation": "Ctrl + Y"
+  },
+  {
+   "i": 1140,
+   "msgid": "Save",
+   "translation": "Serva"
+  },
+  {
+   "i": 1141,
+   "msgid": "Ctrl + S    /    Save to My Missions",
+   "translation": "Ctrl + S    /    Serva in Missiones meas"
+  },
+  {
+   "i": 1142,
+   "msgid": "Save as…",
+   "translation": "Serva nomine novo…"
+  },
+  {
+   "i": 1143,
+   "msgid": "Watch",
+   "translation": "Specta"
+  },
+  {
+   "i": 1144,
+   "msgid": "Shift + F5    /    Start in spectator mode",
+   "translation": "Shift + F5    /    Incipe in modo spectatoris"
+  },
+  {
+   "i": 1145,
+   "msgid": "▶   PLAY",
+   "translation": "▶   INCIBE"
+  },
+  {
+   "i": 1146,
+   "msgid": "F5    /    Fly the lead TSF if one is available",
+   "translation": "F5    /    Guberna TSF ducis, si praesto est"
+  },
+  {
+   "i": 1147,
+   "msgid": "Templates",
+   "translation": "Exemplaria"
+  },
+  {
+   "i": 1148,
+   "msgid": "Events",
+   "translation": "Eventus"
+  },
+  {
+   "i": 1149,
+   "msgid": "Help   F1",
+   "translation": "Auxilium   F1"
+  },
+  {
+   "i": 1150,
+   "msgid": "Help",
+   "translation": "Auxilium"
+  },
+  {
+   "i": 1151,
+   "msgid": "Mission Builder Academy and player manual",
+   "translation": "Academia Aedificatoris Missionum et Manuale Lusoris"
+  },
+  {
+   "i": 1152,
+   "msgid": "Duplicate",
+   "translation": "Duplica"
+  },
+  {
+   "i": 1153,
+   "msgid": "Ctrl + D   •   Ctrl drag to select several groups",
+   "translation": "Ctrl + D   •   Ctrl trahe ut plures greges seligas"
+  },
+  {
+   "i": 1154,
+   "msgid": "Copy",
+   "translation": "Copia"
+  },
+  {
+   "i": 1155,
+   "msgid": "Ctrl + C",
+   "translation": "Ctrl + C"
+  },
+  {
+   "i": 1156,
+   "msgid": "Paste",
+   "translation": "Insere"
+  },
+  {
+   "i": 1157,
+   "msgid": "Ctrl + V at the cursor",
+   "translation": "Ctrl + V ad locum cursoris"
+  },
+  {
+   "i": 1158,
+   "msgid": "DEPLOY UNITS",
+   "translation": "UNITATES DISPONE"
+  },
+  {
+   "i": 1159,
+   "msgid": "F-4    Phantom",
+   "translation": "F-4    Phantom"
+  },
+  {
+   "i": 1160,
+   "msgid": "F-15    Eagle",
+   "translation": "F-15    Eagle"
+  },
+  {
+   "i": 1161,
+   "msgid": "A-10    TSA",
+   "translation": "A-10    TSA"
+  },
+  {
+   "i": 1162,
+   "msgid": "Type 9X    Tank",
+   "translation": "Type 9X    Carro"
+  },
+  {
+   "i": 1163,
+   "msgid": "Mixed BETA herd",
+   "translation": "Grex BETA mixtus"
+  },
+  {
+   "i": 1164,
+   "msgid": "   /   Click to place on the map",
+   "translation": "   /   Preme ut in tabula colloces"
+  },
+  {
+   "i": 1165,
+   "msgid": "Seed",
+   "translation": "Semen"
+  },
+  {
+   "i": 1166,
+   "msgid": "Random seed for this battle",
+   "translation": "Semen fortuitum huius pugnae"
+  },
+  {
+   "i": 1167,
+   "msgid": "Formation",
+   "translation": "Formatio"
+  },
+  {
+   "i": 1168,
+   "msgid": "Zoom in to see individual unit positions",
+   "translation": "Propius accede ut loca singularum unitatum videas"
+  },
+  {
+   "i": 1169,
+   "msgid": "Fit",
+   "translation": "Apta"
+  },
+  {
+   "i": 1170,
+   "msgid": "Frame all groups and routes",
+   "translation": "Inclaude omnes greges et itinera"
+  },
+  {
+   "i": 1171,
+   "msgid": "Zone",
+   "translation": "Zona"
+  },
+  {
+   "i": 1172,
+   "msgid": "See the whole 32 km map",
+   "translation": "Vide totam tabulam 32 km"
+  },
+  {
+   "i": 1173,
+   "msgid": "Select",
+   "translation": "Selige"
+  },
+  {
+   "i": 1174,
+   "msgid": "Leave placement and route drawing    /    Esc",
+   "translation": "Relinque collocationem et ductum itineris    /    Esc"
+  },
+  {
+   "i": 1175,
+   "msgid": "GROUP INSPECTOR",
+   "translation": "INSPECTOR GREGIS"
+  },
+  {
+   "i": 1176,
+   "msgid": "Delete",
+   "translation": "Dele"
+  },
+  {
+   "i": 1177,
+   "msgid": "Delete the selected group and its objectives    /    Del",
+   "translation": "Dele gregem selectum et proposita eius    /    Del"
+  },
+  {
+   "i": 1178,
+   "msgid": "Plan a battle",
+   "translation": "Consilium pugnae"
+  },
+  {
+   "i": 1179,
+   "msgid": "1    Choose a unit, then click the map.",
+   "translation": "1    Selige unitatem, deinde in charta preme."
+  },
+  {
+   "i": 1180,
+   "msgid": "2    Set its formation and heading.",
+   "translation": "2    Statue formationem et cursum eius."
+  },
+  {
+   "i": 1181,
+   "msgid": "3    Draw a route and add orders.",
+   "translation": "3    Delinea iter et adde iussa."
+  },
+  {
+   "i": 1182,
+   "msgid": "4    Save your plan or press Play.",
+   "translation": "4    Serva consilium tuum aut preme Play."
+  },
+  {
+   "i": 1183,
+   "msgid": "MAP CONTROLS",
+   "translation": "MODI CHARTAE"
+  },
+  {
+   "i": 1184,
+   "msgid": "Wheel    Zoom at cursor\nMiddle drag    Pan\nShift    Place multiple groups\nRight click    Finish drawing",
+   "translation": "Rota    Ad cursorem amplia\nTrahe medio    Muta prospectum\nShift    Plures greges loca\nPrelum dextrum    Desine delineare"
+  },
+  {
+   "i": 1185,
+   "msgid": "No objectives? Play as a sandbox.",
+   "translation": "Nulla proposita? Lude ut in harena libera."
+  },
+  {
+   "i": 1186,
+   "msgid": "Group ID",
+   "translation": "ID gregis"
+  },
+  {
+   "i": 1187,
+   "msgid": "Spacing (m)",
+   "translation": "Intervallum (m)"
+  },
+  {
+   "i": 1188,
+   "msgid": "Heading (°)",
+   "translation": "Cursus (°)"
+  },
+  {
+   "i": 1189,
+   "msgid": "Arrival (s)",
+   "translation": "Adventus (s)"
+  },
+  {
+   "i": 1190,
+   "msgid": "Allow player takeover",
+   "translation": "Permitte lusori ut regat."
+  },
+  {
+   "i": 1192,
+   "msgid": "Draw route",
+   "translation": "Delinea iter"
+  },
+  {
+   "i": 1193,
+   "msgid": "Withdraw",
+   "translation": "Recede"
+  },
+  {
+   "i": 1194,
+   "msgid": "Draw advance",
+   "translation": "Delinea progressum"
+  },
+  {
+   "i": 1195,
+   "msgid": "+  Wait",
+   "translation": "+  Exspecta"
+  },
+  {
+   "i": 1196,
+   "msgid": "+  Hold",
+   "translation": "+  Tene"
+  },
+  {
+   "i": 1197,
+   "msgid": "+  Protect this group",
+   "translation": "+  Protege hunc gregem"
+  },
+  {
+   "i": 1198,
+   "msgid": "GROUPS    %d",
+   "translation": "GREGES    %d"
+  },
+  {
+   "i": 1199,
+   "msgid": "%d allies     %d BETA     %d seats      /      %s",
+   "translation": "%d socii     %d BETA     %d sedes      /      %s"
+  },
+  {
+   "i": 1200,
+   "msgid": "Width (m)",
+   "translation": "Latitudo (m)"
+  },
+  {
+   "i": 1201,
+   "msgid": "Protection requires arrival at 0 seconds.",
+   "translation": "Tutela adventum ad 0 secunda postulat."
+  },
+  {
+   "i": 1202,
+   "msgid": "Add a timed survival objective",
+   "translation": "Adde propositum ad tempus superandi."
+  },
+  {
+   "i": 1203,
+   "msgid": "ORDERS    %d",
+   "translation": "IUSSA    %d"
+  },
+  {
+   "i": 1204,
+   "msgid": "Stays at spawn until given a route.",
+   "translation": "Manet in loco ortus, donec iter accipiat."
+  },
+  {
+   "i": 1205,
+   "msgid": "Center waypoint   /   X %d   Z %d",
+   "translation": "Punctum medium viae   /   X %d   Z %d"
+  },
+  {
+   "i": 1206,
+   "msgid": "Move up",
+   "translation": "Sursum move"
+  },
+  {
+   "i": 1207,
+   "msgid": "Move down",
+   "translation": "Deorsum move"
+  },
+  {
+   "i": 1208,
+   "msgid": "Remove order",
+   "translation": "Tolle iussum"
+  },
+  {
+   "i": 1209,
+   "msgid": "Keep alive",
+   "translation": "Serva incolumem"
+  },
+  {
+   "i": 1210,
+   "msgid": "Duration (s)",
+   "translation": "Tempus (s)"
+  },
+  {
+   "i": 1211,
+   "msgid": "Remove objective",
+   "translation": "Tolle propositum"
+  },
+  {
+   "i": 1212,
+   "msgid": "30 min",
+   "translation": "30 min"
+  },
+  {
+   "i": 1213,
+   "msgid": "Set the protection timer to 1800 seconds",
+   "translation": "Pone tempus tutelae ad 1800 secunda."
   },
   {
    "i": 1214,
-   "msgid": "\"calibre\" must be millimetres, over 0 and under 1000: left out",
-   "translation": "\"calibre\" debet esse millimetra, supra 0 et infra 1000: omissum"
+   "msgid": "Drag to move  ·  Gold arrow to rotate  ·  Wheel to zoom",
+   "translation": "Trahe ut moveas  ·  Sagitta aurea ut vertas  ·  Rota ut amplies"
   },
   {
    "i": 1215,
-   "msgid": "\"calibre\" must be a number of millimetres or a few letters: left out",
-   "translation": "\"calibre\" debet esse numerus millimetrorum aut paucae litterae: omissum"
+   "msgid": "Click the event position on the map   /   Esc cancels",
+   "translation": "Preme locum eventus in charta   /   Esc abrogat"
+  },
+  {
+   "i": 1216,
+   "msgid": "Place %s   /   Shift to repeat   ·   Right click to finish",
+   "translation": "Pone %s   /   Shift ad repetendum   ·   Pulsatio dextera ad finiendum"
+  },
+  {
+   "i": 1217,
+   "msgid": "%s   /   Click or drag a path   ·   Right click to finish",
+   "translation": "%s   /   Pulsa aut trahe viam   ·   Pulsatio dextera ad finiendum"
+  },
+  {
+   "i": 1218,
+   "msgid": "Select a group first.",
+   "translation": "Prius globum selige."
+  },
+  {
+   "i": 1219,
+   "msgid": "Copied %d groups with routes. Ctrl + V pastes at the cursor.",
+   "translation": "Exemplum %d globorum cum itineribus exscriptum. Ctrl + V ad cursorem inserit."
+  },
+  {
+   "i": 1220,
+   "msgid": "Copy a group first.",
+   "translation": "Prius globum exscribe."
+  },
+  {
+   "i": 1221,
+   "msgid": "Use a unique group ID starting with a letter. Letters, numbers and _ are allowed.",
+   "translation": "Adhibe signum globi singulare a littera incipiens. Litterae, numeri et _ licent."
+  },
+  {
+   "i": 1222,
+   "msgid": "▶   FLY",
+   "translation": "▶   VOLA"
+  },
+  {
+   "i": 1223,
+   "msgid": "Modified",
+   "translation": "Mutata"
+  },
+  {
+   "i": 1224,
+   "msgid": "Saved",
+   "translation": "Servata"
+  },
+  {
+   "i": 1225,
+   "msgid": "Draft",
+   "translation": "Adumbratio"
+  },
+  {
+   "i": 1226,
+   "msgid": "Middle drag to pan    ·    Drag a numbered waypoint to reroute    ·    F5 to test",
+   "translation": "Media pulsatione trahe ad movendum    ·    Trahe punctum viae numeratum ad cursum mutandum    ·    F5 ad probandum"
+  },
+  {
+   "i": 1227,
+   "msgid": "Unsaved mission",
+   "translation": "Missio non servata"
+  },
+  {
+   "i": 1228,
+   "msgid": "Discard the changes to this mission?",
+   "translation": "Abicisne mutationes huius missionis?"
+  },
+  {
+   "i": 1229,
+   "msgid": "Discard changes",
+   "translation": "Mutationes abice"
+  },
+  {
+   "i": 1230,
+   "msgid": "Open mission",
+   "translation": "Aperi missionem"
+  },
+  {
+   "i": 1231,
+   "msgid": "Save mission as",
+   "translation": "Serva missionem novo nomine"
+  },
+  {
+   "i": 1232,
+   "msgid": "*.json ; NDIV mission plans",
+   "translation": "*.json ; NDIV consilia missionum"
+  },
+  {
+   "i": 1233,
+   "msgid": "Saved   /   ",
+   "translation": "Servata   /   "
+  },
+  {
+   "i": 1234,
+   "msgid": "Loading ",
+   "translation": "Legens "
+  },
+  {
+   "i": 1235,
+   "msgid": "Stand by. I'm waiting on the word to send you in.",
+   "translation": "Exspectate. Vocem exspecto ut vos immittam."
+  },
+  {
+   "i": 1236,
+   "msgid": "Radio check. Can you hear me?",
+   "translation": "Probatio radiophonica. Potestisne me audire?"
+  },
+  {
+   "i": 1237,
+   "msgid": "You've got the go-ahead. Move out.",
+   "translation": "Licentia data est. Exite."
+  },
+  {
+   "i": 1238,
+   "msgid": "Get into position.",
+   "translation": "Locum capite."
+  },
+  {
+   "i": 1239,
+   "msgid": "Hold that line. Don't let them through to the units behind you.",
+   "translation": "Tenete illam aciem. Ne eos ad turmas post vos transire sinatis."
+  },
+  {
+   "i": 1240,
+   "msgid": "Find those Laser-class and take them out.",
+   "translation": "Reperite illas Classis Laseris et perdite."
+  },
+  {
+   "i": 1241,
+   "msgid": "We're pulling back a section at a time. Cover them.",
+   "translation": "Partem unam post aliam recipimus. Tegite eos."
+  },
+  {
+   "i": 1242,
+   "msgid": "Punch through to the Hive entrance.",
+   "translation": "Perrumpite ad aditum Alvei."
+  },
+  {
+   "i": 1243,
+   "msgid": "Stay with the convoy. Don't let anything get between you and them.",
+   "translation": "Manete cum commeatu. Ne quid inter vos et eos se interponat."
+  },
+  {
+   "i": 1244,
+   "msgid": "One of ours is cut off. Go get them.",
+   "translation": "Quidam ex nostris interclusus est. Ite et eripite."
+  },
+  {
+   "i": 1245,
+   "msgid": "Help's on the way. I need you to hold till they get there.",
+   "translation": "Auxilium in itinere est. Tenete, donec illuc perveniat."
+  },
+  {
+   "i": 1246,
+   "msgid": "Cut them off before they reach the line.",
+   "translation": "Intercipite eos priusquam aciem attingant."
+  },
+  {
+   "i": 1247,
+   "msgid": "Have a look at the spot I've marked. Tell me what you see.",
+   "translation": "Inspice locum quem notavi. Dic mihi quid videas."
+  },
+  {
+   "i": 1248,
+   "msgid": "I'll leave this one to you.",
+   "translation": "Hoc negotium vobis relinquo."
+  },
+  {
+   "i": 1249,
+   "msgid": "There. I've marked it for you.",
+   "translation": "Illic. Vobis notavi."
+  },
+  {
+   "i": 1250,
+   "msgid": "You're clear to head for the next waypoint.",
+   "translation": "Licet vobis ad punctum viae proximum proficisci."
+  },
+  {
+   "i": 1251,
+   "msgid": "That's the waypoint.",
+   "translation": "Id est punctum viae."
+  },
+  {
+   "i": 1252,
+   "msgid": "Get everyone back to the rally point.",
+   "translation": "Omnes ad locum collectus reducite."
+  },
+  {
+   "i": 1253,
+   "msgid": "That's far enough. Stand by.",
+   "translation": "Satis est. Exspectate."
+  },
+  {
+   "i": 1254,
+   "msgid": "I've sent you a new route. Take a look.",
+   "translation": "Novum cursum vobis misi. Aspicite."
+  },
+  {
+   "i": 1255,
+   "msgid": "You won't get through that way. Take the other route.",
+   "translation": "Illa via non perrumpetis. Alium cursum capite."
+  },
+  {
+   "i": 1256,
+   "msgid": "There's a crossing up ahead. Keep it clear.",
+   "translation": "Transitus ante est. Eum apertum serva."
+  },
+  {
+   "i": 1257,
+   "msgid": "The crossing's clear. Go while you can.",
+   "translation": "Transitus apertus est. I dum potes."
+  },
+  {
+   "i": 1258,
+   "msgid": "You're in the area now.",
+   "translation": "Nunc in regione es."
+  },
+  {
+   "i": 1259,
+   "msgid": "You're leaving the area.",
+   "translation": "Regionem relinquis."
+  },
+  {
+   "i": 1260,
+   "msgid": "Check your heading. You're going the wrong way.",
+   "translation": "Cursum inspice. In partem falsam vadis."
+  },
+  {
+   "i": 1261,
+   "msgid": "Bring it home.",
+   "translation": "Domum perduc."
+  },
+  {
+   "i": 1262,
+   "msgid": "Head for the pickup point.",
+   "translation": "Locum collectionis pete."
+  },
+  {
+   "i": 1263,
+   "msgid": "We've got a way out. The evac route's open.",
+   "translation": "Exitum habemus. Via evacuationis aperta est."
+  },
+  {
+   "i": 1264,
+   "msgid": "Something's come up. Check your display.",
+   "translation": "Aliquid evenit. Monitorem inspice."
+  },
+  {
+   "i": 1265,
+   "msgid": "Change of plan. Listen up.",
+   "translation": "Mutatio consilii. Ausculta."
+  },
+  {
+   "i": 1266,
+   "msgid": "Whatever you're doing, this comes first.",
+   "translation": "Quidquid agis, hoc prius est."
+  },
+  {
+   "i": 1267,
+   "msgid": "If you can spare anyone, I've got one more job.",
+   "translation": "Si aviatorem aliquem mittere potes, unum adhuc opus habeo."
+  },
+  {
+   "i": 1268,
+   "msgid": "Scratch that last order.",
+   "translation": "Ultimum mandatum revoca."
+  },
+  {
+   "i": 1269,
+   "msgid": "Back to what you were doing.",
+   "translation": "Redi ad quod faciebas."
+  },
+  {
+   "i": 1270,
+   "msgid": "Right. Let's move on to the next phase.",
+   "translation": "Bene. Ad proximam partem transeamus."
+  },
+  {
+   "i": 1271,
+   "msgid": "Stay put until I give you the word.",
+   "translation": "Ibi mane dum tibi signum do."
+  },
+  {
+   "i": 1272,
+   "msgid": "Go! Go now!",
+   "translation": "Vade! Vade nunc!"
+  },
+  {
+   "i": 1273,
+   "msgid": "That's it. You're clear to move on.",
+   "translation": "Ita est. Procedere potes."
+  },
+  {
+   "i": 1274,
+   "msgid": "That takes care of the second job.",
+   "translation": "Secundum opus confectum est."
+  },
+  {
+   "i": 1275,
+   "msgid": "Leave it. We still have the main job to do.",
+   "translation": "Omitte id. Praecipuum opus adhuc restat."
+  },
+  {
+   "i": 1276,
+   "msgid": "That's one part done. Keep going.",
+   "translation": "Una pars perfecta est. Perge."
+  },
+  {
+   "i": 1277,
+   "msgid": "Just one more to go.",
+   "translation": "Tantum unum restat."
+  },
+  {
+   "i": 1278,
+   "msgid": "That's the lot. We're done here.",
+   "translation": "Id omne est. Hic perfecimus."
+  },
+  {
+   "i": 1279,
+   "msgid": "We didn't get it.",
+   "translation": "Id non obtinuimus."
+  },
+  {
+   "i": 1280,
+   "msgid": "We're going to the backup plan.",
+   "translation": "Ad consilium subsidiarium imus."
+  },
+  {
+   "i": 1281,
+   "msgid": "Contact. I've got BETA moving in.",
+   "translation": "Contactus. BETA appropinquant."
+  },
+  {
+   "i": 1282,
+   "msgid": "Here comes another wave.",
+   "translation": "Ecce altera unda advenit."
+  },
+  {
+   "i": 1283,
+   "msgid": "I've got a lot of BETA up ahead. A lot.",
+   "translation": "Multa BETA ante video. Multa."
+  },
+  {
+   "i": 1284,
+   "msgid": "They're coming in from the north.",
+   "translation": "A septentrione veniunt."
+  },
+  {
+   "i": 1285,
+   "msgid": "I've got movement to the south.",
+   "translation": "Ad meridiem motum video."
+  },
+  {
+   "i": 1286,
+   "msgid": "More coming in from the east.",
+   "translation": "Plura ab oriente veniunt."
+  },
+  {
+   "i": 1287,
+   "msgid": "Watch the west. Here they come.",
+   "translation": "Occidentem observa. Ecce veniunt."
+  },
+  {
+   "i": 1288,
+   "msgid": "They're coming round your flank!",
+   "translation": "A latere tuo circumveniunt!"
+  },
+  {
+   "i": 1289,
+   "msgid": "Behind you!",
+   "translation": "A tergo!"
+  },
+  {
+   "i": 1290,
+   "msgid": "They're through! They've broken the line!",
+   "translation": "Perruperunt! Aciem fregerunt!"
+  },
+  {
+   "i": 1291,
+   "msgid": "We've got BETA inside the perimeter!",
+   "translation": "Intra munitiones BETA habemus!"
+  },
+  {
+   "i": 1292,
+   "msgid": "Laser-class! Get down!",
+   "translation": "Classis Laseris! Ad terram!"
+  },
+  {
+   "i": 1293,
+   "msgid": "I've still got one Laser-class out there.",
+   "translation": "Adhuc una Classis Laseris illic manet."
+  },
+  {
+   "i": 1294,
+   "msgid": "That Laser-class is down.",
+   "translation": "Illa Classis Laseris diruta est."
+  },
+  {
+   "i": 1295,
+   "msgid": "I'm not picking up any more Laser-class in your sector.",
+   "translation": "In regione tua nullam amplius Classem Laseris video."
+  },
+  {
+   "i": 1296,
+   "msgid": "Heavy Laser-class! Keep your heads down!",
+   "translation": "Classis Laseris Gravis! Capita demittite!"
+  },
+  {
+   "i": 1297,
+   "msgid": "Fort-class coming your way. Give it some room.",
+   "translation": "Classis Castelli ad vos venit. Date spatium."
+  },
+  {
+   "i": 1298,
+   "msgid": "Destroyer-class coming straight at you!",
+   "translation": "Classis Destructoris recta ad vos ruit!"
+  },
+  {
+   "i": 1299,
+   "msgid": "They're on top of you!",
+   "translation": "Iam super vos sunt!"
+  },
+  {
+   "i": 1300,
+   "msgid": "They're thinning out now.",
+   "translation": "Iam rariores fiunt."
+  },
+  {
+   "i": 1301,
+   "msgid": "Sector looks clear. Check for stragglers.",
+   "translation": "Sectio libera videtur. Inspicite an quis remanserit."
+  },
+  {
+   "i": 1302,
+   "msgid": "Move up to the point I've marked.",
+   "translation": "Ad locum a me signatum procedite."
+  },
+  {
+   "i": 1303,
+   "msgid": "The line's moving up. Stay with them.",
+   "translation": "Acies procedit. Cum ea manete."
+  },
+  {
+   "i": 1304,
+   "msgid": "Hold right there.",
+   "translation": "Ibi manete."
+  },
+  {
+   "i": 1305,
+   "msgid": "Break contact. Pull back.",
+   "translation": "Contactum rumpite. Recedite."
+  },
+  {
+   "i": 1306,
+   "msgid": "Cover them while they pull out.",
+   "translation": "Eos tegete dum recedunt."
+  },
+  {
+   "i": 1307,
+   "msgid": "This is as far as we fall back. Hold here.",
+   "translation": "Hucusque recedimus. Hic manete."
+  },
+  {
+   "i": 1308,
+   "msgid": "I'm sending in the reserves.",
+   "translation": "Copias subsidiarias immitto."
+  },
+  {
+   "i": 1309,
+   "msgid": "We've got reinforcements coming your way.",
+   "translation": "Copiae auxiliares ad vos veniunt."
+  },
+  {
+   "i": 1310,
+   "msgid": "Your support's here.",
+   "translation": "Auxilium vobis adest."
+  },
+  {
+   "i": 1311,
+   "msgid": "Supply rockets are on the way. Stay clear till they land.",
+   "translation": "Rochetas copiarum mittimus. Procul manete dum deciderint."
+  },
+  {
+   "i": 1312,
+   "msgid": "There's your relief. Let them take over.",
+   "translation": "Ecce qui vos relevant. Eos munus suscipere sinite."
+  },
+  {
+   "i": 1313,
+   "msgid": "Get over to them and link up.",
+   "translation": "Ad eos ite et coniungimini."
+  },
+  {
+   "i": 1314,
+   "msgid": "Convoy's rolling.",
+   "translation": "Commeatus proficiscitur."
+  },
+  {
+   "i": 1315,
+   "msgid": "Hang on. The convoy's stopped.",
+   "translation": "Exspectate. Commeatus substitit."
+  },
+  {
+   "i": 1316,
+   "msgid": "They're hitting the convoy!",
+   "translation": "Commeatum oppugnant!"
+  },
+  {
+   "i": 1317,
+   "msgid": "Last vehicle's through. They're clear.",
+   "translation": "Ultimum vehiculum transiit. Incolumes sunt."
+  },
+  {
+   "i": 1318,
+   "msgid": "I've got a distress call. It's one of ours.",
+   "translation": "Vocationem auxilii accepi. Ex nostris est."
+  },
+  {
+   "i": 1319,
+   "msgid": "There they are. Get them out of there.",
+   "translation": "Ibi sunt. Eos inde extrahite."
+  },
+  {
+   "i": 1320,
+   "msgid": "They're getting people out now.",
+   "translation": "Iam homines extrahunt."
+  },
+  {
+   "i": 1321,
+   "msgid": "They're clear. You got them out.",
+   "translation": "Incolumes sunt. Eos extraxistis."
+  },
+  {
+   "i": 1322,
+   "msgid": "I had them a second ago. I've lost the signal.",
+   "translation": "Modo eos habebam. Signum amisi."
+  },
+  {
+   "i": 1323,
+   "msgid": "Start the clock.",
+   "translation": "Horologium incipe."
+  },
+  {
+   "i": 1324,
+   "msgid": "You're halfway there.",
+   "translation": "Dimidium confecistis."
+  },
+  {
+   "i": 1325,
+   "msgid": "Five minutes to go.",
+   "translation": "Quinque minuta supersunt."
+  },
+  {
+   "i": 1326,
+   "msgid": "Two minutes left.",
+   "translation": "Duo minuta supersunt."
+  },
+  {
+   "i": 1327,
+   "msgid": "One minute to go.",
+   "translation": "Unum minutum superest."
+  },
+  {
+   "i": 1328,
+   "msgid": "Thirty seconds.",
+   "translation": "Triginta secunda."
+  },
+  {
+   "i": 1329,
+   "msgid": "Ten seconds.",
+   "translation": "Decem secunda."
+  },
+  {
+   "i": 1330,
+   "msgid": "Five seconds.",
+   "translation": "Quinque secunda."
+  },
+  {
+   "i": 1331,
+   "msgid": "Time's up.",
+   "translation": "Tempus finitum est."
+  },
+  {
+   "i": 1332,
+   "msgid": "If you're going, go now. There's not much time left.",
+   "translation": "Si itis, nunc ite. Parum temporis superest."
+  },
+  {
+   "i": 1333,
+   "msgid": "We're running late. I need you to hang on a little longer.",
+   "translation": "Serius venimus. Opus est ut paulo diutius sustineatis."
+  },
+  {
+   "i": 1334,
+   "msgid": "One of ours is getting hit hard.",
+   "translation": "Ex nostris unus graviter percutitur."
+  },
+  {
+   "i": 1335,
+   "msgid": "We just lost one.",
+   "translation": "Modo unum ex nostris amisimus."
+  },
+  {
+   "i": 1336,
+   "msgid": "We've lost half our people.",
+   "translation": "Dimidiam partem nostrorum amisimus."
+  },
+  {
+   "i": 1337,
+   "msgid": "Just one left. Stay with them.",
+   "translation": "Unus modo restat. Mane cum eo."
+  },
+  {
+   "i": 1338,
+   "msgid": "We've lost the unit we were covering.",
+   "translation": "Amisimus unitatem quam tegebamus."
+  },
+  {
+   "i": 1339,
+   "msgid": "I'm getting nothing from any of them. We've lost the flight.",
+   "translation": "Nullum ex eis signum accipio. Turmam amisimus."
+  },
+  {
+   "i": 1340,
+   "msgid": "Call it off. Get out of there.",
+   "translation": "Desiste. Exi inde."
+  },
+  {
+   "i": 1341,
+   "msgid": "That's the job done. Come on home.",
+   "translation": "Perfectum est opus. Redi domum."
+  },
+  {
+   "i": 1342,
+   "msgid": "We got it done. Bring the rest of them home.",
+   "translation": "Perfecimus. Reliquos domum reduc."
+  },
+  {
+   "i": 1343,
+   "msgid": "You held. That gave us the time we needed.",
+   "translation": "Restitisti. Hoc nobis tempus necessarium dedit."
+  },
+  {
+   "i": 1344,
+   "msgid": "There they are. The tanks are moving up. You can pull back.",
+   "translation": "Adsunt. Carri procedunt. Recedere potes."
+  },
+  {
+   "i": 1345,
+   "msgid": "That was the last one. You can come home.",
+   "translation": "Ultimum erat. Domum redire potes."
+  },
+  {
+   "i": 1346,
+   "msgid": "Last one's out. You can pull back now.",
+   "translation": "Ultimus abiit. Nunc recedere potes."
+  },
+  {
+   "i": 1347,
+   "msgid": "We couldn't do it. Break off.",
+   "translation": "Id facere non potuimus. Abrumpe."
+  },
+  {
+   "i": 1348,
+   "msgid": "The line's gone. Everyone, fall back!",
+   "translation": "Acies periit. Omnes, recedite!"
+  },
+  {
+   "i": 1349,
+   "msgid": "Too late. Break off and get clear.",
+   "translation": "Sero est. Abrumpe et te in tutum recipe."
+  },
+  {
+   "i": 1350,
+   "msgid": "End of exercise. Stand down.",
+   "translation": "Exercitatio finita est. Quiescite."
+  },
+  {
+   "i": 1351,
+   "msgid": "%s   /   Wave %d   +%d BETA",
+   "translation": "%s   /   Unda %d   +%d BETA"
+  },
+  {
+   "i": 1352,
+   "msgid": "Seat unavailable",
+   "translation": "Sedes non praesto"
+  },
+  {
+   "i": 1354,
+   "msgid": "%d s    /    Allies lost %d of %d    •    BETA destroyed %d of %d",
+   "translation": "%d s    /    Socii amissi %d ex %d    •    BETA deleta %d ex %d"
+  },
+  {
+   "i": 1355,
+   "msgid": "Keep current strength",
+   "translation": "Vires praesentes retine"
+  },
+  {
+   "i": 1356,
+   "msgid": "Try 20% fewer BETA",
+   "translation": "Tempta 20% pauciora BETA"
+  },
+  {
+   "i": 1357,
+   "msgid": "Try 20% more BETA",
+   "translation": "Tempta 20% plura BETA"
+  },
+  {
+   "i": 1358,
+   "msgid": "   •   Single-run estimate",
+   "translation": "   •   Aestimatio unius cursus"
+  },
+  {
+   "i": 1359,
+   "msgid": "F-4",
+   "translation": "F-4"
+  },
+  {
+   "i": 1360,
+   "msgid": "F-15",
+   "translation": "F-15"
+  },
+  {
+   "i": 1361,
+   "msgid": "A-10",
+   "translation": "A-10"
+  },
+  {
+   "i": 1362,
+   "msgid": "Type 9X",
+   "translation": "Type 9X"
+  },
+  {
+   "i": 1363,
+   "msgid": "Untitled mission",
+   "translation": "Missio sine titulo"
+  },
+  {
+   "i": 1364,
+   "msgid": "Choose a unit on the left, then click the map to place it.",
+   "translation": "Selige unitatem a sinistra parte, deinde in tabulam preme ut eam colloces."
+  },
+  {
+   "i": 1365,
+   "msgid": "This plan exceeds the 1 MiB mission limit.",
+   "translation": "Haec ratio limitem missionis 1 MiB excedit."
+  },
+  {
+   "i": 1366,
+   "msgid": "NDIV - ",
+   "translation": "NDIV - "
+  },
+  {
+   "i": 1367,
+   "msgid": "Choose a .json filename.",
+   "translation": "Selige nomen fasciculi .json."
+  },
+  {
+   "i": 1368,
+   "msgid": "Can't write here. Choose a different folder with Save as.",
+   "translation": "Hic scribere non licet. Alium locum selige per Save as."
+  },
+  {
+   "i": 1369,
+   "msgid": "Save failed. Check the folder and free space.",
+   "translation": "Servare non contigit. Inspice directorium et spatium liberum."
+  },
+  {
+   "i": 1374,
+   "msgid": "FREE CAMERA",
+   "translation": "CAMERA LIBERA"
+  },
+  {
+   "i": 1375,
+   "msgid": "WASD   Move      Q / E   Height      Shift   Fast",
+   "translation": "WASD   Motus      Q / E   Altitudo      Shift   Celeritas"
+  },
+  {
+   "i": 1376,
+   "msgid": "Wave %d   /   %d of %d alive   /   Refill in %ds",
+   "translation": "Unda %d   /   %d ex %d vivunt   /   Repletio in %ds"
+  },
+  {
+   "i": 1377,
+   "msgid": "%s     ·     Fuel %d%%     ·     %d rounds     ·     %d alive",
+   "translation": "%s     ·     Fomes %d%%     ·     %d ictus     ·     %d vivunt"
+  },
+  {
+   "i": 1378,
+   "msgid": "LOST    /    Tab for next available pilot",
+   "translation": "AMISSUM    /    Tab pro proximo aviatore libero"
+  },
+  {
+   "i": 1379,
+   "msgid": "HOLD  T     /     Take control",
+   "translation": "TENE  T     /     Imperium cape"
+  },
+  {
+   "i": 1380,
+   "msgid": "WATCH ONLY",
+   "translation": "TANTUM SPECTARE"
+  },
+  {
+   "i": 1381,
+   "msgid": "SPECTATOR    /    ",
+   "translation": "SPECTATOR    /    "
+  },
+  {
+   "i": 1382,
+   "msgid": "SANDBOX",
+   "translation": "ARENA"
+  },
+  {
+   "i": 1383,
+   "msgid": "Protect %s   ·   %d alive   /   need %d",
+   "translation": "Defende %s   ·   %d supersunt   /   opus %d"
+  },
+  {
+   "i": 1384,
+   "msgid": "BETA    %d alive     /     %d in swarm     /     %d active",
+   "translation": "BETA    %d viva     /     %d in examine     /     %d activa"
+  },
+  {
+   "i": 1385,
+   "msgid": "Tab TSF    G Group    V Member    F Free    C Auto    Space Orders    −/+ Speed    RMB Look    Wheel Zoom    H HUD    Esc Pause",
+   "translation": "Tab TSF    G Grex    V Sodalis    F Liber    C Auto    Space Iussa    −/+ Celeritas    RMB Aspectus    Rota Amplificatio    H HUD    Esc Pausa"
+  },
+  {
+   "i": 1386,
+   "msgid": "Supply rockets   ",
+   "translation": "Rochetae copiarum   "
+  },
+  {
+   "i": 1387,
+   "msgid": "Mission successful",
+   "translation": "Missio perfecta"
+  },
+  {
+   "i": 1388,
+   "msgid": "Mission failed",
+   "translation": "Missio imperfecta"
+  },
+  {
+   "i": 1389,
+   "msgid": "Battle paused",
+   "translation": "Pugna intermissa"
+  },
+  {
+   "i": 1390,
+   "msgid": "Mission builder",
+   "translation": "Aedificator missionum"
+  },
+  {
+   "i": 1391,
+   "msgid": "Main menu",
+   "translation": "Index principale"
+  },
+  {
+   "i": 1392,
+   "msgid": "Esc   Resume      /      Enter   ",
+   "translation": "Esc   Perge      /      Enter   "
+  },
+  {
+   "i": 1393,
+   "msgid": "Events   %d    •    Live orders   %d    •    Takeovers   %d",
+   "translation": "Eventa   %d    •    Iussa viva   %d    •    Occupationes   %d"
+  },
+  {
+   "i": 1394,
+   "msgid": "CUSTOM MISSIONS",
+   "translation": "MISSIONES PROPRIAS"
+  },
+  {
+   "i": 1395,
+   "msgid": "// CUSTOM MISSIONS",
+   "translation": "// MISSIONES PROPRIAS"
+  },
+  {
+   "i": 1396,
+   "msgid": "// MY MISSIONS",
+   "translation": "// MISSIONES MEAE"
+  },
+  {
+   "i": 1397,
+   "msgid": "MY MISSIONS",
+   "translation": "MISSIONES MEAE"
+  },
+  {
+   "i": 1398,
+   "msgid": "OPEN MISSION JSON…",
+   "translation": "APERI MISSIONEM JSON…"
+  },
+  {
+   "i": 1399,
+   "msgid": "LAST LINE AT NAKAMURA",
+   "translation": "ULTIMA ACIES AD NAKAMURA"
+  },
+  {
+   "i": 1400,
+   "msgid": "CONTACT AT THE CROSSING",
+   "translation": "CONTACTUS AD TRANSITUM"
+  },
+  {
+   "i": 1401,
+   "msgid": "FIVE LANTERNS AT SAKAIGAWA",
+   "translation": "QUINQUE LUCERNAE AD SAKAIGAWA"
+  },
+  {
+   "i": 1402,
+   "msgid": "ASHFALL   /   LAST WATCH",
+   "translation": "CINIS CADENS   /   ULTIMA VIGILIA"
+  },
+  {
+   "i": 1403,
+   "msgid": "FLY MISSION",
+   "translation": "MISSIONEM VOLA"
+  },
+  {
+   "i": 1404,
+   "msgid": "WATCH BATTLE",
+   "translation": "PUGNAM SPECTA"
+  },
+  {
+   "i": 1405,
+   "msgid": "EDIT SELECTED MISSION",
+   "translation": "MISSIONEM SELECTAM MUTA"
+  },
+  {
+   "i": 1406,
+   "msgid": "Open an NDIV mission plan",
+   "translation": "Aperi consilium missionis NDIV"
+  },
+  {
+   "i": 1407,
+   "msgid": "CANNOT LOAD    /    ",
+   "translation": "ONERARI NON POTEST    /    "
+  },
+  {
+   "i": 1408,
+   "msgid": "Protect %s for %02d:%02d",
+   "translation": "Defende %s per %02d:%02d"
+  },
+  {
+   "i": 1409,
+   "msgid": "Spectator only",
+   "translation": "Tantum spectator"
+  },
+  {
+   "i": 1410,
+   "msgid": "Flyable reinforcements arrive later.",
+   "translation": "Supplementa quae volare possunt postea advenient."
+  },
+  {
+   "i": 1411,
+   "msgid": "FLY MISSION    /    ",
+   "translation": "MISSIONEM VOLA    /    "
+  },
+  {
+   "i": 1412,
+   "msgid": "%s   /   %s\n%s\nOpening forces   ·   %d allies   ·   %d BETA",
+   "translation": "%s   /   %s\n%s\nCopiae initiales   ·   %d socii   ·   %d BETA"
+  },
+  {
+   "i": 1413,
+   "msgid": "Simulation timed out.",
+   "translation": "Simulatio tempore excessit."
+  },
+  {
+   "i": 1421,
+   "msgid": "Choose a group with destinations.",
+   "translation": "Selige gregem cui sunt destinationes."
+  },
+  {
+   "i": 1422,
+   "msgid": ". Review the generated waypoints before playing.",
+   "translation": ". Recense puncta itineris generata antequam ludas."
+  },
+  {
+   "i": 1423,
+   "msgid": " needs a human pilot and cannot fire in an unattended trial.",
+   "translation": " aviatore humano eget nec in probatione sine custode ignem dare potest."
+  },
+  {
+   "i": 1426,
+   "msgid": "Unknown surface map. Use catalogue.",
+   "translation": "Tabula superficiei ignota. Utere catalogo."
+  },
+  {
+   "i": 1427,
+   "msgid": "Use [east,south] within +/-16000 metres.",
+   "translation": "Utere [east,south] intra +/-16000 metra."
+  },
+  {
+   "i": 1428,
+   "msgid": "Unknown template. Use catalogue for mission names.",
+   "translation": "Formula ignota. Utere catalogo pro nominibus missionum."
+  },
+  {
+   "i": 1429,
+   "msgid": "Local samples can miss narrow water. Check river segments and review every route. Check bridges and props in play.",
+   "translation": "Exempla localia aquas angustas omittere possunt. Inspice segmenta fluminum et recense omnes vias. Inspice pontes et obiecta in ludo."
+  },
+  {
+   "i": 1430,
+   "msgid": "Replacement requires install and an explicit mission key.",
+   "translation": "Substitutio institutionem et clavem missionis expressam requirit."
+  },
+  {
+   "i": 1431,
+   "msgid": "Use a lowercase mod ID of 1 to 40 letters, digits, hyphens or internal underscores and a valid mission key.",
+   "translation": "Adhibe ID additamenti litteris minusculis scriptum, 1 ad 40 litterarum, numerorum, lineolarum vel sublinearum internarum, et clavem missionis validam."
+  },
+  {
+   "i": 1432,
+   "msgid": "Mod path already occupied. Choose another mod ID.",
+   "translation": "Semita additamenti iam occupata est. Elige aliud ID additamenti."
+  },
+  {
+   "i": 1433,
+   "msgid": "Enable the pack in Mods and restart. Select Custom Missions > My Missions.",
+   "translation": "Fasciculum in Additamentis activa atque programma rursus incipe. Selige Missiones propriae > Missiones meae."
+  },
+  {
+   "i": 1434,
+   "msgid": "Choose a valid mod ID.",
+   "translation": "Elige ID additamenti validum."
+  },
+  {
+   "i": 1435,
+   "msgid": "Mod did not load. ",
+   "translation": "Additamentum non oneratum est. "
+  },
+  {
+   "i": 1436,
+   "msgid": "Unknown mod.",
+   "translation": "Additamentum incognitum."
+  },
+  {
+   "i": 1437,
+   "msgid": "The loaded mod contains no mission files under its ID.",
+   "translation": "Additamentum oneratum nulla fascicula missionum sub suo ID continet."
+  },
+  {
+   "i": 1438,
+   "msgid": "Use 1–3600 simulation seconds.",
+   "translation": "Adhibe 1–3600 secundas simulationis."
+  },
+  {
+   "i": 1439,
+   "msgid": "Target allied loss ratio must be 0–1.",
+   "translation": "Ratio amissionum sociorum proposita 0–1 esse debet."
+  },
+  {
+   "i": 1440,
+   "msgid": "Could not start sortie.",
+   "translation": "Excursio incipere non potuit."
+  },
+  {
+   "i": 1441,
+   "msgid": "Custom sortie did not load.",
+   "translation": "Excursio propria non onerata est."
+  },
+  {
+   "i": 1442,
+   "msgid": "Sortie failed to prepare.",
+   "translation": "Excursio praeparari non potuit."
+  },
+  {
+   "i": 1444,
+   "msgid": "Cannot write ZIP in ",
+   "translation": "Non licet ZIP scribere in "
+  },
+  {
+   "i": 1445,
+   "msgid": "Could not write and verify the ZIP. Check free space and try again.",
+   "translation": "ZIP scribere et probare non potuit. Spatium liberum inspice et iterum conare."
+  },
+  {
+   "i": 1446,
+   "msgid": "Could not save the ZIP. Choose an unused filename in a writable folder.",
+   "translation": "ZIP servare non potuit. Elige nomen fasciculi non adhibitum in scheda scribili."
+  },
+  {
+   "i": 1447,
+   "msgid": "Choose a short lowercase file ID using letters, numbers, underscores or hyphens.",
+   "translation": "Elige ID breve fasciculi ex litteris minusculis, numeris, sublineis vel lineolis."
+  },
+  {
+   "i": 1448,
+   "msgid": "Choose a compatible folder mod. ZIPs are read-only.",
+   "translation": "Elige additamentum schedae compatibile. Fasciculi ZIP solum legi possunt."
+  },
+  {
+   "i": 1449,
+   "msgid": "Choose a local folder mod.",
+   "translation": "Elige additamentum schedae locale."
+  },
+  {
+   "i": 1450,
+   "msgid": "A linked path cannot be used for a mission pack.",
+   "translation": "Semita conexa pro fasciculo missionum adhiberi non potest."
+  },
+  {
+   "i": 1451,
+   "msgid": "Mission already installed. Use a fresh file ID or explicitly replace this mission.",
+   "translation": "Missio iam instituta est. Adhibe novum ID fasciculi aut hanc missionem expresse substitue."
+  },
+  {
+   "i": 1452,
+   "msgid": "Cannot save over a link.",
+   "translation": "Non licet servare in locum nexus."
+  },
+  {
+   "i": 1453,
+   "msgid": "Couldn't verify the saved mission.",
+   "translation": "Missionem servatam probare non potuit."
+  },
+  {
+   "i": 1454,
+   "msgid": "Group setup",
+   "translation": "Compositio gregis"
+  },
+  {
+   "i": 1455,
+   "msgid": "Review",
+   "translation": "Recensio"
+  },
+  {
+   "i": 1456,
+   "msgid": "AI planner",
+   "translation": "Ordinator AI"
+  },
+  {
+   "i": 1457,
+   "msgid": "Share",
+   "translation": "Partire"
+  },
+  {
+   "i": 1458,
+   "msgid": "Close    Esc",
+   "translation": "Claude    Esc"
+  },
+  {
+   "i": 1459,
+   "msgid": "Show in Folder",
+   "translation": "Ostende in scheda"
+  },
+  {
+   "i": 1460,
+   "msgid": "Export mission package",
+   "translation": "Exporta fasciculum missionis"
+  },
+  {
+   "i": 1461,
+   "msgid": "Import mission package",
+   "translation": "Importa fasciculum missionis"
+  },
+  {
+   "i": 1462,
+   "msgid": "*.ndiv ; NDIV mission package",
+   "translation": "*.ndiv ; fasciculus missionis NDIV"
+  },
+  {
+   "i": 1463,
+   "msgid": "Mission type",
+   "translation": "Typus missionis"
+  },
+  {
+   "i": 1464,
+   "msgid": "Create mission",
+   "translation": "Crea missionem"
+  },
+  {
+   "i": 1465,
+   "msgid": "Create opens a new draft. You can change every group, route and event.",
+   "translation": "Crea exemplar novum aperit. Potes mutare omnem gregem, cursum et eventum."
+  },
+  {
+   "i": 1466,
+   "msgid": "Select a group on the map, then open Group setup to edit members or assign a reserve.",
+   "translation": "Selige gregem in tabula, deinde Compositio gregis aperi ut membra mutes aut subsidium attribuas."
+  },
+  {
+   "i": 1467,
+   "msgid": "Reserve • wait for a Deploy event",
+   "translation": "Subsidium • exspecta eventum Deploy"
+  },
+  {
+   "i": 1468,
+   "msgid": "Set arrival to 0 and add a Deploy reserve event. This group will wait off the field.",
+   "translation": "Adventum ad 0 constitue et eventum Deploy subsidii adde. Hic grex extra aciem exspectabit."
+  },
+  {
+   "i": 1469,
+   "msgid": "Battlefield max alive • all BETA",
+   "translation": "Maximus numerus in campo vivorum • omnes BETA"
+  },
+  {
+   "i": 1470,
+   "msgid": "Opening forces and reserves   %d",
+   "translation": "Copiae initiales et subsidia   %d"
+  },
+  {
+   "i": 1471,
+   "msgid": "The live limit includes distant swarms. Up close, the game aims for 200 individually active BETA across the battle. A crowded herd may wait for a later refill.",
+   "translation": "Terminus vivus etiam examina remota comprehendit. Comminus lusus 200 BETA singillatim activa per proelium spectat. Grex confertus ad supplementum posterius exspectare potest."
+  },
+  {
+   "i": 1472,
+   "msgid": "Endless BETA waves",
+   "translation": "Undae BETA sine fine"
+  },
+  {
+   "i": 1473,
+   "msgid": "Laser-class within the herd",
+   "translation": "Classis Laseris in grege"
   },
   {
    "i": 1474,
-   "msgid": "FORMATION LOCK ENABLED   [F]",
-   "translation": "CLAUSURA FORMATIONIS ACTIVA   [F]"
+   "msgid": "Laser-class replace ordinary members. Set this to zero to enable endless waves.",
+   "translation": "Classis Laseris membra ordinaria substituit. Hoc ad nihilum redige ut undae sine fine fiant."
   },
   {
    "i": 1475,
-   "msgid": "FORMATION LOCK DISABLED   [F]",
-   "translation": "CLAUSURA FORMATIONIS INACTIVA   [F]"
+   "msgid": "Formation member",
+   "translation": "Membrum formationis"
   },
   {
-   "i": 1618,
-   "msgid": "TREE DESTRUCTION RANGE (CPU)",
-   "translation": "SPATIUM DESTRUCTIONIS ARBORUM (CPU)"
+   "i": 1476,
+   "msgid": "Right of anchor (m)",
+   "translation": "Ad dextram ancorae (m)"
   },
   {
-   "i": 1619,
-   "msgid": "How far from you trees can be shot down. 300 M lets you bring down woods further out, but costs more CPU in big fights. 160 M is how it worked before 0.7.8. SHARP and NATIVE use 300 M, the other presets 160 M. Unlike the other CPU options, this one changes the fight, not just the look.",
-   "translation": "Quam longe a te arbores deici possunt. 300 M permittit ut silvae longius deiciantur, sed in magnis pugnis plus CPU sumit. 160 M est quomodo ante 0.7.8 fiebat. SHARP et NATIVE 300 M adhibent, ceterae optiones praestitutae 160 M. Dissimilis ceteris optionibus CPU, haec non solum speciem sed pugnam mutat."
+   "i": 1477,
+   "msgid": "Behind anchor (m)",
+   "translation": "Post ancoram (m)"
   },
   {
-   "i": 1717,
-   "msgid": "VIEW ONLY",
-   "translation": "TANTUM VISUS"
+   "i": 1478,
+   "msgid": "Pilot call sign",
+   "translation": "Signum aviatoris"
   },
   {
-   "i": 1718,
-   "msgid": "VIEW + HUD",
-   "translation": "VISUS + HUD"
+   "i": 1479,
+   "msgid": "Use group name and slot number",
+   "translation": "Adhibe nomen gregis et numerum loci"
   },
   {
-   "i": 1734,
-   "msgid": "PERFORMANCE: CPU  (looks only, except tree destruction)",
-   "translation": "EFFICIENTIA: CPU  (speciem solum, praeter destructionem arborum)"
+   "i": 1480,
+   "msgid": "Wing standard",
+   "translation": "Norma alae"
   },
   {
-   "i": 1742,
-   "msgid": "OPENGL, as this graphics card can start neither",
-   "translation": "OPENGL, quoniam charta graphica haec neutrum inire potest"
+   "i": 1481,
+   "msgid": "Striker • two rifles",
+   "translation": "Impugnator • duo sclopeta"
   },
   {
-   "i": 1812,
-   "msgid": "no password",
-   "translation": "nulla tessera"
+   "i": 1482,
+   "msgid": "Gunner • heavy",
+   "translation": "Tormentarius • gravis"
   },
   {
-   "i": 1831,
-   "msgid": "set up",
-   "translation": "paratum"
+   "i": 1483,
+   "msgid": "Vanguard • sword",
+   "translation": "Antesignanus • gladius"
   },
   {
-   "i": 1832,
-   "msgid": "not set up",
-   "translation": "non paratum"
+   "i": 1484,
+   "msgid": "Shoulder equipment",
+   "translation": "Apparatus umeralis"
   },
   {
-   "i": 1857,
-   "msgid": "the router refused (code %d)",
-   "translation": "router recusavit (codex %d)"
+   "i": 1485,
+   "msgid": "Match weapons",
+   "translation": "Aequatio armorum"
   },
   {
-   "i": 2206,
-   "msgid": "(click to hand the papers over)",
-   "translation": "(preme ut chartas tradas)"
-  },
-  {
-   "i": 2208,
-   "msgid": "the photo on the shelf",
-   "translation": "photographia in pluteo"
-  },
-  {
-   "i": 2210,
-   "msgid": "the radio",
-   "translation": "radiophonium"
-  },
-  {
-   "i": 2229,
-   "msgid": "unpack your bag into the wardrobe",
-   "translation": "vestes e sacco in armarium repone"
-  },
-  {
-   "i": 2230,
-   "msgid": "the view",
-   "translation": "prospectus"
-  },
-  {
-   "i": 2239,
-   "msgid": "go to bed",
-   "translation": "cubitum i"
-  },
-  {
-   "i": 2255,
-   "msgid": "Click: crack it open and sip it.",
-   "translation": "Preme: rumpe et sorbilla."
-  },
-  {
-   "i": 2350,
-   "msgid": "QUARTERS %02d: ITS PILOT ISN'T ON THE BASE. CLEAR IT OUT?",
-   "translation": "CONTUBERNIUM %02d: AVIATOR EIUS IN BASI NON EST. EXINANIRE?"
-  },
-  {
-   "i": 2351,
-   "msgid": "QUARTERS %02d: ANOTHER PILOT'S ROOM.",
-   "translation": "CONTUBERNIUM %02d: CUBICULUM ALTERIUS AVIATORIS."
-  },
-  {
-   "i": 2362,
-   "msgid": "Quarters %02d: another pilot's room.",
-   "translation": "Contubernium %02d: cubiculum alterius aviatoris."
-  },
-  {
-   "i": 2506,
-   "msgid": "   (not bound)",
-   "translation": "   (non adsignatum)"
-  },
-  {
-   "i": 2539,
-   "msgid": "%s BREACHED",
-   "translation": "%s VIOLATUR"
-  },
-  {
-   "i": 2540,
-   "msgid": "%s SEVERED - TANK LOST",
-   "translation": "%s ABSCIDITUR - CARRO AMISSO"
-  },
-  {
-   "i": 2541,
-   "msgid": "%s DESTROYED",
-   "translation": "%s DIRUITUR"
-  },
-  {
-   "i": 2643,
-   "msgid": "THE SUPPORT NEEDS BOTH HANDS: %s NOW HOLDS THE %s",
-   "translation": "ARMA AUXILIARIA DUAS MANUS POSCUNT: %s NUNC TENET %s"
-  },
-  {
-   "i": 2682,
-   "msgid": "MY LIVERIES",
-   "translation": "PICTURAE MEAE"
-  },
-  {
-   "i": 2683,
-   "msgid": "Delete this livery",
-   "translation": "Hanc picturam dele"
-  },
-  {
-   "i": 2684,
-   "msgid": "name this livery",
-   "translation": "Nomen huic picturae da"
-  },
-  {
-   "i": 2685,
-   "msgid": "REPLACE",
-   "translation": "SUBSTITUE"
-  },
-  {
-   "i": 2686,
-   "msgid": "REPLACED:  %s",
-   "translation": "SUBSTITUTUM EST:  %s"
-  },
-  {
-   "i": 2687,
-   "msgid": "SAVED:  %s",
-   "translation": "SERVATUM EST:  %s"
-  },
-  {
-   "i": 2688,
-   "msgid": "%d LIVERIES AT MOST: DELETE ONE FIRST",
-   "translation": "%d PICTURAE AD SUMMUM: UNAM PRIUS DELE"
-  },
-  {
-   "i": 2689,
-   "msgid": "PRESS X AGAIN TO DELETE:  %s",
-   "translation": "PREME X ITERUM UT DELEAS:  %s"
-  },
-  {
-   "i": 2690,
-   "msgid": "DELETED:  %s",
-   "translation": "DELETUM EST:  %s"
-  },
-  {
-   "i": 2739,
-   "msgid": "BOARD",
-   "translation": "CONSCENDE"
-  },
-  {
-   "i": 2771,
-   "msgid": "VEND  ",
-   "translation": "VENDITIO  "
-  },
-  {
-   "i": 2797,
-   "msgid": "slow, heavy,\nbuilt to soak",
-   "translation": "tardum, grave,\nad plagas excipiendas factum"
-  },
-  {
-   "i": 2800,
-   "msgid": "lighter,\ndodge, don't soak",
-   "translation": "levius,\ndeclina, ne excipias"
-  },
-  {
-   "i": 2803,
-   "msgid": "avionics, data link,\nclose combat",
-   "translation": "instrumenta avionica, nexus datorum,\npugna cominus"
-  },
-  {
-   "i": 2827,
-   "msgid": "joint war effort",
-   "translation": "communis belli conatus"
-  },
-  {
-   "i": 2829,
-   "msgid": "eastern front line",
-   "translation": "acies orientalis"
-  },
-  {
-   "i": 2833,
-   "msgid": "fighting in exile",
-   "translation": "pugna in exilio"
-  },
-  {
-   "i": 2834,
-   "msgid": "fast, low, getting there",
-   "translation": "velox, humilis, longe perveniens"
-  },
-  {
-   "i": 2835,
-   "msgid": "legs, units, hops: fighting",
-   "translation": "volatus, unitates, saltus: pugna"
-  },
-  {
-   "i": 2845,
-   "msgid": "boost back on below a third",
-   "translation": "impetus redit infra trientem"
-  },
-  {
-   "i": 2847,
-   "msgid": "burned by: hover, pushing, dashes, climbs",
-   "translation": "uritur: suspensione, impulsu, impetibus, ascensionibus"
-  },
-  {
-   "i": 2854,
-   "msgid": "arms safe + pintles out",
-   "translation": "arma in tutela + paxilli extenti"
-  },
-  {
-   "i": 2855,
-   "msgid": "= pintles only",
-   "translation": "= paxilli solum"
-  },
-  {
-   "i": 2870,
-   "msgid": "room sealed, name on the wall",
-   "translation": "cella obsignata, nomen in pariete"
-  },
-  {
-   "i": 2977,
-   "msgid": "is busy at another game",
-   "translation": "alio ludo detinetur"
-  },
-  {
-   "i": 3241,
-   "msgid": "the land: towns, farms, forests",
-   "translation": "terra: oppida, fundi, silvae"
-  },
-  {
-   "i": 3243,
-   "msgid": "the wing",
-   "translation": "ala"
-  },
-  {
-   "i": 3244,
-   "msgid": "cockpit and weapons",
-   "translation": "gubernaculum et arma"
-  },
-  {
-   "i": 3245,
-   "msgid": "ground detail and farm fields",
-   "translation": "subtilitas terrae et agri"
-  },
-  {
-   "i": 3246,
-   "msgid": "waiting for the workers",
-   "translation": "operarios exspectamus"
-  },
-  {
-   "i": 3247,
-   "msgid": "instruments and orders",
-   "translation": "instrumenta et iussa"
-  },
-  {
-   "i": 3248,
-   "msgid": "the sortie plan and the radio",
-   "translation": "consilium excursionis et radiophonium"
-  },
-  {
-   "i": 3250,
-   "msgid": "PINTLE AUTO: ON, THEY PICK AND FIRE",
-   "translation": "PAXILLI AUTOMATICI: ACTUM, IPSI DELIGUNT ET FERIUNT"
-  },
-  {
-   "i": 3251,
-   "msgid": "PINTLE AUTO: OFF, ON THE TRIGGERS",
-   "translation": "PAXILLI AUTOMATICI: SEPOSITUM, TU IPSE PREMIS"
-  },
-  {
-   "i": 3256,
-   "msgid": "JUMP MODE: TSF FOREFRONT STYLE   [9]",
-   "translation": "MODUS SALTUS: TSF FOREFRONT STYLE   [9]"
-  },
-  {
-   "i": 3257,
-   "msgid": "JUMP MODE: STANDARD   [9]",
-   "translation": "MODUS SALTUS: USITATUS   [9]"
-  },
-  {
-   "i": 3318,
-   "msgid": "BACK TO THE MAIN MENU",
-   "translation": "REDI AD MENU PRIMUM"
-  },
-  {
-   "i": 3319,
-   "msgid": "RETURNING TO BASE",
-   "translation": "REDIMUS AD BASIM"
-  },
-  {
-   "i": 3332,
-   "msgid": "SENSOR FEED OFF  映像停止   [%s]",
-   "translation": "SENSORIUM CLAUSUM  映像停止   [%s]"
-  },
-  {
-   "i": 3333,
-   "msgid": "SENSOR FEED ON   [%s]",
-   "translation": "SENSORIUM APERTUM   [%s]"
-  },
-  {
-   "i": 3374,
-   "msgid": "ENEMY TSF %s   %.0f / %.0f",
-   "translation": "TSF HOSTIS %s   %.0f / %.0f"
-  },
-  {
-   "i": 3375,
-   "msgid": "BLOCKED",
-   "translation": "IMPEDITUM"
-  },
-  {
-   "i": 3376,
-   "msgid": "HIT",
-   "translation": "ICTUS"
-  },
-  {
-   "i": 3390,
-   "msgid": "CAMPAIGN",
-   "translation": "CAMPANIA"
-  },
-  {
-   "i": 3391,
-   "msgid": "SORTIES",
-   "translation": "EXCURSIONES"
-  },
-  {
-   "i": 3396,
-   "msgid": "AUTO-CONFIGURE GRAPHICS",
-   "translation": "GRAPHICA AUTOMATICE CONFIGURARE"
-  },
-  {
-   "i": 3397,
-   "msgid": "A ~2 minute test flight that measures this PC, then picks the best graphics settings for a steady frame rate.\nNothing is saved until you press APPLY.",
-   "translation": "Volatus probationis circiter 2 minuta, qui hunc computatrum metitur, deinde optimas optiones graphicorum ad stabilem frequentiam imaginum eligit.\nNihil servatur donec APPLY premas."
-  },
-  {
-   "i": 3398,
-   "msgid": "MODS",
-   "translation": "ADDITAMENTA"
-  },
-  {
-   "i": 3399,
-   "msgid": "CREDITS",
-   "translation": "GRATIAE"
-  },
-  {
-   "i": 3400,
-   "msgid": "ABOUT / LEGAL",
-   "translation": "DE LUDO / IURIDICA"
-  },
-  {
-   "i": 3418,
-   "msgid": "Every setting back to how it was when you first started the game. It asks first.",
-   "translation": "Omnes optiones eo modo quo erant cum primum ludum incepisti restituuntur. Prius rogat."
-  },
-  {
-   "i": 3424,
-   "msgid": "\nIt was running on DIRECTX 12, so the game will use VULKAN from the next start\n(SETTINGS > GRAPHICS > RENDERER).",
-   "translation": "\nIn DIRECTX 12 currebat, itaque ludus a proximo initio VULKAN adhibebit\n(OPTIONES > GRAPHICA > RENDERER)."
-  },
-  {
-   "i": 3425,
-   "msgid": "Put every setting back to how it was when you first started the game? That's graphics, audio, gameplay, the HUD, your keys and the controller.\n\nYour pilots, mods, hosting details, saved servers and AI chat setup stay as they are.",
-   "translation": "Omnes optiones eo modo quo erant cum primum ludum incepisti restituere? Id est graphica, sonus, ludus, HUD, claves tuae et manipulus lusorius.\n\nAviatores tui, additamenta, notitiae hospitii, servitores servati et conformatio sermonis AI ut sunt manent."
-  },
-  {
-   "i": 3426,
-   "msgid": "Every setting is back to its default.",
-   "translation": "Omnes optiones ad formam praefinitam redierunt."
-  },
-  {
-   "i": 3427,
-   "msgid": "\n\nRestart the game to finish: the renderer only changes when it starts.",
-   "translation": "\n\nLudum iterum incipe ut perficiatur: modus reddendi tantum initio mutatur."
-  },
-  {
-   "i": 3428,
-   "msgid": "RESET EVERYTHING",
-   "translation": "OMNIA RESTITUE"
-  },
-  {
-   "i": 3466,
-   "msgid": "Needs your own pilot: make one on PILOT AND WING, or at the base (SORTIES). Scenes fly the standard fit.",
-   "translation": "Aviator tuus proprius requiritur: unum crea in AVIATOR ET ALA, aut in basi (EXCURSIONES). Scenaria sarcina usitata utuntur."
-  },
-  {
-   "i": 3469,
-   "msgid": "PILOT   %s",
-   "translation": "AVIATOR   %s"
-  },
-  {
-   "i": 3470,
-   "msgid": "(none yet)",
-   "translation": "(nullus adhuc)"
-  },
-  {
-   "i": 3472,
-   "msgid": "Slot %d is empty: SORTIES signs up a new pilot.",
-   "translation": "Locus %d vacuus est: EXCURSIONES novum aviatorem adscribit."
-  },
-  {
-   "i": 3473,
-   "msgid": "No pilot of your own yet: SORTIES signs one up.",
-   "translation": "Nullus aviator tuus proprius adhuc: EXCURSIONES unum adscribit."
-  },
-  {
-   "i": 3474,
-   "msgid": "// CAMPAIGN",
-   "translation": "// CAMPANIA"
-  },
-  {
-   "i": 3475,
-   "msgid": "FLY THE PROLOGUE AGAIN",
-   "translation": "PROLOGUM ITERUM VOLA"
-  },
-  {
-   "i": 3476,
-   "msgid": "CONTINUE",
-   "translation": "PERGE"
-  },
-  {
-   "i": 3477,
-   "msgid": "PRESS AGAIN: START OVER",
-   "translation": "ITERUM PREME: DENUO INCIPE"
-  },
-  {
-   "i": 3478,
-   "msgid": "NEW GAME",
-   "translation": "LUDUS NOVUS"
-  },
-  {
-   "i": 3479,
-   "msgid": "Finished: the story goes as far as FIREFLIES for now. More of it comes in a later update.",
-   "translation": "Finis: fabula adhuc usque ad FIREFLIES pergit. Plura posteriore renovatione venient."
-  },
-  {
-   "i": 3480,
-   "msgid": "You are Cadet Yuma Kirishima of Hotaru Flight. Next: %s.",
-   "translation": "Tu es Tiro Yuma Kirishima ex Turma HOTARU. Proximum: %s."
-  },
-  {
-   "i": 3481,
-   "msgid": "You play Cadet Yuma Kirishima of Hotaru Flight. It has its own character and base: your sortie pilots aren't in it.",
-   "translation": "Agis personam Tironis Yuma Kirishima ex Turma HOTARU. Suam habet indolem et basim: aviatores excursionum tui in ea non adsunt."
-  },
-  {
-   "i": 3487,
-   "msgid": "The game is running from inside its .zip.\nUnzip it to a folder first, or your RENDERER and RENDER THREAD choices won't be kept.",
-   "translation": "Ludus intus in suo .zip currit.\nPrius eum in plicam extrahe, alioquin delectus RENDERER et RENDER THREAD non retinebuntur."
-  },
-  {
-   "i": 3488,
-   "msgid": "Your graphics card stopped responding last time.\nA lower preset in GRAPHICS or a newer graphics driver may help.",
-   "translation": "Tabula graphica tua ultima vice respondere desiit.\nPraeformatio inferior in GRAPHICA vel programmatum graphicum recentius prodesse potest."
-  },
-  {
-   "i": 3489,
-   "msgid": "On an AMD card, SETTINGS > GRAPHICS > RENDERER: VULKAN may help too.",
-   "translation": "In tabula AMD, OPTIONES > GRAPHICA > RENDERER: VULKAN quoque prodesse potest."
-  },
-  {
-   "i": 3490,
-   "msgid": "Your graphics card (%s) can't run DIRECTX 12 or VULKAN,\nso the game is using OpenGL, where the world can look broken or black.\nA newer graphics driver may help. If not, the card is too old:\nthe game needs a GeForce GTX 600, Radeon HD 7000, Intel 2015 or newer.",
-   "translation": "Tabula graphica tua (%s) DIRECTX 12 aut VULKAN agere non potest,\nitaque ludus OpenGL adhibet, in quo mundus fractus aut niger videri potest.\nProgrammatum graphicum recentius prodesse potest. Si non, tabula nimis vetus est:\nludus indiget GeForce GTX 600, Radeon HD 7000, Intel 2015 aut recentiore."
-  },
-  {
-   "i": 3491,
-   "msgid": "AMD",
-   "translation": "AMD"
-  },
-  {
-   "i": 3492,
-   "msgid": "RADEON",
-   "translation": "RADEON"
-  },
-  {
-   "i": 3493,
-   "msgid": "ATI ",
-   "translation": "ATI "
-  },
-  {
-   "i": 3505,
-   "msgid": "%s OFF",
-   "translation": "%s EXCLUSUM"
-  },
-  {
-   "i": 3509,
-   "msgid": "ASSIST OFF",
-   "translation": "AUXILIUM EXCLUSUM"
-  },
-  {
-   "i": 3510,
-   "msgid": "ASSIST ON  %dm",
-   "translation": "AUXILIUM INCLUSUM  %dm"
-  },
-  {
-   "i": 3541,
-   "msgid": "SORTIES  /  出撃",
-   "translation": "EXCURSIONES  /  出撃"
-  },
-  {
-   "i": 3567,
-   "msgid": "   [%s's slot if they board]",
-   "translation": "   [locus %s si ascendit]"
-  },
-  {
-   "i": 3575,
-   "msgid": "ストーリーはホスト専用。\nStory missions are host only for now: the lobby owner flies them.",
-   "translation": "ストーリーはホスト専用。\nMissiones fabulae adhuc solum hospiti patent: dominus vestibuli eas gubernat."
-  },
-  {
-   "i": 3579,
-   "msgid": "単独出撃は禁止。僚機を選べ。\nYou can't fly alone: pick at least one wingman in the WING.",
-   "translation": "単独出撃は禁止。僚機を選べ。\nSolus volare non potes: selige saltem unum conturmalem in ALA."
-  },
-  {
-   "i": 3581,
-   "msgid": "SORTIE PILOTS ONLY",
-   "translation": "SOLI AVIATORES EXCURSIONIS"
-  },
-  {
-   "i": 3582,
-   "msgid": "CAMPAIGN ONLY",
-   "translation": "SOLA EXPEDITIO"
-  },
-  {
-   "i": 3592,
-   "msgid": "PROLOGUE: you are Cadet Yuma Kirishima, Hotaru-4. You've finished it: fly any part again.\nKurenai's simulator is always open. The sorties are for your own pilots: SORTIES on the main menu.",
-   "translation": "PROLOGUS: es Tiro Yuma Kirishima, Hotaru-4. Perfecisti: quamlibet partem iterum vola.\nSimulator Kurenai semper patet. Excursiones tuis aviatoribus destinantur: EXCURSIONES in indice principali."
-  },
-  {
-   "i": 3593,
-   "msgid": "PROLOGUE: you are Cadet Yuma Kirishima, Hotaru-4. Fly the prologue in order.\nKurenai's simulator is always open. The sorties are for your own pilots: SORTIES on the main menu.",
-   "translation": "PROLOGUS: es Tiro Yuma Kirishima, Hotaru-4. Prologum ordine vola.\nSimulator Kurenai semper patet. Excursiones tuis aviatoribus destinantur: EXCURSIONES in indice principali."
-  },
-  {
-   "i": 3597,
-   "msgid": "SORTIES  (repeatable operations)",
-   "translation": "EXCURSIONES  (operationes iterabiles)"
-  },
-  {
-   "i": 3663,
-   "msgid": "REFUSED: %s",
-   "translation": "RECUSATUM: %s"
-  },
-  {
-   "i": 3674,
-   "msgid": "(none given)",
-   "translation": "(nihil datum)"
-  },
-  {
-   "i": 3675,
-   "msgid": "give the mod a name",
-   "translation": "da nomen additamento"
-  },
-  {
-   "i": 3676,
-   "msgid": "couldn't make the folder %s",
-   "translation": "plica %s creari non potuit"
-  },
-  {
-   "i": 3678,
-   "msgid": "no folder mod \"%s\"",
-   "translation": "additamentum plicae \"%s\" non exstat"
-  },
-  {
-   "i": 3679,
-   "msgid": "can't write %s into a mod",
-   "translation": "%s in additamentum scribi non potest"
-  },
-  {
-   "i": 3680,
-   "msgid": "couldn't write %s",
-   "translation": "%s scribi non potuit"
-  },
-  {
-   "i": 3682,
-   "msgid": "its folder couldn't be zipped",
-   "translation": "plica eius comprimi non potuit"
-  },
-  {
-   "i": 3683,
-   "msgid": "not a readable zip",
-   "translation": "non est fasciculus compressus legibilis"
-  },
-  {
-   "i": 3684,
-   "msgid": "a file outside the game's folder: %s",
-   "translation": "documentum extra plicam ludi: %s"
-  },
-  {
-   "i": 3685,
-   "msgid": "it carries code (%s): mods may only hold assets and data",
-   "translation": "continet codicem (%s): additamenta tantum res et notitias tenere possunt"
-  },
-  {
-   "i": 3686,
-   "msgid": "it carries engine settings (%s)",
-   "translation": "continet optiones machinae (%s)"
-  },
-  {
-   "i": 3687,
-   "msgid": "couldn't check the compressed resource %s",
-   "translation": "res compressa %s inspici non potuit"
-  },
-  {
-   "i": 3688,
-   "msgid": "a script inside %s: mods may only hold assets and data",
-   "translation": "scriptum intra %s: additamenta tantum res et notitias tenere possunt"
-  },
-  {
-   "i": 3689,
-   "msgid": "%s points outside the game (user://)",
-   "translation": "%s extra ludum ostendit (user://)"
-  },
-  {
-   "i": 3690,
-   "msgid": "couldn't read the resource %s",
-   "translation": "res %s legi non potuit"
-  },
-  {
-   "i": 3691,
-   "msgid": "%s points outside the game (%s)",
-   "translation": "%s extra ludum ostendit (%s)"
-  },
-  {
-   "i": 3695,
-   "msgid": "%s uses a script that isn't the game's (%s)",
-   "translation": "%s scripto utitur quod ludi non est (%s)"
-  },
-  {
-   "i": 3708,
-   "msgid": "LOADED (off from the next launch)",
-   "translation": "ADSUMPTUM (ab proximo initio non aderit)"
-  },
-  {
-   "i": 3715,
-   "msgid": "too big",
-   "translation": "nimis magnum"
-  },
-  {
-   "i": 3728,
-   "msgid": "not a readable %s",
-   "translation": "%s legibile non est"
-  },
-  {
-   "i": 3729,
-   "msgid": "under a second long",
-   "translation": "brevius quam secundum"
-  },
-  {
-   "i": 3842,
-   "msgid": "%s: move   %s: aim",
-   "translation": "%s: movere   %s: collimare"
-  },
-  {
-   "i": 3856,
-   "msgid": "COLOUR 4",
-   "translation": "COLOR 4"
-  },
-  {
-   "i": 3857,
-   "msgid": "COLOUR 5",
-   "translation": "COLOR 5"
-  },
-  {
-   "i": 3858,
-   "msgid": "COLOUR 6",
-   "translation": "COLOR 6"
-  },
-  {
-   "i": 3859,
-   "msgid": "COLOUR 7",
-   "translation": "COLOR 7"
-  },
-  {
-   "i": 3860,
-   "msgid": "COLOUR 8",
-   "translation": "COLOR 8"
-  },
-  {
-   "i": 3862,
-   "msgid": "PLATE",
-   "translation": "LAMINA"
-  },
-  {
-   "i": 3863,
-   "msgid": "WHOLE PART",
-   "translation": "PARS TOTA"
-  },
-  {
-   "i": 3864,
-   "msgid": "PAINT GOES ON THE TSF, NOT ITS WEAPONS OR HANDS",
-   "translation": "PICTURA IN TSF PONITUR, NON IN ARMIS NEQUE IN MANIBUS"
-  },
-  {
-   "i": 3865,
-   "msgid": "LIGHTS AND INTAKES DON'T TAKE PAINT",
-   "translation": "LUMINA ET SPIRACULA PICTURAM NON ACCIPIUNT"
-  },
-  {
-   "i": 3866,
-   "msgid": "%d PAINTED AREAS AT MOST ON ONE TSF",
-   "translation": "%d AREAE PICTAE AD SUMMUM IN UNO TSF"
-  },
-  {
-   "i": 3867,
-   "msgid": "%d PALETTES AT MOST: DELETE ONE FIRST",
-   "translation": "%d PALETTAE AD SUMMUM: DELE UNAM PRIUS"
-  },
-  {
-   "i": 3868,
-   "msgid": "This TSF can't be painted by part.",
-   "translation": "Hoc TSF per partes pingi non potest."
-  },
-  {
-   "i": 3869,
-   "msgid": "PALETTE",
-   "translation": "PALETTA"
-  },
-  {
-   "i": 3870,
-   "msgid": "MY PALETTES",
-   "translation": "PALETTAE MEAE"
-  },
-  {
-   "i": 3871,
-   "msgid": "name this palette",
-   "translation": "huic palettae nomen da"
-  },
-  {
-   "i": 3872,
-   "msgid": "BRUSH",
-   "translation": "PENICILLUS"
-  },
-  {
-   "i": 3873,
-   "msgid": "Click the TSF to paint what's lit up. Right click picks up the colour under the pointer.",
-   "translation": "Tange TSF ut pingas quod illuminatum est. Pressio dextra colorem sub indice prehendit."
-  },
-  {
-   "i": 3874,
-   "msgid": "Change a colour on the left and everything painted with it changes too. Each TSF keeps its own paint.",
-   "translation": "Muta colorem in parte sinistra, et omnia eo picta quoque mutantur. Unumquodque TSF suam picturam retinet."
-  },
-  {
-   "i": 3875,
-   "msgid": "Delete this palette",
-   "translation": "Hanc palettam dele"
-  },
-  {
-   "i": 3876,
-   "msgid": "BOTH SIDES  [M]",
-   "translation": "UTRAQUE LATERA  [M]"
-  },
-  {
-   "i": 3877,
-   "msgid": "ERASER  [X]",
-   "translation": "DELETOR  [X]"
-  },
-  {
-   "i": 3878,
-   "msgid": "UNDO  [Z]",
-   "translation": "REVOCA  [Z]"
-  },
-  {
-   "i": 3879,
-   "msgid": "CLEAR ALL",
-   "translation": "OMNIA DELE"
-  },
-  {
-   "i": 3880,
-   "msgid": "PAINTED AREAS  %d / %d",
-   "translation": "AREAE PICTAE  %d / %d"
-  },
-  {
-   "i": 3881,
-   "msgid": "Pick a colour, then click a part of the TSF",
-   "translation": "Selige colorem, deinde partem TSF tange"
-  },
-  {
-   "i": 3882,
-   "msgid": "ERASER",
-   "translation": "DELETOR"
-  },
-  {
-   "i": 3883,
-   "msgid": "CLICK  paint      RIGHT CLICK  pick up a colour      DRAG  turn the TSF      WHEEL  zoom      1 - 8  colour      Q / E  tabs      ESC  done",
-   "translation": "TANGE  pinge      TANGE DEXTRA  colorem sume      TRAHE  TSF verte      ROTA  auge      1 - 8  color      Q / E  tabulae      ESC  finis"
-  },
-  {
-   "i": 3913,
-   "msgid": "RETURN TO LOBBY on the pause menu, dead, the sortie flown on",
-   "translation": "REDIRE AD VESTIBULUM in Indice pausae, mortuo, excursione peracta"
-  },
-  {
-   "i": 3922,
-   "msgid": "ABANDON SORTIE on the pause menu",
-   "translation": "EXCURSIONEM DESERE in Indice pausae"
-  },
-  {
-   "i": 3923,
-   "msgid": "QUIT TO DESKTOP on the pause menu: the record first",
-   "translation": "EXI AD TABULAM OPERIS in Indice pausae: prius memoria"
-  },
-  {
-   "i": 3924,
-   "msgid": "closing the game (QUIT TO DESKTOP on the pause menu)",
-   "translation": "lusum claudere (EXI AD TABULAM OPERIS in Indice pausae)"
-  },
-  {
-   "i": 3968,
-   "msgid": "That's the story so far. More of it comes in a later update. The MISSION BOARD in the ready room has the sorties, and Captain Kurenai's simulator is open.",
-   "translation": "Haec est fabula adhuc. Plura in renovatione posteriore venient. TABULA MISSIONUM in cella praeparationis excursiones habet, et simulator Centurionis Kurenai apertus est."
-  },
-  {
-   "i": 3969,
-   "msgid": "FLY ANOTHER PILOT",
-   "translation": "CUM ALIO AVIATORE VOLA"
-  },
-  {
-   "i": 3970,
-   "msgid": "YOUR PILOTS  /  衛士",
-   "translation": "AVIATORES TUI  /  衛士"
-  },
-  {
-   "i": 3971,
-   "msgid": "\"%s\"   %s   %s, %d sorties",
-   "translation": "\"%s\"   %s   %s, %d excursiones"
-  },
-  {
-   "i": 4023,
-   "msgid": "// PILOTS",
-   "translation": "// AVIATORES"
-  },
-  {
-   "i": 4024,
-   "msgid": "They fly the offline sorties and multiplayer, each with their own record, room and TSF. Clothing and cards are shared by all of them. The campaign has a character of its own.",
-   "translation": "Hi excursiones sine rete et lusores plures volant, quisque suo commentario, sua cella, suo TSF. Vestes et chartae omnibus communes sunt. Campania suam personam habet."
-  },
-  {
-   "i": 4025,
-   "msgid": "CALLSIGN: the one they go by everywhere, from the whole list or typed.",
-   "translation": "SIGNUM: quo ubique utuntur, ex toto indice aut scriptum."
-  },
-  {
-   "i": 4026,
-   "msgid": "RETIRE: they leave the service for good. Their slot and room are free again.",
-   "translation": "EXCESSUS: e servitio in perpetuum discedunt. Locus eorum et cella denuo vacant."
-  },
-  {
-   "i": 4027,
-   "msgid": "FLY THIS PILOT: the one you walk the base with, offline and in multiplayer.",
-   "translation": "CUM HOC AVIATORE VOLA: is est quem per basim comitaris, sine rete et inter lusores plures."
-  },
-  {
-   "i": 4028,
-   "msgid": "NEW PILOT: to the base, to sign one up.",
-   "translation": "NOVUS AVIATOR: ad basim, ubi novus conscribitur."
-  },
-  {
-   "i": 4029,
-   "msgid": "SLOT %d   FLYING",
-   "translation": "LOCUS %d   VOLANS"
-  },
-  {
-   "i": 4030,
-   "msgid": "SLOT %d",
-   "translation": "LOCUS %d"
-  },
-  {
-   "i": 4031,
-   "msgid": "%d sorties   %d kills",
-   "translation": "%d excursiones   %d interfecti"
-  },
-  {
-   "i": 4032,
-   "msgid": "NEW PILOT",
-   "translation": "NOVUS AVIATOR"
-  },
-  {
-   "i": 4033,
-   "msgid": "FLY THIS PILOT",
-   "translation": "CUM HOC AVIATORE VOLA"
-  },
-  {
-   "i": 4034,
-   "msgid": "PRESS AGAIN: RETIRE",
-   "translation": "PREME ITERUM: EXCESSUS"
-  },
-  {
-   "i": 4035,
-   "msgid": "RETIRE",
-   "translation": "EXCESSUS"
-  },
-  {
-   "i": 4036,
-   "msgid": "%s has left the service.",
-   "translation": "%s e servitio discessit."
-  },
-  {
-   "i": 4037,
-   "msgid": "%s couldn't be retired: their file couldn't be moved.",
-   "translation": "%s dimitti non potuit: documentum eius transferri non potuit."
-  },
-  {
-   "i": 4038,
-   "msgid": "// CALLSIGN: %s",
-   "translation": "// SIGNUM: %s"
-  },
-  {
-   "i": 4039,
-   "msgid": "Any callsign from the list (the wing's voices say it on the radio), or type your own (text only: the radio calls you by your slot). Online, the host turns away one another pilot there already holds.",
-   "translation": "Quodlibet signum ex indice (voces alae id per radiophonium dicunt), aut tuum scribe (solum textus: radiophonium te numero loci tui appellat). Per rete, hospes alterum aviatorem idem signum iam tenentem repellit."
-  },
-  {
-   "i": 4151,
-   "msgid": "%s left the table",
-   "translation": "%s mensam reliquit"
-  },
-  {
-   "i": 4161,
-   "msgid": "%s left the lobby",
-   "translation": "%s Vestibulum reliquit"
-  },
-  {
-   "i": 4165,
-   "msgid": "%s left the lounge",
-   "translation": "%s exedram reliquit"
-  },
-  {
-   "i": 4173,
-   "msgid": "no ball hit",
-   "translation": "nulla pila icta"
-  },
-  {
-   "i": 4174,
-   "msgid": "the 8 first on an open table",
-   "translation": "octava prima in mensa aperta"
-  },
-  {
-   "i": 4175,
-   "msgid": "not the 8 first",
-   "translation": "non octava prima"
-  },
-  {
-   "i": 4176,
-   "msgid": "the wrong ball first",
-   "translation": "pila iniusta prima"
-  },
-  {
-   "i": 4177,
-   "msgid": "the 8 first",
-   "translation": "octava prima"
-  },
-  {
-   "i": 4178,
-   "msgid": "potted the 8",
-   "translation": "octava in foveam missa"
-  },
-  {
-   "i": 4179,
-   "msgid": "the 8 on a foul (%s)",
-   "translation": "octava in culpa (%s)"
-  },
-  {
-   "i": 4180,
-   "msgid": "the 8 potted early",
-   "translation": "octava ante tempus in foveam missa"
-  },
-  {
-   "i": 4181,
-   "msgid": "the shot limit (fewer balls left)",
-   "translation": "terminus iactuum (pilae pauciores restant)"
-  },
-  {
-   "i": 4189,
-   "msgid": "  (behind the line for the break)",
-   "translation": "  (post lineam pro ictu primo)"
-  },
-  {
-   "i": 4323,
-   "msgid": "not on DIRECTX 12",
-   "translation": "non in DIRECTX 12"
-  },
-  {
-   "i": 4324,
-   "msgid": "an AMD card (AMD's Vulkan driver crashed mission loads)",
-   "translation": "charta AMD (gubernator Vulkan AMD in oneribus missionum corruit)"
-  },
-  {
-   "i": 4325,
-   "msgid": "the player picked DIRECTX 12 in SETTINGS",
-   "translation": "lusor DIRECTX 12 in OPTIONIBUS elegit"
-  },
-  {
-   "i": 4431,
-   "msgid": "LIVERY",
-   "translation": "PICTURA"
-  },
-  {
-   "i": 4461,
-   "msgid": "lobby password",
-   "translation": "tessera vestibuli"
-  },
-  {
-   "i": 4476,
-   "msgid": "name not found",
-   "translation": "nomen non inventum"
-  },
-  {
-   "i": 4477,
-   "msgid": "no answer",
-   "translation": "nullum responsum"
-  },
-  {
-   "i": 4480,
-   "msgid": "PLAYERS ONLY",
-   "translation": "LUSORES TANTUM"
-  },
-  {
-   "i": 4481,
-   "msgid": "Permadeath: a pilot who dies in a mission is gone.",
-   "translation": "Mors perpetua: aviator qui in missione moritur periit."
-  },
-  {
-   "i": 4482,
-   "msgid": "Players who die in a mission are back alive at the base afterwards. Wingmates who die are gone.",
-   "translation": "Lusores qui in missione moriuntur postea in basi vivi redeunt. Conturmalia quae moriuntur pereunt."
-  },
-  {
-   "i": 4483,
-   "msgid": "Wingmates who die in a mission are back alive at the base afterwards. Players who die are gone.",
-   "translation": "Conturmalia quae in missione moriuntur postea in basi viva redeunt. Lusores qui moriuntur pereunt."
-  },
-  {
-   "i": 4484,
-   "msgid": "Everyone who dies in a mission is back alive at the base afterwards.",
-   "translation": "Omnes qui in missione moriuntur postea in basi vivi redeunt."
-  },
-  {
-   "i": 4486,
-   "msgid": "on your network",
-   "translation": "in rete tuo"
-  },
-  {
-   "i": 4487,
-   "msgid": "address hidden",
-   "translation": "inscriptio occulta"
-  },
-  {
-   "i": 4488,
-   "msgid": "on your network: can't be checked from here",
-   "translation": "in rete tuo: hinc comprobari non potest"
-  },
-  {
-   "i": 4490,
-   "msgid": "MODS DIFFER",
-   "translation": "ADDITAMENTA DIFFERUNT"
-  },
-  {
-   "i": 4492,
-   "msgid": "Your gun and shield mods aren't the same as the host's, so you can't join yet. Press JOIN to see which ones they have.",
-   "translation": "Additamenta tormenti et scuti tui cum hospitis non congruunt, itaque adhuc adire non potes. Preme ADI ut videas quae hospes habeat."
-  },
-  {
-   "i": 4518,
-   "msgid": "AUDIO",
-   "translation": "SONUS"
-  },
-  {
-   "i": 4519,
-   "msgid": "Volume, music, voices and subtitles.",
-   "translation": "Volumen, musica, voces et tituli."
-  },
-  {
-   "i": 4524,
-   "msgid": "GAMEPLAY",
-   "translation": "MODUS LUDENDI"
-  },
-  {
-   "i": 4609,
-   "msgid": "GROUND SKATE POSE",
-   "translation": "HABITUS GLISSATIONIS IN TERRA"
-  },
-  {
-   "i": 4610,
-   "msgid": "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once.",
-   "translation": "ACTIVUM: cum prope terram accelerans veheris, TSF tuus in habitum glissationis humilem latumque descendit. INACTIVUM: habitus pristinus.  Statim valet."
-  },
-  {
-   "i": 4613,
-   "msgid": "HIT INTERFERENCE",
-   "translation": "INTERFERENTIA ICTUS"
-  },
-  {
-   "i": 4614,
-   "msgid": "LORE cockpit: the picture breaks up for a moment when your TSF is hit. VIEW ONLY: the HUD stays steady. OFF: none of it.  Applies at once.",
-   "translation": "FABULA (gubernaculum): imago ad momentum frangitur cum TSF tuus ictus est. SOLUM VISUS: HUD stabilis manet. INACTIVUM: nihil horum.  Statim valet."
-  },
-  {
-   "i": 4615,
-   "msgid": "SQUADMATE MARKERS",
-   "translation": "NOTAE CONTURMALIUM"
-  },
-  {
-   "i": 4616,
-   "msgid": "SUBTLE: a small faint triangle over each of your flight, gone when you're close. BOLD: a bigger green one with the distance, always there, and they're green on the radar too.  Applies at once.",
-   "translation": "SUBTILE: triangulum parvum obscurum super singulos turmae tuae, evanescit cum prope es. AUDAX: maius viride cum distantia, semper adest, et in radar quoque viridia sunt.  Statim valet."
-  },
-  {
-   "i": 4617,
-   "msgid": "BOLD",
-   "translation": "AUDAX"
-  },
-  {
-   "i": 4618,
-   "msgid": "LORE COCKPIT SEAT",
-   "translation": "SEDES GUBERNACULI LORE"
-  },
-  {
-   "i": 4619,
-   "msgid": "LORE cockpit, with the sensor feed on. SHOWN: the seat, consoles and your pilot are half see-through. HIDDEN: none of them, just the world. With the feed off they're always there.  Applies at once.",
-   "translation": "Gubernaculum LORE, cum signo sensorii activo. OSTENSUM: sedes, consolae et aviator tuus semipellucent. ABDITUM: nihil eorum, solum mundus. Cum signo inactivo semper adsunt.  Statim valet."
-  },
-  {
-   "i": 4620,
-   "msgid": "SHOWN",
-   "translation": "OSTENSUM"
-  },
-  {
-   "i": 4621,
-   "msgid": "DEATH SEQUENCES",
-   "translation": "SERIES MORTIS"
-  },
-  {
-   "i": 4622,
-   "msgid": "ON: your own death plays out in front of you. OFF: the picture just fades to static, then the mission info.  Applies at once.",
-   "translation": "INDUCTUM: mors tua coram te peragitur. EXSTINCTUM: imago in staticam modo evanescit, deinde notitiae missionis.  Statim valet."
-  },
-  {
-   "i": 4626,
-   "msgid": "none plugged in",
-   "translation": "nihil insertum"
-  },
-  {
-   "i": 4689,
-   "msgid": "出撃の中止は編隊長のみ可能。\nOnly the sortie leader can cancel.",
-   "translation": "出撃の中止は編隊長のみ可能。\nTantum dux excursionis excursum abrogare potest."
-  },
-  {
-   "i": 4691,
-   "msgid": "ストーリーはホスト専用。\nStory missions are host only: you stay in the lobby for this one.",
-   "translation": "ストーリーはホスト専用。\nMissiones fabulae tantum hospitibus patent: tu in vestibulo hoc manes."
-  },
-  {
-   "i": 4692,
-   "msgid": "%s isn't seated in the briefing room: they'll stay at the base.",
-   "translation": "%s in aula praelocutionis non sedet: in basi manebit."
-  },
-  {
-   "i": 4693,
-   "msgid": "%s aren't seated in the briefing room: they'll stay at the base.",
-   "translation": "%s in aula praelocutionis non sedent: in basi manebunt."
-  },
-  {
-   "i": 4695,
-   "msgid": "The wing is launching. Sit in the briefing room and press R to go with them.",
-   "translation": "Ala excurrit. Sede in aula praelocutionis et R preme ut cum ea proficiscaris."
-  },
-  {
-   "i": 4931,
-   "msgid": "BRACED",
-   "translation": "FIRMATUM"
-  },
-  {
-   "i": 4957,
-   "msgid": "SYSTEM VOICE ON   [B]",
-   "translation": "VOX SYSTEMATIS ACCENSA   [B]"
-  },
-  {
-   "i": 4958,
-   "msgid": "SYSTEM VOICE OFF   [B]",
-   "translation": "VOX SYSTEMATIS EXSTINCTA   [B]"
-  },
-  {
-   "i": 5076,
-   "msgid": "5  off its pylon, two hands",
-   "translation": "5  e paxillo suo, duabus manibus"
-  },
-  {
-   "i": 5098,
-   "msgid": "%d targets left",
-   "translation": "%d scopa restant"
-  },
-  {
-   "i": 5102,
-   "msgid": "%d left",
-   "translation": "%d restant"
-  },
-  {
-   "i": 5171,
-   "msgid": "%s: its base machine must be one of %s",
-   "translation": "%s: machina fundamentalis eius unum e %s esse debet"
-  },
-  {
-   "i": 5172,
-   "msgid": "its base machine %s isn't in this build: on the F-4",
-   "translation": "machina fundamentalis eius %s in hac versione non inest: in F-4"
-  },
-  {
-   "i": 5174,
-   "msgid": "no file ",
-   "translation": "nullus fasciculus "
-  },
-  {
-   "i": 5177,
-   "msgid": "%d triangles: over the limit of %d",
-   "translation": "%d triangula: supra limitem %d"
-  },
-  {
-   "i": 5179,
-   "msgid": "its joints were found but no mesh hangs on one",
-   "translation": "articuli eius reperti sunt, sed nullum reticulum uni adhaeret"
-  },
-  {
-   "i": 5180,
-   "msgid": "%d triangles hang on no joint the game uses: left out",
-   "translation": "%d triangula nulli articulo, quo ludus utitur, adhaerent: praetermissa"
-  },
-  {
-   "i": 5181,
-   "msgid": "the upper arms",
-   "translation": "bracchia superiora"
-  },
-  {
-   "i": 5182,
-   "msgid": "the thighs",
-   "translation": "femora"
-  },
-  {
-   "i": 5183,
-   "msgid": "the shins",
-   "translation": "crura"
-  },
-  {
-   "i": 5354,
-   "msgid": "It takes you straight into a mission. Use that, not CAMPAIGN or SORTIES, which open the isometric base.",
-   "translation": "Te recta in missionem ducit. Id adhibe, non CAMPANIA aut EXCURSIONES, quae basim isometricam aperiunt."
+   "i": 1486,
+   "msgid": "Twin Type 87",
+   "translation": "Gemina Type 87"
   }
  ]
 }
