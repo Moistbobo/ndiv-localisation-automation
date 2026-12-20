@@ -138,8 +138,7 @@ available language — an enabled workspace with a translated catalogue:
 `runner/release.py` builds the notes, title and assets (dry run:
 `python -m runner.release prepare --repo . --tag 1700000000 --out-dir .release`), and the workflow
 passes them to `gh release create`. A new language needs `.github/release_notes/<lang>.md` before
-its first release. Both `ru` and `pt_BR` have translated catalogues but no release notes yet, so the
-release will fail until `.github/release_notes/ru.md` and `.github/release_notes/pt_BR.md` are added.
+its first release.
 
 ## Languages
 
