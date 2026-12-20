@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from runner.release import latest_game_version, main, prepare_release
+from runner.release import available_languages, latest_game_version, main, prepare_release
 
 
 def _write_notes(repo: Path, lang: str, text: str) -> None:
@@ -131,6 +131,16 @@ def test_prepare_release_requires_notes_and_an_available_language(tmp_path):
     (empty / "pot" / "ndiv-0.7.7.pot").write_text("", encoding="utf-8")
     with pytest.raises(ValueError, match="no available languages"):
         prepare_release(empty, tag="1700000000", out_dir=tmp_path / "release-empty")
+
+
+def test_every_releasable_language_in_this_repo_has_release_notes():
+    repo = Path(__file__).resolve().parents[1]
+    missing = [
+        ws.lang
+        for ws in available_languages(repo)
+        if not (repo / ".github" / "release_notes" / f"{ws.lang}.md").is_file()
+    ]
+    assert missing == []
 
 
 def test_latest_game_version_uses_numeric_order(tmp_path):
