@@ -1,0 +1,261 @@
+{
+ "lang": "pt_BR",
+ "language_name": "Brazilian Portuguese",
+ "po_language": "Português (Brasil)",
+ "pot": "data/source.pot",
+ "output": "out/pt_BR.po",
+ "install_dir": "",
+ "install_filename": "Portuguese_{version}.po",
+ "names": [
+  "Yuma",
+  "Kirishima",
+  "Kagari",
+  "Tsukikage",
+  "Hayabusa",
+  "Kurenai",
+  "Shirasagi",
+  "Kogarashi",
+  "Ibuki",
+  "Shigure",
+  "Yashiro",
+  "Tachibana",
+  "Morishita",
+  "Ogata",
+  "Kurosawa",
+  "Iwasaki",
+  "Fujimura",
+  "Asakura",
+  "Kuze",
+  "Oba",
+  "Arima",
+  "Kitayama",
+  "Kashgar",
+  "Kamiyama",
+  "Minamida",
+  "Ayane",
+  "Kaede",
+  "Shun",
+  "Rin",
+  "Haruto",
+  "Daichi",
+  "Hinata",
+  "Seiichiro",
+  "Hagane"
+ ],
+ "terms": [
+  {
+   "label": "sortie→surtida",
+   "source": "(?i)\\bsorties?\\b",
+   "target": "surtid"
+  },
+  {
+   "label": "mission→missão",
+   "source": "(?i)\\bmissions?\\b",
+   "target": "missao|missoes"
+  },
+  {
+   "label": "operation→operação",
+   "source": "(?i)\\boperations?\\b",
+   "target": "operacao|operacoes"
+  },
+  {
+   "label": "wing→ala",
+   "source": "(?i)\\bwings?\\b",
+   "target": "\\bala\\b|\\balas\\b"
+  },
+  {
+   "label": "wingman/wingmate→companheiro de asa",
+   "source": "(?i)\\bwing(?:man|mate)s?\\b",
+   "target": "companheir|wingman"
+  },
+  {
+   "label": "flight lead→líder de esquadrilha",
+   "source": "(?i)\\bflight leads?\\b",
+   "target": "lider de esquadrilha|lider"
+  },
+  {
+   "label": "pilot→piloto",
+   "source": "(?i)\\bpilots?\\b",
+   "target": "piloto"
+  },
+  {
+   "label": "cadet→cadete",
+   "source": "(?i)\\bcadets?\\b",
+   "target": "cadete"
+  },
+  {
+   "label": "AI→IA",
+   "source": "\\bAI\\b",
+   "target": "\\bia\\b"
+  },
+  {
+   "label": "Tactical Surface Fighter→Caça Tático de Superfície",
+   "source": "(?i)\\btactical surface fighter\\b",
+   "target": "superficie|tactical surface fighter"
+  },
+  {
+   "label": "Soldier-class→Classe Soldado",
+   "source": "(?i)\\bsoldier-class\\b",
+   "target": "soldado"
+  },
+  {
+   "label": "Warrior-class→Classe Guerreiro",
+   "source": "(?i)\\bwarrior-class\\b",
+   "target": "guerreiro"
+  },
+  {
+   "label": "Tank-class→Classe Tanque",
+   "source": "(?i)\\btank-class\\b",
+   "target": "tanque"
+  },
+  {
+   "label": "Grappler-class→Classe Agarrador",
+   "source": "(?i)\\bgrappler-class\\b",
+   "target": "agarrador|lutador"
+  },
+  {
+   "label": "Destroyer-class→Classe Destruidor",
+   "source": "(?i)\\bdestroyer-class\\b",
+   "target": "destruidor"
+  },
+  {
+   "label": "Laser-class→Classe Laser",
+   "source": "(?i)(?<!heavy )\\blaser-class\\b",
+   "target": "laser"
+  },
+  {
+   "label": "Heavy Laser-class→Classe Laser Pesado",
+   "source": "(?i)\\bheavy laser-class\\b",
+   "target": "laser pesado"
+  },
+  {
+   "label": "Fort-class→Classe Fortaleza",
+   "source": "(?i)\\bfort-class\\b",
+   "target": "fortaleza"
+  },
+  {
+   "label": "caste→casta",
+   "source": "(?i)\\bcastes?\\b",
+   "target": "casta"
+  },
+  {
+   "label": "Hive→Colmeia",
+   "source": "(?i)\\bhives?\\b",
+   "target": "colmeia"
+  },
+  {
+   "label": "jump unit→unidade de salto",
+   "source": "(?i)\\bjump units?\\b",
+   "target": "unidade de salto|unidades de salto"
+  },
+  {
+   "label": "jump mode→modo de salto",
+   "source": "(?i)\\bjump mode\\b",
+   "target": "modo de salto|modo salt"
+  },
+  {
+   "label": "terrain assist→assistência de terreno",
+   "source": "(?i)\\bterrain assist\\b",
+   "target": "assistencia de terreno|terreno"
+  },
+  {
+   "label": "formation lock→travamento de formação",
+   "source": "(?i)\\bformation lock\\b",
+   "target": "travamento de formacao|formacao"
+  },
+  {
+   "label": "aim assist→assistência de mira",
+   "source": "(?i)\\baim assist\\b",
+   "target": "assistencia de mira|mira"
+  },
+  {
+   "label": "Eight Minutes of Death→Oito Minutos de Morte",
+   "source": "(?i)\\beight minutes of death\\b",
+   "target": "oito minutos de morte"
+  }
+ ],
+ "keep_latin": [
+  {
+   "label": "BETA",
+   "source": "\\bBETA\\b",
+   "target": "BETA"
+  },
+  {
+   "label": "TSF",
+   "source": "\\bTSF\\b",
+   "target": "TSF"
+  },
+  {
+   "label": "NOE",
+   "source": "\\bNOE\\b",
+   "target": "NOE"
+  },
+  {
+   "label": "HAF",
+   "source": "\\bHAF\\b",
+   "target": "HAF"
+  },
+  {
+   "label": "RTB",
+   "source": "\\bRTB\\b",
+   "target": "RTB"
+  },
+  {
+   "label": "FARP",
+   "source": "\\bFARP\\b",
+   "target": "FARP"
+  },
+  {
+   "label": "GIDS",
+   "source": "\\bGIDS\\b",
+   "target": "GIDS"
+  },
+  {
+   "label": "TSF OS",
+   "source": "\\bTSF OS\\b",
+   "target": "TSF OS"
+  },
+  {
+   "label": "PEEPMASTER",
+   "source": "\\bPEEPMASTER\\b",
+   "target": "PEEPMASTER"
+  },
+  {
+   "label": "COFEFE",
+   "source": "\\bCOFEFE\\b",
+   "target": "COFEFE"
+  },
+  {
+   "label": "Croaka-Cola",
+   "source": "\\bCroaka-Cola\\b",
+   "target": "Croaka-Cola"
+  },
+  {
+   "label": "BETA-BASH",
+   "source": "\\bBETA-BASH\\b",
+   "target": "BETA-BASH"
+  },
+  {
+   "label": "CP",
+   "source": "\\bCP\\b",
+   "target": "CP"
+  },
+  {
+   "label": "HUD",
+   "source": "\\bHUD\\b",
+   "target": "HUD"
+  },
+  {
+   "label": "FPS",
+   "source": "\\bFPS\\b",
+   "target": "FPS"
+  }
+ ],
+ "dev_ids": [],
+ "skip_name_ids": [],
+ "placeholder_exceptions": [],
+ "ndiv_076_rules": true,
+ "chunk_targets": {},
+ "translation_version": "2",
+ "enabled": true
+}

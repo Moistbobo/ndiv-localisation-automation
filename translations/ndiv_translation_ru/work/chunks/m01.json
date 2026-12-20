@@ -1,0 +1,318 @@
+{
+ "chunk": "m01",
+ "count": 20,
+ "chars": 609,
+ "main": "mission",
+ "note": "missions, sorties, objectives and place labels",
+ "entries": [
+  {
+   "i": 6650,
+   "msgid": "Start on South Avenue, three kilometres south of the young Hive. Use Edit Map to place units and set objectives across the ruined city.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/missions/ashfall_city.json:description"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 6836,
+   "msgid": "Start at the reserve pad on the Kuninaka plain. Use Edit Map to place units and set objectives for Mano Bay, the shelters and Ryotsu Port.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/missions/sado_island.json:description"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7138,
+   "msgid": "SOUTH AVENUE",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission",
+    "place name"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/ashfall_city/sortie.json:stages.0.name",
+    "data/sorties/ashfall_city/start_avenue.json:name",
+    "data/sorties/ashfall_city/start_avenue.json:briefing.0.do.0.label",
+    "data/sorties/ashfall_city/start_avenue.json:beats.0.key",
+    "data/sorties/zones/ashfall.json:names.home_name"
+   ],
+   "comment": "mission, place name"
+  },
+  {
+   "i": 7139,
+   "msgid": "Open operation in ASHFALL.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/ashfall_city/sortie.json:grades.B.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7141,
+   "msgid": "COMMAND",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/ashfall_city/sortie.json:mission.briefer.name",
+    "data/sorties/sado_island/sortie.json:mission.briefer.name"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7142,
+   "msgid": "South Avenue",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/ashfall_city/sortie.json:mission.params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7143,
+   "msgid": "SECTOR",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/ashfall_city/sortie.json:mission.params.1.0",
+    "data/sorties/sado_island/sortie.json:mission.params.1.0"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7144,
+   "msgid": "The Hive and the ruined city",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/ashfall_city/sortie.json:mission.params.1.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7857,
+   "msgid": "RESERVE PAD",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/sado_island/sortie.json:stages.0.name",
+    "data/sorties/sado_island/start_pad.json:name",
+    "data/sorties/sado_island/start_pad.json:briefing.0.do.0.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7858,
+   "msgid": "Open operation on Sado Island.",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/sado_island/sortie.json:grades.B.desc"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7859,
+   "msgid": "Kuninaka reserve pad",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/sado_island/sortie.json:mission.params.0.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7860,
+   "msgid": "Mano Bay to Ryotsu Port",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/sado_island/sortie.json:mission.params.1.1"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7861,
+   "msgid": "MANO",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/sado_island/start_pad.json:briefing.0.do.1.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7862,
+   "msgid": "SHELTER",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/sado_island/start_pad.json:briefing.0.do.2.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7863,
+   "msgid": "RYOTSU",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/sado_island/start_pad.json:briefing.0.do.3.label"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7864,
+   "msgid": "KUNINAKA RESERVE PAD",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/sado_island/start_pad.json:beats.0.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7925,
+   "msgid": "HOLD THE WALL FOR {min} MINUTES WHILE SHIOMI EVACUATES",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/variant.json:hold.fact.en"
+   ],
+   "comment": "mission\nJapanese in the game: 市民避難完了まで{min}分間、防潮壁を死守せよ"
+  },
+  {
+   "i": 7926,
+   "msgid": "THE WALL HELD",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/variant.json:hold.end.objective"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7927,
+   "msgid": "SHIOMI IS AWAY - STAND BY",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/variant.json:hold.end.key"
+   ],
+   "comment": "mission"
+  },
+  {
+   "i": 7928,
+   "msgid": "HOLD THE WALL AS LONG AS YOU CAN",
+   "main": "mission",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "data/sorties/seawall/variant.json:hold.no_end_fact.en"
+   ],
+   "comment": "mission\nJapanese in the game: 可能な限り防潮壁を死守せよ"
+  }
+ ]
+}

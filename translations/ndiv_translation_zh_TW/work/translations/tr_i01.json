@@ -2,1439 +2,2084 @@
  "batch": "i01",
  "entries": [
   {
-   "i": 36,
-   "msgid": "paste your key, if it needs one",
-   "translation": "需要金鑰就貼上"
+   "i": 380,
+   "msgid": "LINE",
+   "translation": "橫隊"
   },
   {
-   "i": 86,
-   "msgid": "%s'S GPU SETTINGS AT MOST (YOURS: %s)",
-   "translation": "以 %s 的 GPU 設定為上限（你的：%s）"
+   "i": 382,
+   "msgid": "MIX",
+   "translation": "混編"
   },
   {
-   "i": 94,
-   "msgid": "Integrated graphics (%s): the test flies %s's GPU settings at most before it checks its pick, so the chip isn't overloaded by the test.%s",
-   "translation": "內建顯示卡（%s）：測試會先最多以 %s 的 GPU 設定試飛，再檢查其選擇，以免測試讓晶片過載。%s"
+   "i": 690,
+   "msgid": "written lines (no AI service)",
+   "translation": "內建台詞（不使用 AI 服務）"
   },
   {
-   "i": 95,
-   "msgid": " Your own settings weren't flown: their BEFORE is predicted.",
-   "translation": " 你自己的設定沒有實際試飛：其 BEFORE 為預測值。"
+   "i": 691,
+   "msgid": "the host's AI service",
+   "translation": "主機的 AI 服務"
   },
   {
-   "i": 96,
-   "msgid": "The game crashed or froze in an earlier test on this graphics card, at %s (pass %d): this one, and the pick, stay at %s's GPU settings or lighter.%s",
-   "translation": "遊戲在這張顯示卡先前的測試中當機或凍結，位置為 %s（第 %d 輪）：這次測試與所選設定都會維持在 %s 的 GPU 設定或更輕。%s"
+   "i": 773,
+   "msgid": "WASD walk     SHIFT sprint     E use / sit / talk     G dance     mouse wheel zoom     B rearrange your room     ESC menu",
+   "translation": "WASD 走動     SHIFT 衝刺     E 使用／坐下／交談     G 跳舞     滑鼠滾輪 縮放     B 佈置房間     ESC 選單"
   },
   {
-   "i": 97,
-   "msgid": "PASS 1 flies your current settings (%s).",
-   "translation": "第1輪以你目前的設定試飛（%s）。"
+   "i": 799,
+   "msgid": "DANCE: %s      G  next      walk to stop",
+   "translation": "舞蹈：%s      G  下一個      移動即停止"
   },
   {
-   "i": 98,
-   "msgid": "this PC has integrated graphics",
-   "translation": "這台 PC 使用內建顯示卡"
-  },
-  {
-   "i": 99,
-   "msgid": "PASS 1 flies %s's GPU settings, lighter than yours (%s): %s.",
-   "translation": "第1輪以 %s 的 GPU 設定試飛，比你的設定更輕（%s）：%s。"
-  },
-  {
-   "i": 118,
-   "msgid": "TREE DESTRUCTION RANGE (CPU) 300 M: the CPU holds %d fps with it too.",
-   "translation": "樹木破壞範圍（CPU）300 M：CPU 也能維持 %d fps。"
-  },
-  {
-   "i": 119,
-   "msgid": "TREE DESTRUCTION RANGE (CPU) 160 M: the CPU can't spare the extra for 300 M.",
-   "translation": "樹木破壞範圍（CPU）160 M：CPU 擠不出 300 M 所需的額外資源。"
-  },
-  {
-   "i": 136,
-   "msgid": "%s PASS 2 flies a probe: lighter or heavier GPU settings, to tell what your CPU and your graphics card each cost. PASS 3 flies the settings it picked, to check them: if they run slower than predicted, it picks lighter ones. All run uncapped.",
-   "translation": "%s 第2輪試飛一個探測設定：較輕或較重的 GPU 設定，用來分辨你的 CPU 與顯示卡各自的成本。第3輪以它挑選的設定試飛以檢查：若跑得比預測慢，就改挑更輕的設定。全部不設上限。"
-  },
-  {
-   "i": 146,
-   "msgid": "BEFORE  your settings (%s), %s",
-   "translation": "BEFORE  你的設定（%s），%s"
-  },
-  {
-   "i": 168,
-   "msgid": ", %d sorties",
-   "translation": "，%d 次出擊"
-  },
-  {
-   "i": 175,
-   "msgid": "%d kills",
-   "translation": "%d 擊破數"
-  },
-  {
-   "i": 181,
-   "msgid": "(see them on the uniform display in your quarters)",
-   "translation": "（可在你房間的制服展示中查看）"
-  },
-  {
-   "i": 200,
-   "msgid": "%s, %s (sortie %d)",
-   "translation": "%s，%s（第 %d 次出擊）"
-  },
-  {
-   "i": 654,
-   "msgid": "%s (%d left)",
-   "translation": "%s（剩 %d）"
-  },
-  {
-   "i": 835,
-   "msgid": "*crushes the empty can*",
-   "translation": "*壓扁空罐*"
-  },
-  {
-   "i": 836,
-   "msgid": "*crumples the empty packet*",
-   "translation": "*揉爛空包裝袋*"
-  },
-  {
-   "i": 966,
-   "msgid": "%s after the sortie: new sortie     %s: close",
-   "translation": "%s 出擊後：新出擊     %s：關閉"
-  },
-  {
-   "i": 980,
-   "msgid": "return cut",
-   "translation": "回切"
-  },
-  {
-   "i": 983,
-   "msgid": "TYPE-65 KNIFE   [%s] SLASH / SLASH / STAB   [5] SHEATHE",
-   "translation": "TYPE-65 軍刀   [%s] 斬 / 斬 / 刺   [5] 收刀"
-  },
-  {
-   "i": 1042,
-   "msgid": "couldn't copy it into %s",
-   "translation": "無法複製到 %s"
-  },
-  {
-   "i": 1044,
-   "msgid": "couldn't save it as %s",
-   "translation": "無法儲存為 %s"
-  },
-  {
-   "i": 1045,
-   "msgid": "there's a mistake in %s: fix or delete it first",
-   "translation": "%s 有錯誤：先修正或刪除"
-  },
-  {
-   "i": 1046,
-   "msgid": "couldn't save it in %s",
-   "translation": "無法儲存到 %s"
-  },
-  {
-   "i": 1054,
-   "msgid": "custom pilot",
-   "translation": "自訂飛行員"
-  },
-  {
-   "i": 1056,
-   "msgid": "left upper arm",
-   "translation": "左上臂"
-  },
-  {
-   "i": 1057,
-   "msgid": "left forearm",
-   "translation": "左前臂"
-  },
-  {
-   "i": 1058,
-   "msgid": "left hand",
-   "translation": "左手"
-  },
-  {
-   "i": 1059,
-   "msgid": "right upper arm",
-   "translation": "右上臂"
-  },
-  {
-   "i": 1060,
-   "msgid": "right forearm",
-   "translation": "右前臂"
-  },
-  {
-   "i": 1061,
-   "msgid": "right hand",
-   "translation": "右手"
+   "i": 960,
+   "msgid": "ESCAPE POD",
+   "translation": "逃生艙"
   },
   {
    "i": 1062,
-   "msgid": "left thigh",
-   "translation": "左大腿"
+   "msgid": "First Contact",
+   "translation": "初次接觸"
   },
   {
    "i": 1063,
-   "msgid": "left shin",
-   "translation": "左小腿"
+   "msgid": "Hold the Line",
+   "translation": "守住防線"
   },
   {
    "i": 1064,
-   "msgid": "left foot",
-   "translation": "左腳"
+   "msgid": "Operation Evacuation",
+   "translation": "撤離作戰"
   },
   {
    "i": 1065,
-   "msgid": "right thigh",
-   "translation": "右大腿"
+   "msgid": "Start from an empty map. Place a pair of TSFs, direct a herd and fly the battle.",
+   "translation": "從空白地圖開始。放置兩架 TSF，指揮獸群行動，並駕駛參戰。"
   },
   {
    "i": 1066,
-   "msgid": "right shin",
-   "translation": "右小腿"
+   "msgid": "Give a defence depth. Set a formation, bring up reserves and hold for 30 minutes.",
+   "translation": "建立縱深防禦。設定隊形，投入預備隊，堅守 30 分鐘。"
   },
   {
    "i": 1067,
-   "msgid": "right foot",
-   "translation": "右腳"
+   "msgid": "Script a convoy extraction. Chain a CP call to a victory condition and test the balance.",
+   "translation": "編寫車隊撤離腳本。把 CP 通話串接到勝利條件，並測試平衡性。"
   },
   {
    "i": 1068,
-   "msgid": "the file can't be opened",
-   "translation": "無法開啟該檔案"
+   "msgid": "Choose F-4 Phantom on the left. Click near the bottom of the map to place two TSFs. Leave Allow player takeover on.",
+   "translation": "在左側選擇 F-4 Phantom。在地圖下方附近點擊，放置兩架 TSF。保持「允許玩家接手」開啟。"
   },
   {
    "i": 1069,
-   "msgid": "the file is over %d MB",
-   "translation": "檔案超過 %d MB"
+   "msgid": "Choose Mixed BETA herd and click north of the flight. Drag the symbol to reposition it. Keep the groups apart.",
+   "translation": "選擇「混合 BETA 獸群」，在小隊北側點擊。拖曳符號可重新定位。讓各群保持距離。"
   },
   {
    "i": 1070,
-   "msgid": "it's compressed (%s): export it without",
-   "translation": "已壓縮（%s）：匯出時不要壓縮"
+   "msgid": "Select the herd. Choose Draw advance on the right, click near your flight and right-click to finish the order.",
+   "translation": "選取獸群。在右側選擇「繪製推進路線」，在小隊附近點擊，然後按右鍵完成指令。"
   },
   {
    "i": 1071,
-   "msgid": "there's no model in it",
-   "translation": "裡面沒有模型"
+   "msgid": "Test flight",
+   "translation": "試飛"
   },
   {
    "i": 1072,
-   "msgid": "it has no skeleton (it has to be rigged as a person)",
-   "translation": "沒有骨架（必須以人形骨架綁定）"
+   "msgid": "Press F5. In spectator mode use Tab and hold T to take a seat. Backspace hands it back. Press Esc then Enter to return to the editor.",
+   "translation": "按 F5。觀戰模式下用 Tab 選擇，按住 T 接手座位。Backspace 交還控制。按 Esc 再按 Enter 回到編輯器。"
   },
   {
    "i": 1073,
-   "msgid": "no bone found for: %s",
-   "translation": "找不到對應的骨骼：%s"
+   "msgid": "Select steel in the group list. Change Formation from Line to Wedge. Zoom in with Formation above the map to check the spacing.",
+   "translation": "在小組列表中選取 steel。將「隊形」從「橫隊」改為「楔形隊」。用地圖上方的「隊形」放大，檢查間距。"
   },
   {
    "i": 1074,
-   "msgid": "it isn't standing upright in its rest pose",
-   "translation": "靜止姿勢下不是直立狀態"
+   "msgid": "Select raven. Choose Draw route and click two points around steel. Right-click to finish. Drag a numbered point to adjust it.",
+   "translation": "選取 raven。選擇「繪製路線」，在 steel 周圍點擊兩個點。按右鍵完成。拖曳編號點即可調整。"
   },
   {
    "i": 1075,
-   "msgid": "it has %d triangles: %d is the most",
-   "translation": "有 %d 個三角面：上限是 %d"
+   "msgid": "Select relief. In the inspector set Arrival (s) to 45. This flight joins the battle 45 seconds after it starts.",
+   "translation": "選取 relief。在檢視器中將「抵達時間（秒）」設為 45。此小隊會在戰鬥開始 45 秒後加入。"
+  },
+  {
+   "i": 1076,
+   "msgid": "Select steel and choose Protect this group. Scroll down and use 30 min to keep at least one tank alive for 1800 seconds.",
+   "translation": "選取 steel 並選擇「保護此小組」。向下捲動並使用 30 分鐘，讓至少一輛戰車存活 1800 秒。"
+  },
+  {
+   "i": 1077,
+   "msgid": "Endless waves",
+   "translation": "無盡波次"
+  },
+  {
+   "i": 1078,
+   "msgid": "Select assault and open Group setup. Enable Endless BETA waves. Leave the interval at 60 seconds and close the panel. Only casualties return. Try Progressive waves later to raise the limit.",
+   "translation": "選取 assault 並開啟「小組設定」。啟用「無盡 BETA 波次」。將間隔保持為 60 秒並關閉面板。只有傷亡會補回。之後可試用「遞增波次」來提高上限。"
+  },
+  {
+   "i": 1079,
+   "msgid": "Steel has two waypoints. Select steel and add Wait. Set the final wait to 24 seconds to represent loading at the far end.",
+   "translation": "steel 有兩個路徑點。選取 steel 並新增「等待」。將最後的等待設為 24 秒，代表在另一端裝載。"
+  },
+  {
+   "i": 1080,
+   "msgid": "In Events add an event. When Last waypoint reached by steel, choose New objective, enter the evacuation order and select the evacuate CP line. Apply event.",
+   "translation": "在「事件」中新增一個事件。「當 steel 抵達最後路徑點」時，選擇「新目標」，輸入撤離指令並選取撤離的 CP 台詞。套用事件。"
+  },
+  {
+   "i": 1081,
+   "msgid": "Add a second event. Set After to your new objective, When to Seconds elapsed, delay to 1, Then to Win mission. Apply event. The loading wait is already part of the route.",
+   "translation": "新增第二個事件。將「之後」設為你的新目標，「當」設為「經過秒數」，延遲設為 1，「然後」設為「任務勝利」。套用事件。裝載的等待已包含在路線中。"
   },
   {
    "i": 1082,
-   "msgid": "can't be used: %s",
-   "translation": "無法使用：%s"
+   "msgid": "Close Events. In Review choose Run AI trial. The accelerated battle returns here with a casualty report. A failed evacuation also teaches you about balance.",
+   "translation": "關閉「事件」。在「檢視」中選擇「執行 AI 試跑」。加速的戰鬥結束後會回到這裡，並附上傷亡報告。撤離失敗也能讓你了解平衡性。"
   },
   {
-   "i": 1214,
-   "msgid": "\"calibre\" must be millimetres, over 0 and under 1000: left out",
-   "translation": "「calibre」必須是毫米數值，大於 0 且小於 1000：已略過"
+   "i": 1083,
+   "msgid": "In Review, use Apply balance suggestion or change BETA strength by 20%. Close Review. Save your draft or rerun the test to compare outcomes.",
+   "translation": "在「檢視」中，使用「套用平衡建議」或將 BETA 強度調整 20%。關閉「檢視」。儲存草稿或重新執行測試以比較結果。"
   },
   {
-   "i": 1215,
-   "msgid": "\"calibre\" must be a number of millimetres or a few letters: left out",
-   "translation": "「calibre」必須是毫米數值或少數幾個字母：已略過"
+   "i": 1084,
+   "msgid": "Show me",
+   "translation": "示範一次"
   },
   {
-   "i": 1474,
-   "msgid": "FORMATION LOCK ENABLED   [F]",
-   "translation": "編隊鎖定已啟用   [F]"
+   "i": 1085,
+   "msgid": "Perform this step on your draft. You can undo the edit.",
+   "translation": "在你的草稿上執行這個步驟。可以復原這次編輯。"
   },
   {
-   "i": 1475,
-   "msgid": "FORMATION LOCK DISABLED   [F]",
-   "translation": "編隊鎖定已停用   [F]"
+   "i": 1086,
+   "msgid": "Next",
+   "translation": "下一步"
   },
   {
-   "i": 1618,
-   "msgid": "TREE DESTRUCTION RANGE (CPU)",
-   "translation": "樹木破壞範圍（CPU）"
+   "i": 1087,
+   "msgid": "End lesson",
+   "translation": "結束課程"
   },
   {
-   "i": 1619,
-   "msgid": "How far from you trees can be shot down. 300 M lets you bring down woods further out, but costs more CPU in big fights. 160 M is how it worked before 0.7.8. SHARP and NATIVE use 300 M, the other presets 160 M. Unlike the other CPU options, this one changes the fight, not just the look.",
-   "translation": "樹木能被擊倒的距離。300 M 可以讓你打倒更遠處的樹林，但在大型戰鬥中會消耗更多 CPU。0.7.8 版之前是 160 M。SHARP 與 NATIVE 使用 300 M，其他預設值使用 160 M。與其他 CPU 選項不同，這個選項會改變戰鬥本身，不只是外觀。"
+   "i": 1088,
+   "msgid": "Stop guidance and keep editing this mission.",
+   "translation": "停止引導並繼續編輯此任務。"
   },
   {
-   "i": 1717,
-   "msgid": "VIEW ONLY",
-   "translation": "僅畫面"
+   "i": 1089,
+   "msgid": "MISSION BUILDER ACADEMY",
+   "translation": "任務建構器學院"
   },
   {
-   "i": 1718,
-   "msgid": "VIEW + HUD",
-   "translation": "畫面 + HUD"
+   "i": 1090,
+   "msgid": "‹   Academy",
+   "translation": "‹   學院"
   },
   {
-   "i": 1734,
-   "msgid": "PERFORMANCE: CPU  (looks only, except tree destruction)",
-   "translation": "效能：CPU  （僅影響外觀，樹木破壞除外）"
+   "i": 1091,
+   "msgid": "Player manual",
+   "translation": "玩家手冊"
   },
   {
-   "i": 1742,
-   "msgid": "OPENGL, as this graphics card can start neither",
-   "translation": "OPENGL，這張顯示卡兩者都無法啟動"
+   "i": 1092,
+   "msgid": "Previous",
+   "translation": "上一步"
   },
   {
-   "i": 1812,
-   "msgid": "no password",
-   "translation": "無密碼"
+   "i": 1093,
+   "msgid": "Chapter %d of %d    /    Scroll to read. Press F1 or Esc to return.",
+   "translation": "第 %d 章，共 %d 章    /    捲動閱讀。按 F1 或 Esc 返回。"
   },
   {
-   "i": 1831,
-   "msgid": "set up",
-   "translation": "已設定"
+   "i": 1094,
+   "msgid": "Learn on the map",
+   "translation": "在地圖上學習"
   },
   {
-   "i": 1832,
-   "msgid": "not set up",
-   "translation": "未設定"
+   "i": 1095,
+   "msgid": "Resume lesson",
+   "translation": "繼續課程"
   },
   {
-   "i": 1857,
-   "msgid": "the router refused (code %d)",
-   "translation": "路由器拒絕（代碼 %d）"
+   "i": 1096,
+   "msgid": "Try each step yourself or use Show me to apply it. Next checks the actual mission. End lesson leaves the draft open.",
+   "translation": "自己試試每一步，或按「示範」套用。「下一步」會檢查實際任務。「結束課程」會保留草稿。"
   },
   {
-   "i": 2206,
-   "msgid": "(click to hand the papers over)",
-   "translation": "（點擊遞交文件）"
+   "i": 1097,
+   "msgid": "Restart",
+   "translation": "重新開始"
   },
   {
-   "i": 2208,
-   "msgid": "the photo on the shelf",
-   "translation": "架子上的照片"
+   "i": 1098,
+   "msgid": "Start lesson",
+   "translation": "開始課程"
   },
   {
-   "i": 2210,
-   "msgid": "the radio",
-   "translation": "收音機"
+   "i": 1099,
+   "msgid": "Each lesson starts a new draft on Kitayama. Save your current mission first. F1 opens Help.",
+   "translation": "每堂課程都會在 Kitayama 建立新草稿。先儲存目前的任務。F1 開啟說明。"
   },
   {
-   "i": 2229,
-   "msgid": "unpack your bag into the wardrobe",
-   "translation": "把背包裡的東西放進衣櫃"
+   "i": 1100,
+   "msgid": "Escort Steel to the north checkpoint and hold while the crews load. At least one tank must survive.",
+   "translation": "護送 Steel 到北方檢查點，並在車組裝載時守住。至少一輛戰車必須存活。"
   },
   {
-   "i": 2230,
-   "msgid": "the view",
-   "translation": "窗外景色"
+   "i": 1101,
+   "msgid": "Escort Steel to the northern loading point.",
+   "translation": "護送 Steel 到北方裝載點。"
   },
   {
-   "i": 2239,
-   "msgid": "go to bed",
-   "translation": "上床睡覺"
+   "i": 1102,
+   "msgid": "ACADEMY    %d / %d\n%s",
+   "translation": "學院    %d / %d\n%s"
   },
   {
-   "i": 2350,
-   "msgid": "QUARTERS %02d: ITS PILOT ISN'T ON THE BASE. CLEAR IT OUT?",
-   "translation": "宿舍 %02d：該飛行員不在基地。要清空嗎？"
+   "i": 1103,
+   "msgid": "Finish",
+   "translation": "完成"
   },
   {
-   "i": 2351,
-   "msgid": "QUARTERS %02d: ANOTHER PILOT'S ROOM.",
-   "translation": "宿舍 %02d：另一位飛行員的房間。"
+   "i": 1104,
+   "msgid": "Play",
+   "translation": "遊玩"
   },
   {
-   "i": 2362,
-   "msgid": "Quarters %02d: another pilot's room.",
-   "translation": "宿舍 %02d：另一位飛行員的房間。"
+   "i": 1105,
+   "msgid": "Run trial",
+   "translation": "執行試玩"
   },
   {
-   "i": 2506,
-   "msgid": "   (not bound)",
-   "translation": "   （未綁定）"
+   "i": 1106,
+   "msgid": " complete. Save to keep this draft or open Help for another lesson.",
+   "translation": " 完成。儲存以保留這份草稿，或開啟說明進入下一堂課程。"
   },
   {
-   "i": 2539,
-   "msgid": "%s BREACHED",
-   "translation": "%s 被突破"
+   "i": 1107,
+   "msgid": "Restore the missing group with Undo or restart the lesson in Help.",
+   "translation": "用復原恢復缺少的群組，或在說明中重新開始課程。"
   },
   {
-   "i": 2540,
-   "msgid": "%s SEVERED - TANK LOST",
-   "translation": "%s 被切斷——戰車損失"
+   "i": 1108,
+   "msgid": "Restore the lesson groups with Undo or restart in Help.",
+   "translation": "用復原恢復課程群組，或在說明中重新開始。"
   },
   {
-   "i": 2541,
-   "msgid": "%s DESTROYED",
-   "translation": "%s 被摧毀"
+   "i": 1109,
+   "msgid": "Restore the convoy or the stage event with Undo, or restart in Help.",
+   "translation": "用復原恢復車隊或階段事件，或在說明中重新開始。"
   },
   {
-   "i": 2682,
-   "msgid": "MY LIVERIES",
-   "translation": "我的塗裝"
+   "i": 1110,
+   "msgid": "Loading complete. Release the convoy.",
+   "translation": "裝載完成。放行車隊。"
   },
   {
-   "i": 2683,
-   "msgid": "Delete this livery",
-   "translation": "刪除這套塗裝"
+   "i": 1111,
+   "msgid": "AWAITING DEPLOYMENT",
+   "translation": "等待部署"
   },
   {
-   "i": 2684,
-   "msgid": "name this livery",
-   "translation": "為這套塗裝命名"
+   "i": 1112,
+   "msgid": "MISSION BRIEFING     /     ",
+   "translation": "任務簡報     /     "
   },
   {
-   "i": 2685,
-   "msgid": "REPLACE",
-   "translation": "取代"
+   "i": 1113,
+   "msgid": "F-15 EAGLE",
+   "translation": "F-15 EAGLE"
   },
   {
-   "i": 2686,
-   "msgid": "REPLACED:  %s",
-   "translation": "已取代：  %s"
+   "i": 1114,
+   "msgid": "F-4 PHANTOM",
+   "translation": "F-4 PHANTOM"
   },
   {
-   "i": 2687,
-   "msgid": "SAVED:  %s",
-   "translation": "已儲存： %s"
+   "i": 1115,
+   "msgid": "Watch the battle and issue orders from the tactical map.",
+   "translation": "觀察戰況並從戰術地圖下達命令。"
   },
   {
-   "i": 2688,
-   "msgid": "%d LIVERIES AT MOST: DELETE ONE FIRST",
-   "translation": "最多 %d 種塗裝：先刪除一項"
+   "i": 1116,
+   "msgid": "Lead your flight and follow the orders on your display.",
+   "translation": "率領你的小隊，並遵從顯示器上的命令。"
   },
   {
-   "i": 2689,
-   "msgid": "PRESS X AGAIN TO DELETE:  %s",
-   "translation": "再按 X 確認刪除： %s"
+   "i": 1117,
+   "msgid": "Follow CP orders",
+   "translation": "遵從 CP 命令"
   },
   {
-   "i": 2690,
-   "msgid": "DELETED:  %s",
-   "translation": "已刪除： %s"
+   "i": 1118,
+   "msgid": "Free engagement",
+   "translation": "自由交戰"
   },
   {
-   "i": 2797,
-   "msgid": "slow, heavy,\nbuilt to soak",
-   "translation": "緩慢、沉重，\n專為硬扛而造"
+   "i": 1119,
+   "msgid": "Protect %s for %02d:%02d    /    %d must survive",
+   "translation": "保護 %s 達 %02d:%02d    /    必須有 %d 存活"
   },
   {
-   "i": 2800,
-   "msgid": "lighter,\ndodge, don't soak",
-   "translation": "較輕，\n閃避，不硬扛"
+   "i": 1120,
+   "msgid": "PRIMARY OBJECTIVE",
+   "translation": "主要目標"
   },
   {
-   "i": 2803,
-   "msgid": "avionics, data link,\nclose combat",
-   "translation": "航電、資料鏈，\n近距離戰鬥"
+   "i": 1121,
+   "msgid": "Space   Tactical map",
+   "translation": "Space   戰術地圖"
   },
   {
-   "i": 2827,
-   "msgid": "joint war effort",
-   "translation": "共同作戰"
+   "i": 1122,
+   "msgid": "Tab   Select TSF       Hold T   Take control",
+   "translation": "Tab   選擇 TSF       按住 T   接管操控"
   },
   {
-   "i": 2829,
-   "msgid": "eastern front line",
-   "translation": "東部前線"
+   "i": 1123,
+   "msgid": "F1   Flight controls       ",
+   "translation": "F1   飛行操控       "
   },
   {
-   "i": 2833,
-   "msgid": "fighting in exile",
-   "translation": "流亡中作戰"
+   "i": 1124,
+   "msgid": "   Return to spectator",
+   "translation": "   返回觀戰"
   },
   {
-   "i": 2834,
-   "msgid": "fast, low, getting there",
-   "translation": "快速、低空、來得及趕到"
+   "i": 1125,
+   "msgid": "ORBITAL DROP       V   Pod camera       Enter   Skip to touchdown",
+   "translation": "軌道空降       V   空降艙視角       Enter   跳至落地"
   },
   {
-   "i": 2835,
-   "msgid": "legs, units, hops: fighting",
-   "translation": "腿、跳躍單元、躍跳：戰鬥"
+   "i": 1126,
+   "msgid": "OPENING POSITIONS",
+   "translation": "初始位置"
   },
   {
-   "i": 2845,
-   "msgid": "boost back on below a third",
-   "translation": "低於三分之一時推進恢復"
+   "i": 1127,
+   "msgid": "●  ALLIES",
+   "translation": "●  友軍"
   },
   {
-   "i": 2847,
-   "msgid": "burned by: hover, pushing, dashes, climbs",
-   "translation": "消耗於：懸停、推進、衝刺、爬升"
+   "i": 1128,
+   "msgid": "●  BETA",
+   "translation": "●  BETA"
   },
   {
-   "i": 2854,
-   "msgid": "arms safe + pintles out",
-   "translation": "武裝保險 + 掛架展開"
+   "i": 1129,
+   "msgid": "◎  YOUR FLIGHT",
+   "translation": "◎  你的小隊"
   },
   {
-   "i": 2855,
-   "msgid": "= pintles only",
-   "translation": "= 僅限肩部掛架"
+   "i": 1130,
+   "msgid": "Back from test flight. Your plan is unchanged.",
+   "translation": "試飛結束。你的計畫未變。"
   },
   {
-   "i": 2870,
-   "msgid": "room sealed, name on the wall",
-   "translation": "房間封閉，名字刻在牆上"
+   "i": 1131,
+   "msgid": "‹  Menu",
+   "translation": "‹  選單"
   },
   {
-   "i": 2977,
-   "msgid": "is busy at another game",
-   "translation": "正忙著另一場遊戲"
+   "i": 1132,
+   "msgid": "MISSION BUILDER",
+   "translation": "任務編輯器"
   },
   {
-   "i": 3241,
-   "msgid": "the land: towns, farms, forests",
-   "translation": "陸地：城鎮、農場、森林"
+   "i": 1133,
+   "msgid": "Mission title",
+   "translation": "任務名稱"
   },
   {
-   "i": 3243,
-   "msgid": "the wing",
+   "i": 1134,
+   "msgid": "New",
+   "translation": "新增"
+  },
+  {
+   "i": 1135,
+   "msgid": "Open",
+   "translation": "開啟"
+  },
+  {
+   "i": 1136,
+   "msgid": "Undo",
+   "translation": "復原"
+  },
+  {
+   "i": 1137,
+   "msgid": "Ctrl + Z",
+   "translation": "Ctrl + Z"
+  },
+  {
+   "i": 1138,
+   "msgid": "Redo",
+   "translation": "重做"
+  },
+  {
+   "i": 1139,
+   "msgid": "Ctrl + Y",
+   "translation": "Ctrl + Y"
+  },
+  {
+   "i": 1140,
+   "msgid": "Save",
+   "translation": "儲存"
+  },
+  {
+   "i": 1141,
+   "msgid": "Ctrl + S    /    Save to My Missions",
+   "translation": "Ctrl + S    /    儲存至我的任務"
+  },
+  {
+   "i": 1142,
+   "msgid": "Save as…",
+   "translation": "另存新檔…"
+  },
+  {
+   "i": 1143,
+   "msgid": "Watch",
+   "translation": "觀戰"
+  },
+  {
+   "i": 1144,
+   "msgid": "Shift + F5    /    Start in spectator mode",
+   "translation": "Shift + F5    /    以觀戰模式開始"
+  },
+  {
+   "i": 1145,
+   "msgid": "▶   PLAY",
+   "translation": "▶   開始"
+  },
+  {
+   "i": 1146,
+   "msgid": "F5    /    Fly the lead TSF if one is available",
+   "translation": "F5    /    若有可用的長機 TSF，改為駕駛它"
+  },
+  {
+   "i": 1147,
+   "msgid": "Templates",
+   "translation": "範本"
+  },
+  {
+   "i": 1148,
+   "msgid": "Events",
+   "translation": "事件"
+  },
+  {
+   "i": 1149,
+   "msgid": "Help   F1",
+   "translation": "說明   F1"
+  },
+  {
+   "i": 1150,
+   "msgid": "Help",
+   "translation": "說明"
+  },
+  {
+   "i": 1151,
+   "msgid": "Mission Builder Academy and player manual",
+   "translation": "任務編輯器教學與玩家手冊"
+  },
+  {
+   "i": 1152,
+   "msgid": "Duplicate",
+   "translation": "建立副本"
+  },
+  {
+   "i": 1153,
+   "msgid": "Ctrl + D   •   Ctrl drag to select several groups",
+   "translation": "Ctrl + D   •   按住 Ctrl 拖曳可選取多個編組"
+  },
+  {
+   "i": 1154,
+   "msgid": "Copy",
+   "translation": "複製"
+  },
+  {
+   "i": 1155,
+   "msgid": "Ctrl + C",
+   "translation": "Ctrl + C"
+  },
+  {
+   "i": 1156,
+   "msgid": "Paste",
+   "translation": "貼上"
+  },
+  {
+   "i": 1157,
+   "msgid": "Ctrl + V at the cursor",
+   "translation": "Ctrl + V 貼至游標處"
+  },
+  {
+   "i": 1158,
+   "msgid": "DEPLOY UNITS",
+   "translation": "部署單位"
+  },
+  {
+   "i": 1159,
+   "msgid": "F-4    Phantom",
+   "translation": "F-4    Phantom"
+  },
+  {
+   "i": 1160,
+   "msgid": "F-15    Eagle",
+   "translation": "F-15    Eagle"
+  },
+  {
+   "i": 1161,
+   "msgid": "A-10    TSA",
+   "translation": "A-10    TSA"
+  },
+  {
+   "i": 1162,
+   "msgid": "Type 9X    Tank",
+   "translation": "Type 9X    戰車"
+  },
+  {
+   "i": 1163,
+   "msgid": "Mixed BETA herd",
+   "translation": "混合 BETA 獸群"
+  },
+  {
+   "i": 1164,
+   "msgid": "   /   Click to place on the map",
+   "translation": "   /   點擊在地圖上放置"
+  },
+  {
+   "i": 1165,
+   "msgid": "Seed",
+   "translation": "種子"
+  },
+  {
+   "i": 1166,
+   "msgid": "Random seed for this battle",
+   "translation": "本場戰鬥的隨機種子"
+  },
+  {
+   "i": 1167,
+   "msgid": "Formation",
    "translation": "編隊"
   },
   {
-   "i": 3244,
-   "msgid": "cockpit and weapons",
-   "translation": "座艙與武器"
+   "i": 1168,
+   "msgid": "Zoom in to see individual unit positions",
+   "translation": "放大即可查看各單位位置"
   },
   {
-   "i": 3245,
-   "msgid": "ground detail and farm fields",
-   "translation": "地面細節與農田"
+   "i": 1169,
+   "msgid": "Fit",
+   "translation": "全覽"
   },
   {
-   "i": 3246,
-   "msgid": "waiting for the workers",
-   "translation": "等待工作執行緒"
+   "i": 1170,
+   "msgid": "Frame all groups and routes",
+   "translation": "框住所有編組與路線"
   },
   {
-   "i": 3247,
-   "msgid": "instruments and orders",
-   "translation": "儀表與指令"
+   "i": 1171,
+   "msgid": "Zone",
+   "translation": "區域"
   },
   {
-   "i": 3248,
-   "msgid": "the sortie plan and the radio",
-   "translation": "出擊計畫與無線電"
+   "i": 1172,
+   "msgid": "See the whole 32 km map",
+   "translation": "查看整張 32 公里地圖"
   },
   {
-   "i": 3250,
-   "msgid": "PINTLE AUTO: ON, THEY PICK AND FIRE",
-   "translation": "肩部掛架自動：開啟，自動選目標開火"
+   "i": 1173,
+   "msgid": "Select",
+   "translation": "選取"
   },
   {
-   "i": 3251,
-   "msgid": "PINTLE AUTO: OFF, ON THE TRIGGERS",
-   "translation": "肩部掛架自動：關閉，由你扣扳機"
+   "i": 1174,
+   "msgid": "Leave placement and route drawing    /    Esc",
+   "translation": "離開放置與路線繪製    /    Esc"
   },
   {
-   "i": 3256,
-   "msgid": "JUMP MODE: TSF FOREFRONT STYLE   [9]",
-   "translation": "跳躍模式：TSF FOREFRONT 風格   [9]"
+   "i": 1175,
+   "msgid": "GROUP INSPECTOR",
+   "translation": "編組檢視"
   },
   {
-   "i": 3257,
-   "msgid": "JUMP MODE: STANDARD   [9]",
-   "translation": "跳躍模式：標準   [9]"
+   "i": 1176,
+   "msgid": "Delete",
+   "translation": "刪除"
   },
   {
-   "i": 3318,
-   "msgid": "BACK TO THE MAIN MENU",
-   "translation": "返回主選單"
+   "i": 1177,
+   "msgid": "Delete the selected group and its objectives    /    Del",
+   "translation": "刪除選取的編組及其目標    /    Del"
   },
   {
-   "i": 3319,
-   "msgid": "RETURNING TO BASE",
-   "translation": "返回基地"
+   "i": 1178,
+   "msgid": "Plan a battle",
+   "translation": "規劃戰鬥"
   },
   {
-   "i": 3332,
-   "msgid": "SENSOR FEED OFF  映像停止   [%s]",
-   "translation": "感測器畫面關閉  映像停止   [%s]"
+   "i": 1179,
+   "msgid": "1    Choose a unit, then click the map.",
+   "translation": "1    選擇單位，然後點擊地圖。"
   },
   {
-   "i": 3333,
-   "msgid": "SENSOR FEED ON   [%s]",
-   "translation": "感測器畫面開啟   [%s]"
+   "i": 1180,
+   "msgid": "2    Set its formation and heading.",
+   "translation": "2    設定編隊與航向。"
   },
   {
-   "i": 3390,
-   "msgid": "CAMPAIGN",
-   "translation": "戰役"
+   "i": 1181,
+   "msgid": "3    Draw a route and add orders.",
+   "translation": "3    繪製路線並加入指令。"
   },
   {
-   "i": 3391,
-   "msgid": "SORTIES",
-   "translation": "出擊"
+   "i": 1182,
+   "msgid": "4    Save your plan or press Play.",
+   "translation": "4    儲存計畫或按下「開始」。"
   },
   {
-   "i": 3424,
-   "msgid": "\nIt was running on DIRECTX 12, so the game will use VULKAN from the next start\n(SETTINGS > GRAPHICS > RENDERER).",
-   "translation": "\n先前使用 DIRECTX 12 執行，因此遊戲從下次啟動起將改用 VULKAN\n（設定 > 圖像 > 渲染器）。"
+   "i": 1183,
+   "msgid": "MAP CONTROLS",
+   "translation": "地圖操作"
   },
   {
-   "i": 3466,
-   "msgid": "Needs your own pilot: make one on PILOT AND WING, or at the base (SORTIES). Scenes fly the standard fit.",
-   "translation": "需要你自己的飛行員：在「飛行員與編隊」建立一名，或到基地（出擊）建立。劇情場景使用標準配置。"
+   "i": 1184,
+   "msgid": "Wheel    Zoom at cursor\nMiddle drag    Pan\nShift    Place multiple groups\nRight click    Finish drawing",
+   "translation": "滾輪    以游標位置縮放\n中鍵拖曳    平移\nShift    連續放置多個編組\n右鍵    結束繪製"
   },
   {
-   "i": 3469,
-   "msgid": "PILOT   %s",
-   "translation": "飛行員   %s"
+   "i": 1185,
+   "msgid": "No objectives? Play as a sandbox.",
+   "translation": "沒有目標？以沙盒模式遊玩。"
   },
   {
-   "i": 3470,
-   "msgid": "(none yet)",
-   "translation": "（尚無）"
+   "i": 1186,
+   "msgid": "Group ID",
+   "translation": "編組 ID"
   },
   {
-   "i": 3472,
-   "msgid": "Slot %d is empty: SORTIES signs up a new pilot.",
-   "translation": "欄位 %d 是空的：出擊會登錄新飛行員。"
+   "i": 1187,
+   "msgid": "Spacing (m)",
+   "translation": "間距（m）"
   },
   {
-   "i": 3473,
-   "msgid": "No pilot of your own yet: SORTIES signs one up.",
-   "translation": "你還沒有自己的飛行員：到出擊選單簽下一位。"
+   "i": 1188,
+   "msgid": "Heading (°)",
+   "translation": "航向（°）"
   },
   {
-   "i": 3474,
-   "msgid": "// CAMPAIGN",
-   "translation": "// 戰役"
+   "i": 1189,
+   "msgid": "Arrival (s)",
+   "translation": "抵達（s）"
   },
   {
-   "i": 3475,
-   "msgid": "FLY THE PROLOGUE AGAIN",
-   "translation": "重飛序章"
+   "i": 1190,
+   "msgid": "Allow player takeover",
+   "translation": "允許玩家接手"
   },
   {
-   "i": 3476,
-   "msgid": "CONTINUE",
-   "translation": "繼續"
+   "i": 1192,
+   "msgid": "Draw route",
+   "translation": "繪製路線"
   },
   {
-   "i": 3477,
-   "msgid": "PRESS AGAIN: START OVER",
-   "translation": "再按一次：重新開始"
+   "i": 1193,
+   "msgid": "Withdraw",
+   "translation": "撤退"
   },
   {
-   "i": 3478,
-   "msgid": "NEW GAME",
-   "translation": "新遊戲"
+   "i": 1194,
+   "msgid": "Draw advance",
+   "translation": "繪製推進"
   },
   {
-   "i": 3479,
-   "msgid": "Finished: the story goes as far as FIREFLIES for now. More of it comes in a later update.",
-   "translation": "已通關：目前劇情只到 FIREFLIES。後續內容會在之後的更新推出。"
+   "i": 1195,
+   "msgid": "+  Wait",
+   "translation": "+  等待"
   },
   {
-   "i": 3480,
-   "msgid": "You are Cadet Yuma Kirishima of Hotaru Flight. Next: %s.",
-   "translation": "你是 Hotaru 小隊的學員 Yuma Kirishima。接下來：%s。"
+   "i": 1196,
+   "msgid": "+  Hold",
+   "translation": "+  堅守"
   },
   {
-   "i": 3481,
-   "msgid": "You play Cadet Yuma Kirishima of Hotaru Flight. It has its own character and base: your sortie pilots aren't in it.",
-   "translation": "你扮演 Hotaru 小隊的學員 Yuma Kirishima。劇情有自己的角色與基地：你的出擊飛行員不會出現在其中。"
+   "i": 1197,
+   "msgid": "+  Protect this group",
+   "translation": "+  保護此編組"
   },
   {
-   "i": 3487,
-   "msgid": "The game is running from inside its .zip.\nUnzip it to a folder first, or your RENDERER and RENDER THREAD choices won't be kept.",
-   "translation": "遊戲正在從 .zip 檔內執行。\n先解壓縮到資料夾，否則你的 RENDERER 和 RENDER THREAD 選項不會被保留。"
+   "i": 1198,
+   "msgid": "GROUPS    %d",
+   "translation": "編組    %d"
   },
   {
-   "i": 3488,
-   "msgid": "Your graphics card stopped responding last time.\nA lower preset in GRAPHICS or a newer graphics driver may help.",
-   "translation": "你的顯示卡上次停止回應。\n調低 GRAPHICS 的預設等級或更新顯示卡驅動程式可能會有幫助。"
+   "i": 1199,
+   "msgid": "%d allies     %d BETA     %d seats      /      %s",
+   "translation": "%d 友軍     %d BETA     %d 座位      /      %s"
   },
   {
-   "i": 3489,
-   "msgid": "On an AMD card, SETTINGS > GRAPHICS > RENDERER: VULKAN may help too.",
-   "translation": "使用 AMD 顯示卡時，SETTINGS > GRAPHICS > RENDERER: VULKAN 也可能有幫助。"
+   "i": 1200,
+   "msgid": "Width (m)",
+   "translation": "寬度（m）"
   },
   {
-   "i": 3490,
-   "msgid": "Your graphics card (%s) can't run DIRECTX 12 or VULKAN,\nso the game is using OpenGL, where the world can look broken or black.\nA newer graphics driver may help. If not, the card is too old:\nthe game needs a GeForce GTX 600, Radeon HD 7000, Intel 2015 or newer.",
-   "translation": "你的顯示卡（%s）無法執行 DIRECTX 12 或 VULKAN，\n所以遊戲改用 OpenGL，畫面可能出現破圖或全黑。\n更新顯示卡驅動程式可能有幫助。若還是不行，就是顯示卡太舊：\n遊戲需要 GeForce GTX 600、Radeon HD 7000、Intel 2015 或更新的型號。"
+   "i": 1201,
+   "msgid": "Protection requires arrival at 0 seconds.",
+   "translation": "保護目標的抵達時間必須為 0 秒。"
   },
   {
-   "i": 3491,
-   "msgid": "AMD",
-   "translation": "AMD"
+   "i": 1202,
+   "msgid": "Add a timed survival objective",
+   "translation": "新增計時生存目標"
   },
   {
-   "i": 3492,
-   "msgid": "RADEON",
-   "translation": "RADEON"
+   "i": 1203,
+   "msgid": "ORDERS    %d",
+   "translation": "指令    %d"
   },
   {
-   "i": 3493,
-   "msgid": "ATI ",
-   "translation": "ATI "
+   "i": 1204,
+   "msgid": "Stays at spawn until given a route.",
+   "translation": "未指定路線前會停留在出生點。"
   },
   {
-   "i": 3505,
-   "msgid": "%s OFF",
-   "translation": "%s 關閉"
+   "i": 1205,
+   "msgid": "Center waypoint   /   X %d   Z %d",
+   "translation": "中心航點   /   X %d   Z %d"
   },
   {
-   "i": 3509,
-   "msgid": "ASSIST OFF",
-   "translation": "輔助關閉"
+   "i": 1206,
+   "msgid": "Move up",
+   "translation": "上移"
   },
   {
-   "i": 3510,
-   "msgid": "ASSIST ON  %dm",
-   "translation": "輔助開啟  %dm"
+   "i": 1207,
+   "msgid": "Move down",
+   "translation": "下移"
   },
   {
-   "i": 3541,
-   "msgid": "SORTIES  /  出撃",
-   "translation": "出擊  /  出撃"
+   "i": 1208,
+   "msgid": "Remove order",
+   "translation": "移除指令"
   },
   {
-   "i": 3567,
-   "msgid": "   [%s's slot if they board]",
-   "translation": "   [%s 的機位（若登機）]"
+   "i": 1209,
+   "msgid": "Keep alive",
+   "translation": "保持存活"
   },
   {
-   "i": 3575,
-   "msgid": "ストーリーはホスト専用。\nStory missions are host only for now: the lobby owner flies them.",
-   "translation": "ストーリーはホスト専用。\n劇情任務目前僅限房主：由大廳擁有者來飛。"
+   "i": 1210,
+   "msgid": "Duration (s)",
+   "translation": "持續時間（s）"
   },
   {
-   "i": 3579,
-   "msgid": "単独出撃は禁止。僚機を選べ。\nYou can't fly alone: pick at least one wingman in the WING.",
-   "translation": "単独出撃は禁止。僚機を選べ。\n不能單獨出擊：在 WING 中至少選一名僚機。"
+   "i": 1211,
+   "msgid": "Remove objective",
+   "translation": "移除目標"
   },
   {
-   "i": 3581,
-   "msgid": "SORTIE PILOTS ONLY",
-   "translation": "僅限出擊飛行員"
+   "i": 1212,
+   "msgid": "30 min",
+   "translation": "30 分鐘"
   },
   {
-   "i": 3582,
-   "msgid": "CAMPAIGN ONLY",
-   "translation": "僅限戰役"
+   "i": 1213,
+   "msgid": "Set the protection timer to 1800 seconds",
+   "translation": "將保護計時器設為 1800 秒"
   },
   {
-   "i": 3592,
-   "msgid": "PROLOGUE: you are Cadet Yuma Kirishima, Hotaru-4. You've finished it: fly any part again.\nKurenai's simulator is always open. The sorties are for your own pilots: SORTIES on the main menu.",
-   "translation": "序章：你是 Hotaru-4 的學員 Yuma Kirishima。你已經完成：可以重飛任何段落。\nKurenai 的模擬器隨時開放。出擊任務是給你自己的飛行員：在主選單選 SORTIES。"
+   "i": 1214,
+   "msgid": "Drag to move  ·  Gold arrow to rotate  ·  Wheel to zoom",
+   "translation": "拖曳移動  ·  金色箭頭旋轉  ·  滾輪縮放"
   },
   {
-   "i": 3593,
-   "msgid": "PROLOGUE: you are Cadet Yuma Kirishima, Hotaru-4. Fly the prologue in order.\nKurenai's simulator is always open. The sorties are for your own pilots: SORTIES on the main menu.",
-   "translation": "序章：你是 Hotaru-4 的學員 Yuma Kirishima。按順序飛完序章。\nKurenai 的模擬器隨時開放。出擊任務是給你自己的飛行員：在主選單選 SORTIES。"
+   "i": 1215,
+   "msgid": "Click the event position on the map   /   Esc cancels",
+   "translation": "點擊地圖上的事件位置   /   Esc 取消"
   },
   {
-   "i": 3597,
-   "msgid": "SORTIES  (repeatable operations)",
-   "translation": "出擊  （可重複的作戰）"
+   "i": 1216,
+   "msgid": "Place %s   /   Shift to repeat   ·   Right click to finish",
+   "translation": "放置 %s   /   按住 Shift 重複   ·   右鍵點擊完成"
   },
   {
-   "i": 3663,
-   "msgid": "REFUSED: %s",
-   "translation": "已拒絕：%s"
+   "i": 1217,
+   "msgid": "%s   /   Click or drag a path   ·   Right click to finish",
+   "translation": "%s   /   點擊或拖曳路徑   ·   右鍵點擊完成"
   },
   {
-   "i": 3674,
-   "msgid": "(none given)",
-   "translation": "（未提供）"
+   "i": 1218,
+   "msgid": "Select a group first.",
+   "translation": "先選擇一個群組。"
   },
   {
-   "i": 3675,
-   "msgid": "give the mod a name",
-   "translation": "為模組取個名稱"
+   "i": 1219,
+   "msgid": "Copied %d groups with routes. Ctrl + V pastes at the cursor.",
+   "translation": "已複製 %d 個含路線的群組。Ctrl + V 貼上游標位置。"
   },
   {
-   "i": 3676,
-   "msgid": "couldn't make the folder %s",
-   "translation": "無法建立資料夾 %s"
+   "i": 1220,
+   "msgid": "Copy a group first.",
+   "translation": "先複製一個群組。"
   },
   {
-   "i": 3678,
-   "msgid": "no folder mod \"%s\"",
-   "translation": "找不到資料夾模組「%s」"
+   "i": 1221,
+   "msgid": "Use a unique group ID starting with a letter. Letters, numbers and _ are allowed.",
+   "translation": "使用以字母開頭的唯一群組 ID。允許字母、數字與 _。"
   },
   {
-   "i": 3679,
-   "msgid": "can't write %s into a mod",
-   "translation": "無法將 %s 寫入模組"
+   "i": 1222,
+   "msgid": "▶   FLY",
+   "translation": "▶   出擊"
   },
   {
-   "i": 3680,
-   "msgid": "couldn't write %s",
-   "translation": "無法寫入 %s"
+   "i": 1223,
+   "msgid": "Modified",
+   "translation": "已修改"
   },
   {
-   "i": 3682,
-   "msgid": "its folder couldn't be zipped",
-   "translation": "無法將其資料夾壓縮成 zip 檔"
+   "i": 1224,
+   "msgid": "Saved",
+   "translation": "已儲存"
   },
   {
-   "i": 3683,
-   "msgid": "not a readable zip",
-   "translation": "不是可讀取的 zip 檔"
+   "i": 1225,
+   "msgid": "Draft",
+   "translation": "草稿"
   },
   {
-   "i": 3684,
-   "msgid": "a file outside the game's folder: %s",
-   "translation": "檔案位於遊戲資料夾之外：%s"
+   "i": 1226,
+   "msgid": "Middle drag to pan    ·    Drag a numbered waypoint to reroute    ·    F5 to test",
+   "translation": "中鍵拖曳平移    ·    拖曳編號航點重新規劃路線    ·    F5 測試"
   },
   {
-   "i": 3685,
-   "msgid": "it carries code (%s): mods may only hold assets and data",
-   "translation": "它含有程式碼（%s）：模組只能包含資源與資料"
+   "i": 1227,
+   "msgid": "Unsaved mission",
+   "translation": "未儲存的任務"
   },
   {
-   "i": 3686,
-   "msgid": "it carries engine settings (%s)",
-   "translation": "它含有引擎設定（%s）"
+   "i": 1228,
+   "msgid": "Discard the changes to this mission?",
+   "translation": "要捨棄此任務的變更嗎？"
   },
   {
-   "i": 3687,
-   "msgid": "couldn't check the compressed resource %s",
-   "translation": "無法檢查壓縮資源 %s"
+   "i": 1229,
+   "msgid": "Discard changes",
+   "translation": "捨棄變更"
   },
   {
-   "i": 3688,
-   "msgid": "a script inside %s: mods may only hold assets and data",
-   "translation": "%s 內含指令碼：模組只能包含資源與資料"
+   "i": 1230,
+   "msgid": "Open mission",
+   "translation": "開啟任務"
   },
   {
-   "i": 3689,
-   "msgid": "%s points outside the game (user://)",
-   "translation": "%s 指向遊戲以外的位置（user://）"
+   "i": 1231,
+   "msgid": "Save mission as",
+   "translation": "另存任務"
   },
   {
-   "i": 3690,
-   "msgid": "couldn't read the resource %s",
-   "translation": "無法讀取資源 %s"
+   "i": 1232,
+   "msgid": "*.json ; NDIV mission plans",
+   "translation": "*.json；NDIV 任務計畫"
   },
   {
-   "i": 3691,
-   "msgid": "%s points outside the game (%s)",
-   "translation": "%s 指向遊戲以外的位置（%s）"
+   "i": 1233,
+   "msgid": "Saved   /   ",
+   "translation": "已儲存   /   "
   },
   {
-   "i": 3695,
-   "msgid": "%s uses a script that isn't the game's (%s)",
-   "translation": "%s 使用了不屬於遊戲的指令碼（%s）"
+   "i": 1234,
+   "msgid": "Loading ",
+   "translation": "載入中 "
   },
   {
-   "i": 3708,
-   "msgid": "LOADED (off from the next launch)",
-   "translation": "已載入（下次啟動起停用）"
+   "i": 1235,
+   "msgid": "Stand by. I'm waiting on the word to send you in.",
+   "translation": "待命。我在等上級下令讓你們進場。"
   },
   {
-   "i": 3715,
-   "msgid": "too big",
-   "translation": "檔案過大"
+   "i": 1236,
+   "msgid": "Radio check. Can you hear me?",
+   "translation": "無線電測試。聽得到嗎？"
   },
   {
-   "i": 3728,
-   "msgid": "not a readable %s",
-   "translation": "不是可讀取的 %s"
+   "i": 1237,
+   "msgid": "You've got the go-ahead. Move out.",
+   "translation": "收到許可。出發。"
   },
   {
-   "i": 3729,
-   "msgid": "under a second long",
-   "translation": "長度不足一秒"
+   "i": 1238,
+   "msgid": "Get into position.",
+   "translation": "就位。"
   },
   {
-   "i": 3842,
-   "msgid": "%s: move   %s: aim",
-   "translation": "%s：移動   %s：瞄準"
+   "i": 1239,
+   "msgid": "Hold that line. Don't let them through to the units behind you.",
+   "translation": "守住那道防線。別讓它們突破到你後方的部隊。"
   },
   {
-   "i": 3856,
-   "msgid": "COLOUR 4",
-   "translation": "顏色 4"
+   "i": 1240,
+   "msgid": "Find those Laser-class and take them out.",
+   "translation": "找出那些光線級並消滅它們。"
   },
   {
-   "i": 3857,
-   "msgid": "COLOUR 5",
-   "translation": "顏色 5"
+   "i": 1241,
+   "msgid": "We're pulling back a section at a time. Cover them.",
+   "translation": "我們正分批後撤。掩護他們。"
   },
   {
-   "i": 3858,
-   "msgid": "COLOUR 6",
-   "translation": "顏色 6"
+   "i": 1242,
+   "msgid": "Punch through to the Hive entrance.",
+   "translation": "突破到巢穴入口。"
   },
   {
-   "i": 3859,
-   "msgid": "COLOUR 7",
-   "translation": "顏色 7"
+   "i": 1243,
+   "msgid": "Stay with the convoy. Don't let anything get between you and them.",
+   "translation": "緊跟車隊。別讓任何東西插進你和車隊之間。"
   },
   {
-   "i": 3860,
-   "msgid": "COLOUR 8",
-   "translation": "顏色 8"
+   "i": 1244,
+   "msgid": "One of ours is cut off. Go get them.",
+   "translation": "我們有人被孤立了。去救他們。"
   },
   {
-   "i": 3862,
-   "msgid": "PLATE",
-   "translation": "裝甲板"
+   "i": 1245,
+   "msgid": "Help's on the way. I need you to hold till they get there.",
+   "translation": "援軍在路上。我需要你撐到他們抵達。"
   },
   {
-   "i": 3863,
-   "msgid": "WHOLE PART",
-   "translation": "整個部位"
+   "i": 1246,
+   "msgid": "Cut them off before they reach the line.",
+   "translation": "在它們抵達防線前攔截。"
   },
   {
-   "i": 3864,
-   "msgid": "PAINT GOES ON THE TSF, NOT ITS WEAPONS OR HANDS",
-   "translation": "塗裝只上在 TSF 本體，不含武器與手部"
+   "i": 1247,
+   "msgid": "Have a look at the spot I've marked. Tell me what you see.",
+   "translation": "看看我標記的地點。告訴我你看到什麼。"
   },
   {
-   "i": 3865,
-   "msgid": "LIGHTS AND INTAKES DON'T TAKE PAINT",
-   "translation": "燈與進氣口無法上色"
+   "i": 1248,
+   "msgid": "I'll leave this one to you.",
+   "translation": "這個就交給你了。"
   },
   {
-   "i": 3866,
-   "msgid": "%d PAINTED AREAS AT MOST ON ONE TSF",
-   "translation": "每架 TSF 最多 %d 個塗裝區域"
+   "i": 1249,
+   "msgid": "There. I've marked it for you.",
+   "translation": "那裡。我已經幫你標好了。"
   },
   {
-   "i": 3867,
-   "msgid": "%d PALETTES AT MOST: DELETE ONE FIRST",
-   "translation": "最多 %d 組調色盤：先刪除一組"
+   "i": 1250,
+   "msgid": "You're clear to head for the next waypoint.",
+   "translation": "你可以前往下一個航點。"
   },
   {
-   "i": 3868,
-   "msgid": "This TSF can't be painted by part.",
-   "translation": "此 TSF 無法逐部位塗裝。"
+   "i": 1251,
+   "msgid": "That's the waypoint.",
+   "translation": "那就是航點。"
   },
   {
-   "i": 3869,
-   "msgid": "PALETTE",
-   "translation": "調色盤"
+   "i": 1252,
+   "msgid": "Get everyone back to the rally point.",
+   "translation": "帶所有人回到集結點。"
   },
   {
-   "i": 3870,
-   "msgid": "MY PALETTES",
-   "translation": "我的調色盤"
+   "i": 1253,
+   "msgid": "That's far enough. Stand by.",
+   "translation": "到這裡就夠了。待命。"
   },
   {
-   "i": 3871,
-   "msgid": "name this palette",
-   "translation": "為此調色盤命名"
+   "i": 1254,
+   "msgid": "I've sent you a new route. Take a look.",
+   "translation": "我已傳送新路線給你。看一下。"
   },
   {
-   "i": 3872,
-   "msgid": "BRUSH",
-   "translation": "畫筆"
+   "i": 1255,
+   "msgid": "You won't get through that way. Take the other route.",
+   "translation": "走那邊過不去。走另一條路線。"
   },
   {
-   "i": 3873,
-   "msgid": "Click the TSF to paint what's lit up. Right click picks up the colour under the pointer.",
-   "translation": "點擊 TSF 即可為亮起的部位上色。右鍵可吸取指標下的顏色。"
+   "i": 1256,
+   "msgid": "There's a crossing up ahead. Keep it clear.",
+   "translation": "前方有交叉路口。保持暢通。"
   },
   {
-   "i": 3874,
-   "msgid": "Change a colour on the left and everything painted with it changes too. Each TSF keeps its own paint.",
-   "translation": "更改左側的顏色，所有使用該顏色塗裝的部位也會跟著變。每架 TSF 各自保留自己的塗裝。"
+   "i": 1257,
+   "msgid": "The crossing's clear. Go while you can.",
+   "translation": "路口已清空。趁現在快走。"
   },
   {
-   "i": 3875,
-   "msgid": "Delete this palette",
-   "translation": "刪除此調色盤"
+   "i": 1258,
+   "msgid": "You're in the area now.",
+   "translation": "你已進入區域。"
   },
   {
-   "i": 3876,
-   "msgid": "BOTH SIDES  [M]",
-   "translation": "兩側  [M]"
+   "i": 1259,
+   "msgid": "You're leaving the area.",
+   "translation": "你正在離開區域。"
   },
   {
-   "i": 3877,
-   "msgid": "ERASER  [X]",
-   "translation": "橡皮擦  [X]"
+   "i": 1260,
+   "msgid": "Check your heading. You're going the wrong way.",
+   "translation": "檢查你的航向。你走錯方向了。"
   },
   {
-   "i": 3878,
-   "msgid": "UNDO  [Z]",
-   "translation": "復原  [Z]"
+   "i": 1261,
+   "msgid": "Bring it home.",
+   "translation": "把它帶回來。"
   },
   {
-   "i": 3879,
-   "msgid": "CLEAR ALL",
-   "translation": "全部清除"
+   "i": 1262,
+   "msgid": "Head for the pickup point.",
+   "translation": "前往接應點。"
   },
   {
-   "i": 3880,
-   "msgid": "PAINTED AREAS  %d / %d",
-   "translation": "塗裝區域  %d / %d"
+   "i": 1263,
+   "msgid": "We've got a way out. The evac route's open.",
+   "translation": "有退路了。撤離路線已開通。"
   },
   {
-   "i": 3881,
-   "msgid": "Pick a colour, then click a part of the TSF",
-   "translation": "選好顏色，再點擊 TSF 的部位"
+   "i": 1264,
+   "msgid": "Something's come up. Check your display.",
+   "translation": "有狀況。檢查你的顯示畫面。"
   },
   {
-   "i": 3882,
-   "msgid": "ERASER",
-   "translation": "橡皮擦"
+   "i": 1265,
+   "msgid": "Change of plan. Listen up.",
+   "translation": "計畫變更。聽好。"
   },
   {
-   "i": 3883,
-   "msgid": "CLICK  paint      RIGHT CLICK  pick up a colour      DRAG  turn the TSF      WHEEL  zoom      1 - 8  colour      Q / E  tabs      ESC  done",
-   "translation": "點擊  上色      右鍵  吸取顏色      拖曳  旋轉 TSF      滾輪  縮放      1 - 8  顏色      Q / E  分頁      ESC  完成"
+   "i": 1266,
+   "msgid": "Whatever you're doing, this comes first.",
+   "translation": "不管你在做什麼，先處理這個。"
   },
   {
-   "i": 3913,
-   "msgid": "RETURN TO LOBBY on the pause menu, dead, the sortie flown on",
-   "translation": "暫停選單中的返回大廳：已陣亡、出擊仍在進行"
+   "i": 1267,
+   "msgid": "If you can spare anyone, I've got one more job.",
+   "translation": "如果抽得出人手，我這裡還有一件差事。"
   },
   {
-   "i": 3922,
-   "msgid": "ABANDON SORTIE on the pause menu",
-   "translation": "暫停選單中的放棄出擊"
+   "i": 1268,
+   "msgid": "Scratch that last order.",
+   "translation": "取消剛才的命令。"
   },
   {
-   "i": 3923,
-   "msgid": "QUIT TO DESKTOP on the pause menu: the record first",
-   "translation": "在暫停選單選擇「退出到桌面」：會先記錄"
+   "i": 1269,
+   "msgid": "Back to what you were doing.",
+   "translation": "回到你原本在做的事。"
   },
   {
-   "i": 3924,
-   "msgid": "closing the game (QUIT TO DESKTOP on the pause menu)",
-   "translation": "關閉遊戲（暫停選單中的「退出到桌面」）"
+   "i": 1270,
+   "msgid": "Right. Let's move on to the next phase.",
+   "translation": "好。進入下一階段。"
   },
   {
-   "i": 3968,
-   "msgid": "That's the story so far. More of it comes in a later update. The MISSION BOARD in the ready room has the sorties, and Captain Kurenai's simulator is open.",
-   "translation": "故事目前就到這裡。更多內容會在之後的更新推出。待命室的任務板有出擊任務，Kurenai 上尉的模擬器也開放使用。"
+   "i": 1271,
+   "msgid": "Stay put until I give you the word.",
+   "translation": "待命，等我通知。"
   },
   {
-   "i": 3969,
-   "msgid": "FLY ANOTHER PILOT",
-   "translation": "改飛其他飛行員"
+   "i": 1272,
+   "msgid": "Go! Go now!",
+   "translation": "走！現在就走！"
   },
   {
-   "i": 3970,
-   "msgid": "YOUR PILOTS  /  衛士",
-   "translation": "你的飛行員  /  衛士"
+   "i": 1273,
+   "msgid": "That's it. You're clear to move on.",
+   "translation": "就是這樣。可以繼續前進了。"
   },
   {
-   "i": 3971,
-   "msgid": "\"%s\"   %s   %s, %d sorties",
-   "translation": "「%s」   %s   %s，%d 次出擊"
+   "i": 1274,
+   "msgid": "That takes care of the second job.",
+   "translation": "第二件差事解決了。"
   },
   {
-   "i": 4023,
-   "msgid": "// PILOTS",
-   "translation": "// 飛行員"
+   "i": 1275,
+   "msgid": "Leave it. We still have the main job to do.",
+   "translation": "別管它。主要任務還沒完成。"
   },
   {
-   "i": 4024,
-   "msgid": "They fly the offline sorties and multiplayer, each with their own record, room and TSF. Clothing and cards are shared by all of them. The campaign has a character of its own.",
-   "translation": "他們負責離線出擊與多人遊戲，各自擁有自己的紀錄、房間和 TSF。服裝與卡片則由所有人共用。戰役模式有自己的角色。"
+   "i": 1276,
+   "msgid": "That's one part done. Keep going.",
+   "translation": "完成一部分了。繼續。"
   },
   {
-   "i": 4025,
-   "msgid": "CALLSIGN: the one they go by everywhere, from the whole list or typed.",
-   "translation": "呼號：他們在各地使用的名字，可從完整清單中選擇或自行輸入。"
+   "i": 1277,
+   "msgid": "Just one more to go.",
+   "translation": "只剩一個了。"
   },
   {
-   "i": 4026,
-   "msgid": "RETIRE: they leave the service for good. Their slot and room are free again.",
-   "translation": "退役：永久離開服役。其欄位和房間會再次空出。"
+   "i": 1278,
+   "msgid": "That's the lot. We're done here.",
+   "translation": "全部完成。這裡結束了。"
   },
   {
-   "i": 4027,
-   "msgid": "FLY THIS PILOT: the one you walk the base with, offline and in multiplayer.",
-   "translation": "駕駛此飛行員：離線與多人遊戲中，你在基地裡以這名飛行員的身分活動。"
+   "i": 1279,
+   "msgid": "We didn't get it.",
+   "translation": "我們沒能拿下。"
   },
   {
-   "i": 4028,
-   "msgid": "NEW PILOT: to the base, to sign one up.",
-   "translation": "新飛行員：前往基地登記一名新飛行員。"
+   "i": 1280,
+   "msgid": "We're going to the backup plan.",
+   "translation": "改用備用計畫。"
   },
   {
-   "i": 4029,
-   "msgid": "SLOT %d   FLYING",
-   "translation": "欄位 %d   駕駛中"
+   "i": 1281,
+   "msgid": "Contact. I've got BETA moving in.",
+   "translation": "接觸！BETA 正在逼近。"
   },
   {
-   "i": 4030,
-   "msgid": "SLOT %d",
-   "translation": "欄位 %d"
+   "i": 1282,
+   "msgid": "Here comes another wave.",
+   "translation": "又一波來了。"
   },
   {
-   "i": 4031,
-   "msgid": "%d sorties   %d kills",
-   "translation": "%d 次出擊   %d 擊破"
+   "i": 1283,
+   "msgid": "I've got a lot of BETA up ahead. A lot.",
+   "translation": "前方有大量 BETA。非常多。"
   },
   {
-   "i": 4032,
-   "msgid": "NEW PILOT",
-   "translation": "新飛行員"
+   "i": 1284,
+   "msgid": "They're coming in from the north.",
+   "translation": "它們從北方過來。"
   },
   {
-   "i": 4033,
-   "msgid": "FLY THIS PILOT",
-   "translation": "駕駛此飛行員"
+   "i": 1285,
+   "msgid": "I've got movement to the south.",
+   "translation": "南方有動靜。"
   },
   {
-   "i": 4034,
-   "msgid": "PRESS AGAIN: RETIRE",
-   "translation": "再按一次：退役"
+   "i": 1286,
+   "msgid": "More coming in from the east.",
+   "translation": "東邊也有更多過來。"
   },
   {
-   "i": 4035,
-   "msgid": "RETIRE",
-   "translation": "退役"
+   "i": 1287,
+   "msgid": "Watch the west. Here they come.",
+   "translation": "注意西方。它們來了。"
   },
   {
-   "i": 4036,
-   "msgid": "%s has left the service.",
-   "translation": "%s 已退役。"
+   "i": 1288,
+   "msgid": "They're coming round your flank!",
+   "translation": "它們正繞向你的側翼！"
   },
   {
-   "i": 4037,
-   "msgid": "%s couldn't be retired: their file couldn't be moved.",
-   "translation": "%s 無法退役：其檔案無法移動。"
+   "i": 1289,
+   "msgid": "Behind you!",
+   "translation": "你後面！"
   },
   {
-   "i": 4038,
-   "msgid": "// CALLSIGN: %s",
-   "translation": "// 呼號：%s"
+   "i": 1290,
+   "msgid": "They're through! They've broken the line!",
+   "translation": "它們突破了！防線被撕開了！"
   },
   {
-   "i": 4039,
-   "msgid": "Any callsign from the list (the wing's voices say it on the radio), or type your own (text only: the radio calls you by your slot). Online, the host turns away one another pilot there already holds.",
-   "translation": "可選清單上的任何呼號（編隊的語音會在無線電上這樣稱呼你），或自行輸入（僅限文字：無線電會以你的欄位稱呼你）。線上時，若該呼號已被另一名飛行員佔用，房主會拒絕。"
+   "i": 1291,
+   "msgid": "We've got BETA inside the perimeter!",
+   "translation": "BETA 進入防衛圈了！"
   },
   {
-   "i": 4151,
-   "msgid": "%s left the table",
-   "translation": "%s 離開了球桌"
+   "i": 1292,
+   "msgid": "Laser-class! Get down!",
+   "translation": "光線級！趴下！"
   },
   {
-   "i": 4161,
-   "msgid": "%s left the lobby",
-   "translation": "%s 離開了大廳"
+   "i": 1293,
+   "msgid": "I've still got one Laser-class out there.",
+   "translation": "那邊還有一隻光線級。"
   },
   {
-   "i": 4165,
-   "msgid": "%s left the lounge",
-   "translation": "%s 離開了休息室"
+   "i": 1294,
+   "msgid": "That Laser-class is down.",
+   "translation": "那隻光線級已擊毀。"
   },
   {
-   "i": 4173,
-   "msgid": "no ball hit",
-   "translation": "未碰到任何球"
+   "i": 1295,
+   "msgid": "I'm not picking up any more Laser-class in your sector.",
+   "translation": "你的區域內已偵測不到其他光線級。"
   },
   {
-   "i": 4174,
-   "msgid": "the 8 first on an open table",
-   "translation": "未分組球檯上先碰 8 號球"
+   "i": 1296,
+   "msgid": "Heavy Laser-class! Keep your heads down!",
+   "translation": "重光線級！把頭低下來！"
   },
   {
-   "i": 4175,
-   "msgid": "not the 8 first",
-   "translation": "未先碰 8 號球"
+   "i": 1297,
+   "msgid": "Fort-class coming your way. Give it some room.",
+   "translation": "要塞級朝你們過去了。跟它保持距離。"
   },
   {
-   "i": 4176,
-   "msgid": "the wrong ball first",
-   "translation": "先碰到錯誤的球"
+   "i": 1298,
+   "msgid": "Destroyer-class coming straight at you!",
+   "translation": "要擊級正筆直朝你們衝過來！"
   },
   {
-   "i": 4177,
-   "msgid": "the 8 first",
-   "translation": "先碰 8 號球"
+   "i": 1299,
+   "msgid": "They're on top of you!",
+   "translation": "它們已經壓到你們頭上了！"
   },
   {
-   "i": 4178,
-   "msgid": "potted the 8",
-   "translation": "打進 8 號球"
+   "i": 1300,
+   "msgid": "They're thinning out now.",
+   "translation": "它們開始變少了。"
   },
   {
-   "i": 4179,
-   "msgid": "the 8 on a foul (%s)",
-   "translation": "犯規時打進 8 號球（%s）"
+   "i": 1301,
+   "msgid": "Sector looks clear. Check for stragglers.",
+   "translation": "該區域看來已清空。檢查有無殘敵。"
   },
   {
-   "i": 4180,
-   "msgid": "the 8 potted early",
-   "translation": "提前打進 8 號球"
+   "i": 1302,
+   "msgid": "Move up to the point I've marked.",
+   "translation": "前進到我標記的位置。"
   },
   {
-   "i": 4181,
-   "msgid": "the shot limit (fewer balls left)",
-   "translation": "擊球次數上限（剩餘球數較少）"
+   "i": 1303,
+   "msgid": "The line's moving up. Stay with them.",
+   "translation": "戰線正在推進。跟上他們。"
   },
   {
-   "i": 4189,
-   "msgid": "  (behind the line for the break)",
-   "translation": "  （開球時位於線後）"
+   "i": 1304,
+   "msgid": "Hold right there.",
+   "translation": "守住現在位置。"
   },
   {
-   "i": 4323,
-   "msgid": "not on DIRECTX 12",
-   "translation": "未使用 DIRECTX 12"
+   "i": 1305,
+   "msgid": "Break contact. Pull back.",
+   "translation": "脫離接戰。後撤。"
   },
   {
-   "i": 4324,
-   "msgid": "an AMD card (AMD's Vulkan driver crashed mission loads)",
-   "translation": "AMD 顯示卡（AMD 的 Vulkan 驅動在載入任務時崩潰）"
+   "i": 1306,
+   "msgid": "Cover them while they pull out.",
+   "translation": "他們撤退時提供掩護。"
   },
   {
-   "i": 4325,
-   "msgid": "the player picked DIRECTX 12 in SETTINGS",
-   "translation": "玩家在設定中選擇了 DIRECTX 12"
+   "i": 1307,
+   "msgid": "This is as far as we fall back. Hold here.",
+   "translation": "後退就到這裡為止。守住此地。"
   },
   {
-   "i": 4431,
-   "msgid": "LIVERY",
-   "translation": "塗裝"
+   "i": 1308,
+   "msgid": "I'm sending in the reserves.",
+   "translation": "我派出預備隊了。"
   },
   {
-   "i": 4461,
-   "msgid": "lobby password",
-   "translation": "大廳密碼"
+   "i": 1309,
+   "msgid": "We've got reinforcements coming your way.",
+   "translation": "增援正往你們那邊過去。"
   },
   {
-   "i": 4476,
-   "msgid": "name not found",
-   "translation": "找不到名稱"
+   "i": 1310,
+   "msgid": "Your support's here.",
+   "translation": "你們的支援到了。"
   },
   {
-   "i": 4477,
-   "msgid": "no answer",
-   "translation": "沒有回應"
+   "i": 1311,
+   "msgid": "Supply rockets are on the way. Stay clear till they land.",
+   "translation": "補給火箭正在路上。落地前離遠一點。"
   },
   {
-   "i": 4480,
-   "msgid": "PLAYERS ONLY",
-   "translation": "僅限玩家"
+   "i": 1312,
+   "msgid": "There's your relief. Let them take over.",
+   "translation": "接替的人到了。交給他們接手。"
   },
   {
-   "i": 4481,
-   "msgid": "Permadeath: a pilot who dies in a mission is gone.",
-   "translation": "永久死亡：飛行員在任務中陣亡就永遠消失。"
+   "i": 1313,
+   "msgid": "Get over to them and link up.",
+   "translation": "過去跟他們會合。"
   },
   {
-   "i": 4482,
-   "msgid": "Players who die in a mission are back alive at the base afterwards. Wingmates who die are gone.",
-   "translation": "玩家在任務中陣亡，之後會在基地復活。僚機陣亡則永遠消失。"
+   "i": 1314,
+   "msgid": "Convoy's rolling.",
+   "translation": "車隊出發了。"
   },
   {
-   "i": 4483,
-   "msgid": "Wingmates who die in a mission are back alive at the base afterwards. Players who die are gone.",
-   "translation": "僚機在任務中陣亡，之後會在基地復活。玩家陣亡則永遠消失。"
+   "i": 1315,
+   "msgid": "Hang on. The convoy's stopped.",
+   "translation": "等等。車隊停下了。"
   },
   {
-   "i": 4484,
-   "msgid": "Everyone who dies in a mission is back alive at the base afterwards.",
-   "translation": "所有在任務中陣亡的人，之後都會在基地復活。"
+   "i": 1316,
+   "msgid": "They're hitting the convoy!",
+   "translation": "他們在攻擊車隊！"
   },
   {
-   "i": 4486,
-   "msgid": "on your network",
-   "translation": "在你的網路上"
+   "i": 1317,
+   "msgid": "Last vehicle's through. They're clear.",
+   "translation": "最後一輛車通過了。他們脫離了。"
   },
   {
-   "i": 4487,
-   "msgid": "address hidden",
-   "translation": "位址隱藏"
+   "i": 1318,
+   "msgid": "I've got a distress call. It's one of ours.",
+   "translation": "收到求救訊號。是我們自己人。"
   },
   {
-   "i": 4488,
-   "msgid": "on your network: can't be checked from here",
-   "translation": "在你的網路上：無法從這裡檢查"
+   "i": 1319,
+   "msgid": "There they are. Get them out of there.",
+   "translation": "找到他們了。把他們救出來。"
   },
   {
-   "i": 4490,
-   "msgid": "MODS DIFFER",
-   "translation": "模組不同"
+   "i": 1320,
+   "msgid": "They're getting people out now.",
+   "translation": "他們正在把人救出來。"
   },
   {
-   "i": 4492,
-   "msgid": "Your gun and shield mods aren't the same as the host's, so you can't join yet. Press JOIN to see which ones they have.",
-   "translation": "你的槍械與護盾模組和房主不同，所以還無法加入。按 JOIN 查看對方有哪些模組。"
+   "i": 1321,
+   "msgid": "They're clear. You got them out.",
+   "translation": "他們脫離了。你救出他們了。"
   },
   {
-   "i": 4609,
-   "msgid": "GROUND SKATE POSE",
-   "translation": "地面滑行姿勢"
+   "i": 1322,
+   "msgid": "I had them a second ago. I've lost the signal.",
+   "translation": "剛才還抓得到。現在訊號中斷了。"
   },
   {
-   "i": 4610,
-   "msgid": "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once.",
-   "translation": "開啟：貼地高速推進時，你的 TSF 會壓低成寬幅的滑行姿態。關閉：原始姿勢。  立即套用。"
+   "i": 1323,
+   "msgid": "Start the clock.",
+   "translation": "開始計時。"
   },
   {
-   "i": 4613,
-   "msgid": "HIT INTERFERENCE",
-   "translation": "受擊干擾"
+   "i": 1324,
+   "msgid": "You're halfway there.",
+   "translation": "已經過了一半。"
   },
   {
-   "i": 4614,
-   "msgid": "LORE cockpit: the picture breaks up for a moment when your TSF is hit. VIEW ONLY: the HUD stays steady. OFF: none of it.  Applies at once.",
-   "translation": "LORE 座艙：你的 TSF 中彈時畫面會短暫破碎。僅畫面：HUD 保持穩定。關閉：兩者皆無。  立即套用。"
+   "i": 1325,
+   "msgid": "Five minutes to go.",
+   "translation": "還剩五分鐘。"
   },
   {
-   "i": 4615,
-   "msgid": "SQUADMATE MARKERS",
-   "translation": "隊友標記"
+   "i": 1326,
+   "msgid": "Two minutes left.",
+   "translation": "剩兩分鐘。"
   },
   {
-   "i": 4616,
-   "msgid": "SUBTLE: a small faint triangle over each of your flight, gone when you're close. BOLD: a bigger green one with the distance, always there, and they're green on the radar too.  Applies at once.",
-   "translation": "細微：小隊每人頭頂一個淡淡的小三角形，靠近時消失。醒目：更大的綠色三角形並顯示距離，持續可見，雷達上也是綠色。  立即套用。"
+   "i": 1327,
+   "msgid": "One minute to go.",
+   "translation": "還剩一分鐘。"
   },
   {
-   "i": 4617,
-   "msgid": "BOLD",
-   "translation": "醒目"
+   "i": 1328,
+   "msgid": "Thirty seconds.",
+   "translation": "三十秒。"
   },
   {
-   "i": 4618,
-   "msgid": "LORE COCKPIT SEAT",
-   "translation": "LORE 座艙座椅"
+   "i": 1329,
+   "msgid": "Ten seconds.",
+   "translation": "十秒。"
   },
   {
-   "i": 4619,
-   "msgid": "LORE cockpit, with the sensor feed on. SHOWN: the seat, consoles and your pilot are half see-through. HIDDEN: none of them, just the world. With the feed off they're always there.  Applies at once.",
-   "translation": "LORE 座艙，感測器畫面開啟時。顯示：座椅、控制台與駕駛員呈半透明。隱藏：全部不出現，只看得到世界。感測器畫面關閉時一律顯示。  立即套用。"
+   "i": 1330,
+   "msgid": "Five seconds.",
+   "translation": "五秒。"
   },
   {
-   "i": 4620,
-   "msgid": "SHOWN",
-   "translation": "顯示"
+   "i": 1331,
+   "msgid": "Time's up.",
+   "translation": "時間到。"
   },
   {
-   "i": 4621,
-   "msgid": "DEATH SEQUENCES",
-   "translation": "死亡演出"
+   "i": 1332,
+   "msgid": "If you're going, go now. There's not much time left.",
+   "translation": "要走就現在走。剩下的時間不多了。"
   },
   {
-   "i": 4622,
-   "msgid": "ON: your own death plays out in front of you. OFF: the picture just fades to static, then the mission info.  Applies at once.",
-   "translation": "開啟：你會看到自己陣亡的過程。關閉：畫面直接淡成雜訊，接著顯示任務資訊。  立即套用。"
+   "i": 1333,
+   "msgid": "We're running late. I need you to hang on a little longer.",
+   "translation": "我們會晚到。我需要你們再撐一下。"
   },
   {
-   "i": 4626,
-   "msgid": "none plugged in",
-   "translation": "未連接任何裝置"
+   "i": 1334,
+   "msgid": "One of ours is getting hit hard.",
+   "translation": "我方有一架正遭受猛攻。"
   },
   {
-   "i": 4689,
-   "msgid": "出撃の中止は編隊長のみ可能。\nOnly the sortie leader can cancel.",
-   "translation": "出撃の中止は編隊長のみ可能。\n只有編隊長可以取消出擊。"
+   "i": 1335,
+   "msgid": "We just lost one.",
+   "translation": "我們剛損失一架。"
   },
   {
-   "i": 4691,
-   "msgid": "ストーリーはホスト専用。\nStory missions are host only: you stay in the lobby for this one.",
-   "translation": "ストーリーはホスト専用。\n劇情任務僅限房主：這一場你會留在大廳。"
+   "i": 1336,
+   "msgid": "We've lost half our people.",
+   "translation": "我們損失了一半的人員。"
   },
   {
-   "i": 4692,
-   "msgid": "%s isn't seated in the briefing room: they'll stay at the base.",
-   "translation": "%s 未進入簡報室：會留在基地。"
+   "i": 1337,
+   "msgid": "Just one left. Stay with them.",
+   "translation": "只剩一個。跟緊他們。"
   },
   {
-   "i": 4693,
-   "msgid": "%s aren't seated in the briefing room: they'll stay at the base.",
-   "translation": "%s 未進入簡報室：會留在基地。"
+   "i": 1338,
+   "msgid": "We've lost the unit we were covering.",
+   "translation": "我們掩護的部隊沒了。"
   },
   {
-   "i": 4695,
-   "msgid": "The wing is launching. Sit in the briefing room and press R to go with them.",
-   "translation": "編隊要出發了。進入簡報室坐下並按 R 一起出發。"
+   "i": 1339,
+   "msgid": "I'm getting nothing from any of them. We've lost the flight.",
+   "translation": "他們誰都沒有回應。整個小隊都沒了。"
   },
   {
-   "i": 4931,
-   "msgid": "BRACED",
-   "translation": "架穩"
+   "i": 1340,
+   "msgid": "Call it off. Get out of there.",
+   "translation": "取消行動。快撤出來。"
   },
   {
-   "i": 4957,
-   "msgid": "SYSTEM VOICE ON   [B]",
-   "translation": "系統語音 開   [B]"
+   "i": 1341,
+   "msgid": "That's the job done. Come on home.",
+   "translation": "任務完成了。回來吧。"
   },
   {
-   "i": 4958,
-   "msgid": "SYSTEM VOICE OFF   [B]",
-   "translation": "系統語音 關   [B]"
+   "i": 1342,
+   "msgid": "We got it done. Bring the rest of them home.",
+   "translation": "搞定了。把剩下的人都帶回來。"
   },
   {
-   "i": 5076,
-   "msgid": "5  off its pylon, two hands",
-   "translation": "5  從掛架卸下，雙手"
+   "i": 1343,
+   "msgid": "You held. That gave us the time we needed.",
+   "translation": "你們守住了。這替我們爭取到需要的時間。"
   },
   {
-   "i": 5098,
-   "msgid": "%d targets left",
-   "translation": "剩餘 %d 個目標"
+   "i": 1344,
+   "msgid": "There they are. The tanks are moving up. You can pull back.",
+   "translation": "他們來了。戰車正在推進。你們可以後撤了。"
   },
   {
-   "i": 5102,
-   "msgid": "%d left",
-   "translation": "剩餘 %d"
+   "i": 1345,
+   "msgid": "That was the last one. You can come home.",
+   "translation": "最後一個也解決了。可以回來了。"
   },
   {
-   "i": 5171,
-   "msgid": "%s: its base machine must be one of %s",
-   "translation": "%s：其基礎機型必須是 %s 之一"
+   "i": 1346,
+   "msgid": "Last one's out. You can pull back now.",
+   "translation": "最後一個已經撤出。你們現在可以後撤了。"
   },
   {
-   "i": 5172,
-   "msgid": "its base machine %s isn't in this build: on the F-4",
-   "translation": "其基礎機型 %s 不在此版本中：改用 F-4"
+   "i": 1347,
+   "msgid": "We couldn't do it. Break off.",
+   "translation": "我們辦不到。脫離戰鬥。"
   },
   {
-   "i": 5174,
-   "msgid": "no file ",
-   "translation": "沒有檔案 "
+   "i": 1348,
+   "msgid": "The line's gone. Everyone, fall back!",
+   "translation": "防線崩了。全員後撤！"
   },
   {
-   "i": 5177,
-   "msgid": "%d triangles: over the limit of %d",
-   "translation": "%d 個三角面：超過上限 %d"
+   "i": 1349,
+   "msgid": "Too late. Break off and get clear.",
+   "translation": "太遲了。脫離戰鬥，立刻撤離。"
   },
   {
-   "i": 5179,
-   "msgid": "its joints were found but no mesh hangs on one",
-   "translation": "找到關節了，但沒有任何網格附著其上"
+   "i": 1350,
+   "msgid": "End of exercise. Stand down.",
+   "translation": "演習結束。解除警戒。"
   },
   {
-   "i": 5180,
-   "msgid": "%d triangles hang on no joint the game uses: left out",
-   "translation": "%d 個三角面未附著於遊戲使用的任何關節：已略過"
+   "i": 1351,
+   "msgid": "%s   /   Wave %d   +%d BETA",
+   "translation": "%s   /   波次 %d   +%d BETA"
   },
   {
-   "i": 5181,
-   "msgid": "the upper arms",
-   "translation": "上臂"
+   "i": 1352,
+   "msgid": "Seat unavailable",
+   "translation": "座位不可用"
   },
   {
-   "i": 5182,
-   "msgid": "the thighs",
-   "translation": "大腿"
+   "i": 1354,
+   "msgid": "%d s    /    Allies lost %d of %d    •    BETA destroyed %d of %d",
+   "translation": "%d 秒    /    我方損失 %d／%d    •    BETA 已擊破 %d／%d"
   },
   {
-   "i": 5183,
-   "msgid": "the shins",
-   "translation": "小腿"
+   "i": 1355,
+   "msgid": "Keep current strength",
+   "translation": "維持目前兵力"
   },
   {
-   "i": 5354,
-   "msgid": "It takes you straight into a mission. Use that, not CAMPAIGN or SORTIES, which open the isometric base.",
-   "translation": "它會直接帶你進入一項任務。用這個，別用 CAMPAIGN 或 SORTIES（戰役／出擊），那兩個會開啟等距視角的基地。"
+   "i": 1356,
+   "msgid": "Try 20% fewer BETA",
+   "translation": "試試 BETA 減少 20%"
+  },
+  {
+   "i": 1357,
+   "msgid": "Try 20% more BETA",
+   "translation": "試試 BETA 增加 20%"
+  },
+  {
+   "i": 1358,
+   "msgid": "   •   Single-run estimate",
+   "translation": "   •   單次估計"
+  },
+  {
+   "i": 1359,
+   "msgid": "F-4",
+   "translation": "F-4"
+  },
+  {
+   "i": 1360,
+   "msgid": "F-15",
+   "translation": "F-15"
+  },
+  {
+   "i": 1361,
+   "msgid": "A-10",
+   "translation": "A-10"
+  },
+  {
+   "i": 1362,
+   "msgid": "Type 9X",
+   "translation": "Type 9X"
+  },
+  {
+   "i": 1363,
+   "msgid": "Untitled mission",
+   "translation": "未命名任務"
+  },
+  {
+   "i": 1364,
+   "msgid": "Choose a unit on the left, then click the map to place it.",
+   "translation": "在左側選擇單位，然後點擊地圖放置。"
+  },
+  {
+   "i": 1365,
+   "msgid": "This plan exceeds the 1 MiB mission limit.",
+   "translation": "此計畫超過 1 MiB 的任務上限。"
+  },
+  {
+   "i": 1366,
+   "msgid": "NDIV - ",
+   "translation": "NDIV - "
+  },
+  {
+   "i": 1367,
+   "msgid": "Choose a .json filename.",
+   "translation": "選擇一個 .json 檔名。"
+  },
+  {
+   "i": 1368,
+   "msgid": "Can't write here. Choose a different folder with Save as.",
+   "translation": "無法寫入此處。用「另存新檔」選擇其他資料夾。"
+  },
+  {
+   "i": 1369,
+   "msgid": "Save failed. Check the folder and free space.",
+   "translation": "儲存失敗。檢查資料夾與可用空間。"
+  },
+  {
+   "i": 1374,
+   "msgid": "FREE CAMERA",
+   "translation": "自由鏡頭"
+  },
+  {
+   "i": 1375,
+   "msgid": "WASD   Move      Q / E   Height      Shift   Fast",
+   "translation": "WASD   移動      Q / E   高度      Shift   加速"
+  },
+  {
+   "i": 1376,
+   "msgid": "Wave %d   /   %d of %d alive   /   Refill in %ds",
+   "translation": "波次 %d   /   存活 %d／%d   /   %d 秒後補給"
+  },
+  {
+   "i": 1377,
+   "msgid": "%s     ·     Fuel %d%%     ·     %d rounds     ·     %d alive",
+   "translation": "%s     ·     燃料 %d%%     ·     %d 發     ·     %d 存活"
+  },
+  {
+   "i": 1378,
+   "msgid": "LOST    /    Tab for next available pilot",
+   "translation": "已陣亡    /    按 Tab 切換下一名可用飛行員"
+  },
+  {
+   "i": 1379,
+   "msgid": "HOLD  T     /     Take control",
+   "translation": "按住 T     /     接管"
+  },
+  {
+   "i": 1380,
+   "msgid": "WATCH ONLY",
+   "translation": "僅觀戰"
+  },
+  {
+   "i": 1381,
+   "msgid": "SPECTATOR    /    ",
+   "translation": "觀戰者    /    "
+  },
+  {
+   "i": 1382,
+   "msgid": "SANDBOX",
+   "translation": "沙盒"
+  },
+  {
+   "i": 1383,
+   "msgid": "Protect %s   ·   %d alive   /   need %d",
+   "translation": "保護 %s   ·   %d 存活   /   需要 %d"
+  },
+  {
+   "i": 1384,
+   "msgid": "BETA    %d alive     /     %d in swarm     /     %d active",
+   "translation": "BETA    %d 存活     /     蟲群 %d     /     %d 活動中"
+  },
+  {
+   "i": 1385,
+   "msgid": "Tab TSF    G Group    V Member    F Free    C Auto    Space Orders    −/+ Speed    RMB Look    Wheel Zoom    H HUD    Esc Pause",
+   "translation": "Tab TSF    G 分組    V 成員    F 自由    C 自動    Space 指令    −/+ 速度    RMB 視角    Wheel 縮放    H HUD    Esc 暫停"
+  },
+  {
+   "i": 1386,
+   "msgid": "Supply rockets   ",
+   "translation": "補給火箭   "
+  },
+  {
+   "i": 1387,
+   "msgid": "Mission successful",
+   "translation": "任務成功"
+  },
+  {
+   "i": 1388,
+   "msgid": "Mission failed",
+   "translation": "任務失敗"
+  },
+  {
+   "i": 1389,
+   "msgid": "Battle paused",
+   "translation": "戰鬥暫停"
+  },
+  {
+   "i": 1390,
+   "msgid": "Mission builder",
+   "translation": "任務編輯器"
+  },
+  {
+   "i": 1391,
+   "msgid": "Main menu",
+   "translation": "主選單"
+  },
+  {
+   "i": 1392,
+   "msgid": "Esc   Resume      /      Enter   ",
+   "translation": "Esc   繼續      /      Enter   "
+  },
+  {
+   "i": 1393,
+   "msgid": "Events   %d    •    Live orders   %d    •    Takeovers   %d",
+   "translation": "事件   %d    •    即時指令   %d    •    接管   %d"
+  },
+  {
+   "i": 1394,
+   "msgid": "CUSTOM MISSIONS",
+   "translation": "自訂任務"
+  },
+  {
+   "i": 1395,
+   "msgid": "// CUSTOM MISSIONS",
+   "translation": "// 自訂任務"
+  },
+  {
+   "i": 1396,
+   "msgid": "// MY MISSIONS",
+   "translation": "// 我的任務"
+  },
+  {
+   "i": 1397,
+   "msgid": "MY MISSIONS",
+   "translation": "我的任務"
+  },
+  {
+   "i": 1398,
+   "msgid": "OPEN MISSION JSON…",
+   "translation": "開啟任務 JSON…"
+  },
+  {
+   "i": 1399,
+   "msgid": "LAST LINE AT NAKAMURA",
+   "translation": "NAKAMURA 最後防線"
+  },
+  {
+   "i": 1400,
+   "msgid": "CONTACT AT THE CROSSING",
+   "translation": "渡口接敵"
+  },
+  {
+   "i": 1401,
+   "msgid": "FIVE LANTERNS AT SAKAIGAWA",
+   "translation": "SAKAIGAWA 的五盞燈"
+  },
+  {
+   "i": 1402,
+   "msgid": "ASHFALL   /   LAST WATCH",
+   "translation": "落灰   /   最後守望"
+  },
+  {
+   "i": 1403,
+   "msgid": "FLY MISSION",
+   "translation": "出擊任務"
+  },
+  {
+   "i": 1404,
+   "msgid": "WATCH BATTLE",
+   "translation": "觀戰"
+  },
+  {
+   "i": 1405,
+   "msgid": "EDIT SELECTED MISSION",
+   "translation": "編輯所選任務"
+  },
+  {
+   "i": 1406,
+   "msgid": "Open an NDIV mission plan",
+   "translation": "開啟 NDIV 任務計畫"
+  },
+  {
+   "i": 1407,
+   "msgid": "CANNOT LOAD    /    ",
+   "translation": "無法載入    /    "
+  },
+  {
+   "i": 1408,
+   "msgid": "Protect %s for %02d:%02d",
+   "translation": "保護 %s 持續 %02d:%02d"
+  },
+  {
+   "i": 1409,
+   "msgid": "Spectator only",
+   "translation": "僅限觀戰"
+  },
+  {
+   "i": 1410,
+   "msgid": "Flyable reinforcements arrive later.",
+   "translation": "可駕駛的增援稍後抵達。"
+  },
+  {
+   "i": 1411,
+   "msgid": "FLY MISSION    /    ",
+   "translation": "出擊任務    /    "
+  },
+  {
+   "i": 1412,
+   "msgid": "%s   /   %s\n%s\nOpening forces   ·   %d allies   ·   %d BETA",
+   "translation": "%s   /   %s\n%s\n初始兵力   ·   友軍 %d   ·   BETA %d"
+  },
+  {
+   "i": 1413,
+   "msgid": "Simulation timed out.",
+   "translation": "模擬逾時。"
+  },
+  {
+   "i": 1421,
+   "msgid": "Choose a group with destinations.",
+   "translation": "選擇已設定目的地的編組。"
+  },
+  {
+   "i": 1422,
+   "msgid": ". Review the generated waypoints before playing.",
+   "translation": "。遊玩前先檢查產生的航點。"
+  },
+  {
+   "i": 1423,
+   "msgid": " needs a human pilot and cannot fire in an unattended trial.",
+   "translation": " 需要人類飛行員駕駛，無法在無人值守的試玩中開火。"
+  },
+  {
+   "i": 1426,
+   "msgid": "Unknown surface map. Use catalogue.",
+   "translation": "未知的地表地圖。改用目錄。"
+  },
+  {
+   "i": 1427,
+   "msgid": "Use [east,south] within +/-16000 metres.",
+   "translation": "使用 [east,south]，範圍須在 +/-16000 公尺內。"
+  },
+  {
+   "i": 1428,
+   "msgid": "Unknown template. Use catalogue for mission names.",
+   "translation": "未知的範本。改用目錄查詢任務名稱。"
+  },
+  {
+   "i": 1429,
+   "msgid": "Local samples can miss narrow water. Check river segments and review every route. Check bridges and props in play.",
+   "translation": "本地取樣可能漏掉狹窄水道。檢查河段並檢視每條路線。在試玩中檢查橋樑和道具。"
+  },
+  {
+   "i": 1430,
+   "msgid": "Replacement requires install and an explicit mission key.",
+   "translation": "替換需先安裝，並指定明確的任務鍵。"
+  },
+  {
+   "i": 1431,
+   "msgid": "Use a lowercase mod ID of 1 to 40 letters, digits, hyphens or internal underscores and a valid mission key.",
+   "translation": "模組 ID 須為 1 到 40 個小寫字母、數字、連字號或內部底線，並提供有效的任務鍵。"
+  },
+  {
+   "i": 1432,
+   "msgid": "Mod path already occupied. Choose another mod ID.",
+   "translation": "模組路徑已被佔用。選擇其他模組 ID。"
+  },
+  {
+   "i": 1433,
+   "msgid": "Enable the pack in Mods and restart. Select Custom Missions > My Missions.",
+   "translation": "在模組選單中啟用此套件並重新啟動。選擇自訂任務 > 我的任務。"
+  },
+  {
+   "i": 1434,
+   "msgid": "Choose a valid mod ID.",
+   "translation": "選擇有效的模組 ID。"
+  },
+  {
+   "i": 1435,
+   "msgid": "Mod did not load. ",
+   "translation": "模組未載入。 "
+  },
+  {
+   "i": 1436,
+   "msgid": "Unknown mod.",
+   "translation": "未知的模組。"
+  },
+  {
+   "i": 1437,
+   "msgid": "The loaded mod contains no mission files under its ID.",
+   "translation": "已載入的模組在其 ID 下沒有任何任務檔案。"
+  },
+  {
+   "i": 1438,
+   "msgid": "Use 1–3600 simulation seconds.",
+   "translation": "模擬秒數範圍為 1–3600。"
+  },
+  {
+   "i": 1439,
+   "msgid": "Target allied loss ratio must be 0–1.",
+   "translation": "目標友軍損失比例必須介於 0–1。"
+  },
+  {
+   "i": 1440,
+   "msgid": "Could not start sortie.",
+   "translation": "無法開始出擊。"
+  },
+  {
+   "i": 1441,
+   "msgid": "Custom sortie did not load.",
+   "translation": "自訂出擊未載入。"
+  },
+  {
+   "i": 1442,
+   "msgid": "Sortie failed to prepare.",
+   "translation": "出擊準備失敗。"
+  },
+  {
+   "i": 1444,
+   "msgid": "Cannot write ZIP in ",
+   "translation": "無法將 ZIP 寫入 "
+  },
+  {
+   "i": 1445,
+   "msgid": "Could not write and verify the ZIP. Check free space and try again.",
+   "translation": "無法寫入並驗證 ZIP。檢查可用空間後再試一次。"
+  },
+  {
+   "i": 1446,
+   "msgid": "Could not save the ZIP. Choose an unused filename in a writable folder.",
+   "translation": "無法儲存 ZIP。在可寫入的資料夾中選擇未使用的檔名。"
+  },
+  {
+   "i": 1447,
+   "msgid": "Choose a short lowercase file ID using letters, numbers, underscores or hyphens.",
+   "translation": "選擇簡短的檔案 ID，限小寫字母、數字、底線或連字號。"
+  },
+  {
+   "i": 1448,
+   "msgid": "Choose a compatible folder mod. ZIPs are read-only.",
+   "translation": "選擇相容的資料夾模組。ZIP 為唯讀。"
+  },
+  {
+   "i": 1449,
+   "msgid": "Choose a local folder mod.",
+   "translation": "選擇本機資料夾模組。"
+  },
+  {
+   "i": 1450,
+   "msgid": "A linked path cannot be used for a mission pack.",
+   "translation": "連結路徑不能用於任務套件。"
+  },
+  {
+   "i": 1451,
+   "msgid": "Mission already installed. Use a fresh file ID or explicitly replace this mission.",
+   "translation": "任務已安裝。使用新的檔案 ID，或明確替換此任務。"
+  },
+  {
+   "i": 1452,
+   "msgid": "Cannot save over a link.",
+   "translation": "無法覆寫連結。"
+  },
+  {
+   "i": 1453,
+   "msgid": "Couldn't verify the saved mission.",
+   "translation": "無法驗證已儲存的任務。"
+  },
+  {
+   "i": 1454,
+   "msgid": "Group setup",
+   "translation": "群組設定"
+  },
+  {
+   "i": 1455,
+   "msgid": "Review",
+   "translation": "檢閱"
+  },
+  {
+   "i": 1456,
+   "msgid": "AI planner",
+   "translation": "AI 規劃器"
+  },
+  {
+   "i": 1457,
+   "msgid": "Share",
+   "translation": "分享"
+  },
+  {
+   "i": 1458,
+   "msgid": "Close    Esc",
+   "translation": "關閉    Esc"
+  },
+  {
+   "i": 1459,
+   "msgid": "Show in Folder",
+   "translation": "在資料夾中顯示"
+  },
+  {
+   "i": 1460,
+   "msgid": "Export mission package",
+   "translation": "匯出任務套件"
+  },
+  {
+   "i": 1461,
+   "msgid": "Import mission package",
+   "translation": "匯入任務套件"
+  },
+  {
+   "i": 1462,
+   "msgid": "*.ndiv ; NDIV mission package",
+   "translation": "*.ndiv ; NDIV 任務套件"
+  },
+  {
+   "i": 1463,
+   "msgid": "Mission type",
+   "translation": "任務類型"
+  },
+  {
+   "i": 1464,
+   "msgid": "Create mission",
+   "translation": "建立任務"
+  },
+  {
+   "i": 1465,
+   "msgid": "Create opens a new draft. You can change every group, route and event.",
+   "translation": "「建立」會開啟新草稿。你可以變更每個群組、路線和事件。"
+  },
+  {
+   "i": 1466,
+   "msgid": "Select a group on the map, then open Group setup to edit members or assign a reserve.",
+   "translation": "在地圖上選擇群組，然後開啟群組設定以編輯成員或指派預備隊。"
+  },
+  {
+   "i": 1467,
+   "msgid": "Reserve • wait for a Deploy event",
+   "translation": "預備隊 • 等待部署事件"
+  },
+  {
+   "i": 1468,
+   "msgid": "Set arrival to 0 and add a Deploy reserve event. This group will wait off the field.",
+   "translation": "將抵達時間設為 0 並新增部署預備事件。此群組會在場外等待。"
+  },
+  {
+   "i": 1469,
+   "msgid": "Battlefield max alive • all BETA",
+   "translation": "戰場存活上限 • 所有 BETA"
+  },
+  {
+   "i": 1470,
+   "msgid": "Opening forces and reserves   %d",
+   "translation": "開場兵力與預備隊   %d"
+  },
+  {
+   "i": 1471,
+   "msgid": "The live limit includes distant swarms. Up close, the game aims for 200 individually active BETA across the battle. A crowded herd may wait for a later refill.",
+   "translation": "存活上限包含遠處的獸群。近距離時，遊戲目標是在整場戰鬥中維持 200 隻各自獨立行動的 BETA。過於擁擠的獸群可能會等待之後再補充。"
+  },
+  {
+   "i": 1472,
+   "msgid": "Endless BETA waves",
+   "translation": "無限 BETA 波次"
+  },
+  {
+   "i": 1473,
+   "msgid": "Laser-class within the herd",
+   "translation": "獸群中的光線級"
+  },
+  {
+   "i": 1474,
+   "msgid": "Laser-class replace ordinary members. Set this to zero to enable endless waves.",
+   "translation": "光線級會取代一般成員。設為 0 即可啟用無限波次。"
+  },
+  {
+   "i": 1475,
+   "msgid": "Formation member",
+   "translation": "編隊成員"
+  },
+  {
+   "i": 1476,
+   "msgid": "Right of anchor (m)",
+   "translation": "基準點右側（m）"
+  },
+  {
+   "i": 1477,
+   "msgid": "Behind anchor (m)",
+   "translation": "基準點後方（m）"
+  },
+  {
+   "i": 1478,
+   "msgid": "Pilot call sign",
+   "translation": "飛行員呼號"
+  },
+  {
+   "i": 1479,
+   "msgid": "Use group name and slot number",
+   "translation": "使用群組名稱與位置編號"
+  },
+  {
+   "i": 1480,
+   "msgid": "Wing standard",
+   "translation": "編隊標準"
+  },
+  {
+   "i": 1481,
+   "msgid": "Striker • two rifles",
+   "translation": "打擊型・雙步槍"
+  },
+  {
+   "i": 1482,
+   "msgid": "Gunner • heavy",
+   "translation": "射擊型・重型"
+  },
+  {
+   "i": 1483,
+   "msgid": "Vanguard • sword",
+   "translation": "先鋒型・長刀"
+  },
+  {
+   "i": 1484,
+   "msgid": "Shoulder equipment",
+   "translation": "肩部裝備"
+  },
+  {
+   "i": 1485,
+   "msgid": "Match weapons",
+   "translation": "武器同步"
+  },
+  {
+   "i": 1486,
+   "msgid": "Twin Type 87",
+   "translation": "雙聯 Type 87"
   }
  ]
 }

@@ -2,974 +2,1094 @@
  "batch": "i03",
  "entries": [
   {
-   "i": 1427,
-   "msgid": "\nCPU process %.1f  physics %.1f ms   GPU %.1f ms   draws %d  objects %d",
-   "translation": "\nCPU process %.1f  physics %.1f ms   GPU %.1f ms   draws %d  objects %d"
+   "i": 1935,
+   "msgid": "Operation unavailable.",
+   "translation": "作戦は実行できません。"
   },
   {
-   "i": 1428,
-   "msgid": "\nGRAPHICS %s",
-   "translation": "\nGRAPHICS %s"
+   "i": 1936,
+   "msgid": "This sortie cannot apply a timed hold.",
+   "translation": "この出撃には時間指定の保持を適用できません。"
   },
   {
-   "i": 1429,
-   "msgid": "T+%d:%02d  %s\nFREE CAMERA  WASD move  E/Q up/down  mouse look  wheel zoom  Shift fast  F6 off",
-   "translation": "T+%d:%02d  %s\nフリーカメラ  WASD 移動  E/Q 上下  マウス 視点  ホイール ズーム  Shift 高速  F6 終了"
+   "i": 1937,
+   "msgid": "An intact wall needs a hold time or NO END.",
+   "translation": "無傷の壁には保持時間または NO END が必要です。"
   },
   {
-   "i": 1430,
-   "msgid": "front flights: far TSF LOD",
-   "translation": "前線小隊：遠方 TSF LOD"
+   "i": 1938,
+   "msgid": "This sortie requires Laser-class targets.",
+   "translation": "この出撃には光線級の目標が必要です。"
   },
   {
-   "i": 1431,
-   "msgid": "\"Hotaru Flight. Flight leader, First Lieutenant Ayane Tachibana: promoted posthumously to Captain.\"",
-   "translation": "「Hotaru 小隊。小隊長、Ayane Tachibana 中尉。戦死により大尉へ特進。」"
+   "i": 1939,
+   "msgid": "The operation could not be launched.",
+   "translation": "作戦を開始できませんでした。"
   },
   {
-   "i": 1432,
-   "msgid": "\"The following seven cadets are promoted posthumously to Second Lieutenant.\"",
-   "translation": "「以下の七名の候補生は、戦死により少尉へ特進する。」"
+   "i": 1940,
+   "msgid": "FINAL APPROACH",
+   "translation": "最終進入"
   },
   {
-   "i": 1433,
-   "msgid": "\"Second Lieutenant Hinata Asakura.\"",
-   "translation": "「Hinata Asakura 少尉。」"
+   "i": 1941,
+   "msgid": "TACTICAL PAUSE    /    ",
+   "translation": "戦術一時停止    /    "
   },
   {
-   "i": 1434,
-   "msgid": "\"Second Lieutenant Shun Ogata.\"",
-   "translation": "「Shun Ogata 少尉。」"
+   "i": 1942,
+   "msgid": "Click unit    •    Right click replaces route    •    Shift + right click withdraws    •    H hold    •    Middle drag to pan    •    Space resume",
+   "translation": "ユニットをクリック    •    右クリックで経路を置き換え    •    Shift + 右クリックで離脱    •    H で保持    •    中ボタンをドラッグで画面移動    •    Space で再開"
   },
   {
-   "i": 1435,
-   "msgid": "\"Second Lieutenant Haruto Iwasaki.\"",
-   "translation": "「Haruto Iwasaki 少尉。」"
+   "i": 1943,
+   "msgid": "Unknown part of \"place\": %s",
+   "translation": "\"place\" の不明な部分：%s"
   },
   {
-   "i": 1436,
-   "msgid": "\"Second Lieutenant Daichi Fujimura.\"",
-   "translation": "「Daichi Fujimura 少尉。」"
+   "i": 1944,
+   "msgid": "At most %d placed items",
+   "translation": "配置アイテムは最大 %d 個"
   },
   {
-   "i": 1437,
-   "msgid": "\"Second Lieutenant Kaede Morishita.\"",
-   "translation": "「Kaede Morishita 少尉。」"
+   "i": 1945,
+   "msgid": "A placed item's name can't contain \":\" (%s)",
+   "translation": "配置アイテムの名前には \":\" を含められません（%s）"
   },
   {
-   "i": 1438,
-   "msgid": "\"Second Lieutenant Rin Kurosawa.\"",
-   "translation": "「Rin Kurosawa 少尉。」"
+   "i": 1946,
+   "msgid": "No such item to change: %s",
+   "translation": "変更対象のアイテムが存在しません：%s"
   },
   {
-   "i": 1439,
-   "msgid": "\"Second Lieutenant Yuma Kirishima.\"",
-   "translation": "「Yuma Kirishima 少尉。」"
+   "i": 1947,
+   "msgid": "\"%s\" is a share of the herd, 0 to %.1f",
+   "translation": "\"%s\" は群れの割合で、0～%.1f です"
   },
   {
-   "i": 1440,
-   "msgid": "\"They were given their orders. They held their ground, and not one of them fell back.\"",
-   "translation": "「命を受け、持ち場を守り抜いた。後退した者は一人もいない。」"
+   "i": 1948,
+   "msgid": "the Grappler-, Warrior- and Destroyer-class shares add up to more than the herd",
+   "translation": "突撃級、戦士級、要撃級の割合の合計が群れを超えています"
   },
   {
-   "i": 1441,
-   "msgid": "\"They paid for that duty with their lives.\"",
-   "translation": "「その務めを、命と引き換えに果たした。」"
+   "i": 1949,
+   "msgid": "\"spread\" is %.1f to %.1f",
+   "translation": "\"spread\" は %.1f～%.1f です"
   },
   {
-   "i": 1442,
-   "msgid": "\"...In war, no death is in vain.\"",
-   "translation": "「……戦争に、無駄な死はない。」"
+   "i": 1950,
+   "msgid": "RUNNING OUT OF TIME",
+   "translation": "時間切れ"
   },
   {
-   "i": 1443,
-   "msgid": "HOTARU-1",
-   "translation": "HOTARU-1"
+   "i": 1951,
+   "msgid": "RUNNING OUT OF TIME (II)",
+   "translation": "時間切れ (II)"
   },
   {
-   "i": 1444,
-   "msgid": "CAPT. AYANE TACHIBANA",
-   "translation": "Ayane Tachibana 大尉"
+   "i": 1952,
+   "msgid": "LAST STAND",
+   "translation": "最後の抵抗"
   },
   {
-   "i": 1445,
-   "msgid": "HOTARU-2",
-   "translation": "HOTARU-2"
+   "i": 1953,
+   "msgid": "LAST STAND (II)",
+   "translation": "最後の抵抗 (II)"
   },
   {
-   "i": 1446,
-   "msgid": "2LT. KAEDE MORISHITA",
-   "translation": "Kaede Morishita 少尉"
+   "i": 1954,
+   "msgid": "BRASS AND STEEL",
+   "translation": "真鍮と鋼"
   },
   {
-   "i": 1447,
-   "msgid": "HOTARU-3",
-   "translation": "HOTARU-3"
+   "i": 1955,
+   "msgid": "BREAK THE HEAVENS",
+   "translation": "天を破れ"
   },
   {
-   "i": 1448,
-   "msgid": "2LT. SHUN OGATA",
-   "translation": "Shun Ogata 少尉"
+   "i": 1956,
+   "msgid": "WE'RE GOING UNDER",
+   "translation": "沈むぞ"
   },
   {
-   "i": 1449,
-   "msgid": "HOTARU-4",
-   "translation": "HOTARU-4"
+   "i": 1957,
+   "msgid": "DECISIVE FINAL HIT",
+   "translation": "決定的な最後の一撃"
   },
   {
-   "i": 1450,
-   "msgid": "2LT. YUMA KIRISHIMA",
-   "translation": "Yuma Kirishima 少尉"
+   "i": 1958,
+   "msgid": "THE CITY IS BREACHED",
+   "translation": "都市が突破された"
   },
   {
-   "i": 1451,
-   "msgid": "HOTARU-5",
-   "translation": "HOTARU-5"
+   "i": 1959,
+   "msgid": "BURN THE HORIZON",
+   "translation": "地平線を焼け"
   },
   {
-   "i": 1452,
-   "msgid": "2LT. RIN KUROSAWA",
-   "translation": "Rin Kurosawa 少尉"
+   "i": 1960,
+   "msgid": "THE SHORE IS BURNING",
+   "translation": "海岸が燃えている"
   },
   {
-   "i": 1453,
-   "msgid": "HOTARU-6",
-   "translation": "HOTARU-6"
+   "i": 1961,
+   "msgid": "LANDFALL",
+   "translation": "上陸"
   },
   {
-   "i": 1454,
-   "msgid": "2LT. HARUTO IWASAKI",
-   "translation": "Haruto Iwasaki 少尉"
+   "i": 1962,
+   "msgid": "DREAD",
+   "translation": "戦慄"
   },
   {
-   "i": 1455,
-   "msgid": "HOTARU-7",
-   "translation": "HOTARU-7"
+   "i": 1963,
+   "msgid": "SIEGE PULSE",
+   "translation": "攻城パルス"
   },
   {
-   "i": 1456,
-   "msgid": "2LT. DAICHI FUJIMURA",
-   "translation": "Daichi Fujimura 少尉"
+   "i": 1964,
+   "msgid": "RESCUE",
+   "translation": "救出"
   },
   {
-   "i": 1457,
-   "msgid": "HOTARU-8",
-   "translation": "HOTARU-8"
+   "i": 1965,
+   "msgid": "RESCUE (II)",
+   "translation": "救出 (II)"
   },
   {
-   "i": 1458,
-   "msgid": "2LT. HINATA ASAKURA",
-   "translation": "Hinata Asakura 少尉"
+   "i": 1966,
+   "msgid": "LE POIDS DU SILENCE",
+   "translation": "沈黙の重さ"
   },
   {
-   "i": 1459,
-   "msgid": "HOTARU FLIGHT   ホタル小隊",
-   "translation": "ホタル小隊"
+   "i": 1968,
+   "msgid": "BATTLE I",
+   "translation": "戦闘 I"
   },
   {
-   "i": 1460,
-   "msgid": "THE KAMIYAMA DEPOT AND THE NISHI-SAWA, KITAYAMA VALLEY",
-   "translation": "Kamiyama 補給所と Kitayama 渓谷の NISHI-SAWA"
+   "i": 1969,
+   "msgid": "BATTLE II",
+   "translation": "戦闘 II"
   },
   {
-   "i": 1461,
-   "msgid": "KILLED IN ACTION - PROMOTED POSTHUMOUSLY",
-   "translation": "戦死 —— 死後特進"
+   "i": 1970,
+   "msgid": "BATTLE III",
+   "translation": "戦闘 III"
   },
   {
-   "i": 1462,
-   "msgid": "NEVER DIE IN VAIN",
-   "translation": "NEVER DIE IN VAIN"
+   "i": 1971,
+   "msgid": "PHRYGIAN ASSAULT",
+   "translation": "フリュギア強襲"
   },
   {
-   "i": 1463,
-   "msgid": "drill/Attention",
-   "translation": "drill/Attention"
+   "i": 1972,
+   "msgid": "At most %d events",
+   "translation": "イベントは最大 %d 個"
   },
   {
-   "i": 1464,
-   "msgid": "drill/Salute",
-   "translation": "drill/Salute"
+   "i": 1973,
+   "msgid": "Every event needs an id",
+   "translation": "各イベントには id が必要です"
   },
   {
-   "i": 1465,
-   "msgid": "POTATO",
-   "translation": "POTATO"
+   "i": 1974,
+   "msgid": "Two events called %s",
+   "translation": "%s という名前のイベントが2つあります"
   },
   {
-   "i": 1466,
-   "msgid": "for very weak PCs (integrated graphics, old CPUs): ~480x270, the least of everything, the CPU's visual work cut furthest; the same fight",
-   "translation": "ごく弱い PC（内蔵グラフィックス、旧世代 CPU）向け：約 480x270、あらゆる要素を最小限に抑え、CPU の映像処理を最大限削減。戦闘は同じ。"
+   "i": 1975,
+   "msgid": "%s: no BETA group %s",
+   "translation": "%s：BETA グループ %s は存在しません"
   },
   {
-   "i": 1467,
-   "msgid": "LOW",
-   "translation": "低"
+   "i": 1976,
+   "msgid": "Cannot open the mission file.",
+   "translation": "任務ファイルを開けません。"
   },
   {
-   "i": 1468,
-   "msgid": "for weaker PCs and older laptops: 640x360, less of everything, the lightest CPU effects",
-   "translation": "弱めの PC や古いノート PC 向け：640x360、各要素を軽減し、CPU 処理の最も軽いエフェクト。"
+   "i": 1977,
+   "msgid": "Mission files must be under 1 MiB.",
+   "translation": "任務ファイルは 1 MiB 未満にしてください。"
   },
   {
-   "i": 1469,
-   "msgid": "RETRO",
-   "translation": "レトロ"
+   "i": 1978,
+   "msgid": "Maximum size is 1 MiB.",
+   "translation": "最大サイズは 1 MiB です。"
   },
   {
-   "i": 1470,
-   "msgid": "SHARP",
-   "translation": "シャープ"
+   "i": 1979,
+   "msgid": "Line %d • %s",
+   "translation": "行 %d • %s"
   },
   {
-   "i": 1471,
-   "msgid": "2/3 res, MSAA 2x + SMAA, more detail at range",
-   "translation": "2/3 解像度、MSAA 2x + SMAA、遠景のディテールを増加"
+   "i": 1980,
+   "msgid": "Expected a mission object.",
+   "translation": "任務オブジェクトが必要です。"
   },
   {
-   "i": 1472,
-   "msgid": "NATIVE",
-   "translation": "ネイティブ"
+   "i": 1981,
+   "msgid": "Expected a single mission package.",
+   "translation": "任務パッケージは1つだけにしてください。"
   },
   {
-   "i": 1473,
-   "msgid": "full res, MSAA 4x, the most detail (close-up animation the furthest out)",
-   "translation": "フル解像度、MSAA 4x、ディテール最大（近接アニメーションの表示距離も最大）"
+   "i": 1982,
+   "msgid": "Packaged plan exceeds 1 MiB.",
+   "translation": "パッケージ後の計画が 1 MiB を超えています。"
   },
   {
-   "i": 1474,
-   "msgid": "RENDER RESOLUTION",
-   "translation": "描画解像度"
+   "i": 1983,
+   "msgid": "Repeated key '%s'.",
+   "translation": "キー「%s」が重複しています。"
   },
   {
-   "i": 1475,
-   "msgid": "The world view's resolution: the biggest GPU cost. The pixel modes keep the hard-pixel retro look. FSR 2 QUALITY: drawn at 2/3 and rebuilt to the window's size over several frames: steady thin lines, does its own anti-aliasing (ANTI-ALIASING set aside), but trails and grain on moving BETA and no faster than FULL WINDOW here (the upscale costs about what it saves). FSR 1: drawn at 2/3 and sharpened up to the window: SHARP's cost, crisper, edges a little harder.",
-   "translation": "ワールドビューの解像度。GPU 負荷が最も大きい設定。ピクセル系モードは硬いピクセル感のあるレトロな見た目を保つ。FSR 2 QUALITY：2/3 で描画し、数フレームかけてウィンドウサイズへ再構築する。細い線が安定し、独自のアンチエイリアス処理も行う（ANTI-ALIASING の設定は無効になる）が、動く BETA に残像と粒状感が出て、ここではフルウィンドウより速くならない（アップスケールのコストが節約分とほぼ同じ）。FSR 1：2/3 で描画しウィンドウまでシャープ化する。SHARP と同じコストで、よりくっきりし、エッジはやや硬くなる。"
+   "i": 1984,
+   "msgid": " must be an object.",
+   "translation": " はオブジェクトである必要があります。"
   },
   {
-   "i": 1476,
-   "msgid": "~480x270 PIXELS",
-   "translation": "~480x270 ピクセル"
+   "i": 1985,
+   "msgid": "Choose a supported surface map and ndiv.plan.1 plan.",
+   "translation": "対応する地表マップと ndiv.plan.1 形式の計画を選択してください。"
   },
   {
-   "i": 1477,
-   "msgid": "640x360 PIXELS",
-   "translation": "640x360 ピクセル"
+   "i": 1986,
+   "msgid": "Keep the briefing to 500 characters.",
+   "translation": "作戦説明は500文字以内にしてください。"
   },
   {
-   "i": 1478,
-   "msgid": "854x480 PIXELS",
-   "translation": "854x480 ピクセル"
+   "i": 1987,
+   "msgid": "Give the mission a title of 1–100 characters.",
+   "translation": "任務のタイトルは1〜100文字にしてください。"
   },
   {
-   "i": 1479,
-   "msgid": "2/3 WINDOW",
-   "translation": "2/3 ウィンドウ"
+   "i": 1988,
+   "msgid": "Seed must be an integer from 0 to 2147483647.",
+   "translation": "シードは 0 から 2147483647 までの整数にしてください。"
   },
   {
-   "i": 1480,
-   "msgid": "FULL WINDOW",
-   "translation": "フルウィンドウ"
+   "i": 1989,
+   "msgid": "Choose ground or orbital insertion.",
+   "translation": "地上または軌道降下を選択してください。"
   },
   {
-   "i": 1481,
-   "msgid": "FSR 1 (2/3, SHARPENED)",
-   "translation": "FSR 1（2/3、シャープ化）"
+   "i": 1990,
+   "msgid": "Orbital insertion requires Ashfall.",
+   "translation": "軌道降下には Ashfall が必要です。"
   },
   {
-   "i": 1482,
-   "msgid": "FSR 2 QUALITY (2/3)",
-   "translation": "FSR 2 QUALITY（2/3）"
+   "i": 1991,
+   "msgid": "Start in spectator view with a takeover list.",
+   "translation": "観戦視点で開始し、引継ぎリストを用意してください。"
   },
   {
-   "i": 1483,
-   "msgid": "ANTI-ALIASING",
-   "translation": "アンチエイリアス"
+   "i": 1992,
+   "msgid": "Provide at least one group and an objectives list.",
+   "translation": "グループを1つ以上、および目標リストを指定してください。"
   },
   {
-   "i": 1484,
-   "msgid": "Smooths jagged edges. MSAA costs GPU (4x the most) and only smooths the edges of shapes; FXAA is nearly free but softer; SMAA is nearly free and sharper than FXAA; MSAA 2X + SMAA (SHARP's): MSAA on the shapes' edges, SMAA on what it misses (wires, thin rails), at next to no extra cost. TAA blends over several frames: steady when still, but soft, and the BETA smear when they or you move fast. The cockpit keeps MSAA 2x with SMAA and TAA.",
-   "translation": "ギザギザしたエッジを滑らかにする。MSAA は GPU を消費し（4x が最も重い）、図形のエッジしか滑らかにしない。FXAA はほぼ無料だがややぼやける。SMAA はほぼ無料で FXAA よりくっきりする。MSAA 2X + SMAA（SHARP の設定）：図形のエッジには MSAA、取りこぼした部分（ワイヤーや細いレール）には SMAA を適用し、追加コストはほとんどない。TAA は数フレームかけて合成するため、静止時は安定するが柔らかくなり、BETA や自機が速く動くと残像が出る。コックピットでは TAA でも MSAA 2x と SMAA を併用する。"
+   "i": 1993,
+   "msgid": "Group IDs use lower-case letters, digits and underscores.",
+   "translation": "グループ ID には小文字、数字、アンダースコアを使用してください。"
   },
   {
-   "i": 1485,
-   "msgid": "FXAA",
-   "translation": "FXAA"
+   "i": 1994,
+   "msgid": " has an unknown unit or starting point.",
+   "translation": " に不明なユニットまたは開始地点があります。"
   },
   {
-   "i": 1486,
-   "msgid": "MSAA 2X",
-   "translation": "MSAA 2X"
+   "i": 1995,
+   "msgid": "This build lacks the ",
+   "translation": "このビルドには次の要素がありません: "
   },
   {
-   "i": 1487,
-   "msgid": "MSAA 4X",
-   "translation": "MSAA 4X"
+   "i": 1996,
+   "msgid": " has an invalid arrival or heading.",
+   "translation": " の到着地点または方位が無効です。"
   },
   {
-   "i": 1488,
-   "msgid": "SMAA",
-   "translation": "SMAA"
+   "i": 1997,
+   "msgid": " within 8 km.",
+   "translation": " は 8 km 以内にしてください。"
   },
   {
-   "i": 1489,
-   "msgid": "MSAA 2X + SMAA",
-   "translation": "MSAA 2X + SMAA"
+   "i": 1998,
+   "msgid": "All herd limits and reserved Laser-class slots must fit within the 10000 BETA pool.",
+   "translation": "すべての群れ上限と予約済み光線級枠は、10000 体の BETA プール内に収まる必要があります。"
   },
   {
-   "i": 1490,
-   "msgid": "TAA",
-   "translation": "TAA"
+   "i": 1999,
+   "msgid": " needs an orders list.",
+   "translation": " には命令リストが必要です。"
   },
   {
-   "i": 1491,
-   "msgid": "SHADOWS",
-   "translation": "影"
+   "i": 2000,
+   "msgid": " is unsupported.",
+   "translation": " は未対応です。"
   },
   {
-   "i": 1492,
-   "msgid": "Sun shadows from the machines. Costs GPU and draw calls; OFF is the original look.",
-   "translation": "機体による太陽の影。GPU とドローコールを消費する。オフは元の見た目。"
+   "i": 2001,
+   "msgid": " must be a final hold.",
+   "translation": " は最終待機である必要があります。"
   },
   {
-   "i": 1493,
-   "msgid": "LOW (150 M)",
-   "translation": "低（150 M）"
+   "i": 2002,
+   "msgid": " needs a duration in seconds.",
+   "translation": " には秒単位の時間が必要です。"
   },
   {
-   "i": 1494,
-   "msgid": "HIGH (500 M)",
-   "translation": "高（500 M）"
+   "i": 2003,
+   "msgid": " needs a valid destination and route.",
+   "translation": " には有効な目的地と経路が必要です。"
   },
   {
-   "i": 1495,
-   "msgid": "VIEW DISTANCE",
-   "translation": "描画距離"
+   "i": 2004,
+   "msgid": " contains an unknown waypoint.",
+   "translation": " に不明なウェイポイントが含まれています。"
   },
   {
-   "i": 1496,
-   "msgid": "How far the world is drawn (distance fog hides the edge). Shorter saves GPU on big vistas; every BETA is still there.",
-   "translation": "世界を描画する距離（距離フォグが端を隠す）。短くすると広大な景色での GPU 負荷を抑えられる。BETA はすべてそのまま存在する。"
+   "i": 2005,
+   "msgid": "Choose a supply drop point on the map and an interval of 60–86400 seconds.",
+   "translation": "マップ上に補給投下地点を、間隔は 60〜86400 秒で指定してください。"
   },
   {
-   "i": 1497,
-   "msgid": "8 KM",
-   "translation": "8 KM"
+   "i": 2006,
+   "msgid": "Leave 80 m around the drop zone for incoming rockets.",
+   "translation": "投下地点の周囲 80 m はロケット着弾用に空けてください。"
   },
   {
-   "i": 1498,
-   "msgid": "14 KM",
-   "translation": "14 KM"
+   "i": 2007,
+   "msgid": "Battlefield max alive must allow every group's starting count, including reserves, up to 10000.",
+   "translation": "戦場の最大生存数は、予備を含む全グループの初期数を上限 10000 まで許容する必要があります。"
   },
   {
-   "i": 1499,
-   "msgid": "24 KM",
-   "translation": "24 KM"
+   "i": 2008,
+   "msgid": "Takeover must list distinct F-4 or F-15 groups.",
+   "translation": "引継ぎには重複しない F-4 または F-15 のグループを列挙してください。"
   },
   {
-   "i": 1500,
-   "msgid": "MODEL DETAIL",
-   "translation": "モデルディテール"
+   "i": 2009,
+   "msgid": "Check objective IDs, protection type and group.",
+   "translation": "目標 ID、保護種別、グループを確認してください。"
   },
   {
-   "i": 1501,
-   "msgid": "How far TSFs and BETA keep their full meshes before simpler ones. Further costs GPU (triangles). SHORT up: the TSFs, their guns and shields lit per pixel (smooth, no triangles showing); STANDARD up: the army's vehicles and the props too. SHORTEST: lit per vertex, the cheapest.",
-   "translation": "TSF と BETA が簡略モデルに切り替わる前に、フルメッシュを保つ距離。遠くするほど GPU 負荷（三角形数）が増える。短 以上：TSF とその火砲・シールドをピクセル単位でライティング（滑らかで三角形感が出ない）。標準 以上：軍用車両と小道具も同様。最短：頂点単位のライティングで最も軽い。"
+   "i": 2010,
+   "msgid": " needs an allied group present at launch, a feasible minimum and a duration.",
+   "translation": " には出撃時に存在する味方グループ、実現可能な最小値、および時間が必要です。"
   },
   {
-   "i": 1502,
-   "msgid": "SHORTEST",
-   "translation": "最短"
+   "i": 2011,
+   "msgid": "%d groups selected   /   Ctrl + C copies, Ctrl + D duplicates",
+   "translation": "%d グループを選択   /   Ctrl + C でコピー、Ctrl + D で複製"
   },
   {
-   "i": 1503,
-   "msgid": "SHORT",
-   "translation": "短"
+   "i": 2012,
+   "msgid": "Place points inside the map boundary.",
+   "translation": "ポイントはマップ境界内に配置してください。"
   },
   {
-   "i": 1504,
-   "msgid": "STANDARD",
-   "translation": "標準"
+   "i": 2013,
+   "msgid": "SUPPLY   /   %d:%02d",
+   "translation": "補給   /   %d:%02d"
   },
   {
-   "i": 1505,
-   "msgid": "FAR",
-   "translation": "遠"
+   "i": 2014,
+   "msgid": "X  %d     Z  %d     Elev.  %d m",
+   "translation": "X  %d     Z  %d     標高  %d m"
   },
   {
-   "i": 1506,
-   "msgid": "FARTHEST",
-   "translation": "最遠"
+   "i": 2015,
+   "msgid": "    WATER",
+   "translation": "    水域"
   },
   {
-   "i": 1507,
-   "msgid": "SWARM ZOOM DETAIL",
-   "translation": "ズーム時の群れディテール"
+   "i": 2016,
+   "msgid": "    FOREST",
+   "translation": "    森林"
   },
   {
-   "i": 1508,
-   "msgid": "Extra BETA detail inside the optical zoom inset (Z): walking meshes far off. Costs GPU while zoomed.",
-   "translation": "光学ズームのインセット（Z）内で BETA のディテールを追加：遠方の歩行メッシュを描画。ズーム中のみ GPU を消費。"
+   "i": 2017,
+   "msgid": "    FARMLAND",
+   "translation": "    農地"
   },
   {
-   "i": 1510,
-   "msgid": "BUILDING DETAIL",
-   "translation": "建物ディテール"
+   "i": 2018,
+   "msgid": "Sandbox",
+   "translation": "サンドボックス"
   },
   {
-   "i": 1511,
-   "msgid": "How far facades keep their windows, signs and wear. Costs GPU in towns.",
-   "translation": "建物の外壁が窓、看板、汚れを保つ距離。街中で GPU を消費。"
+   "i": 2019,
+   "msgid": "Laserjagd",
+   "translation": "Laserjagd"
   },
   {
-   "i": 1512,
-   "msgid": "SHORTEST (160 M)",
-   "translation": "最短（160 M）"
+   "i": 2020,
+   "msgid": "Defensive line",
+   "translation": "防衛線"
   },
   {
-   "i": 1513,
-   "msgid": "SHORT (260 M)",
-   "translation": "短（260 M）"
+   "i": 2021,
+   "msgid": "Fighting retreat",
+   "translation": "遅滞戦闘"
   },
   {
-   "i": 1514,
-   "msgid": "STANDARD (520 M)",
-   "translation": "標準（520 M）"
+   "i": 2022,
+   "msgid": "Hive assault",
+   "translation": "巣への強襲"
   },
   {
-   "i": 1515,
-   "msgid": "FAR (900 M)",
-   "translation": "遠（900 M）"
+   "i": 2023,
+   "msgid": "Convoy escort",
+   "translation": "輸送隊護衛"
   },
   {
-   "i": 1516,
-   "msgid": "GORE & DEBRIS",
-   "translation": "流血・破片"
+   "i": 2024,
+   "msgid": "Search and rescue",
+   "translation": "捜索救助"
   },
   {
-   "i": 1517,
-   "msgid": "Chunks, blood and ichor from kills and hits. Fewer: less GPU in big fights.",
-   "translation": "撃破や被弾で飛び散る肉片、血、体液。少なくすると大規模戦闘での GPU 負荷を軽減。"
+   "i": 2025,
+   "msgid": "Survival",
+   "translation": "生存"
   },
   {
-   "i": 1518,
-   "msgid": "LOWEST",
-   "translation": "最低"
+   "i": 2026,
+   "msgid": "Place any forces. The battle continues until you leave.",
+   "translation": "任意の戦力を配置せよ。離脱するまで戦闘は続く。"
   },
   {
-   "i": 1519,
-   "msgid": "MINIMAL",
-   "translation": "最小"
+   "i": 2027,
+   "msgid": "Eliminate the Laser-class in the marked herd. Keep at least one machine operational.",
+   "translation": "指定された群れの光線級を排除せよ。最低1機の機体を稼働状態に保て。"
   },
   {
-   "i": 1520,
-   "msgid": "REDUCED",
-   "translation": "軽減"
+   "i": 2028,
+   "msgid": "Hold the line for three minutes. At half strength the reserve deploys.",
+   "translation": "3分間、防衛線を維持せよ。戦力が半数になると予備が投入される。"
   },
   {
-   "i": 1521,
-   "msgid": "FULL",
-   "translation": "フル"
+   "i": 2029,
+   "msgid": "Hold for 30 seconds, then withdraw. Get one tank through the exit.",
+   "translation": "30秒間持ちこたえ、その後撤退せよ。戦車1両を出口から通せ。"
   },
   {
-   "i": 1522,
-   "msgid": "PARTICLES",
-   "translation": "パーティクル"
+   "i": 2030,
+   "msgid": "Destroy the screen, then reach the marked perimeter with a surviving TSF.",
+   "translation": "敵の警戒部隊を撃破し、生き残ったTSFで指定された周辺線に到達せよ。"
   },
   {
-   "i": 1523,
-   "msgid": "Sparks, dirt, scraps, BETA dust, chaff glitter. Fewer: less overdraw. Chaff blocks beams the same.",
-   "translation": "火花、土砂、破片、BETA の塵、チャフのきらめき。少なくするとオーバードローを軽減。チャフが光線を遮る効果は同じ。"
+   "i": 2031,
+   "msgid": "Get the convoy to the northern checkpoint. At least one vehicle must arrive.",
+   "translation": "輸送隊を北の検問所へ到達させよ。最低1両の車両が到着しなければならない。"
   },
   {
-   "i": 1524,
-   "msgid": "CROWD DENSITY",
-   "translation": "群衆密度"
+   "i": 2032,
+   "msgid": "Reach the isolated section to release it. Cover its withdrawal to the rally point.",
+   "translation": "孤立した部隊に到達して解放せよ。集合地点までの撤退を援護せよ。"
   },
   {
-   "i": 1525,
-   "msgid": "Civilian figures drawn in refugee missions (the same people, fewer figures). Applies next mission.",
-   "translation": "避難民任務で描画する民間人の人数（人々は同じで、表示する人物のみ削減）。次の任務から適用。"
+   "i": 2033,
+   "msgid": "Survive repeated assaults for four minutes. Keep at least one TSF operational.",
+   "translation": "4分間、波状攻撃を生き延びよ。最低1機のTSFを稼働状態に保て。"
   },
   {
-   "i": 1526,
-   "msgid": "QUARTER",
-   "translation": "1/4"
+   "i": 2034,
+   "msgid": "Cover Steel until the tanks reach the rally point.",
+   "translation": "戦車が集合地点に到達するまで Steel を援護せよ。"
   },
   {
-   "i": 1527,
-   "msgid": "HALF",
-   "translation": "1/2"
+   "i": 2035,
+   "msgid": "Reach the perimeter.",
+   "translation": "周辺線に到達せよ。"
   },
   {
-   "i": 1528,
-   "msgid": "VEGETATION",
-   "translation": "植生"
+   "i": 2036,
+   "msgid": "Get the survivors to the rally point.",
+   "translation": "生存者を集合地点へ到達させよ。"
   },
   {
-   "i": 1529,
-   "msgid": "How far trees are drawn (and, with GROUND PAINTERLY, how far ahead its grass and bushes reach). Trees still stop rounds at any range. 1.4 KM (POTATO) also leaves out GROUND DETAIL's scatter and the GRASS (looks only).",
-   "translation": "木を描画する距離（地面をペインターリー調にした場合は、その草と茂みがどこまで届くかも決まる）。木は距離に関係なく弾を止める。1.4 KM（POTATO）では地面ディテールの散布物と草も省略される（見た目のみ）。"
+   "i": 2047,
+   "msgid": "%s    /    %s TO RETURN TO AI",
+   "translation": "%s    /    %s で AI に復帰"
   },
   {
-   "i": 1530,
-   "msgid": "1.4 KM (NO SCATTER)",
-   "translation": "1.4 KM（散布なし）"
+   "i": 2048,
+   "msgid": "BETA %d alive   %d in swarm   %d active AI",
+   "translation": "BETA 生存 %d   スウォーム内 %d   稼働 AI %d"
   },
   {
-   "i": 1531,
-   "msgid": "2 KM",
-   "translation": "2 KM"
+   "i": 2049,
+   "msgid": "LASER  %d",
+   "translation": "光線級  %d"
   },
   {
-   "i": 1532,
-   "msgid": "2.6 KM",
-   "translation": "2.6 KM"
+   "i": 2050,
+   "msgid": "Protect %s   •   %02d:%02d left",
+   "translation": "%s を防衛   •   残り %02d:%02d"
   },
   {
-   "i": 1533,
-   "msgid": "3.5 KM",
-   "translation": "3.5 KM"
+   "i": 2051,
+   "msgid": "Further warnings hidden.",
+   "translation": "以降の警告は非表示。"
   },
   {
-   "i": 1534,
-   "msgid": "COCKPIT SCREENS",
-   "translation": "コックピット画面"
+   "i": 2052,
+   "msgid": "No placement or route warnings at the sampled points.",
+   "translation": "サンプル地点に配置や経路の警告はない。"
   },
   {
-   "i": 1535,
-   "msgid": "The side and chin sensor screens' resolution and refresh: three extra views, GPU.",
-   "translation": "側面と下面のセンサー画面の解像度と更新頻度。追加で 3 つのビューを描画するため GPU を消費。"
+   "i": 2053,
+   "msgid": "Select a group with a route.",
+   "translation": "経路を持つグループを選択せよ。"
   },
   {
-   "i": 1536,
-   "msgid": "LOWEST (10 HZ)",
-   "translation": "最低（10 HZ）"
+   "i": 2054,
+   "msgid": "No dry route found for movement leg %d. Try another crossing or move the endpoints.",
+   "translation": "移動区間 %d に陸路が見つからない。別の横断地点を試すか、端点を移動せよ。"
   },
   {
-   "i": 1537,
-   "msgid": "LOW (20 HZ)",
-   "translation": "低（20 HZ）"
+   "i": 2055,
+   "msgid": "Draw a route on the map first.",
+   "translation": "先にマップ上で経路を描け。"
   },
   {
-   "i": 1538,
-   "msgid": "MAX",
-   "translation": "最大"
+   "i": 2056,
+   "msgid": "Updated %d legs. Check the route and use Undo to revert.",
+   "translation": "%d 区間を更新した。経路を確認し、戻すには Undo を使え。"
   },
   {
-   "i": 1539,
-   "msgid": "SKY / WEATHER FX",
-   "translation": "空/天候エフェクト"
+   "i": 2057,
+   "msgid": "%s: HOLD OUT",
+   "translation": "%s：持ちこたえよ"
   },
   {
-   "i": 1540,
-   "msgid": "LOW: the original plain sky. MEDIUM: drifting clouds and their shadows, war smoke, a colour grade per weather, glow, rain on the screens, puddles, lightning, ash at the front. HIGH: more cloud layers, more ash. Small GPU cost.",
-   "translation": "低：元の簡素な空。中：流れる雲とその影、戦争の煙、天候ごとのカラーグレーディング、グロー、画面にかかる雨、水たまり、稲妻、前線の灰。高：雲の層を増やし、灰も増加。GPU 負荷は小さい。"
+   "i": 2058,
+   "msgid": "Not a game operation file (format %s)",
+   "translation": "ゲームの作戦ファイルではない（形式 %s）"
   },
   {
-   "i": 1541,
-   "msgid": "MEDIUM",
-   "translation": "中"
+   "i": 2059,
+   "msgid": "No such mission in this version of the game: %s",
+   "translation": "このバージョンにその任務はない：%s"
   },
   {
-   "i": 1542,
-   "msgid": "With SKY / WEATHER FX MEDIUM or HIGH. HIGH: volumetric cumulus, lit toward the sun (bright tops, darker bases, a silver lining round the sun), drifting with the wind over their own shadows; a heavy lumpy deck in grey weather; high cirrus; the sun hidden by the clouds that cross it. GPU only (drawn at half resolution), no CPU. STANDARD: the painted sky as before.",
-   "translation": "空/天候エフェクトが「中」または「高」のとき有効。「高」：太陽の方向から照らされるボリューメトリック積雲（明るい雲頂、暗い底面、太陽の周りの銀色の縁取り）が風に流れて自らの影を落とす。曇天時は重くむらのある雲層、高い位置の巻雲、太陽を横切る雲による日射遮蔽。GPU のみ使用（半分の解像度で描画）、CPU 負荷なし。「標準」：従来の描き込み空。"
+   "i": 2060,
+   "msgid": "Unknown field \"%s\"",
+   "translation": "不明なフィールド \"%s\""
   },
   {
-   "i": 1543,
-   "msgid": "BETA CLARITY",
-   "translation": "BETA の視認性"
+   "i": 2061,
+   "msgid": "the Laser-class",
+   "translation": "光線級"
   },
   {
-   "i": 1544,
-   "msgid": "Helps the BETA stand out from the ground and the air: darker living BETA, a soft contact shadow under the big ones (Grappler, Destroyer, Fort-class), under a grey sky a low sun direction behind the cloud (a lit and a shaded side) and a thinner ground haze, big cloud shadows drifting over the land (SKY / WEATHER FX MEDIUM or HIGH), darker smoother wet sand by the sea. No shadow maps; next to no cost. OFF: as before.",
-   "translation": "BETA を地面や空気から際立たせる：生きた BETA をより暗く、大型種（突撃級、要撃級、要塞級）の下に柔らかな接地影を落とす。曇天時は雲の背後から低い方向の太陽光（明部と陰部を作る）と薄い地表のもや、大地を流れる大きな雲影（空/天候エフェクトが「中」以上）、海沿いの濡れた砂をより暗く滑らかにする。シャドウマップなし、コストはほとんどない。オフ：従来どおり。"
+   "i": 2062,
+   "msgid": "the Fort-class",
+   "translation": "要塞級"
   },
   {
-   "i": 1545,
-   "msgid": "LIGHT SHAFTS",
-   "translation": "光の筋"
+   "i": 2063,
+   "msgid": "Moving or removing the mission's own units needs a fixed seed",
+   "translation": "任務固有のユニットを移動・削除するには固定シードが必要"
   },
   {
-   "i": 1546,
-   "msgid": "Under a grey sky, a few faint beams of light falling through breaks in the cloud onto the land and the sea, slanting with the sun and drifting with the clouds. Small GPU cost. OFF: none.",
-   "translation": "曇天時、雲の切れ間から陸と海へ差し込む淡い光の筋。太陽の角度に沿って傾き、雲とともに流れる。GPU 負荷は小さい。オフ：なし。"
+   "i": 2064,
+   "msgid": "Choose a hold time or no end, not both",
+   "translation": "保持時間か終了なしのどちらかを選べ。両方は不可"
   },
   {
-   "i": 1547,
-   "msgid": "Screen-space ambient occlusion and bounce light (SSAO + SSIL): soft shade where things meet the ground and each other (under the machines, in the trenches, round the buildings), and a little of the lit ground's colour bounced back up onto them. GPU only, no CPU. OFF: as before.",
-   "translation": "スクリーンスペースのアンビエントオクルージョンと間接光（SSAO + SSIL）：物が地面や互いに接する場所（機体の下、塹壕の中、建物の周り）に柔らかな陰影を落とし、照らされた地面の色を少量上方へ反射させる。GPU のみ使用、CPU 負荷なし。オフ：従来どおり。"
+   "i": 2065,
+   "msgid": "No end needs the scripted breach off",
+   "translation": "終了なしにはスクリプト突破をオフにする必要がある"
   },
   {
-   "i": 1548,
-   "msgid": "VOLUMETRIC HAZE",
-   "translation": "ボリューメトリックヘイズ"
+   "i": 2066,
+   "msgid": "Hold time must be %d to %d minutes",
+   "translation": "維持時間は %d～%d 分にしてください"
   },
   {
-   "i": 1549,
-   "msgid": "A thin lit haze in the air near you: the sun glows through it, and muzzle flashes, blasts, flares and the laser kills light the dust and smoke around them (thicker at the front and in bad weather). GPU only, no CPU. OFF (every preset): the plain distance fog alone.",
-   "translation": "近くの空気に漂う薄い光るもや：太陽がその中で光り、砲口閃光、爆発、フレア、レーザーによる撃破が周囲の塵や煙を照らす（前線や悪天候では濃くなる）。GPU のみ使用、CPU 負荷なし。オフ（全プリセット）：従来の距離フォグのみ。"
+   "i": 2067,
+   "msgid": "A set hold time needs the scripted breach off",
+   "translation": "維持時間を設定するにはスクリプトによる突破をオフにしてください"
   },
   {
-   "i": 1550,
-   "msgid": "HEAT HAZE",
-   "translation": "陽炎"
+   "i": 2068,
+   "msgid": "No weather called %s",
+   "translation": "%s という天候はありません"
   },
   {
-   "i": 1551,
-   "msgid": "The air shimmering behind the jump units' plumes while they fire (every machine) and for a moment round a Laser-class's beam: a faint refraction of what's behind. GPU only, no CPU. OFF: none.",
-   "translation": "跳躍ユニットの噴射炎の後ろで空気が揺らぐ（全機体、噴射中）、また光線級のビームの周囲でも一瞬揺らぐ：背後がわずかに屈折して見える。GPU のみ使用、CPU 負荷なし。オフ：なし。"
+   "i": 2069,
+   "msgid": "Unknown change \"%s\"",
+   "translation": "不明な変更「%s」"
   },
   {
-   "i": 1552,
-   "msgid": "LIT GROUND",
-   "translation": "地面のライティング"
+   "i": 2070,
+   "msgid": "The waves' Grappler-, Warrior- and Destroyer-class shares add up to more than the wave",
+   "translation": "波ごとの突撃級・戦士級・要撃級の割合の合計が波の数を超えています"
   },
   {
-   "i": 1553,
-   "msgid": "The painted ground drawn through the engine's lighting (GROUND PAINTERLY): CONTACT SHADING's soft shade reaches it round the machines' and the BETA's feet and under walls, blasts and muzzle flashes light it, and SHADOWS fall on it. Same colours. GPU only. OFF: the ground lit by its own shader, as before.",
-   "translation": "描き込み地面をエンジンのライティング経由で描画する（GROUND PAINTERLY）。機体や BETA の足元、壁の下に CONTACT SHADING の柔らかな陰影が及び、爆発や砲口閃光が地面を照らし、影が落ちる。色味は同じ。GPU のみ使用。オフ：従来どおり地面自身のシェーダーでライティング。"
+   "i": 2071,
+   "msgid": "With the scripted breach off, choose a hold time or no end",
+   "translation": "スクリプトによる突破をオフにした場合は、維持時間か終了なしを選んでください"
   },
   {
-   "i": 1554,
-   "msgid": "EFFECTS & ANIMATION (CPU)",
-   "translation": "エフェクトとアニメーション（CPU）"
+   "i": 2072,
+   "msgid": "The title must be 1 to 60 characters",
+   "translation": "タイトルは 1～60 文字にしてください"
   },
   {
-   "i": 1555,
-   "msgid": "The CPU spent on what you see and hear, never on what happens: how often and how far out the BETA's close-up animations (reaching, biting, idling, a herd's walk) are updated, how small a far TSF must be on screen before it's animated less often, and how many explosions, sounds and hull thumps play at once. LOW frees CPU in big fights on weaker PCs; POTATO goes further (the HUD's gauges and the radio box redrawn less often, the tank crews' idle motions, fewer BETA ground shadows, gore lying half as long). The fight itself (every BETA, hit and decision) is identical at every setting.",
-   "translation": "見た目と音に使う CPU 処理であり、戦闘の結果には一切影響しない：BETA の近接アニメーション（手を伸ばす、噛みつく、待機、群れの歩行）を更新する頻度と距離、遠くの TSF が画面内でどれだけ小さくなったら更新頻度を下げるか、同時に再生する爆発・効果音・機体の衝撃音の数。低 は弱い PC での大規模戦闘時に CPU を解放する。POTATO はさらに踏み込み、HUD のゲージや無線ボックスの再描画頻度を下げ、戦車兵の待機モーションを省略し、BETA の接地影を減らし、流血の残存時間を半分にする。戦闘そのもの（すべての BETA、命中、判断）はどの設定でも同一。"
+   "i": 2073,
+   "msgid": "Hold %d min",
+   "translation": "維持 %d 分"
   },
   {
-   "i": 1556,
-   "msgid": "TSF ANIMATION RANGE (CPU)",
-   "translation": "TSF アニメーション距離（CPU）"
+   "i": 2074,
+   "msgid": "no Laser-class",
+   "translation": "光線級なし"
   },
   {
-   "i": 1557,
-   "msgid": "How near another TSF must be before its limbs are animated every frame. NEAR: every frame inside about 60 m, then every 2nd, 3rd, 4th and 8th frame as it gets further off (a little steppy on machines in the middle distance): about a quarter less CPU spent animating TSFs, most in a fight with many of them. FAR: every frame out to about 170 m, smoother, more CPU. (Distances at 1440p; EFFECTS & ANIMATION scales them.) Looks only: the machines fly and fight the same. NATIVE sets FAR, the other presets NEAR.",
-   "translation": "別の TSF がどれだけ近ければ四肢を毎フレームアニメーションするか。近：約 60 m 以内は毎フレーム、離れるにつれて 2、3、4、8 フレームごとに更新（中距離の機体はややカクつく）。TSF アニメーションの CPU 負荷を約 4 分の 1 削減でき、特に多数の機体が戦う場合に効果が大きい。遠：約 170 m まで毎フレーム更新し、滑らかだが CPU 負荷は増える。（距離は 1440p 時。エフェクトとアニメーション の設定で変動する。）見た目のみの設定で、機体の飛行や戦闘は同じ。ネイティブ では 遠、その他のプリセットでは 近 になる。"
+   "i": 2075,
+   "msgid": "no Fort-class",
+   "translation": "要塞級なし"
   },
   {
-   "i": 1558,
-   "msgid": "NEAR",
-   "translation": "近"
+   "i": 2076,
+   "msgid": "%s   /   %s   /   GRADE %s\n%s",
+   "translation": "%s   /   %s   /   評価 %s\n%s"
   },
   {
-   "i": 1559,
-   "msgid": "VSYNC",
-   "translation": "VSYNC"
+   "i": 2077,
+   "msgid": "As the game flies it",
+   "translation": "ゲームが実際に動かすとおり"
   },
   {
-   "i": 1560,
-   "msgid": "Locks to the monitor's refresh: no tearing, a little more input latency. ADAPTIVE: locked while the game keeps up, but a frame that runs a little long is shown at once (a brief tear) instead of waiting a whole refresh: no drops from 60 straight to 30-40.",
-   "translation": "モニターのリフレッシュレートに同期する：ティアリングなし、入力遅延はやや増加。アダプティブ：ゲームが追いついている間は同期し、わずかに長引いたフレームは 1 リフレッシュ待たずに即座に表示する（一瞬のティアリング）。60 から 30～40 へ急落することはない。"
+   "i": 2078,
+   "msgid": "Mixed herd",
+   "translation": "混成群れ"
   },
   {
-   "i": 1561,
-   "msgid": "ADAPTIVE",
-   "translation": "アダプティブ"
+   "i": 2079,
+   "msgid": "Warriors and Tanks",
+   "translation": "戦士級と戦車級"
   },
   {
-   "i": 1562,
-   "msgid": "FPS CAP",
-   "translation": "FPS 上限"
+   "i": 2080,
+   "msgid": "Tank-class only",
+   "translation": "戦車級のみ"
   },
   {
-   "i": 1563,
-   "msgid": "Highest frame rate. Lower saves power and heat; UNLIMITED for the least latency.",
-   "translation": "フレームレートの上限。低くすると電力と発熱を抑えられる。無制限にすると最も遅延が少ない。"
+   "i": 2081,
+   "msgid": " needs Endless BETA waves before it can ramp up.",
+   "translation": " を段階的に強化するには無限 BETA ウェーブが必要です。"
   },
   {
-   "i": 1564,
-   "msgid": "UNLIMITED",
-   "translation": "無制限"
+   "i": 2082,
+   "msgid": " needs a live limit at least as high as Units, a non-negative increase and a positive wave interval.",
+   "translation": " には Units 以上の同時存在上限、0 以上の増加量、0 より大きい波の間隔が必要です。"
   },
   {
-   "i": 1565,
-   "msgid": "WINDOW MODE",
-   "translation": "ウィンドウモード"
+   "i": 2083,
+   "msgid": " has an unknown BETA mix.",
+   "translation": " の BETA 構成が不明です。"
   },
   {
-   "i": 1566,
-   "msgid": "Windowed, borderless (fills the screen) or exclusive fullscreen (can be a little faster).",
-   "translation": "ウィンドウ、ボーダーレス（画面全体を占有）、排他フルスクリーン（やや高速になる場合がある）。"
+   "i": 2084,
+   "msgid": " needs 0–16 Laser-class, 0–4 Fort-class and first waves of 2 or later.",
+   "translation": " には光線級 0～16、要塞級 0～4、初回波 2 以上が必要です。"
   },
   {
-   "i": 1567,
-   "msgid": "WINDOWED",
-   "translation": "ウィンドウ"
+   "i": 2085,
+   "msgid": " needs room for its combined special units within Max alive.",
+   "translation": " には特殊機の合計を Max alive の範囲に収める余裕が必要です。"
   },
   {
-   "i": 1568,
-   "msgid": "BORDERLESS",
-   "translation": "ボーダーレス"
+   "i": 2384,
+   "msgid": "BACKFLIP",
+   "translation": "バックフリップ"
   },
   {
-   "i": 1569,
-   "msgid": "FULLSCREEN",
-   "translation": "フルスクリーン"
+   "i": 2385,
+   "msgid": "FRONTFLIP",
+   "translation": "フロントフリップ"
   },
   {
-   "i": 1570,
-   "msgid": "COCKPIT FOV",
-   "translation": "コックピット FOV"
+   "i": 2386,
+   "msgid": "LEFT 360",
+   "translation": "左 360"
   },
   {
-   "i": 1571,
-   "msgid": "The pilot's field of view in the cockpit (the sensor pictures are the same).",
-   "translation": "コックピット内でのパイロットの視野（センサー映像は同じ）。"
+   "i": 2387,
+   "msgid": "RIGHT 360",
+   "translation": "右 360"
   },
   {
-   "i": 1572,
-   "msgid": "74 (DEFAULT)",
-   "translation": "74（デフォルト）"
+   "i": 2388,
+   "msgid": "TAILWHIP",
+   "translation": "テールウィップ"
   },
   {
-   "i": 1573,
-   "msgid": "SCREEN LOOK",
-   "translation": "画面の見た目"
+   "i": 2389,
+   "msgid": "JUMP NEEDS %d%% BOOST",
+   "translation": "ジャンプには %d%% のブーストが必要"
   },
   {
-   "i": 1574,
-   "msgid": "How the cockpit's display panels (and the zoom inset) show the sensor picture. CURRENT is the original greyed picture; the rest show it clear, with a touch of screen. No GPU difference.",
-   "translation": "コックピットの表示パネル（およびズームインセット）がセンサー映像をどう表示するか。従来は元の灰色がかった映像、それ以外はクリアに表示し、画面らしい演出を少し加える。GPU 負荷は変わらない。"
+   "i": 2390,
+   "msgid": "DRIFT   %.1f m    +%d",
+   "translation": "ドリフト   %.1f m    +%d"
   },
   {
-   "i": 1575,
-   "msgid": "CURRENT",
-   "translation": "従来"
+   "i": 2391,
+   "msgid": "BAILED   /   ",
+   "translation": "脱出   /   "
   },
   {
-   "i": 1576,
-   "msgid": "CLEAR + SCANLINES",
-   "translation": "クリア + 走査線"
+   "i": 2392,
+   "msgid": "WEEV   04",
+   "translation": "WEEV   04"
   },
   {
-   "i": 1577,
-   "msgid": "CLEAR + PIXEL GRID",
-   "translation": "クリア + ピクセルグリッド"
+   "i": 2536,
+   "msgid": "  FOLLOWING %s",
+   "translation": "  追尾中：%s"
   },
   {
-   "i": 1578,
-   "msgid": "CLEAR + COOL BEZEL",
-   "translation": "クリア + クールベゼル"
+   "i": 2537,
+   "msgid": "T+%d:%02d  %s%s\n%s  WASD move  E/Q up/down  mouse look  wheel zoom  Shift fast  %s",
+   "translation": "T+%d:%02d  %s%s\n%s  WASD 移動  E/Q 上下  マウス 視点  ホイール ズーム  Shift 高速  %s"
   },
   {
-   "i": 1579,
-   "msgid": "CLEAR + GLASS",
-   "translation": "クリア + ガラス"
+   "i": 2538,
+   "msgid": "WATCHING",
+   "translation": "観戦中"
   },
   {
-   "i": 1580,
-   "msgid": "COCKPIT VIEW",
-   "translation": "コックピットビュー"
+   "i": 2539,
+   "msgid": "TAB follow a TSF  F6 take its place",
+   "translation": "TAB で TSF を追尾  F6 で搭乗"
   },
   {
-   "i": 1581,
-   "msgid": "CLASSIC: the head sensor sees a fixed cone; side and chin sensors fill the rest at 20-30 Hz, and the screens stretch what none of them sees. NEW: the head sensor is fitted to your view every frame: nothing stretched or torn at the edges, and no extra sensor views to draw.",
-   "translation": "クラシック：頭部センサーは固定の円錐範囲を見て、側面と下面のセンサーが残りを 20～30 Hz で補い、画面はどのセンサーも捉えていない部分を引き延ばして表示する。新方式：頭部センサーを毎フレームの視界に合わせるため、端が引き延ばされたり破綻したりせず、追加のセンサー描画も不要。"
+   "i": 2540,
+   "msgid": "TAB follow a TSF  F6 take the controls",
+   "translation": "TAB で TSF を追尾  F6 で操縦"
   },
   {
-   "i": 1582,
-   "msgid": "CLASSIC",
-   "translation": "クラシック"
+   "i": 2541,
+   "msgid": "F6 off",
+   "translation": "F6 オフ"
   },
   {
-   "i": 1583,
-   "msgid": "COCKPIT LAYOUT",
-   "translation": "コックピットレイアウト"
+   "i": 3397,
+   "msgid": "%s's game is running scripts that aren't part of the game (added through an override.cfg). The game's checks can't see what they change.",
+   "translation": "%s のゲームは、ゲームの一部ではないスクリプト（override.cfg を通じて追加）を実行しています。ゲームのチェックはそれらが何を変更するかを確認できません。"
   },
   {
-   "i": 1584,
-   "msgid": "CLASSIC: the armoured cockpit with its framed screens, consoles and walls. LORE: the Codex's control unit: the connect seat and its console arms in a sealed pod, the outside projected all round you with nothing framing it. Takes effect on the next sortie.",
-   "translation": "クラシック：枠付きスクリーン、コンソール、壁を備えた装甲コックピット。LORE：Codex の管制ユニット。密閉ポッド内の接続シートとコンソールアームで、外の光景が周囲 360 度に投影され、視界を遮る枠はない。次の出撃から有効。"
+   "i": 3600,
+   "msgid": "LAND FIRST",
+   "translation": "先に着陸"
   },
   {
-   "i": 1585,
-   "msgid": "LORE",
-   "translation": "LORE"
+   "i": 3601,
+   "msgid": "BRAKE FIRST",
+   "translation": "先にブレーキ"
   },
   {
-   "i": 1586,
-   "msgid": "LORE: TSF BODY (TRIAL)",
-   "translation": "LORE：TSF 機体（試験）"
+   "i": 3602,
+   "msgid": "W.E.E.V. deployed. Keep both wheels on the ground.",
+   "translation": "W.E.E.V. を展開。両輪を地面につけておけ。"
   },
   {
-   "i": 1587,
-   "msgid": "COCKPIT MOTION",
-   "translation": "コックピットモーション"
+   "i": 3794,
+   "msgid": "BUBBLE DANCE",
+   "translation": "バブルダンス"
   },
   {
-   "i": 1588,
-   "msgid": "How the pilot's head moves with the machine. SUBTLE: strafes and side kicks (A / D) ease the view over instead of jerking it, and NOE leans the view forward 3 degrees. FULL: the original sharp sideways response, and a 5 degree lean in NOE. The machine, its aim and the reticle are the same either way. No cost.",
-   "translation": "パイロットの頭が機体とともにどう動くか。控えめ：横移動やサイドキック（A / D）時に視点が急に跳ねず滑らかに移り、NOE では視点が前方へ 3 度傾く。フル：元の鋭い横方向の反応と、NOE 時の 5 度の傾き。機体、照準、レティクルはどちらも同じ。コストなし。"
+   "i": 3795,
+   "msgid": "POP DANCE",
+   "translation": "ポップダンス"
   },
   {
-   "i": 1589,
-   "msgid": "SUBTLE",
-   "translation": "控えめ"
+   "i": 3796,
+   "msgid": "FUNNY DANCE",
+   "translation": "コミカルダンス"
   },
   {
-   "i": 1590,
-   "msgid": "CAMERA SHAKE",
-   "translation": "カメラの揺れ"
+   "i": 3797,
+   "msgid": "BASS BEATS",
+   "translation": "ベースビート"
   },
   {
-   "i": 1591,
-   "msgid": "Every shake and jolt of the view, cockpit and chase cameras alike: hits, landings, dashes, the guns, the hull shuddering low and fast. OFF: a steady view (the machine flies the same). No cost.",
-   "translation": "コックピットと追従カメラ双方の、視界の揺れや衝撃すべて：被弾、着地、ダッシュ、火砲、低空高速飛行時の機体の震え。オフ：安定した視界（機体の飛行は同じ）。コストなし。"
+   "i": 3953,
+   "msgid": "BWS",
+   "translation": "BWS"
   },
   {
-   "i": 1592,
-   "msgid": "MOTION BLUR",
-   "translation": "モーションブラー"
+   "i": 4394,
+   "msgid": "%s JOINED WITH A CODE MOD",
+   "translation": "%s がコード MOD で参加"
   },
   {
-   "i": 1593,
-   "msgid": "The speed effects on the view: the air streaks and vapour rushing past, the field of view widening on boost, and the sensor pictures smearing (SPEED SMEAR sets how). OFF: a clear, steady picture at any speed. No cost.",
-   "translation": "視界に現れる速度演出：流れ去る空気の筋と蒸気、ブースト時の視野拡大、センサー映像の滲み（強さは速度の滲みで設定）。オフ：どんな速度でもクリアで安定した映像。コストなし。"
+   "i": 4486,
+   "msgid": "RESTART NOW",
+   "translation": "今すぐ再起動"
   },
   {
-   "i": 1594,
-   "msgid": "SPEED SMEAR",
-   "translation": "速度の滲み"
+   "i": 4496,
+   "msgid": "ASHFALL",
+   "translation": "灰燼都市"
   },
   {
-   "i": 1595,
-   "msgid": "The sensor pictures smearing toward the edges at speed (and a colour split on boost). STRONG is the original, with the scanline tear. No GPU difference.",
-   "translation": "高速時にセンサー映像が画面端へ向かって滲む（ブースト時は色ずれも）。強 は元の設定で、走査線の乱れも付く。GPU 負荷は変わらない。"
+   "i": 4497,
+   "msgid": "SADO ISLAND",
+   "translation": "佐渡島"
   },
   {
-   "i": 1596,
-   "msgid": "STRONG",
-   "translation": "強"
+   "i": 4550,
+   "msgid": "   CODE MOD",
+   "translation": "   コード MOD"
   },
   {
-   "i": 1597,
-   "msgid": "SPEED FX",
-   "translation": "速度エフェクト"
+   "i": 4553,
+   "msgid": "This PC has integrated graphics, so the game starts on the LOW preset.\nAUTO-CONFIGURE in GRAPHICS can find what this PC runs well.",
+   "translation": "この PC は内蔵グラフィックスなので、ゲームは LOW プリセットで起動します。\nGRAPHICS の AUTO-CONFIGURE で、この PC に合った設定を見つけられます。"
   },
   {
-   "i": 1598,
-   "msgid": "Low and fast: grass, leaves and grit streaking past in the first metres over the ground, the hull shuddering, the chase view banking into turns and buffeting. OFF: none of that (the jump units' dust and spray and the machines' contact shadows stay: they tell you you're on the units). Next to no cost.",
-   "translation": "低空高速時：地面から最初の数メートルで草、葉、砂粒が流れ去り、機体が震え、追従視点が旋回に合わせて傾いて揺さぶられる。オフ：これらは全て無効（跳躍ユニットの土煙と水しぶき、機体の接地影は残る。跳躍ユニットを使っている実感を伝えるため）。コストはほとんどない。"
+   "i": 4555,
+   "msgid": "\nVULKAN failed too, so the game will go back to DIRECTX 12 from the next start\nand won't switch by itself again (SETTINGS > GRAPHICS > RENDERER).",
+   "translation": "\nVULKAN も失敗したため、ゲームは次回起動から DIRECTX 12 に戻ります\nもう自動で切り替わることはありません（SETTINGS > GRAPHICS > RENDERER）。"
   },
   {
-   "i": 1599,
-   "msgid": "ANIME LOOK",
-   "translation": "アニメ調"
+   "i": 4732,
+   "msgid": "  + CODE MOD (%s)",
+   "translation": "  + コード MOD (%s)"
   },
   {
-   "i": 1600,
-   "msgid": "A test look: thin ink lines and softly banded light on the machines, vehicles, buildings and the cockpit (never the BETA, the ground or the HUD). LIGHT costs a little GPU; STRONG is heavier ink for comparing. OFF is the normal look.",
-   "translation": "試験的な見た目：機体、車両、建物、コックピットに細い輪郭線と柔らかな段階状の光を加える（BETA、地面、HUD には適用されない）。軽 は GPU 負荷が少し増える程度、強 は比較用に輪郭線を濃くした設定。オフ は通常の見た目。"
+   "i": 4772,
+   "msgid": "FILE CLASH: %s and %s both change %s%s. %s's version is used because it's lower in the list.",
+   "translation": "ファイル衝突：%s と %s がどちらも %s%s を変更しています。%s のバージョンがリストの下位にあるため使用されます。"
   },
   {
-   "i": 1601,
-   "msgid": "LIGHT",
-   "translation": "軽"
+   "i": 4773,
+   "msgid": " and %d more file%s",
+   "translation": " 他 %d ファイル%s"
   },
   {
-   "i": 1602,
-   "msgid": "MISSION STYLE",
-   "translation": "任務のスタイル"
+   "i": 4781,
+   "msgid": "ANY",
+   "translation": "指定なし"
   },
   {
-   "i": 1603,
-   "msgid": "Retired: its pixel-art clutter, the little cone cedars and round bushes, is gone. The painterly layers replace it: GROUND, SKY STYLE, TREES, PROPS STYLE.",
-   "translation": "廃止：ピクセルアート風の装飾、小さな円錐形の杉や丸い茂みは削除された。代わりにペインターリー調の各レイヤー（地面、空のスタイル、木々、小道具のスタイル）を使用する。"
+   "i": 4782,
+   "msgid": "FIRST PERSON ONLY",
+   "translation": "一人称のみ"
   },
   {
-   "i": 1604,
-   "msgid": "SKY STYLE",
-   "translation": "空のスタイル"
+   "i": 4783,
+   "msgid": "THIRD PERSON ONLY",
+   "translation": "三人称のみ"
   },
   {
-   "i": 1605,
-   "msgid": "The sky and the far land (graphics layer 2). CLASSIC: the original. PAINTERLY: big painted cumulus lit on the sun's side and cool blue in the shade, a deeper blue overhead, a bank of cloud along the horizon (at SKY / WEATHER FX MEDIUM or HIGH), and three blue mountain ranges round the map, in a softer blue haze. AFTERNOON: the same under a low golden late-afternoon sun (long shadows, warm light, cool shade; fair weather). Small GPU cost.",
-   "translation": "空と遠景の大地（グラフィックレイヤー 2）。クラシック：元の見た目。ペインターリー：太陽側から照らされ日陰が涼やかな青になる大きな描き込み積雲、頭上はより深い青、地平線に沿う雲の帯（空/天候エフェクトが「中」以上の場合）、マップを囲む 3 つの青い山脈を柔らかな青い霞で描く。午後：同じ景色を低く金色に傾いた午後の太陽の下で描く（長い影、暖かな光、涼しい日陰、晴天）。GPU 負荷は小さい。"
+   "i": 4784,
+   "msgid": "VIEW: FIRST PERSON ONLY (THE HOST'S RULE)",
+   "translation": "視点：一人称のみ（ホストの設定）"
   },
   {
-   "i": 1606,
-   "msgid": "PAINTERLY",
-   "translation": "ペインターリー"
+   "i": 4804,
+   "msgid": "Mods differ: everyone needs the same mods that change the game's data (MODS in the menu). The host's: %s.",
+   "translation": "MOD が一致しません：ゲームデータを変更する MOD は全員が同じものを必要とします（メニューの MOD）。ホストの MOD：%s。"
   },
   {
-   "i": 1607,
-   "msgid": "PAINTERLY AFTERNOON",
-   "translation": "ペインターリー（午後）"
+   "i": 5045,
+   "msgid": "▶ PREVIEW",
+   "translation": "▶ プレビュー"
   },
   {
-   "i": 1608,
-   "msgid": "GRASS",
-   "translation": "草"
+   "i": 5098,
+   "msgid": "They fly the offline sorties and multiplayer, each with their own record and TSF. Your room, clothing and cards are shared by all of them. The campaign has a character of its own.",
+   "translation": "それぞれがオフライン出撃とマルチプレイをこなし、戦績と TSF は別々です。部屋、衣装、カードは全員で共有します。キャンペーンには専用のキャラクターがいます。"
   },
   {
-   "i": 1609,
-   "msgid": "With GROUND PAINTERLY: 3D grass tufts, bushes and blades over the painted ground. OFF (default): the painted ground alone (no pop-in at speed).",
-   "translation": "GROUND PAINTERLY の場合：描き込み地面の上に 3D の草むら、茂み、草の葉を生やす。オフ（デフォルト）：描き込み地面のみ（高速移動時もポップインなし）。"
+   "i": 5100,
+   "msgid": "RETIRE: they leave the service for good. Their slot is free again. Your other pilots keep the room.",
+   "translation": "退役：そのパイロットは除隊し、二度と戻りません。枠が空きます。他のパイロットは部屋をそのまま使えます。"
   },
   {
-   "i": 1610,
-   "msgid": "GROUND DETAIL",
-   "translation": "地面ディテール"
+   "i": 5147,
+   "msgid": "POD OUT OF REACH",
+   "translation": "ポッドに届きません"
   },
   {
-   "i": 1611,
-   "msgid": "With GROUND PAINTERLY: something every few hundred metres so the land isn't empty: boulders (more on the hills), old fences, dry-stone walls, stumps and logs, roadside shrines and jizo, signposts, utility poles, a broken-down car, ruined walls. Each one dissolves in and out with distance (no pop-in). Looks only: nothing to collide with. Small GPU cost.",
-   "translation": "GROUND PAINTERLY の場合：大地が空っぽに見えないよう、数百メートルごとに何かを配置する：岩（丘には多め）、古い柵、石垣、切り株と丸太、道端の祠や地蔵、道標、電柱、壊れた車、崩れた壁。いずれも距離に応じてフェードイン・アウトする（ポップインなし）。見た目のみで、当たり判定はない。GPU 負荷は小さい。"
+   "i": 5148,
+   "msgid": "SETTING THE POD DOWN",
+   "translation": "ポッドを降ろしています"
   },
   {
-   "i": 1612,
-   "msgid": "The look of the land itself (graphics layer 1). CLASSIC: the original. PAINTERLY: the same land repainted by hand: painted grass with straw tones, warm brown earth, soft brushwork and soft blends between them (no camo blotches, no pixel noise), an overgrown old country road. Paint only: the ground's shape and everything on it are the same. Next to no GPU cost.",
-   "translation": "大地そのものの見た目（グラフィックレイヤー 1）。クラシック：元の見た目。ペインターリー：同じ大地を手描きで塗り直したもの。藁色がかった描き込みの草、暖かな茶色の土、柔らかな筆致とそれらの間の滑らかな塗り分け（迷彩風のまだらやピクセルノイズなし）、草に覆われた古い田舎道。塗り替えのみで、地面の形状とその上のものはすべて同じ。GPU 負荷はほとんどない。"
+   "i": 5149,
+   "msgid": "PICKING UP THE POD",
+   "translation": "ポッドを持ち上げています"
   },
   {
-   "i": 1613,
-   "msgid": "TREES",
-   "translation": "木々"
+   "i": 5150,
+   "msgid": "HOLD %s  SET THE POD DOWN",
+   "translation": "HOLD %s  ポッドを降ろす"
   },
   {
-   "i": 1614,
-   "msgid": "The look of the trees (graphics). CLASSIC: the original. PAINTERLY: hand-painted cedars, broadleaf trees, pines and bamboo built from painted leafy cards, softly lit, swaying in the wind; far off each turns into one painted card in the same spot, and further still melts into the painted forest. Looks only: the same trees in the same places, stopping rounds the same. Small GPU cost.",
-   "translation": "木々の見た目（グラフィック）。クラシック：元の見た目。ペインターリー：描き込まれた葉のカードを組み合わせた手描き風の杉、広葉樹、松、竹。柔らかく照らされ、風に揺れる。遠くでは同じ位置で 1 枚の描き込みカードに切り替わり、さらに遠いと描き込まれた森へ溶け込む。見た目のみで、同じ場所に同じ木々があり、弾を止める効果も同じ。GPU 負荷は小さい。"
+   "i": 5151,
+   "msgid": "HOLD %s  PICK UP THE POD",
+   "translation": "HOLD %s  ポッドを持ち上げる"
   },
   {
-   "i": 1615,
-   "msgid": "STREET TREES",
-   "translation": "街路樹"
+   "i": 5152,
+   "msgid": "POD %d m  -  GET BESIDE IT",
+   "translation": "ポッド %d m  -  真横に寄る"
   },
   {
-   "i": 1616,
-   "msgid": "The trees along a city's streets, close to (KUNIHARA's cities for now). DETAILED: full trees with every branch and leaf modelled, a few willows, cedars and red maples among them, simpler at range. LIGHT: the lighter trees with leaves on painted cards: far fewer triangles and about 150 MB less video memory. Looks only: the same trees in the same places. Next sortie. MODEL DETAIL on POTATO always stands the light ones.",
-   "translation": "街の通り沿いの近景の木々（今のところ KUNIHARA の都市のみ）。詳細：枝や葉までモデリングした完全な木々で、その中に柳、杉、紅葉が少し混じる。遠くでは簡略化。軽：葉を描き込みカードにした軽い木々で、三角形数は大幅に減り、ビデオメモリを約 150 MB 節約できる。見た目のみで、同じ場所に同じ木々がある。次の出撃から適用。POTATO ではモデルディテールの設定に関わらず常に軽量版になる。"
+   "i": 5153,
+   "msgid": "POD  -  COME LOW AND SLOW",
+   "translation": "ポッド  -  低くゆっくり近づく"
   },
   {
-   "i": 1617,
-   "msgid": "DETAILED",
-   "translation": "詳細"
+   "i": 5154,
+   "msgid": "SET IT DOWN LOW AND SLOW",
+   "translation": "低くゆっくり降ろす"
   },
   {
-   "i": 1618,
-   "msgid": "ARMY & CIVILIAN MODELS",
-   "translation": "軍と民間のモデル"
+   "i": 5155,
+   "msgid": "POD SET DOWN - PILOT SAFE",
+   "translation": "ポッド降ろし完了 - パイロットは安全"
   },
   {
-   "i": 1619,
-   "msgid": "The soldiers, vehicle crews, civilians, army vehicles, evacuation ferries and landing craft. LIGHT: the simpler models, about half the triangles or fewer. DETAILED: the newer ones. Looks only. Next sortie. MODEL DETAIL on LOW or POTATO always uses the light ones.",
-   "translation": "兵士、車両乗員、民間人、軍用車両、避難用フェリー、上陸艇。軽：簡略モデルで、三角形数は約半分以下。詳細：新しい方のモデル。見た目のみ。次の出撃から適用。低 または POTATO では、モデルディテールの設定に関わらず常に軽量版を使う。"
+   "i": 5156,
+   "msgid": "POD SET DOWN - PILOT WAITS FOR PICKUP",
+   "translation": "ポッド降ろし完了 - パイロットは回収を待機中"
   },
   {
-   "i": 1620,
-   "msgid": "PROPS STYLE",
-   "translation": "小道具のスタイル"
+   "i": 5404,
+   "msgid": "picked in SETTINGS",
+   "translation": "設定で選択"
   },
   {
-   "i": 1621,
-   "msgid": "Buildings and props (graphics layer 3). CLASSIC: the original. PAINTERLY: every house, barn, hangar, works, bridge, pylon, shrine and fence repainted from one hand-painted set (pale plaster, dark cedar, kawara and tin roofs, thatch, concrete, steel, vermilion shrine wood), soft warm sunlight and cool shade, and buildings fading smoothly between their levels of detail instead of popping. The same shapes; nothing else changes. Small GPU cost.",
-   "translation": "建物と小道具（グラフィックレイヤー 3）。クラシック：元の見た目。ペインターリー：家屋、納屋、ハンガー、工場、橋、鉄塔、祠、柵のすべてを、1 つの手描きセットから塗り直したもの（淡い漆喰、暗い杉材、瓦屋根とトタン屋根、茅葺き、コンクリート、鋼材、朱塗りの祠の木材）。柔らかな暖かい日差しと涼しい日陰を入れ、建物はポップインせず LOD 間を滑らかにフェードする。形状は同じで、それ以外は何も変わらない。GPU 負荷は小さい。"
+   "i": 5588,
+   "msgid": "1ST PERSON ONLY",
+   "translation": "一人称のみ"
+  },
+  {
+   "i": 5589,
+   "msgid": "3RD PERSON ONLY",
+   "translation": "三人称のみ"
+  },
+  {
+   "i": 5590,
+   "msgid": "Every pilot switches views as they like.",
+   "translation": "各パイロットが自由に視点を切り替えます。"
+  },
+  {
+   "i": 5591,
+   "msgid": "Everyone flies from the cockpit.",
+   "translation": "全員がコックピット視点で飛行します。"
+  },
+  {
+   "i": 5592,
+   "msgid": "Everyone flies from the outside views.",
+   "translation": "全員が機外視点で飛行します。"
+  },
+  {
+   "i": 5600,
+   "msgid": "CODE MOD",
+   "translation": "コード MOD"
+  },
+  {
+   "i": 5601,
+   "msgid": "The host's game is running scripts that aren't part of the game (added through an override.cfg). The game's checks can't see what they change.",
+   "translation": "ホストのゲームは、ゲームに含まれないスクリプト（override.cfg で追加）を実行しています。ゲーム側のチェックではその変更内容を確認できません。"
+  },
+  {
+   "i": 5606,
+   "msgid": "Your mods that change the game's data aren't the same as the host's, so you can't join yet. Press JOIN to see which ones they have.",
+   "translation": "ゲームデータを変更する MOD がホストと一致しないため、まだ参加できません。JOIN を押すと、ホストが使っている MOD を確認できます。"
+  },
+  {
+   "i": 5718,
+   "msgid": "VIEW IN MULTIPLAYER",
+   "translation": "マルチプレイで表示"
+  },
+  {
+   "i": 5719,
+   "msgid": "For the games you host. ANY: every pilot switches views as they like (F3, F4). FIRST PERSON ONLY: everyone flies from the cockpit. THIRD PERSON ONLY: everyone flies from the outside views. The host's setting counts, as it stood when the session was made.",
+   "translation": "自分がホストするゲームに適用。ANY：各パイロットが自由に視点を切り替えられます（F3、F4）。FIRST PERSON ONLY：全員がコックピット視点で飛行します。THIRD PERSON ONLY：全員が外部視点で飛行します。適用されるのは、セッション作成時点のホストの設定です。"
+  },
+  {
+   "i": 5757,
+   "msgid": "SAVE CHAT LOGS",
+   "translation": "チャット履歴を保存"
+  },
+  {
+   "i": 5758,
+   "msgid": "ON: every chat with a character is saved as a text file on this PC, and the characters can look back through your earlier chats with them. OFF: nothing is saved and they only remember what's in their memory of you.",
+   "translation": "ON：キャラクターとのチャットはすべてこの PC にテキストファイルとして保存され、キャラクターは過去のやり取りを読み返せます。OFF：何も保存されず、キャラクターは自分に対する記憶の中身だけを覚えています。"
+  },
+  {
+   "i": 5759,
+   "msgid": "OPEN CHAT LOGS FOLDER",
+   "translation": "チャット履歴フォルダを開く"
+  },
+  {
+   "i": 5760,
+   "msgid": "One folder per pilot, one text file per character.",
+   "translation": "パイロットごとに 1 フォルダ、キャラクターごとに 1 テキストファイル。"
+  },
+  {
+   "i": 6021,
+   "msgid": "%s RIFLE %s",
+   "translation": "%s ライフル %s"
+  },
+  {
+   "i": 6040,
+   "msgid": "PARRIED   COUNTER-SLASH",
+   "translation": "パリィ成功   カウンタースラッシュ"
+  },
+  {
+   "i": 6041,
+   "msgid": "DUAL TYPE-79   LMB ALTERNATE   FIFTH CUT BOTH   RMB PARRY / HOLD GUARD   [5 + LMB / RMB] SHEATHE ONE   [5] SHEATHE BOTH",
+   "translation": "二刀 TYPE-79   LMB で交互   5 撃目は両刀   RMB パリィ / 長押しガード   [5 + LMB / RMB] 片方納刀   [5] 両方納刀"
+  },
+  {
+   "i": 6060,
+   "msgid": "POD IN HAND   ONE-HANDED ONLY",
+   "translation": "ポッド携行   片手専用"
+  },
+  {
+   "i": 6062,
+   "msgid": "%s RIFLE IN HAND   [H + %s] HOLSTER FOR TWO HANDS",
+   "translation": "%s ライフル携行   [H + %s] 収納して両手で扱う"
+  },
+  {
+   "i": 6275,
+   "msgid": "MATERIALS: the livery paints it (by its material names), or it wears the model's own materials and textures.",
+   "translation": "マテリアル：機体塗装がマテリアル名ごとに塗り分けます。またはモデル独自のマテリアルとテクスチャを使用します。"
+  },
+  {
+   "i": 6276,
+   "msgid": "MODEL'S OWN",
+   "translation": "モデル独自"
+  },
+  {
+   "i": 6298,
+   "msgid": "%d piece%s inside out (faces pointing in), turned the right way out: %s",
+   "translation": "%d 個のパーツ%s裏返し（面が内向き）になっていたため、正しい向きに直しました：%s"
+  },
+  {
+   "i": 6299,
+   "msgid": "s were",
+   "translation": "が"
+  },
+  {
+   "i": 6378,
+   "msgid": "Earn credits on sorties. Equipment stays with your account.",
+   "translation": "出撃でクレジットを獲得できます。装備はアカウントに残ります。"
+  },
+  {
+   "i": 6423,
+   "msgid": "Preview only. Buy at the Commissary.",
+   "translation": "プレビューのみ。購入は購買部で。"
   }
  ]
 }

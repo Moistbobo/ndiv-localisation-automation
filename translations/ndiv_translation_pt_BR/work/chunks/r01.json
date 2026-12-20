@@ -1,0 +1,654 @@
+{
+ "chunk": "r01",
+ "count": 43,
+ "chars": 2980,
+ "main": "radio",
+ "note": "radio dialogue",
+ "entries": [
+  {
+   "i": 10152,
+   "msgid": "Proceed to the marked waypoint and hold there until you get further orders.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_move_waypoint.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 指定のウェイポイントへ向かい、別命あるまでその場で待機せよ。"
+  },
+  {
+   "i": 10153,
+   "msgid": "Your objective is marked on the map. Move up to it and report any contact on the way.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_move_objective.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 目標はマップに表示してある。前進し、途中で接敵したら報告せよ。"
+  },
+  {
+   "i": 10154,
+   "msgid": "Hold your position. Nothing gets through, and nobody pulls back until I give the order.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_hold_position.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 現在位置を死守せよ。一体も通すな。命令があるまで後退は許さない。"
+  },
+  {
+   "i": 10155,
+   "msgid": "Move up to the line and hold it, because the ground units can't stop this on their own.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_hold_line.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 防衛線まで前進し、これを保持せよ。地上部隊だけでは食い止められない。"
+  },
+  {
+   "i": 10156,
+   "msgid": "A herd is holding at the marked position. Move in and clear it out.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_engage_herd.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 指定地点にBETAの群れが留まっている。突入して殲滅せよ。"
+  },
+  {
+   "i": 10157,
+   "msgid": "Sweep the area around the objective and take out any contacts that are still left.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_sweep.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 目標周辺を掃討し、残存する敵をすべて排除せよ。"
+  },
+  {
+   "i": 10158,
+   "msgid": "Our armour is moving up. Stay with them and keep the BETA off their flanks.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_escort_armour.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 味方機甲部隊が前進中だ。随伴し、側面にBETAを寄せつけるな。"
+  },
+  {
+   "i": 10159,
+   "msgid": "Fall back to the next marked position, and keep firing as you withdraw.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_fall_back.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 次の指定地点まで後退せよ。後退中も射撃を継続しろ。"
+  },
+  {
+   "i": 10160,
+   "msgid": "There's been a change of plan. Your new orders are on the map, so get moving.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_new_orders.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 作戦変更だ。新しい命令をマップに送った。直ちに移動せよ。"
+  },
+  {
+   "i": 10161,
+   "msgid": "Satellite imaging shows no Laser-class anywhere in the area. You're clear to gain altitude, but stay alert.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_no_lasers.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 衛星画像では、この空域にレーザー級は確認されていない。高度を取ってもいいが、警戒は怠るな。"
+  },
+  {
+   "i": 10162,
+   "msgid": "Laser-class are active in the area. Stay low and keep out of their line of sight.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_lasers_present.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: この空域でレーザー級が活動中だ。低空を維持し、射線に入るな。"
+  },
+  {
+   "i": 10163,
+   "msgid": "Reconnaissance hasn't found any Fort-class with this group, so the heaviest you'll see is Destroyer-class.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_no_forts.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 偵察によれば、この群れに要塞級はいない。最大でも突撃級だ。"
+  },
+  {
+   "i": 10164,
+   "msgid": "Fort-class are confirmed in the area. Keep your distance and leave them to the artillery.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_forts_present.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: この区域で要塞級を確認した。距離を取り、砲兵に任せろ。"
+  },
+  {
+   "i": 10165,
+   "msgid": "A large herd is heading your way, and it's bigger than anything we've seen today.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_big_herd.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 大規模な群れがそちらへ向かっている。今日確認した中で最大だ。"
+  },
+  {
+   "i": 10166,
+   "msgid": "The seismic sensors are picking up another wave coming in from the north.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_wave_north.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 震動センサーが、北から接近する新たな群れを捉えた。"
+  },
+  {
+   "i": 10167,
+   "msgid": "The seismic sensors are picking up another wave coming in from the south.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_wave_south.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 震動センサーが、南から接近する新たな群れを捉えた。"
+  },
+  {
+   "i": 10168,
+   "msgid": "The seismic sensors are picking up another wave coming in from the east.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_wave_east.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 震動センサーが、東から接近する新たな群れを捉えた。"
+  },
+  {
+   "i": 10169,
+   "msgid": "The seismic sensors are picking up another wave coming in from the west.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_wave_west.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 震動センサーが、西から接近する新たな群れを捉えた。"
+  },
+  {
+   "i": 10170,
+   "msgid": "Another wave is coming ashore from the sea.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_wave_sea.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 新たな群れが海から上陸してくる。"
+  },
+  {
+   "i": 10171,
+   "msgid": "A second group is moving up behind the first, so be ready for it.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_second_group.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 第一群の後方から第二群が接近中だ。備えろ。"
+  },
+  {
+   "i": 10172,
+   "msgid": "The sensors have gone quiet for now. Reload while you've got the chance.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_quiet.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: センサーはひとまず静かだ。今のうちに再装填しておけ。"
+  },
+  {
+   "i": 10173,
+   "msgid": "There are more coming up behind this group. Keep the pressure on.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_more_coming.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: この群れの後方にも敵が続いている。攻撃の手を緩めるな。"
+  },
+  {
+   "i": 10174,
+   "msgid": "Reinforcements are on the way. An armoured company is moving up to support you.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_armour_coming.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 増援が向かっている。機甲中隊が支援のため前進中だ。"
+  },
+  {
+   "i": 10175,
+   "msgid": "The armoured division is almost at your position. They'll give you fire support once they're in range.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_armour_arrived.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 機甲師団がまもなくそちらに到着する。射程に入り次第、火力支援を開始する。"
+  },
+  {
+   "i": 10176,
+   "msgid": "A supply container is inbound to your position. Reload as soon as it lands.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_supply_inbound.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 補給コンテナがそちらへ向かっている。着地したら直ちに補給せよ。"
+  },
+  {
+   "i": 10177,
+   "msgid": "Artillery is firing on the marked area. Stay clear until the barrage lifts.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_artillery.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 砲兵が指定区域を砲撃中だ。砲撃が止むまで近づくな。"
+  },
+  {
+   "i": 10178,
+   "msgid": "Bombers are inbound. Stay clear of the target area until they've finished their run.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_bombers.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 爆撃機が接近中だ。爆撃が終わるまで目標区域から離れていろ。"
+  },
+  {
+   "i": 10179,
+   "msgid": "Hold for as long as you can. There's no relief on the way yet.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_hold_long.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: できる限り持ちこたえろ。交代部隊はまだ来ない。"
+  },
+  {
+   "i": 10180,
+   "msgid": "You need to hold out for five more minutes.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_hold_five.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: あと五分だ。持ちこたえろ。"
+  },
+  {
+   "i": 10181,
+   "msgid": "Two more minutes and it's over. Keep the line together.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_hold_two.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: あと二分だ。戦線を崩すな。"
+  },
+  {
+   "i": 10182,
+   "msgid": "Just one more minute. Hold on.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_hold_one.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: あと一分だ。踏ん張れ。"
+  },
+  {
+   "i": 10183,
+   "msgid": "You're doing well, and the line is still holding.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_holding_well.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: よくやっている。防衛線はまだ持ちこたえている。"
+  },
+  {
+   "i": 10184,
+   "msgid": "You're halfway through. Keep it going.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_halfway.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: これで半分だ。そのまま続けろ。"
+  },
+  {
+   "i": 10185,
+   "msgid": "Our ground units are under attack. Get over there and support them.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_ally_attacked.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 地上部隊が攻撃を受けている。急行して援護しろ！"
+  },
+  {
+   "i": 10186,
+   "msgid": "We've lost one of the armoured units. Protect the ones that are left.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_ally_lost.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 味方機甲部隊を一隊失った。残存部隊を守れ！"
+  },
+  {
+   "i": 10187,
+   "msgid": "The line's about to break. Get to the gap, now!",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_line_breaking.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 防衛線が崩壊寸前だ！今すぐ突破口を塞げ！"
+  },
+  {
+   "i": 10188,
+   "msgid": "They're moving around your flank. Watch your side.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_flank.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 敵が側面に回り込んでいる。側面を警戒しろ！"
+  },
+  {
+   "i": 10189,
+   "msgid": "There are still civilians in the area, so watch your fire.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_civilians.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: この区域にはまだ民間人が残っている。誤射に注意しろ。"
+  },
+  {
+   "i": 10190,
+   "msgid": "The objective is complete. Good work. Form up and return to base.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_success.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 目標達成。よくやった。編隊を組んで帰投せよ。"
+  },
+  {
+   "i": 10191,
+   "msgid": "You held the line, and the area is secure. Return to base.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_success_held.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 防衛線を守り抜いた。区域は確保された。帰投せよ。"
+  },
+  {
+   "i": 10192,
+   "msgid": "We can't hold this position any longer. Withdraw now.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_withdraw.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: これ以上この陣地は維持できない。直ちに撤退せよ。"
+  },
+  {
+   "i": 10193,
+   "msgid": "The objective is lost. Pull back to base while the route is still open.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_objective_lost.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 目標地点は失陥した。退路があるうちに基地へ撤退せよ。"
+  },
+  {
+   "i": 10194,
+   "msgid": "Return to base, and stay low on the way back.",
+   "main": "radio",
+   "speaker": "CP",
+   "speaker_name": "Command Post (neutral, speaks to flights in plural)",
+   "cats": [
+    "radio. Speaker: CP"
+   ],
+   "flags": [],
+   "refs": [
+    "data/radio_lines_operations.json:lines.cp_op_rtb.en"
+   ],
+   "comment": "radio. Speaker: CP\nJapanese in the game: 帰投せよ。帰路は低空を維持しろ。"
+  }
+ ]
+}

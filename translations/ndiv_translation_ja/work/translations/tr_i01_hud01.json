@@ -2,74 +2,94 @@
  "batch": "i01_hud01",
  "entries": [
   {
-   "i": 1955,
-   "msgid": "LEAD: %s",
-   "translation": "小隊長：%s"
+   "i": 3164,
+   "msgid": "[%s]  OPEN POD / LEAVE",
+   "translation": "[%s]  ポッド開放 / 降車"
   },
   {
-   "i": 1980,
-   "msgid": "%d%% LEAKING",
-   "translation": "%d%% 漏出"
+   "i": 3165,
+   "msgid": "       [%s]  DEPLOY W.E.E.V. SCOOTER",
+   "translation": "       [%s]  W.E.E.V. スクーター展開"
   },
   {
-   "i": 1999,
-   "msgid": "%s: return to base",
-   "translation": "%s：帰投"
+   "i": 3172,
+   "msgid": "TANK IMPACT  /  THROWN FROM W.E.E.V.",
+   "translation": "戦車級に激突  /  W.E.E.V. から投げ出された"
   },
   {
-   "i": 2104,
-   "msgid": "KNOCKED DOWN - %s",
-   "translation": "ダウン - %s"
+   "i": 3175,
+   "msgid": "W.E.E.V.    /    %d PTS",
+   "translation": "W.E.E.V.    /    %d ポイント"
   },
   {
-   "i": 2113,
-   "msgid": "DOWNED - %s",
-   "translation": "行動不能 - %s"
+   "i": 3176,
+   "msgid": "BATTERY    %d:%02d",
+   "translation": "バッテリー    %d:%02d"
   },
   {
-   "i": 2144,
-   "msgid": "%s: return to base now   (%d)",
-   "translation": "%s：今すぐ帰投   (%d)"
+   "i": 3177,
+   "msgid": "EMPTY   /   ",
+   "translation": "空   /   "
   },
   {
-   "i": 2153,
-   "msgid": "%s: return to lobby (enlist a new pilot)    %s: menu",
-   "translation": "%s：ロビーへ戻る（新たなパイロットを登録）    %s：メニュー"
+   "i": 3178,
+   "msgid": "BRAKE TO STOP",
+   "translation": "ブレーキで停止"
   },
   {
-   "i": 2157,
-   "msgid": "%s: skip to the debrief",
-   "translation": "%s：作戦講評へスキップ"
+   "i": 3179,
+   "msgid": "%s  GET OFF",
+   "translation": "%s  降車"
   },
   {
-   "i": 5409,
-   "msgid": "(+ DIRECTION)",
-   "translation": "（+ 方向）"
+   "i": 3180,
+   "msgid": "NEAREST BETA   %d m",
+   "translation": "最寄りの BETA   %d m"
   },
   {
-   "i": 5422,
-   "msgid": "(HOLD +",
-   "translation": "（長押し +"
+   "i": 3181,
+   "msgid": "%s/%s  DRIVE / BRAKE     %s/%s  STEER",
+   "translation": "%s/%s  アクセル / ブレーキ     %s/%s  操舵"
   },
   {
-   "i": 5429,
-   "msgid": "(HOLD)",
-   "translation": "（長押し）"
+   "i": 3182,
+   "msgid": "%s BOOST    %s JUMP (1 BAR)    %s GET OFF",
+   "translation": "%s ブースト    %s ジャンプ（1 ゲージ）    %s 降車"
   },
   {
-   "i": 5441,
-   "msgid": "(LEAD)",
-   "translation": "（小隊長）"
+   "i": 3183,
+   "msgid": "%s/%s  BACK / FRONT FLIP     %s  DRIFT",
+   "translation": "%s/%s  バックフリップ / フロントフリップ     %s  ドリフト"
   },
   {
-   "i": 5455,
-   "msgid": "(SOLO)",
-   "translation": "（ソロ）"
+   "i": 3184,
+   "msgid": "%s/%s SPIN    %s TAILWHIP    HOLD %s LOOK BACK",
+   "translation": "%s/%s スピン    %s テールウィップ    %s 長押しで後方確認"
   },
   {
-   "i": 5457,
-   "msgid": "(HOST)",
-   "translation": "（ホスト）"
+   "i": 3185,
+   "msgid": "WARTIME EMERGENCY EGRESS VEHICLE",
+   "translation": "戦時緊急脱出車両"
+  },
+  {
+   "i": 3186,
+   "msgid": "REAR VIEW    /    RELEASE %s TO RETURN",
+   "translation": "後方視界    /    %s を離して戻る"
+  },
+  {
+   "i": 3187,
+   "msgid": "AIR   %.1f m",
+   "translation": "高度   %.1f m"
+  },
+  {
+   "i": 3188,
+   "msgid": "DRIFT   %.1f m    %d°",
+   "translation": "ドリフト   %.1f m    %d°"
+  },
+  {
+   "i": 6622,
+   "msgid": "by a landed pod: hold to pick up / set down",
+   "translation": "着地したポッドのそば：長押しで持ち上げ / 設置"
   }
  ]
 }

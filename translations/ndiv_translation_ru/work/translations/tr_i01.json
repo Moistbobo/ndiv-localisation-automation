@@ -1,0 +1,2085 @@
+{
+ "batch": "i01",
+ "entries": [
+  {
+   "i": 380,
+   "msgid": "LINE",
+   "translation": "ЛИНИЯ"
+  },
+  {
+   "i": 382,
+   "msgid": "MIX",
+   "translation": "МИКС"
+  },
+  {
+   "i": 690,
+   "msgid": "written lines (no AI service)",
+   "translation": "заранее написанные реплики (без сервиса AI)"
+  },
+  {
+   "i": 691,
+   "msgid": "the host's AI service",
+   "translation": "AI-сервис хоста"
+  },
+  {
+   "i": 773,
+   "msgid": "WASD walk     SHIFT sprint     E use / sit / talk     G dance     mouse wheel zoom     B rearrange your room     ESC menu",
+   "translation": "WASD идти     SHIFT бег     E использовать / сесть / поговорить     G танцевать     колесо мыши масштаб     B переставить комнату     ESC меню"
+  },
+  {
+   "i": 799,
+   "msgid": "DANCE: %s      G  next      walk to stop",
+   "translation": "ТАНЕЦ: %s      G  дальше      идти — остановка"
+  },
+  {
+   "i": 960,
+   "msgid": "ESCAPE POD",
+   "translation": "СПАСАТЕЛЬНАЯ КАПСУЛА"
+  },
+  {
+   "i": 1062,
+   "msgid": "First Contact",
+   "translation": "Первый контакт"
+  },
+  {
+   "i": 1063,
+   "msgid": "Hold the Line",
+   "translation": "Держать линию"
+  },
+  {
+   "i": 1064,
+   "msgid": "Operation Evacuation",
+   "translation": "Операция «Эвакуация»"
+  },
+  {
+   "i": 1065,
+   "msgid": "Start from an empty map. Place a pair of TSFs, direct a herd and fly the battle.",
+   "translation": "Начните с пустой карты. Разместите пару TSF, направьте стадо и проведите бой."
+  },
+  {
+   "i": 1066,
+   "msgid": "Give a defence depth. Set a formation, bring up reserves and hold for 30 minutes.",
+   "translation": "Задайте глубину обороны. Постройте строй, подтяните резервы и держитесь 30 минут."
+  },
+  {
+   "i": 1067,
+   "msgid": "Script a convoy extraction. Chain a CP call to a victory condition and test the balance.",
+   "translation": "Создайте сценарий эвакуации колонны. Привяжите вызов CP к условию победы и проверьте баланс."
+  },
+  {
+   "i": 1068,
+   "msgid": "Choose F-4 Phantom on the left. Click near the bottom of the map to place two TSFs. Leave Allow player takeover on.",
+   "translation": "Выберите F-4 Phantom слева. Щёлкните ближе к низу карты, чтобы разместить два TSF. Оставьте «Разрешить управление игроку» включённым."
+  },
+  {
+   "i": 1069,
+   "msgid": "Choose Mixed BETA herd and click north of the flight. Drag the symbol to reposition it. Keep the groups apart.",
+   "translation": "Выберите смешанное стадо BETA и щёлкните к северу от звена. Перетащите значок, чтобы переместить его. Держите группы отдельно друг от друга."
+  },
+  {
+   "i": 1070,
+   "msgid": "Select the herd. Choose Draw advance on the right, click near your flight and right-click to finish the order.",
+   "translation": "Выберите стадо. Справа выберите «Нарисовать наступление», щёлкните рядом со своим звеном и нажмите правую кнопку мыши, чтобы завершить приказ."
+  },
+  {
+   "i": 1071,
+   "msgid": "Test flight",
+   "translation": "Тестовый вылет"
+  },
+  {
+   "i": 1072,
+   "msgid": "Press F5. In spectator mode use Tab and hold T to take a seat. Backspace hands it back. Press Esc then Enter to return to the editor.",
+   "translation": "Нажмите F5. В режиме наблюдателя нажмите Tab и удерживайте T, чтобы занять место. Backspace возвращает место обратно. Нажмите Esc, затем Enter, чтобы вернуться в редактор."
+  },
+  {
+   "i": 1073,
+   "msgid": "Select steel in the group list. Change Formation from Line to Wedge. Zoom in with Formation above the map to check the spacing.",
+   "translation": "Выберите steel в списке групп. Измените «Строй» с «Линии» на «Клин». Увеличьте масштаб с помощью «Строя» над картой, чтобы проверить интервалы."
+  },
+  {
+   "i": 1074,
+   "msgid": "Select raven. Choose Draw route and click two points around steel. Right-click to finish. Drag a numbered point to adjust it.",
+   "translation": "Выберите raven. Выберите «Нарисовать маршрут» и щёлкните две точки вокруг steel. Нажмите правую кнопку мыши, чтобы завершить. Перетащите пронумерованную точку, чтобы её подправить."
+  },
+  {
+   "i": 1075,
+   "msgid": "Select relief. In the inspector set Arrival (s) to 45. This flight joins the battle 45 seconds after it starts.",
+   "translation": "Выберите relief. В инспекторе задайте «Прибытие (с)» = 45. Это звено вступит в бой через 45 секунд после его начала."
+  },
+  {
+   "i": 1076,
+   "msgid": "Select steel and choose Protect this group. Scroll down and use 30 min to keep at least one tank alive for 1800 seconds.",
+   "translation": "Выберите steel и укажите «Защищать эту группу». Прокрутите вниз и выберите 30 мин, чтобы хотя бы один танк оставался жив 1800 секунд."
+  },
+  {
+   "i": 1077,
+   "msgid": "Endless waves",
+   "translation": "Бесконечные волны"
+  },
+  {
+   "i": 1078,
+   "msgid": "Select assault and open Group setup. Enable Endless BETA waves. Leave the interval at 60 seconds and close the panel. Only casualties return. Try Progressive waves later to raise the limit.",
+   "translation": "Выберите assault и откройте «Настройку группы». Включите «Бесконечные волны BETA». Оставьте интервал 60 секунд и закройте панель. Возвращаются только потери. Позже попробуйте «Нарастающие волны», чтобы поднять предел."
+  },
+  {
+   "i": 1079,
+   "msgid": "Steel has two waypoints. Select steel and add Wait. Set the final wait to 24 seconds to represent loading at the far end.",
+   "translation": "У steel две путевые точки. Выберите steel и добавьте «Ожидание». Задайте последнему ожиданию 24 секунды — это погрузка на дальнем конце."
+  },
+  {
+   "i": 1080,
+   "msgid": "In Events add an event. When Last waypoint reached by steel, choose New objective, enter the evacuation order and select the evacuate CP line. Apply event.",
+   "translation": "В «Событиях» добавьте событие. Для «Когда» выберите «Последняя путевая точка достигнута steel», затем «Новая цель», введите приказ на эвакуацию и укажите строку CP об эвакуации. Примените событие."
+  },
+  {
+   "i": 1081,
+   "msgid": "Add a second event. Set After to your new objective, When to Seconds elapsed, delay to 1, Then to Win mission. Apply event. The loading wait is already part of the route.",
+   "translation": "Добавьте второе событие. Задайте «После» — ваша новая цель, «Когда» — «Прошло секунд», задержку 1, «Тогда» — «Победа в миссии». Примените событие. Ожидание погрузки уже входит в маршрут."
+  },
+  {
+   "i": 1082,
+   "msgid": "Close Events. In Review choose Run AI trial. The accelerated battle returns here with a casualty report. A failed evacuation also teaches you about balance.",
+   "translation": "Закройте «События». В разделе «Проверка» выберите «Запустить AI-испытание». Ускоренный бой вернётся сюда с отчётом о потерях. Проваленная эвакуация тоже учит балансу."
+  },
+  {
+   "i": 1083,
+   "msgid": "In Review, use Apply balance suggestion or change BETA strength by 20%. Close Review. Save your draft or rerun the test to compare outcomes.",
+   "translation": "В «Проверке» нажмите «Применить предложение по балансу» или измените силу BETA на 20%. Закройте «Проверку». Сохраните черновик или запустите тест снова, чтобы сравнить результаты."
+  },
+  {
+   "i": 1084,
+   "msgid": "Show me",
+   "translation": "Покажите"
+  },
+  {
+   "i": 1085,
+   "msgid": "Perform this step on your draft. You can undo the edit.",
+   "translation": "Выполните этот шаг в своём черновике. Правку можно отменить."
+  },
+  {
+   "i": 1086,
+   "msgid": "Next",
+   "translation": "Далее"
+  },
+  {
+   "i": 1087,
+   "msgid": "End lesson",
+   "translation": "Завершить урок"
+  },
+  {
+   "i": 1088,
+   "msgid": "Stop guidance and keep editing this mission.",
+   "translation": "Остановить обучение и продолжить редактирование этой миссии."
+  },
+  {
+   "i": 1089,
+   "msgid": "MISSION BUILDER ACADEMY",
+   "translation": "АКАДЕМИЯ РЕДАКТОРА МИССИЙ"
+  },
+  {
+   "i": 1090,
+   "msgid": "‹   Academy",
+   "translation": "‹   Академия"
+  },
+  {
+   "i": 1091,
+   "msgid": "Player manual",
+   "translation": "Руководство игрока"
+  },
+  {
+   "i": 1092,
+   "msgid": "Previous",
+   "translation": "Назад"
+  },
+  {
+   "i": 1093,
+   "msgid": "Chapter %d of %d    /    Scroll to read. Press F1 or Esc to return.",
+   "translation": "Глава %d из %d    /    Прокрутите, чтобы прочитать. Нажмите F1 или Esc, чтобы вернуться."
+  },
+  {
+   "i": 1094,
+   "msgid": "Learn on the map",
+   "translation": "Обучение на карте"
+  },
+  {
+   "i": 1095,
+   "msgid": "Resume lesson",
+   "translation": "Продолжить урок"
+  },
+  {
+   "i": 1096,
+   "msgid": "Try each step yourself or use Show me to apply it. Next checks the actual mission. End lesson leaves the draft open.",
+   "translation": "Выполните каждый шаг сами или нажмите «Покажи», чтобы применить его. «Далее» проверяет саму миссию. «Завершить урок» оставляет черновик открытым."
+  },
+  {
+   "i": 1097,
+   "msgid": "Restart",
+   "translation": "Начать заново"
+  },
+  {
+   "i": 1098,
+   "msgid": "Start lesson",
+   "translation": "Начать урок"
+  },
+  {
+   "i": 1099,
+   "msgid": "Each lesson starts a new draft on Kitayama. Save your current mission first. F1 opens Help.",
+   "translation": "Каждый урок создаёт новый черновик на Kitayama. Сначала сохраните текущую миссию. F1 открывает справку."
+  },
+  {
+   "i": 1100,
+   "msgid": "Escort Steel to the north checkpoint and hold while the crews load. At least one tank must survive.",
+   "translation": "Сопроводите Steel до северного контрольного пункта и удерживайте позицию, пока расчёты ведут погрузку. Должен уцелеть хотя бы один танк."
+  },
+  {
+   "i": 1101,
+   "msgid": "Escort Steel to the northern loading point.",
+   "translation": "Сопроводите Steel до северной точки погрузки."
+  },
+  {
+   "i": 1102,
+   "msgid": "ACADEMY    %d / %d\n%s",
+   "translation": "АКАДЕМИЯ    %d / %d\n%s"
+  },
+  {
+   "i": 1103,
+   "msgid": "Finish",
+   "translation": "Завершить"
+  },
+  {
+   "i": 1104,
+   "msgid": "Play",
+   "translation": "Играть"
+  },
+  {
+   "i": 1105,
+   "msgid": "Run trial",
+   "translation": "Пробный запуск"
+  },
+  {
+   "i": 1106,
+   "msgid": " complete. Save to keep this draft or open Help for another lesson.",
+   "translation": " завершено. Сохраните, чтобы оставить этот черновик, или откройте справку для другого урока."
+  },
+  {
+   "i": 1107,
+   "msgid": "Restore the missing group with Undo or restart the lesson in Help.",
+   "translation": "Восстановите пропавшую группу через «Отмену» или начните урок заново в справке."
+  },
+  {
+   "i": 1108,
+   "msgid": "Restore the lesson groups with Undo or restart in Help.",
+   "translation": "Восстановите группы урока через «Отмену» или начните заново в справке."
+  },
+  {
+   "i": 1109,
+   "msgid": "Restore the convoy or the stage event with Undo, or restart in Help.",
+   "translation": "Восстановите колонну или событие этапа через «Отмену» или начните заново в справке."
+  },
+  {
+   "i": 1110,
+   "msgid": "Loading complete. Release the convoy.",
+   "translation": "Погрузка завершена. Отпустите колонну."
+  },
+  {
+   "i": 1111,
+   "msgid": "AWAITING DEPLOYMENT",
+   "translation": "ОЖИДАНИЕ РАЗВЁРТЫВАНИЯ"
+  },
+  {
+   "i": 1112,
+   "msgid": "MISSION BRIEFING     /     ",
+   "translation": "БРИФИНГ МИССИИ     /     "
+  },
+  {
+   "i": 1113,
+   "msgid": "F-15 EAGLE",
+   "translation": "F-15 EAGLE"
+  },
+  {
+   "i": 1114,
+   "msgid": "F-4 PHANTOM",
+   "translation": "F-4 PHANTOM"
+  },
+  {
+   "i": 1115,
+   "msgid": "Watch the battle and issue orders from the tactical map.",
+   "translation": "Наблюдайте за боем и отдавайте приказы с тактической карты."
+  },
+  {
+   "i": 1116,
+   "msgid": "Lead your flight and follow the orders on your display.",
+   "translation": "Ведите своё звено и выполняйте приказы на дисплее."
+  },
+  {
+   "i": 1117,
+   "msgid": "Follow CP orders",
+   "translation": "Следовать приказам CP"
+  },
+  {
+   "i": 1118,
+   "msgid": "Free engagement",
+   "translation": "Свободный бой"
+  },
+  {
+   "i": 1119,
+   "msgid": "Protect %s for %02d:%02d    /    %d must survive",
+   "translation": "Защищайте %s в течение %02d:%02d    /    минимум выживших: %d"
+  },
+  {
+   "i": 1120,
+   "msgid": "PRIMARY OBJECTIVE",
+   "translation": "ОСНОВНАЯ ЦЕЛЬ"
+  },
+  {
+   "i": 1121,
+   "msgid": "Space   Tactical map",
+   "translation": "Space   Тактическая карта"
+  },
+  {
+   "i": 1122,
+   "msgid": "Tab   Select TSF       Hold T   Take control",
+   "translation": "Tab   Выбрать TSF       Удерживайте T   Взять управление"
+  },
+  {
+   "i": 1123,
+   "msgid": "F1   Flight controls       ",
+   "translation": "F1   Управление полётом       "
+  },
+  {
+   "i": 1124,
+   "msgid": "   Return to spectator",
+   "translation": "   Вернуться к наблюдателю"
+  },
+  {
+   "i": 1125,
+   "msgid": "ORBITAL DROP       V   Pod camera       Enter   Skip to touchdown",
+   "translation": "ОРБИТАЛЬНЫЙ СБРОС       V   Камера капсулы       Enter   Пропустить до касания"
+  },
+  {
+   "i": 1126,
+   "msgid": "OPENING POSITIONS",
+   "translation": "НАЧАЛЬНЫЕ ПОЗИЦИИ"
+  },
+  {
+   "i": 1127,
+   "msgid": "●  ALLIES",
+   "translation": "●  СОЮЗНИКИ"
+  },
+  {
+   "i": 1128,
+   "msgid": "●  BETA",
+   "translation": "●  BETA"
+  },
+  {
+   "i": 1129,
+   "msgid": "◎  YOUR FLIGHT",
+   "translation": "◎  ВАШЕ ЗВЕНО"
+  },
+  {
+   "i": 1130,
+   "msgid": "Back from test flight. Your plan is unchanged.",
+   "translation": "Возврат с пробного вылета. Ваш план не изменился."
+  },
+  {
+   "i": 1131,
+   "msgid": "‹  Menu",
+   "translation": "‹  Меню"
+  },
+  {
+   "i": 1132,
+   "msgid": "MISSION BUILDER",
+   "translation": "РЕДАКТОР МИССИЙ"
+  },
+  {
+   "i": 1133,
+   "msgid": "Mission title",
+   "translation": "Название миссии"
+  },
+  {
+   "i": 1134,
+   "msgid": "New",
+   "translation": "Создать"
+  },
+  {
+   "i": 1135,
+   "msgid": "Open",
+   "translation": "Открыть"
+  },
+  {
+   "i": 1136,
+   "msgid": "Undo",
+   "translation": "Отменить"
+  },
+  {
+   "i": 1137,
+   "msgid": "Ctrl + Z",
+   "translation": "Ctrl + Z"
+  },
+  {
+   "i": 1138,
+   "msgid": "Redo",
+   "translation": "Повторить"
+  },
+  {
+   "i": 1139,
+   "msgid": "Ctrl + Y",
+   "translation": "Ctrl + Y"
+  },
+  {
+   "i": 1140,
+   "msgid": "Save",
+   "translation": "Сохранить"
+  },
+  {
+   "i": 1141,
+   "msgid": "Ctrl + S    /    Save to My Missions",
+   "translation": "Ctrl + S    /    Сохранить в Мои миссии"
+  },
+  {
+   "i": 1142,
+   "msgid": "Save as…",
+   "translation": "Сохранить как…"
+  },
+  {
+   "i": 1143,
+   "msgid": "Watch",
+   "translation": "Наблюдать"
+  },
+  {
+   "i": 1144,
+   "msgid": "Shift + F5    /    Start in spectator mode",
+   "translation": "Shift + F5    /    Запуск в режиме наблюдателя"
+  },
+  {
+   "i": 1145,
+   "msgid": "▶   PLAY",
+   "translation": "▶   ИГРАТЬ"
+  },
+  {
+   "i": 1146,
+   "msgid": "F5    /    Fly the lead TSF if one is available",
+   "translation": "F5    /    Сесть за ведущий TSF, если он доступен"
+  },
+  {
+   "i": 1147,
+   "msgid": "Templates",
+   "translation": "Шаблоны"
+  },
+  {
+   "i": 1148,
+   "msgid": "Events",
+   "translation": "События"
+  },
+  {
+   "i": 1149,
+   "msgid": "Help   F1",
+   "translation": "Справка   F1"
+  },
+  {
+   "i": 1150,
+   "msgid": "Help",
+   "translation": "Справка"
+  },
+  {
+   "i": 1151,
+   "msgid": "Mission Builder Academy and player manual",
+   "translation": "Академия редактора миссий и руководство игрока"
+  },
+  {
+   "i": 1152,
+   "msgid": "Duplicate",
+   "translation": "Дублировать"
+  },
+  {
+   "i": 1153,
+   "msgid": "Ctrl + D   •   Ctrl drag to select several groups",
+   "translation": "Ctrl + D   •   Ctrl + перетаскивание — выбор нескольких групп"
+  },
+  {
+   "i": 1154,
+   "msgid": "Copy",
+   "translation": "Копировать"
+  },
+  {
+   "i": 1155,
+   "msgid": "Ctrl + C",
+   "translation": "Ctrl + C"
+  },
+  {
+   "i": 1156,
+   "msgid": "Paste",
+   "translation": "Вставить"
+  },
+  {
+   "i": 1157,
+   "msgid": "Ctrl + V at the cursor",
+   "translation": "Ctrl + V — вставка в позиции курсора"
+  },
+  {
+   "i": 1158,
+   "msgid": "DEPLOY UNITS",
+   "translation": "РАЗМЕСТИТЬ ПОДРАЗДЕЛЕНИЯ"
+  },
+  {
+   "i": 1159,
+   "msgid": "F-4    Phantom",
+   "translation": "F-4    Phantom"
+  },
+  {
+   "i": 1160,
+   "msgid": "F-15    Eagle",
+   "translation": "F-15    Eagle"
+  },
+  {
+   "i": 1161,
+   "msgid": "A-10    TSA",
+   "translation": "A-10    TSA"
+  },
+  {
+   "i": 1162,
+   "msgid": "Type 9X    Tank",
+   "translation": "Type 9X    Танк"
+  },
+  {
+   "i": 1163,
+   "msgid": "Mixed BETA herd",
+   "translation": "Смешанное стадо BETA"
+  },
+  {
+   "i": 1164,
+   "msgid": "   /   Click to place on the map",
+   "translation": "   /   Нажмите, чтобы разместить на карте"
+  },
+  {
+   "i": 1165,
+   "msgid": "Seed",
+   "translation": "Сид"
+  },
+  {
+   "i": 1166,
+   "msgid": "Random seed for this battle",
+   "translation": "Сид генератора случайных чисел для этого боя"
+  },
+  {
+   "i": 1167,
+   "msgid": "Formation",
+   "translation": "Строй"
+  },
+  {
+   "i": 1168,
+   "msgid": "Zoom in to see individual unit positions",
+   "translation": "Приблизьте карту, чтобы увидеть позиции отдельных единиц"
+  },
+  {
+   "i": 1169,
+   "msgid": "Fit",
+   "translation": "Вписать"
+  },
+  {
+   "i": 1170,
+   "msgid": "Frame all groups and routes",
+   "translation": "Показать все группы и маршруты"
+  },
+  {
+   "i": 1171,
+   "msgid": "Zone",
+   "translation": "Зона"
+  },
+  {
+   "i": 1172,
+   "msgid": "See the whole 32 km map",
+   "translation": "Показать всю карту 32 км"
+  },
+  {
+   "i": 1173,
+   "msgid": "Select",
+   "translation": "Выбрать"
+  },
+  {
+   "i": 1174,
+   "msgid": "Leave placement and route drawing    /    Esc",
+   "translation": "Выйти из режима размещения и рисования маршрутов    /    Esc"
+  },
+  {
+   "i": 1175,
+   "msgid": "GROUP INSPECTOR",
+   "translation": "ИНСПЕКТОР ГРУПП"
+  },
+  {
+   "i": 1176,
+   "msgid": "Delete",
+   "translation": "Удалить"
+  },
+  {
+   "i": 1177,
+   "msgid": "Delete the selected group and its objectives    /    Del",
+   "translation": "Удалить выбранную группу и её цели    /    Del"
+  },
+  {
+   "i": 1178,
+   "msgid": "Plan a battle",
+   "translation": "Спланировать бой"
+  },
+  {
+   "i": 1179,
+   "msgid": "1    Choose a unit, then click the map.",
+   "translation": "1    Выберите подразделение, затем щёлкните по карте."
+  },
+  {
+   "i": 1180,
+   "msgid": "2    Set its formation and heading.",
+   "translation": "2    Задайте строй и курс."
+  },
+  {
+   "i": 1181,
+   "msgid": "3    Draw a route and add orders.",
+   "translation": "3    Нарисуйте маршрут и добавьте приказы."
+  },
+  {
+   "i": 1182,
+   "msgid": "4    Save your plan or press Play.",
+   "translation": "4    Сохраните план или нажмите «Играть»."
+  },
+  {
+   "i": 1183,
+   "msgid": "MAP CONTROLS",
+   "translation": "УПРАВЛЕНИЕ КАРТОЙ"
+  },
+  {
+   "i": 1184,
+   "msgid": "Wheel    Zoom at cursor\nMiddle drag    Pan\nShift    Place multiple groups\nRight click    Finish drawing",
+   "translation": "Колесо    Масштаб у курсора\nТяга СКМ    Сдвиг карты\nShift    Несколько групп подряд\nПКМ    Завершить рисование"
+  },
+  {
+   "i": 1185,
+   "msgid": "No objectives? Play as a sandbox.",
+   "translation": "Нет целей? Играйте в режиме песочницы."
+  },
+  {
+   "i": 1186,
+   "msgid": "Group ID",
+   "translation": "ID группы"
+  },
+  {
+   "i": 1187,
+   "msgid": "Spacing (m)",
+   "translation": "Интервал (м)"
+  },
+  {
+   "i": 1188,
+   "msgid": "Heading (°)",
+   "translation": "Курс (°)"
+  },
+  {
+   "i": 1189,
+   "msgid": "Arrival (s)",
+   "translation": "Прибытие (с)"
+  },
+  {
+   "i": 1190,
+   "msgid": "Allow player takeover",
+   "translation": "Разрешить перехват управления игроком"
+  },
+  {
+   "i": 1192,
+   "msgid": "Draw route",
+   "translation": "Нарисовать маршрут"
+  },
+  {
+   "i": 1193,
+   "msgid": "Withdraw",
+   "translation": "Отход"
+  },
+  {
+   "i": 1194,
+   "msgid": "Draw advance",
+   "translation": "Нарисовать наступление"
+  },
+  {
+   "i": 1195,
+   "msgid": "+  Wait",
+   "translation": "+  Ждать"
+  },
+  {
+   "i": 1196,
+   "msgid": "+  Hold",
+   "translation": "+  Держать позицию"
+  },
+  {
+   "i": 1197,
+   "msgid": "+  Protect this group",
+   "translation": "+  Защищать эту группу"
+  },
+  {
+   "i": 1198,
+   "msgid": "GROUPS    %d",
+   "translation": "ГРУППЫ    %d"
+  },
+  {
+   "i": 1199,
+   "msgid": "%d allies     %d BETA     %d seats      /      %s",
+   "translation": "%d союзников     %d BETA     %d мест      /      %s"
+  },
+  {
+   "i": 1200,
+   "msgid": "Width (m)",
+   "translation": "Ширина (м)"
+  },
+  {
+   "i": 1201,
+   "msgid": "Protection requires arrival at 0 seconds.",
+   "translation": "Для защиты требуется прибытие на 0 секунде."
+  },
+  {
+   "i": 1202,
+   "msgid": "Add a timed survival objective",
+   "translation": "Добавить цель на выживание по времени"
+  },
+  {
+   "i": 1203,
+   "msgid": "ORDERS    %d",
+   "translation": "ПРИКАЗЫ    %d"
+  },
+  {
+   "i": 1204,
+   "msgid": "Stays at spawn until given a route.",
+   "translation": "Остаётся в точке появления, пока не задан маршрут."
+  },
+  {
+   "i": 1205,
+   "msgid": "Center waypoint   /   X %d   Z %d",
+   "translation": "Центральная точка   /   X %d   Z %d"
+  },
+  {
+   "i": 1206,
+   "msgid": "Move up",
+   "translation": "Переместить вверх"
+  },
+  {
+   "i": 1207,
+   "msgid": "Move down",
+   "translation": "Переместить вниз"
+  },
+  {
+   "i": 1208,
+   "msgid": "Remove order",
+   "translation": "Удалить приказ"
+  },
+  {
+   "i": 1209,
+   "msgid": "Keep alive",
+   "translation": "Сохранить жизнь"
+  },
+  {
+   "i": 1210,
+   "msgid": "Duration (s)",
+   "translation": "Длительность (с)"
+  },
+  {
+   "i": 1211,
+   "msgid": "Remove objective",
+   "translation": "Удалить цель"
+  },
+  {
+   "i": 1212,
+   "msgid": "30 min",
+   "translation": "30 мин"
+  },
+  {
+   "i": 1213,
+   "msgid": "Set the protection timer to 1800 seconds",
+   "translation": "Установить таймер защиты на 1800 секунд"
+  },
+  {
+   "i": 1214,
+   "msgid": "Drag to move  ·  Gold arrow to rotate  ·  Wheel to zoom",
+   "translation": "Тяните, чтобы переместить  ·  Золотая стрелка — поворот  ·  Колесо — масштаб"
+  },
+  {
+   "i": 1215,
+   "msgid": "Click the event position on the map   /   Esc cancels",
+   "translation": "Щёлкните по месту события на карте   /   Esc — отмена"
+  },
+  {
+   "i": 1216,
+   "msgid": "Place %s   /   Shift to repeat   ·   Right click to finish",
+   "translation": "Разместить %s   /   Shift — повторить   ·   ПКМ — завершить"
+  },
+  {
+   "i": 1217,
+   "msgid": "%s   /   Click or drag a path   ·   Right click to finish",
+   "translation": "%s   /   Клик или протяните маршрут   ·   ПКМ — завершить"
+  },
+  {
+   "i": 1218,
+   "msgid": "Select a group first.",
+   "translation": "Сначала выберите группу."
+  },
+  {
+   "i": 1219,
+   "msgid": "Copied %d groups with routes. Ctrl + V pastes at the cursor.",
+   "translation": "Скопировано групп с маршрутами: %d. Ctrl + V вставляет в позицию курсора."
+  },
+  {
+   "i": 1220,
+   "msgid": "Copy a group first.",
+   "translation": "Сначала скопируйте группу."
+  },
+  {
+   "i": 1221,
+   "msgid": "Use a unique group ID starting with a letter. Letters, numbers and _ are allowed.",
+   "translation": "Используйте уникальный ID группы, начинающийся с буквы. Допускаются буквы, цифры и _."
+  },
+  {
+   "i": 1222,
+   "msgid": "▶   FLY",
+   "translation": "▶   ВЫЛЕТ"
+  },
+  {
+   "i": 1223,
+   "msgid": "Modified",
+   "translation": "Изменено"
+  },
+  {
+   "i": 1224,
+   "msgid": "Saved",
+   "translation": "Сохранено"
+  },
+  {
+   "i": 1225,
+   "msgid": "Draft",
+   "translation": "Черновик"
+  },
+  {
+   "i": 1226,
+   "msgid": "Middle drag to pan    ·    Drag a numbered waypoint to reroute    ·    F5 to test",
+   "translation": "Тяните средней кнопкой, чтобы сдвинуть карту    ·    Тяните пронумерованную точку маршрута, чтобы изменить его    ·    F5 — тест"
+  },
+  {
+   "i": 1227,
+   "msgid": "Unsaved mission",
+   "translation": "Несохранённая миссия"
+  },
+  {
+   "i": 1228,
+   "msgid": "Discard the changes to this mission?",
+   "translation": "Отменить изменения этой миссии?"
+  },
+  {
+   "i": 1229,
+   "msgid": "Discard changes",
+   "translation": "Отменить изменения"
+  },
+  {
+   "i": 1230,
+   "msgid": "Open mission",
+   "translation": "Открыть миссию"
+  },
+  {
+   "i": 1231,
+   "msgid": "Save mission as",
+   "translation": "Сохранить миссию как"
+  },
+  {
+   "i": 1232,
+   "msgid": "*.json ; NDIV mission plans",
+   "translation": "*.json ; Планы миссий NDIV"
+  },
+  {
+   "i": 1233,
+   "msgid": "Saved   /   ",
+   "translation": "Сохранено   /   "
+  },
+  {
+   "i": 1234,
+   "msgid": "Loading ",
+   "translation": "Загрузка "
+  },
+  {
+   "i": 1235,
+   "msgid": "Stand by. I'm waiting on the word to send you in.",
+   "translation": "Ожидайте. Жду приказа отправить вас туда."
+  },
+  {
+   "i": 1236,
+   "msgid": "Radio check. Can you hear me?",
+   "translation": "Проверка связи. Слышите меня?"
+  },
+  {
+   "i": 1237,
+   "msgid": "You've got the go-ahead. Move out.",
+   "translation": "Добро получено. Выдвигайтесь."
+  },
+  {
+   "i": 1238,
+   "msgid": "Get into position.",
+   "translation": "Займите позицию."
+  },
+  {
+   "i": 1239,
+   "msgid": "Hold that line. Don't let them through to the units behind you.",
+   "translation": "Держите этот рубеж. Не пропускайте их к подразделениям позади вас."
+  },
+  {
+   "i": 1240,
+   "msgid": "Find those Laser-class and take them out.",
+   "translation": "Найдите эти Лазер-класс и уничтожьте их."
+  },
+  {
+   "i": 1241,
+   "msgid": "We're pulling back a section at a time. Cover them.",
+   "translation": "Отводим силы по одному участку. Прикройте их."
+  },
+  {
+   "i": 1242,
+   "msgid": "Punch through to the Hive entrance.",
+   "translation": "Прорвитесь к входу в Улей."
+  },
+  {
+   "i": 1243,
+   "msgid": "Stay with the convoy. Don't let anything get between you and them.",
+   "translation": "Держитесь колонны. Не дайте никому вклиниться между вами и ими."
+  },
+  {
+   "i": 1244,
+   "msgid": "One of ours is cut off. Go get them.",
+   "translation": "Один из наших отрезан. Вытащите его."
+  },
+  {
+   "i": 1245,
+   "msgid": "Help's on the way. I need you to hold till they get there.",
+   "translation": "Помощь уже в пути. Мне нужно, чтобы вы продержались, пока они не подойдут."
+  },
+  {
+   "i": 1246,
+   "msgid": "Cut them off before they reach the line.",
+   "translation": "Отрежьте их, пока они не дошли до рубежа."
+  },
+  {
+   "i": 1247,
+   "msgid": "Have a look at the spot I've marked. Tell me what you see.",
+   "translation": "Взгляните на отмеченную мной точку. Доложите, что видите."
+  },
+  {
+   "i": 1248,
+   "msgid": "I'll leave this one to you.",
+   "translation": "Это оставляю на вас."
+  },
+  {
+   "i": 1249,
+   "msgid": "There. I've marked it for you.",
+   "translation": "Вот, метка для вас."
+  },
+  {
+   "i": 1250,
+   "msgid": "You're clear to head for the next waypoint.",
+   "translation": "Можете следовать к следующей точке маршрута."
+  },
+  {
+   "i": 1251,
+   "msgid": "That's the waypoint.",
+   "translation": "Вот эта точка."
+  },
+  {
+   "i": 1252,
+   "msgid": "Get everyone back to the rally point.",
+   "translation": "Соберите всех в точке сбора."
+  },
+  {
+   "i": 1253,
+   "msgid": "That's far enough. Stand by.",
+   "translation": "Хватит, дальше не надо. Ожидайте."
+  },
+  {
+   "i": 1254,
+   "msgid": "I've sent you a new route. Take a look.",
+   "translation": "Вам отправлен новый маршрут. Взгляните."
+  },
+  {
+   "i": 1255,
+   "msgid": "You won't get through that way. Take the other route.",
+   "translation": "Так вы не пройдёте. Идите другим маршрутом."
+  },
+  {
+   "i": 1256,
+   "msgid": "There's a crossing up ahead. Keep it clear.",
+   "translation": "Впереди переправа. Держите её свободной."
+  },
+  {
+   "i": 1257,
+   "msgid": "The crossing's clear. Go while you can.",
+   "translation": "Переправа свободна. Проходите, пока есть возможность."
+  },
+  {
+   "i": 1258,
+   "msgid": "You're in the area now.",
+   "translation": "Вы уже в зоне."
+  },
+  {
+   "i": 1259,
+   "msgid": "You're leaving the area.",
+   "translation": "Вы покидаете зону."
+  },
+  {
+   "i": 1260,
+   "msgid": "Check your heading. You're going the wrong way.",
+   "translation": "Проверьте курс. Вы идёте не туда."
+  },
+  {
+   "i": 1261,
+   "msgid": "Bring it home.",
+   "translation": "Доведите дело до конца."
+  },
+  {
+   "i": 1262,
+   "msgid": "Head for the pickup point.",
+   "translation": "Направляйтесь к точке сбора."
+  },
+  {
+   "i": 1263,
+   "msgid": "We've got a way out. The evac route's open.",
+   "translation": "Выход есть. Маршрут эвакуации открыт."
+  },
+  {
+   "i": 1264,
+   "msgid": "Something's come up. Check your display.",
+   "translation": "Есть изменения. Проверьте дисплей."
+  },
+  {
+   "i": 1265,
+   "msgid": "Change of plan. Listen up.",
+   "translation": "Планы меняются. Слушайте внимательно."
+  },
+  {
+   "i": 1266,
+   "msgid": "Whatever you're doing, this comes first.",
+   "translation": "Чем бы вы ни занимались — это в первую очередь."
+  },
+  {
+   "i": 1267,
+   "msgid": "If you can spare anyone, I've got one more job.",
+   "translation": "Если можете кого-то выделить, у меня есть ещё одна задача."
+  },
+  {
+   "i": 1268,
+   "msgid": "Scratch that last order.",
+   "translation": "Отставить последний приказ."
+  },
+  {
+   "i": 1269,
+   "msgid": "Back to what you were doing.",
+   "translation": "Возвращайтесь к тому, чем занимались."
+  },
+  {
+   "i": 1270,
+   "msgid": "Right. Let's move on to the next phase.",
+   "translation": "Так. Переходим к следующему этапу."
+  },
+  {
+   "i": 1271,
+   "msgid": "Stay put until I give you the word.",
+   "translation": "Оставайтесь на месте, пока не поступит команда."
+  },
+  {
+   "i": 1272,
+   "msgid": "Go! Go now!",
+   "translation": "Вперёд! Сейчас же!"
+  },
+  {
+   "i": 1273,
+   "msgid": "That's it. You're clear to move on.",
+   "translation": "Вот и всё. Можете двигаться дальше."
+  },
+  {
+   "i": 1274,
+   "msgid": "That takes care of the second job.",
+   "translation": "Со второй задачей покончено."
+  },
+  {
+   "i": 1275,
+   "msgid": "Leave it. We still have the main job to do.",
+   "translation": "Бросьте это. У нас ещё основная задача."
+  },
+  {
+   "i": 1276,
+   "msgid": "That's one part done. Keep going.",
+   "translation": "Одна часть выполнена. Продолжайте."
+  },
+  {
+   "i": 1277,
+   "msgid": "Just one more to go.",
+   "translation": "Осталось ещё одно."
+  },
+  {
+   "i": 1278,
+   "msgid": "That's the lot. We're done here.",
+   "translation": "Это всё. Здесь закончили."
+  },
+  {
+   "i": 1279,
+   "msgid": "We didn't get it.",
+   "translation": "Не получилось."
+  },
+  {
+   "i": 1280,
+   "msgid": "We're going to the backup plan.",
+   "translation": "Переходим к запасному плану."
+  },
+  {
+   "i": 1281,
+   "msgid": "Contact. I've got BETA moving in.",
+   "translation": "Контакт. Наблюдаю движение BETA."
+  },
+  {
+   "i": 1282,
+   "msgid": "Here comes another wave.",
+   "translation": "Идёт ещё одна волна."
+  },
+  {
+   "i": 1283,
+   "msgid": "I've got a lot of BETA up ahead. A lot.",
+   "translation": "Впереди много BETA. Очень много."
+  },
+  {
+   "i": 1284,
+   "msgid": "They're coming in from the north.",
+   "translation": "Идут с севера."
+  },
+  {
+   "i": 1285,
+   "msgid": "I've got movement to the south.",
+   "translation": "Вижу движение на юге."
+  },
+  {
+   "i": 1286,
+   "msgid": "More coming in from the east.",
+   "translation": "Ещё идут с востока."
+  },
+  {
+   "i": 1287,
+   "msgid": "Watch the west. Here they come.",
+   "translation": "Следите за западом. Вот и они."
+  },
+  {
+   "i": 1288,
+   "msgid": "They're coming round your flank!",
+   "translation": "Они обходят вас с фланга!"
+  },
+  {
+   "i": 1289,
+   "msgid": "Behind you!",
+   "translation": "Сзади!"
+  },
+  {
+   "i": 1290,
+   "msgid": "They're through! They've broken the line!",
+   "translation": "Они прорвались! Линия прорвана!"
+  },
+  {
+   "i": 1291,
+   "msgid": "We've got BETA inside the perimeter!",
+   "translation": "BETA внутри периметра!"
+  },
+  {
+   "i": 1292,
+   "msgid": "Laser-class! Get down!",
+   "translation": "Лазер-класс! Пригнитесь!"
+  },
+  {
+   "i": 1293,
+   "msgid": "I've still got one Laser-class out there.",
+   "translation": "У меня на радаре ещё один Лазер-класс."
+  },
+  {
+   "i": 1294,
+   "msgid": "That Laser-class is down.",
+   "translation": "Лазер-класс уничтожен."
+  },
+  {
+   "i": 1295,
+   "msgid": "I'm not picking up any more Laser-class in your sector.",
+   "translation": "В вашем секторе больше не вижу Лазер-класс."
+  },
+  {
+   "i": 1296,
+   "msgid": "Heavy Laser-class! Keep your heads down!",
+   "translation": "Тяжёлый лазер-класс! Головы ниже!"
+  },
+  {
+   "i": 1297,
+   "msgid": "Fort-class coming your way. Give it some room.",
+   "translation": "Крепость-класс идёт на вас. Держите дистанцию."
+  },
+  {
+   "i": 1298,
+   "msgid": "Destroyer-class coming straight at you!",
+   "translation": "Разрушитель-класс идёт прямо на вас!"
+  },
+  {
+   "i": 1299,
+   "msgid": "They're on top of you!",
+   "translation": "Они уже прямо над вами!"
+  },
+  {
+   "i": 1300,
+   "msgid": "They're thinning out now.",
+   "translation": "Они редеют."
+  },
+  {
+   "i": 1301,
+   "msgid": "Sector looks clear. Check for stragglers.",
+   "translation": "Сектор, похоже, чист. Проверьте, не осталось ли отставших."
+  },
+  {
+   "i": 1302,
+   "msgid": "Move up to the point I've marked.",
+   "translation": "Выдвигайтесь к отмеченной точке."
+  },
+  {
+   "i": 1303,
+   "msgid": "The line's moving up. Stay with them.",
+   "translation": "Линия выдвигается. Не отрывайтесь."
+  },
+  {
+   "i": 1304,
+   "msgid": "Hold right there.",
+   "translation": "Держитесь здесь."
+  },
+  {
+   "i": 1305,
+   "msgid": "Break contact. Pull back.",
+   "translation": "Разрывайте контакт. Отходите."
+  },
+  {
+   "i": 1306,
+   "msgid": "Cover them while they pull out.",
+   "translation": "Прикройте их, пока они отходят."
+  },
+  {
+   "i": 1307,
+   "msgid": "This is as far as we fall back. Hold here.",
+   "translation": "Дальше не отходим. Держитесь здесь."
+  },
+  {
+   "i": 1308,
+   "msgid": "I'm sending in the reserves.",
+   "translation": "Ввожу в бой резервы."
+  },
+  {
+   "i": 1309,
+   "msgid": "We've got reinforcements coming your way.",
+   "translation": "К вам идут подкрепления."
+  },
+  {
+   "i": 1310,
+   "msgid": "Your support's here.",
+   "translation": "Поддержка прибыла."
+  },
+  {
+   "i": 1311,
+   "msgid": "Supply rockets are on the way. Stay clear till they land.",
+   "translation": "Ракеты снабжения уже в пути. Держитесь подальше, пока они не сядут."
+  },
+  {
+   "i": 1312,
+   "msgid": "There's your relief. Let them take over.",
+   "translation": "Вот и смена. Пусть принимают позицию."
+  },
+  {
+   "i": 1313,
+   "msgid": "Get over to them and link up.",
+   "translation": "Выдвигайтесь к ним и соединяйтесь."
+  },
+  {
+   "i": 1314,
+   "msgid": "Convoy's rolling.",
+   "translation": "Колонна пошла."
+  },
+  {
+   "i": 1315,
+   "msgid": "Hang on. The convoy's stopped.",
+   "translation": "Секунду. Колонна остановилась."
+  },
+  {
+   "i": 1316,
+   "msgid": "They're hitting the convoy!",
+   "translation": "Они атакуют колонну!"
+  },
+  {
+   "i": 1317,
+   "msgid": "Last vehicle's through. They're clear.",
+   "translation": "Последняя машина прошла. Они вне опасности."
+  },
+  {
+   "i": 1318,
+   "msgid": "I've got a distress call. It's one of ours.",
+   "translation": "Принимаю сигнал бедствия. Это кто-то из наших."
+  },
+  {
+   "i": 1319,
+   "msgid": "There they are. Get them out of there.",
+   "translation": "Вон они. Вытащите их оттуда."
+  },
+  {
+   "i": 1320,
+   "msgid": "They're getting people out now.",
+   "translation": "Они уже эвакуируют людей."
+  },
+  {
+   "i": 1321,
+   "msgid": "They're clear. You got them out.",
+   "translation": "Они вне опасности. Вы их вытащили."
+  },
+  {
+   "i": 1322,
+   "msgid": "I had them a second ago. I've lost the signal.",
+   "translation": "Секунду назад они были на экране. Сигнал потерян."
+  },
+  {
+   "i": 1323,
+   "msgid": "Start the clock.",
+   "translation": "Запускайте отсчёт."
+  },
+  {
+   "i": 1324,
+   "msgid": "You're halfway there.",
+   "translation": "Вы на полпути."
+  },
+  {
+   "i": 1325,
+   "msgid": "Five minutes to go.",
+   "translation": "Осталось пять минут."
+  },
+  {
+   "i": 1326,
+   "msgid": "Two minutes left.",
+   "translation": "Осталось две минуты."
+  },
+  {
+   "i": 1327,
+   "msgid": "One minute to go.",
+   "translation": "Осталась одна минута."
+  },
+  {
+   "i": 1328,
+   "msgid": "Thirty seconds.",
+   "translation": "Тридцать секунд."
+  },
+  {
+   "i": 1329,
+   "msgid": "Ten seconds.",
+   "translation": "Десять секунд."
+  },
+  {
+   "i": 1330,
+   "msgid": "Five seconds.",
+   "translation": "Пять секунд."
+  },
+  {
+   "i": 1331,
+   "msgid": "Time's up.",
+   "translation": "Время вышло."
+  },
+  {
+   "i": 1332,
+   "msgid": "If you're going, go now. There's not much time left.",
+   "translation": "Если уходите — уходите сейчас. Времени мало."
+  },
+  {
+   "i": 1333,
+   "msgid": "We're running late. I need you to hang on a little longer.",
+   "translation": "Мы запаздываем. Продержитесь ещё немного."
+  },
+  {
+   "i": 1334,
+   "msgid": "One of ours is getting hit hard.",
+   "translation": "Кого-то из наших крепко прижали."
+  },
+  {
+   "i": 1335,
+   "msgid": "We just lost one.",
+   "translation": "Мы только что потеряли одного."
+  },
+  {
+   "i": 1336,
+   "msgid": "We've lost half our people.",
+   "translation": "Мы потеряли половину людей."
+  },
+  {
+   "i": 1337,
+   "msgid": "Just one left. Stay with them.",
+   "translation": "Остался всего один. Держитесь рядом с ним."
+  },
+  {
+   "i": 1338,
+   "msgid": "We've lost the unit we were covering.",
+   "translation": "Мы потеряли подразделение, которое прикрывали."
+  },
+  {
+   "i": 1339,
+   "msgid": "I'm getting nothing from any of them. We've lost the flight.",
+   "translation": "От них ни от кого нет сигнала. Звено потеряно."
+  },
+  {
+   "i": 1340,
+   "msgid": "Call it off. Get out of there.",
+   "translation": "Отменяем. Уходите оттуда."
+  },
+  {
+   "i": 1341,
+   "msgid": "That's the job done. Come on home.",
+   "translation": "Работа сделана. Возвращайтесь домой."
+  },
+  {
+   "i": 1342,
+   "msgid": "We got it done. Bring the rest of them home.",
+   "translation": "Мы справились. Ведите остальных домой."
+  },
+  {
+   "i": 1343,
+   "msgid": "You held. That gave us the time we needed.",
+   "translation": "Вы удержались. Это дало нам необходимое время."
+  },
+  {
+   "i": 1344,
+   "msgid": "There they are. The tanks are moving up. You can pull back.",
+   "translation": "Вот они. Танки идут вперёд. Можете отходить."
+  },
+  {
+   "i": 1345,
+   "msgid": "That was the last one. You can come home.",
+   "translation": "Это был последний. Можете возвращаться домой."
+  },
+  {
+   "i": 1346,
+   "msgid": "Last one's out. You can pull back now.",
+   "translation": "Последний вышел. Можно отходить."
+  },
+  {
+   "i": 1347,
+   "msgid": "We couldn't do it. Break off.",
+   "translation": "Не вышло. Выходите из боя."
+  },
+  {
+   "i": 1348,
+   "msgid": "The line's gone. Everyone, fall back!",
+   "translation": "Линия пала. Всем отходить!"
+  },
+  {
+   "i": 1349,
+   "msgid": "Too late. Break off and get clear.",
+   "translation": "Поздно. Выходите из боя и уходите."
+  },
+  {
+   "i": 1350,
+   "msgid": "End of exercise. Stand down.",
+   "translation": "Учения окончены. Отбой."
+  },
+  {
+   "i": 1351,
+   "msgid": "%s   /   Wave %d   +%d BETA",
+   "translation": "%s   /   Волна %d   +%d BETA"
+  },
+  {
+   "i": 1352,
+   "msgid": "Seat unavailable",
+   "translation": "Место недоступно"
+  },
+  {
+   "i": 1354,
+   "msgid": "%d s    /    Allies lost %d of %d    •    BETA destroyed %d of %d",
+   "translation": "%d с    /    Союзники потеряли %d из %d    •    Уничтожено BETA %d из %d"
+  },
+  {
+   "i": 1355,
+   "msgid": "Keep current strength",
+   "translation": "Оставить текущую численность"
+  },
+  {
+   "i": 1356,
+   "msgid": "Try 20% fewer BETA",
+   "translation": "Попробовать на 20% меньше BETA"
+  },
+  {
+   "i": 1357,
+   "msgid": "Try 20% more BETA",
+   "translation": "Попробовать на 20% больше BETA"
+  },
+  {
+   "i": 1358,
+   "msgid": "   •   Single-run estimate",
+   "translation": "   •   Оценка за один прогон"
+  },
+  {
+   "i": 1359,
+   "msgid": "F-4",
+   "translation": "F-4"
+  },
+  {
+   "i": 1360,
+   "msgid": "F-15",
+   "translation": "F-15"
+  },
+  {
+   "i": 1361,
+   "msgid": "A-10",
+   "translation": "A-10"
+  },
+  {
+   "i": 1362,
+   "msgid": "Type 9X",
+   "translation": "Type 9X"
+  },
+  {
+   "i": 1363,
+   "msgid": "Untitled mission",
+   "translation": "Миссия без названия"
+  },
+  {
+   "i": 1364,
+   "msgid": "Choose a unit on the left, then click the map to place it.",
+   "translation": "Выберите подразделение слева, затем щёлкните по карте, чтобы разместить его."
+  },
+  {
+   "i": 1365,
+   "msgid": "This plan exceeds the 1 MiB mission limit.",
+   "translation": "Этот план превышает лимит миссии в 1 MiB."
+  },
+  {
+   "i": 1366,
+   "msgid": "NDIV - ",
+   "translation": "NDIV - "
+  },
+  {
+   "i": 1367,
+   "msgid": "Choose a .json filename.",
+   "translation": "Выберите имя файла .json."
+  },
+  {
+   "i": 1368,
+   "msgid": "Can't write here. Choose a different folder with Save as.",
+   "translation": "Сюда записать нельзя. Выберите другую папку через «Сохранить как»."
+  },
+  {
+   "i": 1369,
+   "msgid": "Save failed. Check the folder and free space.",
+   "translation": "Не удалось сохранить. Проверьте папку и свободное место."
+  },
+  {
+   "i": 1374,
+   "msgid": "FREE CAMERA",
+   "translation": "СВОБОДНАЯ КАМЕРА"
+  },
+  {
+   "i": 1375,
+   "msgid": "WASD   Move      Q / E   Height      Shift   Fast",
+   "translation": "WASD   Перемещение      Q / E   Высота      Shift   Быстро"
+  },
+  {
+   "i": 1376,
+   "msgid": "Wave %d   /   %d of %d alive   /   Refill in %ds",
+   "translation": "Волна %d   /   Живых: %d из %d   /   Пополнение через %d с"
+  },
+  {
+   "i": 1377,
+   "msgid": "%s     ·     Fuel %d%%     ·     %d rounds     ·     %d alive",
+   "translation": "%s     ·     Топливо %d%%     ·     %d снарядов     ·     Живых: %d"
+  },
+  {
+   "i": 1378,
+   "msgid": "LOST    /    Tab for next available pilot",
+   "translation": "ПОТЕРЯН    /    Tab — следующий доступный пилот"
+  },
+  {
+   "i": 1379,
+   "msgid": "HOLD  T     /     Take control",
+   "translation": "ДЕРЖИТЕ  T     /     Взять управление"
+  },
+  {
+   "i": 1380,
+   "msgid": "WATCH ONLY",
+   "translation": "ТОЛЬКО НАБЛЮДЕНИЕ"
+  },
+  {
+   "i": 1381,
+   "msgid": "SPECTATOR    /    ",
+   "translation": "НАБЛЮДАТЕЛЬ    /    "
+  },
+  {
+   "i": 1382,
+   "msgid": "SANDBOX",
+   "translation": "ПЕСОЧНИЦА"
+  },
+  {
+   "i": 1383,
+   "msgid": "Protect %s   ·   %d alive   /   need %d",
+   "translation": "Защитить %s   ·   %d живых   /   нужно %d"
+  },
+  {
+   "i": 1384,
+   "msgid": "BETA    %d alive     /     %d in swarm     /     %d active",
+   "translation": "BETA    %d живых     /     %d в рое     /     %d активных"
+  },
+  {
+   "i": 1385,
+   "msgid": "Tab TSF    G Group    V Member    F Free    C Auto    Space Orders    −/+ Speed    RMB Look    Wheel Zoom    H HUD    Esc Pause",
+   "translation": "Tab TSF    G Группа    V Участник    F Свободно    C Авто    Space Приказы    −/+ Скорость    RMB Обзор    Wheel Масштаб    H HUD    Esc Пауза"
+  },
+  {
+   "i": 1386,
+   "msgid": "Supply rockets   ",
+   "translation": "Ракеты снабжения   "
+  },
+  {
+   "i": 1387,
+   "msgid": "Mission successful",
+   "translation": "Миссия выполнена"
+  },
+  {
+   "i": 1388,
+   "msgid": "Mission failed",
+   "translation": "Миссия провалена"
+  },
+  {
+   "i": 1389,
+   "msgid": "Battle paused",
+   "translation": "Бой приостановлен"
+  },
+  {
+   "i": 1390,
+   "msgid": "Mission builder",
+   "translation": "Редактор миссий"
+  },
+  {
+   "i": 1391,
+   "msgid": "Main menu",
+   "translation": "Главное меню"
+  },
+  {
+   "i": 1392,
+   "msgid": "Esc   Resume      /      Enter   ",
+   "translation": "Esc   Продолжить      /      Enter   "
+  },
+  {
+   "i": 1393,
+   "msgid": "Events   %d    •    Live orders   %d    •    Takeovers   %d",
+   "translation": "События   %d    •    Текущие приказы   %d    •    Захваты управления   %d"
+  },
+  {
+   "i": 1394,
+   "msgid": "CUSTOM MISSIONS",
+   "translation": "ПОЛЬЗОВАТЕЛЬСКИЕ МИССИИ"
+  },
+  {
+   "i": 1395,
+   "msgid": "// CUSTOM MISSIONS",
+   "translation": "// ПОЛЬЗОВАТЕЛЬСКИЕ МИССИИ"
+  },
+  {
+   "i": 1396,
+   "msgid": "// MY MISSIONS",
+   "translation": "// МОИ МИССИИ"
+  },
+  {
+   "i": 1397,
+   "msgid": "MY MISSIONS",
+   "translation": "МОИ МИССИИ"
+  },
+  {
+   "i": 1398,
+   "msgid": "OPEN MISSION JSON…",
+   "translation": "ОТКРЫТЬ JSON МИССИИ…"
+  },
+  {
+   "i": 1399,
+   "msgid": "LAST LINE AT NAKAMURA",
+   "translation": "ПОСЛЕДНЯЯ ЛИНИЯ У NAKAMURA"
+  },
+  {
+   "i": 1400,
+   "msgid": "CONTACT AT THE CROSSING",
+   "translation": "КОНТАКТ НА ПЕРЕПРАВЕ"
+  },
+  {
+   "i": 1401,
+   "msgid": "FIVE LANTERNS AT SAKAIGAWA",
+   "translation": "ПЯТЬ ФОНАРЕЙ В SAKAIGAWA"
+  },
+  {
+   "i": 1402,
+   "msgid": "ASHFALL   /   LAST WATCH",
+   "translation": "ПЕПЕЛОПАД   /   ПОСЛЕДНЯЯ ВАХТА"
+  },
+  {
+   "i": 1403,
+   "msgid": "FLY MISSION",
+   "translation": "ЛЕТЕТЬ НА МИССИЮ"
+  },
+  {
+   "i": 1404,
+   "msgid": "WATCH BATTLE",
+   "translation": "НАБЛЮДАТЬ ЗА БОЕМ"
+  },
+  {
+   "i": 1405,
+   "msgid": "EDIT SELECTED MISSION",
+   "translation": "РЕДАКТИРОВАТЬ ВЫБРАННУЮ МИССИЮ"
+  },
+  {
+   "i": 1406,
+   "msgid": "Open an NDIV mission plan",
+   "translation": "Открыть план миссии NDIV"
+  },
+  {
+   "i": 1407,
+   "msgid": "CANNOT LOAD    /    ",
+   "translation": "НЕ УДАЁТСЯ ЗАГРУЗИТЬ    /    "
+  },
+  {
+   "i": 1408,
+   "msgid": "Protect %s for %02d:%02d",
+   "translation": "Защищать %s в течение %02d:%02d"
+  },
+  {
+   "i": 1409,
+   "msgid": "Spectator only",
+   "translation": "Только для наблюдателей"
+  },
+  {
+   "i": 1410,
+   "msgid": "Flyable reinforcements arrive later.",
+   "translation": "Подкрепления, доступные для пилотирования, прибудут позже."
+  },
+  {
+   "i": 1411,
+   "msgid": "FLY MISSION    /    ",
+   "translation": "ЛЕТЕТЬ НА МИССИЮ    /    "
+  },
+  {
+   "i": 1412,
+   "msgid": "%s   /   %s\n%s\nOpening forces   ·   %d allies   ·   %d BETA",
+   "translation": "%s   /   %s\n%s\nНачальные силы   ·   %d союзников   ·   %d BETA"
+  },
+  {
+   "i": 1413,
+   "msgid": "Simulation timed out.",
+   "translation": "Время симуляции истекло."
+  },
+  {
+   "i": 1421,
+   "msgid": "Choose a group with destinations.",
+   "translation": "Выберите группу с заданными пунктами назначения."
+  },
+  {
+   "i": 1422,
+   "msgid": ". Review the generated waypoints before playing.",
+   "translation": ". Проверьте созданные путевые точки перед запуском."
+  },
+  {
+   "i": 1423,
+   "msgid": " needs a human pilot and cannot fire in an unattended trial.",
+   "translation": " нужен живой пилот, и в автономном испытании вести огонь невозможно."
+  },
+  {
+   "i": 1426,
+   "msgid": "Unknown surface map. Use catalogue.",
+   "translation": "Неизвестная карта поверхности. Используйте каталог."
+  },
+  {
+   "i": 1427,
+   "msgid": "Use [east,south] within +/-16000 metres.",
+   "translation": "Используйте [east,south] в пределах +/-16000 метров."
+  },
+  {
+   "i": 1428,
+   "msgid": "Unknown template. Use catalogue for mission names.",
+   "translation": "Неизвестный шаблон. Используйте каталог для названий миссий."
+  },
+  {
+   "i": 1429,
+   "msgid": "Local samples can miss narrow water. Check river segments and review every route. Check bridges and props in play.",
+   "translation": "Локальная выборка может пропустить узкие водоёмы. Проверьте участки рек и просмотрите каждый маршрут. Проверьте мосты и объекты непосредственно в игре."
+  },
+  {
+   "i": 1430,
+   "msgid": "Replacement requires install and an explicit mission key.",
+   "translation": "Замена требует установки и явного ключа миссии."
+  },
+  {
+   "i": 1431,
+   "msgid": "Use a lowercase mod ID of 1 to 40 letters, digits, hyphens or internal underscores and a valid mission key.",
+   "translation": "Используйте ID мода из 1–40 строчных букв, цифр, дефисов или внутренних подчёркиваний и действительный ключ миссии."
+  },
+  {
+   "i": 1432,
+   "msgid": "Mod path already occupied. Choose another mod ID.",
+   "translation": "Путь мода уже занят. Выберите другой ID мода."
+  },
+  {
+   "i": 1433,
+   "msgid": "Enable the pack in Mods and restart. Select Custom Missions > My Missions.",
+   "translation": "Включите пакет в разделе «Моды» и перезапустите игру. Выберите «Пользовательские миссии» > «Мои миссии»."
+  },
+  {
+   "i": 1434,
+   "msgid": "Choose a valid mod ID.",
+   "translation": "Выберите действительный ID мода."
+  },
+  {
+   "i": 1435,
+   "msgid": "Mod did not load. ",
+   "translation": "Мод не загрузился. "
+  },
+  {
+   "i": 1436,
+   "msgid": "Unknown mod.",
+   "translation": "Неизвестный мод."
+  },
+  {
+   "i": 1437,
+   "msgid": "The loaded mod contains no mission files under its ID.",
+   "translation": "В загруженном моде нет файлов миссий по его ID."
+  },
+  {
+   "i": 1438,
+   "msgid": "Use 1–3600 simulation seconds.",
+   "translation": "Используйте 1–3600 секунд симуляции."
+  },
+  {
+   "i": 1439,
+   "msgid": "Target allied loss ratio must be 0–1.",
+   "translation": "Целевое соотношение потерь союзников должно быть 0–1."
+  },
+  {
+   "i": 1440,
+   "msgid": "Could not start sortie.",
+   "translation": "Не удалось начать вылет."
+  },
+  {
+   "i": 1441,
+   "msgid": "Custom sortie did not load.",
+   "translation": "Пользовательский вылет не загрузился."
+  },
+  {
+   "i": 1442,
+   "msgid": "Sortie failed to prepare.",
+   "translation": "Не удалось подготовить вылет."
+  },
+  {
+   "i": 1444,
+   "msgid": "Cannot write ZIP in ",
+   "translation": "Невозможно записать ZIP в "
+  },
+  {
+   "i": 1445,
+   "msgid": "Could not write and verify the ZIP. Check free space and try again.",
+   "translation": "Не удалось записать и проверить ZIP. Проверьте свободное место и попробуйте снова."
+  },
+  {
+   "i": 1446,
+   "msgid": "Could not save the ZIP. Choose an unused filename in a writable folder.",
+   "translation": "Не удалось сохранить ZIP. Выберите неиспользуемое имя файла в папке с правом записи."
+  },
+  {
+   "i": 1447,
+   "msgid": "Choose a short lowercase file ID using letters, numbers, underscores or hyphens.",
+   "translation": "Выберите короткий строчный ID файла из букв, цифр, подчёркиваний или дефисов."
+  },
+  {
+   "i": 1448,
+   "msgid": "Choose a compatible folder mod. ZIPs are read-only.",
+   "translation": "Выберите совместимый мод-папку. ZIP-архивы доступны только для чтения."
+  },
+  {
+   "i": 1449,
+   "msgid": "Choose a local folder mod.",
+   "translation": "Выберите локальный мод-папку."
+  },
+  {
+   "i": 1450,
+   "msgid": "A linked path cannot be used for a mission pack.",
+   "translation": "Связанный путь нельзя использовать для пакета миссий."
+  },
+  {
+   "i": 1451,
+   "msgid": "Mission already installed. Use a fresh file ID or explicitly replace this mission.",
+   "translation": "Миссия уже установлена. Используйте новый ID файла или явно замените эту миссию."
+  },
+  {
+   "i": 1452,
+   "msgid": "Cannot save over a link.",
+   "translation": "Нельзя сохранить поверх ссылки."
+  },
+  {
+   "i": 1453,
+   "msgid": "Couldn't verify the saved mission.",
+   "translation": "Не удалось проверить сохранённую миссию."
+  },
+  {
+   "i": 1454,
+   "msgid": "Group setup",
+   "translation": "Настройка группы"
+  },
+  {
+   "i": 1455,
+   "msgid": "Review",
+   "translation": "Проверка"
+  },
+  {
+   "i": 1456,
+   "msgid": "AI planner",
+   "translation": "Планировщик AI"
+  },
+  {
+   "i": 1457,
+   "msgid": "Share",
+   "translation": "Поделиться"
+  },
+  {
+   "i": 1458,
+   "msgid": "Close    Esc",
+   "translation": "Закрыть    Esc"
+  },
+  {
+   "i": 1459,
+   "msgid": "Show in Folder",
+   "translation": "Показать в папке"
+  },
+  {
+   "i": 1460,
+   "msgid": "Export mission package",
+   "translation": "Экспорт пакета миссий"
+  },
+  {
+   "i": 1461,
+   "msgid": "Import mission package",
+   "translation": "Импорт пакета миссий"
+  },
+  {
+   "i": 1462,
+   "msgid": "*.ndiv ; NDIV mission package",
+   "translation": "*.ndiv ; пакет миссий NDIV"
+  },
+  {
+   "i": 1463,
+   "msgid": "Mission type",
+   "translation": "Тип миссии"
+  },
+  {
+   "i": 1464,
+   "msgid": "Create mission",
+   "translation": "Создать миссию"
+  },
+  {
+   "i": 1465,
+   "msgid": "Create opens a new draft. You can change every group, route and event.",
+   "translation": "«Создать» открывает новый черновик. Вы можете изменить каждую группу, маршрут и событие."
+  },
+  {
+   "i": 1466,
+   "msgid": "Select a group on the map, then open Group setup to edit members or assign a reserve.",
+   "translation": "Выберите группу на карте, затем откройте «Настройка группы», чтобы изменить состав или назначить резерв."
+  },
+  {
+   "i": 1467,
+   "msgid": "Reserve • wait for a Deploy event",
+   "translation": "Резерв • ожидание события Deploy"
+  },
+  {
+   "i": 1468,
+   "msgid": "Set arrival to 0 and add a Deploy reserve event. This group will wait off the field.",
+   "translation": "Установите время прибытия 0 и добавьте событие Deploy для резерва. Эта группа будет ждать вне поля боя."
+  },
+  {
+   "i": 1469,
+   "msgid": "Battlefield max alive • all BETA",
+   "translation": "Максимум живых на поле боя • все BETA"
+  },
+  {
+   "i": 1470,
+   "msgid": "Opening forces and reserves   %d",
+   "translation": "Начальные силы и резервы   %d"
+  },
+  {
+   "i": 1471,
+   "msgid": "The live limit includes distant swarms. Up close, the game aims for 200 individually active BETA across the battle. A crowded herd may wait for a later refill.",
+   "translation": "Лимит активных включает и дальние рои. Вблизи игра стремится к 200 индивидуально активным BETA по всему бою. Переполненное стадо может подождать до следующего пополнения."
+  },
+  {
+   "i": 1472,
+   "msgid": "Endless BETA waves",
+   "translation": "Бесконечные волны BETA"
+  },
+  {
+   "i": 1473,
+   "msgid": "Laser-class within the herd",
+   "translation": "Лазер-класс в стаде"
+  },
+  {
+   "i": 1474,
+   "msgid": "Laser-class replace ordinary members. Set this to zero to enable endless waves.",
+   "translation": "Лазер-класс заменяет обычных особей. Установите ноль, чтобы включить бесконечные волны."
+  },
+  {
+   "i": 1475,
+   "msgid": "Formation member",
+   "translation": "Участник строя"
+  },
+  {
+   "i": 1476,
+   "msgid": "Right of anchor (m)",
+   "translation": "Справа от якоря (м)"
+  },
+  {
+   "i": 1477,
+   "msgid": "Behind anchor (m)",
+   "translation": "Позади якоря (м)"
+  },
+  {
+   "i": 1478,
+   "msgid": "Pilot call sign",
+   "translation": "Позывной пилота"
+  },
+  {
+   "i": 1479,
+   "msgid": "Use group name and slot number",
+   "translation": "Использовать имя группы и номер слота"
+  },
+  {
+   "i": 1480,
+   "msgid": "Wing standard",
+   "translation": "Стандарт крыла"
+  },
+  {
+   "i": 1481,
+   "msgid": "Striker • two rifles",
+   "translation": "Штурмовик • две винтовки"
+  },
+  {
+   "i": 1482,
+   "msgid": "Gunner • heavy",
+   "translation": "Стрелок • тяжёлое"
+  },
+  {
+   "i": 1483,
+   "msgid": "Vanguard • sword",
+   "translation": "Авангард • меч"
+  },
+  {
+   "i": 1484,
+   "msgid": "Shoulder equipment",
+   "translation": "Плечевое оборудование"
+  },
+  {
+   "i": 1485,
+   "msgid": "Match weapons",
+   "translation": "Подобрать оружие"
+  },
+  {
+   "i": 1486,
+   "msgid": "Twin Type 87",
+   "translation": "Спаренные Type 87"
+  }
+ ]
+}
