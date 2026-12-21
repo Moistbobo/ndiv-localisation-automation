@@ -101,6 +101,12 @@ Read `references/glossary-guide.md` and `references/profile-fields.md` before fi
   are agreed, flip `"enabled": true` here so the workflow schedules the language.
 - **`work/README.md`** — replace the "draft" status note with a short "ready" state once glossary,
   profile and config are complete and `enabled` is true.
+- **`.github/release_notes/<lang>.md`** — add a translated copy of an existing release note (e.g.
+  `pt_BR.md`): heading with the language name, the AI-translation notice and the installation steps,
+  keeping `{game_version}`, `{asset_name}` and `{asset_url}`. Do this in the same change that enables
+  the workspace: the Release workflow fails for any included language without this file (the same
+  issue that broke the first `pt_BR`/`ru` release), and `tests/test_release.py` enforces it for every
+  enabled workspace.
 
 ### 4. Verify
 
@@ -130,10 +136,11 @@ re-runs continue from pending entries) — see the timeouts below.
 
 ### 5. Commit
 
-Stage only the new workspace directory and commit in repository style, e.g.:
+Stage only the new workspace directory and its `.github/release_notes/<lang>.md`, and commit in
+repository style, e.g.:
 
 ```powershell
-git add translations/ndiv_translation_la
+git add translations/ndiv_translation_la .github/release_notes/la.md
 git commit -m "feat(loc): add Latin (la) workspace"
 ```
 
@@ -168,9 +175,9 @@ until someone flips `enabled`.
 
 ## Boundaries
 
-- Only add/edit files under `translations/ndiv_translation_<new-lang>/` (plus this skill or the
-  repository README when the task asks for documentation). Do not edit the runner, workflow, or
-  any existing language workspace (`ja`, `zh_TW`, ...).
+- Only add/edit files under `translations/ndiv_translation_<new-lang>/` and its
+  `.github/release_notes/<new-lang>.md` (plus this skill or the repository README when the task asks for
+  documentation). Do not edit the runner, workflow, or any existing language workspace (`ja`, `zh_TW`, ...).
 - Do not read or modify the game's `NDIV.pck` or decompile game scripts; the POT is the source
   of truth.
 - Do not leave a half-finished language committed without telling the user its glossary,

@@ -7,6 +7,7 @@ from pathlib import Path
 import pytest
 
 from runner.release import available_languages, latest_game_version, main, prepare_release
+from runner.workspace import discover_languages, load_workspace
 
 
 def _write_notes(repo: Path, lang: str, text: str) -> None:
@@ -139,6 +140,19 @@ def test_every_releasable_language_in_this_repo_has_release_notes():
         ws.lang
         for ws in available_languages(repo)
         if not (repo / ".github" / "release_notes" / f"{ws.lang}.md").is_file()
+    ]
+    assert missing == []
+
+
+def test_every_enabled_workspace_in_this_repo_has_release_notes():
+    # An enabled workspace with no notes yet will break the next Release run as soon as its
+    # first translation lands, so catch it in CI the moment the workspace is added.
+    repo = Path(__file__).resolve().parents[1]
+    missing = [
+        lang
+        for lang in discover_languages(repo)
+        if load_workspace(repo, lang).config.get("enabled", True) is not False
+        and not (repo / ".github" / "release_notes" / f"{lang}.md").is_file()
     ]
     assert missing == []
 
