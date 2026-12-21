@@ -1,0 +1,8256 @@
+{
+ "chunk": "i02",
+ "count": 534,
+ "chars": 13986,
+ "main": "interface",
+ "note": "interface and UI text",
+ "entries": [
+  {
+   "i": 615,
+   "msgid": "How are you holding up?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "chat"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd",
+    "data/chat_topics.json:topics.0.say"
+   ],
+   "comment": "interface, chat"
+  },
+  {
+   "i": 616,
+   "msgid": "Tell me about yourself.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 617,
+   "msgid": "Any advice for the next sortie?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "chat"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd",
+    "data/chat_topics.json:topics.3.say"
+   ],
+   "comment": "interface, chat"
+  },
+  {
+   "i": 618,
+   "msgid": "NONE PICKED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 620,
+   "msgid": "Say something...   (Enter sends · 1-9 picks from the menu · Space goes on · Esc closes)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 621,
+   "msgid": "TALK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 622,
+   "msgid": "ASK ABOUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 623,
+   "msgid": "ROMANCE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 624,
+   "msgid": "Ask her to promise",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "chat"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd",
+    "data/romance.json:choice_promise"
+   ],
+   "comment": "interface, chat"
+  },
+  {
+   "i": 625,
+   "msgid": "We need to talk",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "chat"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd",
+    "data/romance.json:choice_breakup"
+   ],
+   "comment": "interface, chat"
+  },
+  {
+   "i": 626,
+   "msgid": "TOGETHER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 627,
+   "msgid": "You can head back",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 628,
+   "msgid": "Come with me",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 629,
+   "msgid": "LEAVE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd",
+    "scripts/menu.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 630,
+   "msgid": "Talk later",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 631,
+   "msgid": "NEW",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd",
+    "scripts/game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 632,
+   "msgid": "OPTIONS (%d)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 633,
+   "msgid": "Your family in %s?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 634,
+   "msgid": "Your family? Any word?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 635,
+   "msgid": "How's your family in %s? Any word?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 636,
+   "msgid": "How's your family? Heard anything from home?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 637,
+   "msgid": "[sad] Last I heard? %s. The letters come when they come.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface\nThe [word] at the start picks the face: leave it in English."
+  },
+  {
+   "i": 638,
+   "msgid": "About %s...",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 639,
+   "msgid": "About %s. How are you with it?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 640,
+   "msgid": "[serious] %s. I keep going over it.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface\nThe [word] at the start picks the face: leave it in English."
+  },
+  {
+   "i": 641,
+   "msgid": "We came back",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 642,
+   "msgid": "I keep thinking about %s. You knew them.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 643,
+   "msgid": "[sad] %s... Yeah. Not today. Ask me another time.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface\nThe [word] at the start picks the face: leave it in English."
+  },
+  {
+   "i": 644,
+   "msgid": "Heard the news?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 645,
+   "msgid": "Heard anything on the radio? The war news, I mean.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 646,
+   "msgid": "How's your machine?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 647,
+   "msgid": "How's your machine holding up?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 648,
+   "msgid": "Same as yesterday. Evacuations, rationing, promises.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 649,
+   "msgid": "The radio",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 650,
+   "msgid": "The paper",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 651,
+   "msgid": "The notice board",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 652,
+   "msgid": "A letter",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 653,
+   "msgid": "YOU",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd",
+    "scripts/chibi_lobby.gd",
+    "scripts/custom_missions/operation_events.gd",
+    "scripts/free_cam.gd",
+    "scripts/iso_games_host.gd",
+    "scripts/iso_intro.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 654,
+   "msgid": "%s (%d left)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 655,
+   "msgid": "%s   Comms relay down: canned lines.%s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 656,
+   "msgid": "%s   Comms relay down: quota spent for this session",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 657,
+   "msgid": "   Secure line open.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 658,
+   "msgid": "REPLY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 659,
+   "msgid": "SPACE / CLICK: GO ON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 660,
+   "msgid": "CLICK AN ANSWER, OR 1-%d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 661,
+   "msgid": "(I come back from the sortie and find you waiting for me.)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 662,
+   "msgid": "● RECEIVING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 663,
+   "msgid": "○ RECEIVING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 664,
+   "msgid": "COMMS STATIC ▒░▓▒░▒▓░",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 665,
+   "msgid": "Would you go out with me?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 666,
+   "msgid": "%s is gone.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 667,
+   "msgid": "Waiting for %s...",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 668,
+   "msgid": "Will you promise yourself to me?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 669,
+   "msgid": "End it with {her}?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 670,
+   "msgid": "End it",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "chat"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd",
+    "data/romance.json:breakup_yes"
+   ],
+   "comment": "interface, chat"
+  },
+  {
+   "i": 671,
+   "msgid": "Never mind",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "chat"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd",
+    "data/romance.json:breakup_no"
+   ],
+   "comment": "interface, chat"
+  },
+  {
+   "i": 672,
+   "msgid": "I think we should stop.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 673,
+   "msgid": "Stand by... (%.0f s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 675,
+   "msgid": "Static on the line. Say it again?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 676,
+   "msgid": "You spent the night together with the pilot, in your quarters.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 677,
+   "msgid": "Later.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/char_chat.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 690,
+   "msgid": "written lines (no AI service)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chat_log.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 691,
+   "msgid": "the host's AI service",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chat_log.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 696,
+   "msgid": "Woman",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 697,
+   "msgid": "Man",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 698,
+   "msgid": "Short",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 699,
+   "msgid": "Long",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 700,
+   "msgid": "Ponytail",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd",
+    "scripts/set4_pilot.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 701,
+   "msgid": "Twin tails",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 702,
+   "msgid": "Bob",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd",
+    "scripts/set4_pilot.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 703,
+   "msgid": "Human",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 704,
+   "msgid": "Frog",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "radio"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd",
+    "data/radio_lines.json:callsigns.wings.FROG.en"
+   ],
+   "comment": "interface, radio\nJapanese in the game: フロッグ"
+  },
+  {
+   "i": 705,
+   "msgid": "Apu",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 706,
+   "msgid": "Peepo",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 707,
+   "msgid": "Wojak",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 708,
+   "msgid": "Doomer",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 709,
+   "msgid": "Doge",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 710,
+   "msgid": "Chad",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 711,
+   "msgid": "Wolf cut",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 712,
+   "msgid": "Low ponytail",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 713,
+   "msgid": "Buns",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 714,
+   "msgid": "Shaggy",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 715,
+   "msgid": "Slicked back",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd",
+    "scripts/set4_pilot.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 716,
+   "msgid": "Undercut",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 717,
+   "msgid": "Crew cut",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd",
+    "scripts/set4_pilot.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 718,
+   "msgid": "Young",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 719,
+   "msgid": "Veteran",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd",
+    "scripts/pool_game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 720,
+   "msgid": "CADET",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "character",
+    "loadout",
+    "rank"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi.gd",
+    "scripts/chibi_outfits.gd",
+    "scripts/iso_cast.gd",
+    "scripts/iso_intro.gd",
+    "scripts/pilot_figure.gd",
+    "scripts/pilots.gd"
+   ],
+   "comment": "interface, character, loadout, rank\nJapanese in the game: 訓練生"
+  },
+  {
+   "i": 721,
+   "msgid": "DAB",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_dance.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 722,
+   "msgid": "FLOSS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_dance.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 723,
+   "msgid": "ROBOT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_dance.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 724,
+   "msgid": "SHUFFLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_dance.gd",
+    "scripts/lobby_music.gd",
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 725,
+   "msgid": "DISCO POINT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_dance.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 726,
+   "msgid": "GLIDE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_dance.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 727,
+   "msgid": "NOODLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_dance.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 728,
+   "msgid": "HYPE BOUNCE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_dance.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 729,
+   "msgid": "FREESTYLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_dance.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 730,
+   "msgid": "Whole base",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 731,
+   "msgid": "Ready room",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 732,
+   "msgid": "Main hall",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 733,
+   "msgid": "Hall of Heroes",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 734,
+   "msgid": "Rec room",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 735,
+   "msgid": "the Hall of Heroes",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 736,
+   "msgid": "LOBBY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 737,
+   "msgid": "QUARTERS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/iso_quarters.gd",
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 738,
+   "msgid": "QUARTERS WING 1",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 739,
+   "msgid": "QUARTERS WING 2",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 740,
+   "msgid": "MAIN ENTRANCE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 741,
+   "msgid": "HANGAR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 742,
+   "msgid": "BRIEFING ROOM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/sortie_flow.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 743,
+   "msgid": "READY ROOM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 744,
+   "msgid": "CLASSROOM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 745,
+   "msgid": "C.O. OFFICE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 746,
+   "msgid": "MAIN HALL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lore_graphic.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 747,
+   "msgid": "HALL OF HEROES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 748,
+   "msgid": "REC ROOM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 749,
+   "msgid": "WASHROOM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 750,
+   "msgid": "QUARTERS CORRIDOR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 751,
+   "msgid": "MISSION BOARD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/mission_board.gd",
+    "scripts/sortie_flow.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 752,
+   "msgid": "MISSION WATCH",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 753,
+   "msgid": "ARCHIVE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lobby_layout.gd",
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 754,
+   "msgid": "COMPUTER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lobby_layout.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 755,
+   "msgid": "TV",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 756,
+   "msgid": "JUKEBOX",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lobby_layout.gd",
+    "scripts/lobby_music.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 757,
+   "msgid": "PEEPMASTER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "card game"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lobby_layout.gd",
+    "scripts/peep_vend.gd",
+    "data/beta_bash.json:cards.32.name"
+   ],
+   "comment": "interface, card game"
+  },
+  {
+   "i": 758,
+   "msgid": "VENDING MACHINE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 759,
+   "msgid": "POOL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lobby_layout.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 760,
+   "msgid": "BETA-BASH",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lobby_layout.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 761,
+   "msgid": "PING-PONG",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 762,
+   "msgid": "TSF TERMINAL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lobby_layout.gd",
+    "scripts/tsf_terminal.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 763,
+   "msgid": "SIMULATOR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "data/missions/intro_sim_1.json:params.0.0",
+    "data/missions/intro_sim_1.json:story.title",
+    "data/missions/intro_sim_2.json:params.0.0",
+    "data/missions/intro_sim_2.json:story.title"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 764,
+   "msgid": "HALL OF HEROES: read the names",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 765,
+   "msgid": "RECRUITMENT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 766,
+   "msgid": "Take a shower",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 767,
+   "msgid": "Wash up (and check the mirror)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 768,
+   "msgid": "Use the toilet",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 769,
+   "msgid": "Throw some darts",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 770,
+   "msgid": "Play STAR GUARDIAN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 771,
+   "msgid": "ARCHIVE (lore)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 772,
+   "msgid": "DRESS UNIFORM: your ribbons and commendations",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 773,
+   "msgid": "WASD walk     SHIFT sprint     E use / sit / talk     G dance     mouse wheel zoom     B rearrange your room     ESC menu",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 774,
+   "msgid": "     ENTER chat",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 775,
+   "msgid": "     TAB look / room (dev)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 776,
+   "msgid": "TESTER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 777,
+   "msgid": "SEAT %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 778,
+   "msgid": "PILOT  (TAB to close)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 779,
+   "msgid": "Room",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 780,
+   "msgid": "Props",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 781,
+   "msgid": "Classic",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 782,
+   "msgid": "Toon",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 783,
+   "msgid": "Authored",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 784,
+   "msgid": "Body",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 785,
+   "msgid": "Female",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 786,
+   "msgid": "Male",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 787,
+   "msgid": "Face",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 788,
+   "msgid": "Hair",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 789,
+   "msgid": "Hair colour",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 790,
+   "msgid": "Watch TV",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 791,
+   "msgid": "Stand up",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 792,
+   "msgid": "Talk to %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 793,
+   "msgid": "Sit down",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 794,
+   "msgid": "Q  next",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 795,
+   "msgid": "LOCKERS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 796,
+   "msgid": "LOCKERS: change into your %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 797,
+   "msgid": "casual clothes",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 798,
+   "msgid": "%s: not wired into the base yet (the lounge port)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 799,
+   "msgid": "DANCE: %s      G  next      walk to stop",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 800,
+   "msgid": "Debug shot saved: %s.png",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 801,
+   "msgid": "FLIGHT SURGEON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 802,
+   "msgid": "You walked off the pad without a scratch, and you keep telling me you died out there. I'm writing it up as GIDS, a mild case. You're cleared to fly.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 803,
+   "msgid": "SAKURA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/intro.gd",
+    "scripts/livery.gd",
+    "scripts/lounge_cast.gd",
+    "scripts/pool_game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 804,
+   "msgid": "BLOSSOM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/intro.gd",
+    "scripts/lounge_cast.gd",
+    "scripts/pool_game.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 805,
+   "msgid": "BASE NETWORK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/iso_net.gd",
+    "scripts/pilot_enlist.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 806,
+   "msgid": "The sortie you left is over: %s\n%s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 807,
+   "msgid": "SORTIE IN %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 808,
+   "msgid": "WAITING FOR THE WING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 809,
+   "msgid": "PRESS R  -  READY TO SORTIE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 810,
+   "msgid": "READY - sortie launches after the briefing",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 811,
+   "msgid": "R: ready to sortie",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 812,
+   "msgid": "R: ready to sortie     SPACE: next line",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 813,
+   "msgid": "WAITING FOR %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 814,
+   "msgid": "PRESS R  -  READY FOR THE BRIEFING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 815,
+   "msgid": "SORTIE PRIMED: %s  -  take a seat in the briefing room     (X: cancel)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 816,
+   "msgid": "COL. KUZE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "radio",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lounge_guest.gd",
+    "data/radio_lines.json:speakers.HQ.name",
+    "data/sorties/hive_landing/sortie.json:mission.briefer.name",
+    "data/sorties/hive_landing_horde/sortie.json:mission.briefer.name",
+    "data/sorties/incursion/sortie.json:mission.briefer.name"
+   ],
+   "comment": "interface, radio, mission"
+  },
+  {
+   "i": 817,
+   "msgid": "LT. TACHIBANA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 818,
+   "msgid": "CAPTAIN KURENAI",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 819,
+   "msgid": "Your locker comes with your own pilot.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 820,
+   "msgid": "Just the one flight suit in here.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 821,
+   "msgid": "Changed into your %s.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 822,
+   "msgid": "会話はプロローグの後で。\n%s   (Conversations open with your own pilot, after the prologue.)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 823,
+   "msgid": "No mission primed yet. Check the MISSION BOARD in the ready room, pick a sortie and prime it. I'll meet you in the briefing room.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 824,
+   "msgid": "Get to your machine. Good hunting.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 825,
+   "msgid": "Take a seat and press R when you're ready.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 826,
+   "msgid": "Eyes front, pilot. Take your seat.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 827,
+   "msgid": "All pilots: %s is primed. Report to the briefing room.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 828,
+   "msgid": "All pilots. Stand down. The sortie is scrubbed. Return to your posts.",
+   "main": "interface",
+   "speaker": "HQ",
+   "speaker_name": "COL. KUZE — Col. Kuze (male)",
+   "cats": [
+    "interface",
+    "base PA. Speaker: HQ"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "data/pa_lines.json:lines.9.en"
+   ],
+   "comment": "interface, base PA. Speaker: HQ\nJapanese in the game: 全衛士に告ぐ。出撃は中止だ。持ち場に戻れ。"
+  },
+  {
+   "i": 829,
+   "msgid": "*whirr* ... *CLUNK*  %s. %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 830,
+   "msgid": "(Needs the animated pilot: not with --procedural.)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 831,
+   "msgid": "Put it away.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 832,
+   "msgid": "Stubbed out.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 833,
+   "msgid": "One's already going.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 834,
+   "msgid": "There's one in your mouth already. Light it.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 835,
+   "msgid": "One between the lips. Now the lighter.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 836,
+   "msgid": "*flick*  Nothing to light.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 837,
+   "msgid": "*flick*  It's already lit.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 838,
+   "msgid": "*flick*  ...lit.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 839,
+   "msgid": "Finish the one you've got first.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 840,
+   "msgid": "Not with a cigarette going.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 841,
+   "msgid": "Cracked open the %s. %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 842,
+   "msgid": "Opened the %s. %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 843,
+   "msgid": "*crushes the empty can*",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 844,
+   "msgid": "*crumples the empty packet*",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 845,
+   "msgid": " Ton up!",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lounge_fixtures.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 846,
+   "msgid": " ...Don't tell anyone.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lounge_fixtures.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 847,
+   "msgid": "STAR GUARDIAN: %06d.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lounge_fixtures.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 848,
+   "msgid": " NEW HIGH SCORE!",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lounge_fixtures.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 849,
+   "msgid": " Hi-score %06d.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lounge_fixtures.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 850,
+   "msgid": "MIRROR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 851,
+   "msgid": "Hot water's working today. Small mercies.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lounge_amenities.gd",
+    "scripts/lounge_fixtures.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 852,
+   "msgid": "Two minutes. Base regulations. ...Make it three.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lounge_amenities.gd",
+    "scripts/lounge_fixtures.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 853,
+   "msgid": "Washing off the cockpit sweat.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/lounge_amenities.gd",
+    "scripts/lounge_fixtures.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 854,
+   "msgid": "PRIMED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 855,
+   "msgid": "STANDBY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd",
+    "scripts/feed_splash.gd",
+    "scripts/lecture_projector.gd",
+    "scripts/lounge_fixtures.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 856,
+   "msgid": "Nothing more to add. Get to your machines.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 857,
+   "msgid": "%s at %.1f, %.1f seat %d%s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/chibi_lobby.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 858,
+   "msgid": "Hardsuit",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 859,
+   "msgid": "Cardigan",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 860,
+   "msgid": "Sweater",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 861,
+   "msgid": "T-shirt",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 862,
+   "msgid": "Hoodie",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 863,
+   "msgid": "Base casual",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd",
+    "scripts/room3d.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 864,
+   "msgid": "Pilot suit: Ace",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 865,
+   "msgid": "Pilot suit: Cadet",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 866,
+   "msgid": "Pilot suit: Pilot",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 867,
+   "msgid": "Pilot suit: Rookie",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 868,
+   "msgid": "RED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 869,
+   "msgid": "BLUE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 870,
+   "msgid": "ORANGE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 871,
+   "msgid": "GREEN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 872,
+   "msgid": "WHITE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 873,
+   "msgid": "GOLD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_outfits.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 874,
+   "msgid": "Armature/Skeleton3D:pelvis",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/chibi_rig.gd",
+    "scripts/set4_pilot.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 875,
+   "msgid": "CITY %s walking grid: %d x %d cells of %.0f m, %d on the city, its surfaces up to %.1f m over the land",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/city_grade.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 876,
+   "msgid": "the main road",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/city_plan.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 877,
+   "msgid": "STOP FIRST",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/city_traffic.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 878,
+   "msgid": "%d km/h   -   I: GET OUT%s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/city_traffic.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 879,
+   "msgid": " (STOP FIRST)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/city_traffic.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 880,
+   "msgid": "I: GET IN THE %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/city_traffic.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 882,
+   "msgid": "CAR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/city_traffic.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 889,
+   "msgid": "ROUGHNESS = mix(0.8, 0.14, gloss);",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_body.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 890,
+   "msgid": "ROUGHNESS = mix(0.86, 0.6, gloss);",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_body.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 891,
+   "msgid": "CLEARCOAT = ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_body.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 892,
+   "msgid": "CLEARCOAT = 0.0 * ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_body.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 893,
+   "msgid": "SPECULAR = 0.5;",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_body.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 894,
+   "msgid": "SPECULAR = 0.12;",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_body.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 895,
+   "msgid": "trim * pipe * 0.06",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_body.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 896,
+   "msgid": "trim * pipe * PIPE_GLOW",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_body.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 897,
+   "msgid": "SOLDIER IN (you): pulled into its mouth, the scream",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_death.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 951,
+   "msgid": "NONE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_pinup.gd",
+    "scripts/custom_missions/operations_page.gd",
+    "scripts/livery.gd",
+    "scripts/loadout_editor.gd",
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 952,
+   "msgid": "KURENAI",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_pinup.gd",
+    "scripts/main_core.gd",
+    "scripts/pilots.gd",
+    "data/missions/story_alarm.json:story.follow.slave.label"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 953,
+   "msgid": "TACHIBANA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_pinup.gd",
+    "data/missions/prologue_01.json:story.flight.0.name",
+    "data/missions/story_01.json:story.flight.0.name",
+    "data/missions/tutorial_02.json:story.flight.0.name"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 954,
+   "msgid": "YASHIRO",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_pinup.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 955,
+   "msgid": "YASHIRO SEASIDE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_pinup.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 956,
+   "msgid": "SUMMER ISSUE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_pinup.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 957,
+   "msgid": "FIREFLY ISSUE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_pinup.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 958,
+   "msgid": "AUTUMN ISSUE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_pinup.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 959,
+   "msgid": "SEASIDE ISSUE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_pinup.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 960,
+   "msgid": "ESCAPE POD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/commissary_gear.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 961,
+   "msgid": "TX>  type to the wing ... (Enter send, Esc cancel)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/comms.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 962,
+   "msgid": "Radio's jammed. Going to text.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/comms.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 963,
+   "msgid": "Copy. Laser-class at the herd's centre.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/comms.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 964,
+   "msgid": "Four, on your wing. Cannons up.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/comms.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 965,
+   "msgid": "Base, Four. Contact soon, going NOE.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/comms.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 966,
+   "msgid": "Four: herd in sight. Engaging.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/comms.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 967,
+   "msgid": "DATALINK  データリンク",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/comms.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 968,
+   "msgid": "CONTROLS  操縦",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/controls_card.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 969,
+   "msgid": "MOVE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/controls_card.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 970,
+   "msgid": "TURN / AIM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/controls_card.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 974,
+   "msgid": "MMB",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/controls_card.gd",
+    "scripts/key_binds.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 975,
+   "msgid": "%s after the sortie: new sortie     %s: close",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/controls_card.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 976,
+   "msgid": "YOUR KEYS   ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/controls_card.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 977,
+   "msgid": "Change the keys: Esc > SETTINGS > CONTROLS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/controls_card.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 978,
+   "msgid": "   Delete: bug report",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/controls_card.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 979,
+   "msgid": "ISSUE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cosmetics.gd",
+    "scripts/wardrobe.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 980,
+   "msgid": "STORY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cosmetics.gd",
+    "scripts/custom_missions/operation_editor.gd",
+    "scripts/reward_strip.gd",
+    "scripts/story.gd",
+    "scripts/story_rescue.gd",
+    "scripts/story_route.gd"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 981,
+   "msgid": "FIRST COMPLETION",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cosmetics.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 982,
+   "msgid": "%s TIER %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/cosmetics.gd",
+    "scripts/sortie_gen.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 983,
+   "msgid": "VICTORY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cosmetics.gd",
+    "scripts/mission_status.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 984,
+   "msgid": "PYRRHIC VICTORY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cosmetics.gd",
+    "scripts/mission_status.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 985,
+   "msgid": "On sale at the COMMISSARY, on the computer in your room: %d credits.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/cosmetics.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 986,
+   "msgid": "Standard issue.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cosmetics.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 987,
+   "msgid": "Complete %s for the first time.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/cosmetics.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 988,
+   "msgid": "Not on sale yet.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cosmetics.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 989,
+   "msgid": "return cut",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cqb_knife.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 990,
+   "msgid": "TYPE-65 AWAY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cqb_knife.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 991,
+   "msgid": "HANDS FULL   [H + LMB / RMB] HOLSTER A RIFLE, THEN [5]",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cqb_knife.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 992,
+   "msgid": "TYPE-65 KNIFE   [%s] SLASH / SLASH / STAB   [5] SHEATHE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/cqb_knife.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 993,
+   "msgid": "TYPE-65 LOST",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cqb_knife.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1055,
+   "msgid": "THIRD-PARTY MATERIAL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/credits_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1056,
+   "msgid": "// CREDITS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/credits_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1057,
+   "msgid": "BACK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/credits_page.gd",
+    "scripts/custom_missions/menu_page.gd",
+    "scripts/custom_missions/operations_page.gd",
+    "scripts/custom_pilots_page.gd",
+    "scripts/gfx_options.gd",
+    "scripts/hard_dash.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1058,
+   "msgid": "Who is this character, and how do they talk? The AI chat reads this before every reply.\nA character with a background can't be dated.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_background.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1059,
+   "msgid": "AI chat is off. Turn it on in SETTINGS > AI CHAT.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_background.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1060,
+   "msgid": "This character is a retired swordsman. He talks slowly, hates coffee and has a story for everything.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_background.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1061,
+   "msgid": "BACKGROUND: ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_background.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1062,
+   "msgid": "First Contact",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1063,
+   "msgid": "Hold the Line",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1064,
+   "msgid": "Operation Evacuation",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1065,
+   "msgid": "Start from an empty map. Place a pair of TSFs, direct a herd and fly the battle.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1066,
+   "msgid": "Give a defence depth. Set a formation, bring up reserves and hold for 30 minutes.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1067,
+   "msgid": "Script a convoy extraction. Chain a CP call to a victory condition and test the balance.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1068,
+   "msgid": "Choose F-4 Phantom on the left. Click near the bottom of the map to place two TSFs. Leave Allow player takeover on.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1069,
+   "msgid": "Choose Mixed BETA herd and click north of the flight. Drag the symbol to reposition it. Keep the groups apart.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1070,
+   "msgid": "Select the herd. Choose Draw advance on the right, click near your flight and right-click to finish the order.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1071,
+   "msgid": "Test flight",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1072,
+   "msgid": "Press F5. In spectator mode use Tab and hold T to take a seat. Backspace hands it back. Press Esc then Enter to return to the editor.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1073,
+   "msgid": "Select steel in the group list. Change Formation from Line to Wedge. Zoom in with Formation above the map to check the spacing.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1074,
+   "msgid": "Select raven. Choose Draw route and click two points around steel. Right-click to finish. Drag a numbered point to adjust it.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1075,
+   "msgid": "Select relief. In the inspector set Arrival (s) to 45. This flight joins the battle 45 seconds after it starts.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1076,
+   "msgid": "Select steel and choose Protect this group. Scroll down and use 30 min to keep at least one tank alive for 1800 seconds.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1077,
+   "msgid": "Endless waves",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1078,
+   "msgid": "Select assault and open Group setup. Enable Endless BETA waves. Leave the interval at 60 seconds and close the panel. Only casualties return. Try Progressive waves later to raise the limit.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1079,
+   "msgid": "Steel has two waypoints. Select steel and add Wait. Set the final wait to 24 seconds to represent loading at the far end.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1080,
+   "msgid": "In Events add an event. When Last waypoint reached by steel, choose New objective, enter the evacuation order and select the evacuate CP line. Apply event.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1081,
+   "msgid": "Add a second event. Set After to your new objective, When to Seconds elapsed, delay to 1, Then to Win mission. Apply event. The loading wait is already part of the route.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1082,
+   "msgid": "Close Events. In Review choose Run AI trial. The accelerated battle returns here with a casualty report. A failed evacuation also teaches you about balance.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1083,
+   "msgid": "In Review, use Apply balance suggestion or change BETA strength by 20%. Close Review. Save your draft or rerun the test to compare outcomes.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1084,
+   "msgid": "Show me",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1085,
+   "msgid": "Perform this step on your draft. You can undo the edit.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1086,
+   "msgid": "Next",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1087,
+   "msgid": "End lesson",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1088,
+   "msgid": "Stop guidance and keep editing this mission.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1089,
+   "msgid": "MISSION BUILDER ACADEMY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1090,
+   "msgid": "‹   Academy",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1091,
+   "msgid": "Player manual",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1092,
+   "msgid": "Previous",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1093,
+   "msgid": "Chapter %d of %d    /    Scroll to read. Press F1 or Esc to return.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1094,
+   "msgid": "Learn on the map",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1095,
+   "msgid": "Resume lesson",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1096,
+   "msgid": "Try each step yourself or use Show me to apply it. Next checks the actual mission. End lesson leaves the draft open.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1097,
+   "msgid": "Restart",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1098,
+   "msgid": "Start lesson",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1099,
+   "msgid": "Each lesson starts a new draft on Kitayama. Save your current mission first. F1 opens Help.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1100,
+   "msgid": "Escort Steel to the north checkpoint and hold while the crews load. At least one tank must survive.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1101,
+   "msgid": "Escort Steel to the northern loading point.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1102,
+   "msgid": "ACADEMY    %d / %d\n%s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1103,
+   "msgid": "Finish",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1104,
+   "msgid": "Play",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1105,
+   "msgid": "Run trial",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1106,
+   "msgid": " complete. Save to keep this draft or open Help for another lesson.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1107,
+   "msgid": "Restore the missing group with Undo or restart the lesson in Help.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1108,
+   "msgid": "Restore the lesson groups with Undo or restart in Help.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1109,
+   "msgid": "Restore the convoy or the stage event with Undo, or restart in Help.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1110,
+   "msgid": "Loading complete. Release the convoy.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/academy.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1111,
+   "msgid": "AWAITING DEPLOYMENT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1112,
+   "msgid": "MISSION BRIEFING     /     ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1113,
+   "msgid": "F-15 EAGLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1114,
+   "msgid": "F-4 PHANTOM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1115,
+   "msgid": "Watch the battle and issue orders from the tactical map.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1116,
+   "msgid": "Lead your flight and follow the orders on your display.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1117,
+   "msgid": "Follow CP orders",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd",
+    "scripts/custom_missions/menu_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1118,
+   "msgid": "Free engagement",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1119,
+   "msgid": "Protect %s for %02d:%02d    /    %d must survive",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1120,
+   "msgid": "PRIMARY OBJECTIVE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1121,
+   "msgid": "Space   Tactical map",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1122,
+   "msgid": "Tab   Select TSF       Hold T   Take control",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1123,
+   "msgid": "F1   Flight controls       ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1124,
+   "msgid": "   Return to spectator",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1125,
+   "msgid": "ORBITAL DROP       V   Pod camera       Enter   Skip to touchdown",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1126,
+   "msgid": "OPENING POSITIONS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1127,
+   "msgid": "●  ALLIES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1128,
+   "msgid": "●  BETA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1129,
+   "msgid": "◎  YOUR FLIGHT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/briefing.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1130,
+   "msgid": "Back from test flight. Your plan is unchanged.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1131,
+   "msgid": "‹  Menu",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1132,
+   "msgid": "MISSION BUILDER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd",
+    "scripts/custom_missions/menu_page.gd",
+    "scripts/menu.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1133,
+   "msgid": "Mission title",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1134,
+   "msgid": "New",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1135,
+   "msgid": "Open",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1136,
+   "msgid": "Undo",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1137,
+   "msgid": "Ctrl + Z",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1138,
+   "msgid": "Redo",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1139,
+   "msgid": "Ctrl + Y",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1140,
+   "msgid": "Save",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1141,
+   "msgid": "Ctrl + S    /    Save to My Missions",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1142,
+   "msgid": "Save as…",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1143,
+   "msgid": "Watch",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1144,
+   "msgid": "Shift + F5    /    Start in spectator mode",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1145,
+   "msgid": "▶   PLAY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1146,
+   "msgid": "F5    /    Fly the lead TSF if one is available",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1147,
+   "msgid": "Templates",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd",
+    "scripts/custom_missions/mission_tools.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1148,
+   "msgid": "Events",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd",
+    "scripts/custom_missions/mission_tools.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1149,
+   "msgid": "Help   F1",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1150,
+   "msgid": "Help",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1151,
+   "msgid": "Mission Builder Academy and player manual",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1152,
+   "msgid": "Duplicate",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1153,
+   "msgid": "Ctrl + D   •   Ctrl drag to select several groups",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1154,
+   "msgid": "Copy",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1155,
+   "msgid": "Ctrl + C",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1156,
+   "msgid": "Paste",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1157,
+   "msgid": "Ctrl + V at the cursor",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1158,
+   "msgid": "DEPLOY UNITS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1159,
+   "msgid": "F-4    Phantom",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1160,
+   "msgid": "F-15    Eagle",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1161,
+   "msgid": "A-10    TSA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1162,
+   "msgid": "Type 9X    Tank",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1163,
+   "msgid": "Mixed BETA herd",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1164,
+   "msgid": "   /   Click to place on the map",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1165,
+   "msgid": "Seed",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1166,
+   "msgid": "Random seed for this battle",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1167,
+   "msgid": "Formation",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1168,
+   "msgid": "Zoom in to see individual unit positions",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1169,
+   "msgid": "Fit",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1170,
+   "msgid": "Frame all groups and routes",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1171,
+   "msgid": "Zone",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1172,
+   "msgid": "See the whole 32 km map",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1173,
+   "msgid": "Select",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1174,
+   "msgid": "Leave placement and route drawing    /    Esc",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1175,
+   "msgid": "GROUP INSPECTOR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1176,
+   "msgid": "Delete",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd",
+    "scripts/custom_missions/operation_editor.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1177,
+   "msgid": "Delete the selected group and its objectives    /    Del",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1178,
+   "msgid": "Plan a battle",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1179,
+   "msgid": "1    Choose a unit, then click the map.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1180,
+   "msgid": "2    Set its formation and heading.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1181,
+   "msgid": "3    Draw a route and add orders.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1182,
+   "msgid": "4    Save your plan or press Play.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1183,
+   "msgid": "MAP CONTROLS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1184,
+   "msgid": "Wheel    Zoom at cursor\nMiddle drag    Pan\nShift    Place multiple groups\nRight click    Finish drawing",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1185,
+   "msgid": "No objectives? Play as a sandbox.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1186,
+   "msgid": "Group ID",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1187,
+   "msgid": "Spacing (m)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1188,
+   "msgid": "Heading (°)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1189,
+   "msgid": "Arrival (s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1190,
+   "msgid": "Allow player takeover",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1191,
+   "msgid": "ORDERS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface",
+    "mission"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd",
+    "scripts/custom_missions/operation_editor.gd",
+    "scripts/custom_missions/operation_events.gd",
+    "scripts/mission_board.gd",
+    "data/missions/story_01.json:briefing.8.params.1",
+    "data/missions/story_01.json:params.4.0"
+   ],
+   "comment": "interface, mission"
+  },
+  {
+   "i": 1192,
+   "msgid": "Draw route",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1193,
+   "msgid": "Withdraw",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1194,
+   "msgid": "Draw advance",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1195,
+   "msgid": "+  Wait",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1196,
+   "msgid": "+  Hold",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1197,
+   "msgid": "+  Protect this group",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1198,
+   "msgid": "GROUPS    %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1199,
+   "msgid": "%d allies     %d BETA     %d seats      /      %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1200,
+   "msgid": "Width (m)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1201,
+   "msgid": "Protection requires arrival at 0 seconds.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1202,
+   "msgid": "Add a timed survival objective",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1203,
+   "msgid": "ORDERS    %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1204,
+   "msgid": "Stays at spawn until given a route.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1205,
+   "msgid": "Center waypoint   /   X %d   Z %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1206,
+   "msgid": "Move up",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1207,
+   "msgid": "Move down",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1208,
+   "msgid": "Remove order",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1209,
+   "msgid": "Keep alive",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1210,
+   "msgid": "Duration (s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1211,
+   "msgid": "Remove objective",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1212,
+   "msgid": "30 min",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1213,
+   "msgid": "Set the protection timer to 1800 seconds",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1214,
+   "msgid": "Drag to move  ·  Gold arrow to rotate  ·  Wheel to zoom",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1215,
+   "msgid": "Click the event position on the map   /   Esc cancels",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1216,
+   "msgid": "Place %s   /   Shift to repeat   ·   Right click to finish",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1217,
+   "msgid": "%s   /   Click or drag a path   ·   Right click to finish",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1218,
+   "msgid": "Select a group first.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1219,
+   "msgid": "Copied %d groups with routes. Ctrl + V pastes at the cursor.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1220,
+   "msgid": "Copy a group first.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1221,
+   "msgid": "Use a unique group ID starting with a letter. Letters, numbers and _ are allowed.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1222,
+   "msgid": "▶   FLY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1223,
+   "msgid": "Modified",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1224,
+   "msgid": "Saved",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1225,
+   "msgid": "Draft",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1226,
+   "msgid": "Middle drag to pan    ·    Drag a numbered waypoint to reroute    ·    F5 to test",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1227,
+   "msgid": "Unsaved mission",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1228,
+   "msgid": "Discard the changes to this mission?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1229,
+   "msgid": "Discard changes",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1230,
+   "msgid": "Open mission",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1231,
+   "msgid": "Save mission as",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1232,
+   "msgid": "*.json ; NDIV mission plans",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1233,
+   "msgid": "Saved   /   ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd",
+    "scripts/custom_missions/operations_page.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1234,
+   "msgid": "Loading ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/builder.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 1235,
+   "msgid": "Stand by. I'm waiting on the word to send you in.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1236,
+   "msgid": "Radio check. Can you hear me?",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1237,
+   "msgid": "You've got the go-ahead. Move out.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1238,
+   "msgid": "Get into position.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1239,
+   "msgid": "Hold that line. Don't let them through to the units behind you.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1240,
+   "msgid": "Find those Laser-class and take them out.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1241,
+   "msgid": "We're pulling back a section at a time. Cover them.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1242,
+   "msgid": "Punch through to the Hive entrance.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1243,
+   "msgid": "Stay with the convoy. Don't let anything get between you and them.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1244,
+   "msgid": "One of ours is cut off. Go get them.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1245,
+   "msgid": "Help's on the way. I need you to hold till they get there.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1246,
+   "msgid": "Cut them off before they reach the line.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1247,
+   "msgid": "Have a look at the spot I've marked. Tell me what you see.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1248,
+   "msgid": "I'll leave this one to you.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1249,
+   "msgid": "There. I've marked it for you.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1250,
+   "msgid": "You're clear to head for the next waypoint.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1251,
+   "msgid": "That's the waypoint.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1252,
+   "msgid": "Get everyone back to the rally point.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1253,
+   "msgid": "That's far enough. Stand by.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1254,
+   "msgid": "I've sent you a new route. Take a look.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1255,
+   "msgid": "You won't get through that way. Take the other route.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1256,
+   "msgid": "There's a crossing up ahead. Keep it clear.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1257,
+   "msgid": "The crossing's clear. Go while you can.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1258,
+   "msgid": "You're in the area now.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1259,
+   "msgid": "You're leaving the area.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1260,
+   "msgid": "Check your heading. You're going the wrong way.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1261,
+   "msgid": "Bring it home.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1262,
+   "msgid": "Head for the pickup point.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1263,
+   "msgid": "We've got a way out. The evac route's open.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1264,
+   "msgid": "Something's come up. Check your display.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1265,
+   "msgid": "Change of plan. Listen up.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1266,
+   "msgid": "Whatever you're doing, this comes first.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1267,
+   "msgid": "If you can spare anyone, I've got one more job.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1268,
+   "msgid": "Scratch that last order.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1269,
+   "msgid": "Back to what you were doing.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1270,
+   "msgid": "Right. Let's move on to the next phase.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1271,
+   "msgid": "Stay put until I give you the word.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1272,
+   "msgid": "Go! Go now!",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1273,
+   "msgid": "That's it. You're clear to move on.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1274,
+   "msgid": "That takes care of the second job.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1275,
+   "msgid": "Leave it. We still have the main job to do.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1276,
+   "msgid": "That's one part done. Keep going.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1277,
+   "msgid": "Just one more to go.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1278,
+   "msgid": "That's the lot. We're done here.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1279,
+   "msgid": "We didn't get it.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1280,
+   "msgid": "We're going to the backup plan.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1281,
+   "msgid": "Contact. I've got BETA moving in.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1282,
+   "msgid": "Here comes another wave.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1283,
+   "msgid": "I've got a lot of BETA up ahead. A lot.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1284,
+   "msgid": "They're coming in from the north.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1285,
+   "msgid": "I've got movement to the south.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1286,
+   "msgid": "More coming in from the east.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1287,
+   "msgid": "Watch the west. Here they come.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1288,
+   "msgid": "They're coming round your flank!",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1289,
+   "msgid": "Behind you!",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 1290,
+   "msgid": "They're through! They've broken the line!",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/custom_missions/command_post.gd"
+   ],
+   "comment": "interface"
+  }
+ ]
+}
