@@ -134,8 +134,12 @@ Stage only the new workspace directory and commit in repository style, e.g.:
 
 ```powershell
 git add translations/ndiv_translation_la
-git -c commit.gpgSign=false -c user.name="Moistbobo" -c user.email="moistbobo@gmail.com" commit -m "feat(loc): add Latin (la) workspace"
+git commit -m "feat(loc): add Latin (la) workspace"
 ```
+
+Never disable signing or override the author identity (`-c commit.gpgSign=false`, `-c user.name=...`,
+`--no-gpg-sign`): commits must stay signed with the machine's configured SSH key. After committing,
+confirm `git log -1 --format='%G? %GK'` starts with `G`.
 
 Pushing this commit does **not** trigger translation: `Localise` only runs on pushes that touch
 `pot/*.pot` (or manual dispatch). A brand-new language has no translated entries yet, so even with
