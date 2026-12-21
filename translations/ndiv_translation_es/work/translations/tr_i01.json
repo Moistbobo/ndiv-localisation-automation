@@ -1,0 +1,2080 @@
+{
+ "batch": "i01",
+ "entries": [
+  {
+   "i": 0,
+   "msgid": "30 MM ROTARY",
+   "translation": "ROTATIVO DE 30 MM"
+  },
+  {
+   "i": 1,
+   "msgid": "EATEN ALIVE",
+   "translation": "DEVORADO VIVO"
+  },
+  {
+   "i": 2,
+   "msgid": "SELF-DESTRUCT",
+   "translation": "AUTODESTRUCCIÓN"
+  },
+  {
+   "i": 3,
+   "msgid": "OVERRUN",
+   "translation": "ARROLLADO"
+  },
+  {
+   "i": 5,
+   "msgid": "OUT OF PROPELLANT",
+   "translation": "SIN PROPELENTE"
+  },
+  {
+   "i": 6,
+   "msgid": "JUMP UNIT LOST",
+   "translation": "UNIDAD DE SALTO PERDIDA"
+  },
+  {
+   "i": 7,
+   "msgid": "PRESSED ON",
+   "translation": "PRESIONÓ EL ATAQUE"
+  },
+  {
+   "i": 8,
+   "msgid": "BROKE OFF",
+   "translation": "SE RETIRÓ DEL ATAQUE"
+  },
+  {
+   "i": 9,
+   "msgid": "OBJECTIVE COMPLETED BY THE WING",
+   "translation": "OBJETIVO CUMPLIDO POR EL ALA"
+  },
+  {
+   "i": 10,
+   "msgid": "objective NOT done",
+   "translation": "objetivo NO cumplido"
+  },
+  {
+   "i": 11,
+   "msgid": "WITHDRAWING",
+   "translation": "RETIRÁNDOSE"
+  },
+  {
+   "i": 12,
+   "msgid": "PRESSING THE ATTACK",
+   "translation": "PRESIONANDO EL ATAQUE"
+  },
+  {
+   "i": 13,
+   "msgid": "EXTRACTED",
+   "translation": "EXTRAÍDO"
+  },
+  {
+   "i": 14,
+   "msgid": "IN CONTACT",
+   "translation": "EN CONTACTO"
+  },
+  {
+   "i": 15,
+   "msgid": "SIGNAL LOST - %s",
+   "translation": "SEÑAL PERDIDA - %s"
+  },
+  {
+   "i": 16,
+   "msgid": "AFTER-ACTION: the flight %s",
+   "translation": "INFORME POSTERIOR: la escuadrilla %s"
+  },
+  {
+   "i": 17,
+   "msgid": "%02d KIA %.0f%%",
+   "translation": "%02d BAJAS %.0f%%"
+  },
+  {
+   "i": 18,
+   "msgid": "One key for many companies' models. Get a key at openrouter.ai.",
+   "translation": "Una clave para modelos de muchas empresas. Consigue una clave en openrouter.ai."
+  },
+  {
+   "i": 19,
+   "msgid": "Uses the Ollama app on this PC. No key needed. Start Ollama, then press FIND MODELS. A model running on this PC shares your graphics card with the game.",
+   "translation": "Usa la aplicación Ollama en esta computadora. No se necesita clave. Inicia Ollama y luego pulsa BUSCAR MODELOS. Un modelo que se ejecute en esta computadora comparte tu tarjeta gráfica con el juego."
+  },
+  {
+   "i": 20,
+   "msgid": "Models on Ollama's own servers. Get a key from your account at ollama.com.",
+   "translation": "Modelos en los propios servidores de Ollama. Obtén una clave desde tu cuenta en ollama.com."
+  },
+  {
+   "i": 21,
+   "msgid": "Any service with an OpenAI-style API. Type its address, your key if it needs one, and the model's name. What you type in the chat goes to that address.",
+   "translation": "Cualquier servicio con una API al estilo de OpenAI. Escribe su dirección, tu clave si la necesita y el nombre del modelo. Lo que escribas en el chat se envía a esa dirección."
+  },
+  {
+   "i": 22,
+   "msgid": "AI CHAT SERVICE",
+   "translation": "SERVICIO DE CHAT CON IA"
+  },
+  {
+   "i": 23,
+   "msgid": "The lounge's characters answer through an AI service. With your own they answer on your account. Without one, a host who shares AI chat answers for you on theirs, or the characters fall back to set lines.\nYour key is stored only on this PC (in the game's settings file). It is never sent to other players, never put in bug or crash reports, and you can clear it at any time.",
+   "translation": "Los personajes del salón responden mediante un servicio de IA. Si usas el tuyo, responden con tu cuenta. Si no tienes uno, un anfitrión que comparta chat con IA responde por ti con la suya, o los personajes recurren a frases fijas.\nTu clave se guarda solo en esta computadora (en el archivo de configuración del juego). Nunca se envía a otros jugadores, nunca se incluye en informes de errores o de fallos, y puedes borrarla en cualquier momento."
+  },
+  {
+   "i": 24,
+   "msgid": "SERVICE",
+   "translation": "SERVICIO"
+  },
+  {
+   "i": 25,
+   "msgid": "ADDRESS",
+   "translation": "DIRECCIÓN"
+  },
+  {
+   "i": 26,
+   "msgid": "KEY",
+   "translation": "CLAVE"
+  },
+  {
+   "i": 27,
+   "msgid": "PASTE",
+   "translation": "PEGAR"
+  },
+  {
+   "i": 28,
+   "msgid": "MODEL",
+   "translation": "MODELO"
+  },
+  {
+   "i": 29,
+   "msgid": "FIND MODELS",
+   "translation": "BUSCAR MODELOS"
+  },
+  {
+   "i": 30,
+   "msgid": "TEST",
+   "translation": "PROBAR"
+  },
+  {
+   "i": 31,
+   "msgid": "SAVE",
+   "translation": "GUARDAR"
+  },
+  {
+   "i": 32,
+   "msgid": "CLEAR",
+   "translation": "BORRAR"
+  },
+  {
+   "i": 33,
+   "msgid": "CLOSE",
+   "translation": "CERRAR"
+  },
+  {
+   "i": 34,
+   "msgid": "the model's name",
+   "translation": "el nombre del modelo"
+  },
+  {
+   "i": 35,
+   "msgid": "paste your OpenRouter key (sk-or-...)",
+   "translation": "pega tu clave de OpenRouter (sk-or-...)"
+  },
+  {
+   "i": 36,
+   "msgid": "paste your key, if it needs one",
+   "translation": "pega tu clave, si la necesita"
+  },
+  {
+   "i": 37,
+   "msgid": "saved: %s  (paste a new key to replace it)",
+   "translation": "guardada: %s  (pega una nueva clave para reemplazarla)"
+  },
+  {
+   "i": 38,
+   "msgid": "Saved key: %s",
+   "translation": "Clave guardada: %s"
+  },
+  {
+   "i": 39,
+   "msgid": "   (the OPENROUTER_API_KEY environment variable is used)",
+   "translation": "   (se usa la variable de entorno OPENROUTER_API_KEY)"
+  },
+  {
+   "i": 40,
+   "msgid": "Now: %s",
+   "translation": "Ahora: %s"
+  },
+  {
+   "i": 41,
+   "msgid": "That doesn't look like a key: copy the whole key (no spaces).",
+   "translation": "Eso no parece una clave: copia la clave completa (sin espacios)."
+  },
+  {
+   "i": 42,
+   "msgid": "Looking for models...",
+   "translation": "Buscando modelos..."
+  },
+  {
+   "i": 43,
+   "msgid": "%d model%s found: pick one.",
+   "translation": "Hay %d modelo%s: elige uno."
+  },
+  {
+   "i": 44,
+   "msgid": "Nothing to save: paste a key, or CLEAR to remove the saved one.",
+   "translation": "Nada que guardar: pega una clave o usa CLEAR para eliminar la guardada."
+  },
+  {
+   "i": 45,
+   "msgid": "Saved on this PC.",
+   "translation": "Guardado en esta computadora."
+  },
+  {
+   "i": 46,
+   "msgid": "Key cleared from this PC.",
+   "translation": "Clave eliminada de esta computadora."
+  },
+  {
+   "i": 47,
+   "msgid": "Cleared from this PC.",
+   "translation": "Eliminado de esta computadora."
+  },
+  {
+   "i": 48,
+   "msgid": "OPENROUTER",
+   "translation": "OPENROUTER"
+  },
+  {
+   "i": 49,
+   "msgid": "OLLAMA (THIS PC)",
+   "translation": "OLLAMA (ESTA COMPUTADORA)"
+  },
+  {
+   "i": 50,
+   "msgid": "OLLAMA CLOUD",
+   "translation": "OLLAMA CLOUD"
+  },
+  {
+   "i": 51,
+   "msgid": "OTHER",
+   "translation": "OTRO"
+  },
+  {
+   "i": 52,
+   "msgid": "Type the service's address first.",
+   "translation": "Escribe primero la dirección del servicio."
+  },
+  {
+   "i": 53,
+   "msgid": "Paste a key first.",
+   "translation": "Pega primero una clave."
+  },
+  {
+   "i": 54,
+   "msgid": "Pick a model first.",
+   "translation": "Elige primero un modelo."
+  },
+  {
+   "i": 55,
+   "msgid": "That address doesn't look right. It should be like https://api.example.com/v1",
+   "translation": "Esa dirección no parece correcta. Debería ser como https://api.example.com/v1"
+  },
+  {
+   "i": 56,
+   "msgid": "That address must start with https:// (http:// is only for your own network).",
+   "translation": "Esa dirección debe empezar por https:// (http:// es solo para tu propia red)."
+  },
+  {
+   "i": 62,
+   "msgid": "No answer in time. A model on your own PC can be slow the first time: try again.",
+   "translation": "Sin respuesta a tiempo. Un modelo en tu propia computadora puede tardar la primera vez: inténtalo de nuevo."
+  },
+  {
+   "i": 63,
+   "msgid": "Couldn't reach Ollama. Is it running?",
+   "translation": "No se pudo conectar con Ollama. ¿Está en ejecución?"
+  },
+  {
+   "i": 64,
+   "msgid": "Couldn't reach %s (check the address and your connection).",
+   "translation": "No se pudo conectar con %s (revisa la dirección y tu conexión)."
+  },
+  {
+   "i": 65,
+   "msgid": "That address sends the game on to another one. Use the final address.",
+   "translation": "Esa dirección redirige el juego a otra. Usa la dirección final."
+  },
+  {
+   "i": 66,
+   "msgid": "INVALID: the service refused the key.",
+   "translation": "NO VÁLIDA: el servicio rechazó la clave."
+  },
+  {
+   "i": 67,
+   "msgid": "This service needs a key.",
+   "translation": "Este servicio necesita una clave."
+  },
+  {
+   "i": 68,
+   "msgid": "Not found: check the model's name%s.  (%s)",
+   "translation": "No encontrado: revisa el nombre del modelo%s.  (%s)"
+  },
+  {
+   "i": 69,
+   "msgid": "The service says you've reached its limit.  (%s)",
+   "translation": "El servicio dice que alcanzaste su límite.  (%s)"
+  },
+  {
+   "i": 70,
+   "msgid": "The service answered HTTP %d.  (%s)",
+   "translation": "El servicio respondió HTTP %d.  (%s)"
+  },
+  {
+   "i": 71,
+   "msgid": "AI: ",
+   "translation": "IA: "
+  },
+  {
+   "i": 72,
+   "msgid": "Ollama Cloud",
+   "translation": "Ollama Cloud"
+  },
+  {
+   "i": 73,
+   "msgid": "AI: your key",
+   "translation": "IA: tu clave"
+  },
+  {
+   "i": 74,
+   "msgid": "AI: host's key",
+   "translation": "IA: clave del anfitrión"
+  },
+  {
+   "i": 75,
+   "msgid": "AI: offline",
+   "translation": "IA: sin conexión"
+  },
+  {
+   "i": 76,
+   "msgid": "a10 test",
+   "translation": "a10 test"
+  },
+  {
+   "i": 77,
+   "msgid": "%s at tick %d (%.1f s): %s",
+   "translation": "%s at tick %d (%.1f s): %s"
+  },
+  {
+   "i": 78,
+   "msgid": "ALLY PARITY %s: compared %s; %d different%s",
+   "translation": "ALLY PARITY %s: compared %s; %d different%s"
+  },
+  {
+   "i": 79,
+   "msgid": "PASS",
+   "translation": "PASS"
+  },
+  {
+   "i": 80,
+   "msgid": "FAIL",
+   "translation": "FAIL"
+  },
+  {
+   "i": 81,
+   "msgid": "ALPHA TANK-CLASS: ",
+   "translation": "CLASE TANQUE ALPHA: "
+  },
+  {
+   "i": 82,
+   "msgid": "ALPHA TANK-CLASS",
+   "translation": "CLASE TANQUE ALPHA"
+  },
+  {
+   "i": 83,
+   "msgid": "GLOSS",
+   "translation": "BRILLO"
+  },
+  {
+   "i": 84,
+   "msgid": "DEBUG",
+   "translation": "DEPURACIÓN"
+  },
+  {
+   "i": 85,
+   "msgid": "YOUR CURRENT SETTINGS (%s)",
+   "translation": "TU CONFIGURACIÓN ACTUAL (%s)"
+  },
+  {
+   "i": 86,
+   "msgid": "%s'S GPU SETTINGS AT MOST (YOURS: %s)",
+   "translation": "AJUSTES DE GPU DE %s COMO MÁXIMO (LOS TUYOS: %s)"
+  },
+  {
+   "i": 87,
+   "msgid": "THE NEW SETTINGS (VERIFYING)",
+   "translation": "LOS NUEVOS AJUSTES (VERIFICANDO)"
+  },
+  {
+   "i": 88,
+   "msgid": "THE NEW SETTINGS (CHECKING)",
+   "translation": "LOS NUEVOS AJUSTES (COMPROBANDO)"
+  },
+  {
+   "i": 89,
+   "msgid": "this window",
+   "translation": "esta ventana"
+  },
+  {
+   "i": 90,
+   "msgid": "WINDOW MODE %s: the whole screen",
+   "translation": "MODO DE VENTANA %s: toda la pantalla"
+  },
+  {
+   "i": 91,
+   "msgid": "your window, maximized",
+   "translation": "tu ventana, maximizada"
+  },
+  {
+   "i": 92,
+   "msgid": "your window maximized: the most it can be, a smaller window only runs faster",
+   "translation": "tu ventana maximizada: lo máximo posible; una ventana más pequeña solo corre más rápido"
+  },
+  {
+   "i": 93,
+   "msgid": "your window",
+   "translation": "tu ventana"
+  },
+  {
+   "i": 94,
+   "msgid": "Integrated graphics (%s): the test flies %s's GPU settings at most before it checks its pick, so the chip isn't overloaded by the test.%s",
+   "translation": "Gráficos integrados (%s): la prueba vuela como máximo los ajustes de GPU de %s antes de comprobar su elección, para que el chip no se sobrecargue con la prueba.%s"
+  },
+  {
+   "i": 95,
+   "msgid": " Your own settings weren't flown: their BEFORE is predicted.",
+   "translation": " Tus propios ajustes no se volaron: su ANTES es una predicción."
+  },
+  {
+   "i": 96,
+   "msgid": "The game crashed or froze in an earlier test on this graphics card, at %s (pass %d): this one, and the pick, stay at %s's GPU settings or lighter.%s",
+   "translation": "El juego se cerró o se congeló en una prueba anterior con esta tarjeta gráfica, a %s (pasada %d): esta prueba, y la elección, se quedan en los ajustes de GPU de %s o más ligeros.%s"
+  },
+  {
+   "i": 97,
+   "msgid": "PASS 1 flies your current settings (%s).",
+   "translation": "La PASADA 1 vuela tus ajustes actuales (%s)."
+  },
+  {
+   "i": 98,
+   "msgid": "this PC has integrated graphics",
+   "translation": "esta PC tiene gráficos integrados"
+  },
+  {
+   "i": 99,
+   "msgid": "PASS 1 flies %s's GPU settings, lighter than yours (%s): %s.",
+   "translation": "La PASADA 1 vuela los ajustes de GPU de %s, más ligeros que los tuyos (%s): %s."
+  },
+  {
+   "i": 100,
+   "msgid": "LIGHT GPU SETTINGS (MEASURING THE CPU)",
+   "translation": "AJUSTES DE GPU LIGEROS (MIDIENDO LA CPU)"
+  },
+  {
+   "i": 101,
+   "msgid": "HEAVY GPU SETTINGS (MEASURING THE GPU)",
+   "translation": "AJUSTES DE GPU PESADOS (MIDIENDO LA GPU)"
+  },
+  {
+   "i": 102,
+   "msgid": "This PC's CPU could hold %d fps, but its GPU can't draw a clear picture that fast: the target is %d fps%s.",
+   "translation": "La CPU de esta PC podría sostener %d fps, pero su GPU no puede dibujar una imagen clara tan rápido: el objetivo es %d fps%s."
+  },
+  {
+   "i": 103,
+   "msgid": "%.0f ms of each frame was spent waiting, on neither the CPU nor the GPU, so the new pick is lighter on the GPU",
+   "translation": "Se pasaron %.0f ms de cada fotograma esperando, ni en la CPU ni en la GPU, así que la nueva elección es más ligera en la GPU"
+  },
+  {
+   "i": 104,
+   "msgid": "the CPU side ran slower than predicted, so the target is lower",
+   "translation": "el lado de la CPU corrió más lento de lo previsto, así que el objetivo es más bajo"
+  },
+  {
+   "i": 105,
+   "msgid": "CHECKED IN FLIGHT: the first pick (%s) flew at %.0f fps where %.0f was predicted: %s.",
+   "translation": "COMPROBADO EN VUELO: la primera elección (%s) voló a %.0f fps donde se predecían %.0f: %s."
+  },
+  {
+   "i": 106,
+   "msgid": "The settings picked for this PC (%s) ran at %.0f fps in the check. Your own ran at %.0f, so yours stay.",
+   "translation": "Los ajustes elegidos para esta PC (%s) corrieron a %.0f fps en la comprobación. Los tuyos corrieron a %.0f, así que se quedan."
+  },
+  {
+   "i": 107,
+   "msgid": "Something held the game up during the check: %.0f ms of each frame was spent waiting, on neither the CPU nor the GPU. Full video memory, another program or a laptop on battery can do that. Close other programs, plug in, and run the test again.",
+   "translation": "Algo detuvo el juego durante la comprobación: se pasaron %.0f ms de cada fotograma esperando, ni en la CPU ni en la GPU. La memoria de video llena, otro programa o una laptop con batería pueden causar eso. Cierra otros programas, conecta la corriente y vuelve a ejecutar la prueba."
+  },
+  {
+   "i": 108,
+   "msgid": "Measured in a %dx%d window, predicted for %dx%d%s: the GPU's work grows with the pixels, the CPU's with the picture's height (more machines animated in full).",
+   "translation": "Medido en una ventana de %dx%d, previsto para %dx%d%s: el trabajo de la GPU crece con los píxeles, el de la CPU con la altura de la imagen (más máquinas animadas al completo)."
+  },
+  {
+   "i": 109,
+   "msgid": "Measured and predicted at %dx%d%s.",
+   "translation": "Medido y previsto a %dx%d%s."
+  },
+  {
+   "i": 110,
+   "msgid": "CPU side of a frame: %.1f ms (a physics tick %.1f ms, %.1f a frame; the rest %.1f ms a frame) at EFFECTS & ANIMATION %s.",
+   "translation": "Lado de CPU de un fotograma: %.1f ms (un tic de física %.1f ms, %.1f por fotograma; el resto %.1f ms por fotograma) con EFECTOS Y ANIMACIÓN %s."
+  },
+  {
+   "i": 111,
+   "msgid": "Target: a steady %d fps (%s%s).",
+   "translation": "Objetivo: %d fps estables (%s%s)."
+  },
+  {
+   "i": 112,
+   "msgid": "monitor refresh unknown: 60 Hz assumed",
+   "translation": "frecuencia del monitor desconocida: se asumen 60 Hz"
+  },
+  {
+   "i": 113,
+   "msgid": ", your FPS CAP %d",
+   "translation": ", tu LÍMITE DE FPS %d"
+  },
+  {
+   "i": 114,
+   "msgid": "This PC's CPU can't hold 30 fps in the heaviest fight even at the lightest settings: everything set to its lightest.",
+   "translation": "La CPU de esta PC no puede sostener 30 fps en el combate más pesado ni con los ajustes más ligeros: todo configurado en lo más ligero."
+  },
+  {
+   "i": 115,
+   "msgid": "EFFECTS & ANIMATION (CPU) POTATO: even LOW can't hold 30 fps here, so the CPU's visual work is cut furthest (animations further apart, fewer sounds, the HUD redrawn less often; the fight itself is identical).",
+   "translation": "EFECTOS Y ANIMACIÓN (CPU) PAPA: ni BAJO puede sostener 30 fps aquí, así que el trabajo visual de la CPU se recorta al máximo (animaciones más espaciadas, menos sonidos, el HUD redibujado con menos frecuencia; el combate en sí es idéntico)."
+  },
+  {
+   "i": 116,
+   "msgid": "EFFECTS & ANIMATION (CPU) LOW: fewer close-up animations and sounds at once, to keep the frame rate (the fight itself is identical).",
+   "translation": "EFECTOS Y ANIMACIÓN (CPU) BAJO: menos animaciones de primer plano y sonidos a la vez, para mantener la tasa de fotogramas (el combate en sí es idéntico)."
+  },
+  {
+   "i": 117,
+   "msgid": "EFFECTS & ANIMATION (CPU) HIGH: the CPU has room to spare.",
+   "translation": "EFECTOS Y ANIMACIÓN (CPU) ALTO: la CPU tiene margen de sobra."
+  },
+  {
+   "i": 118,
+   "msgid": "TREE DESTRUCTION RANGE (CPU) 300 M: the CPU holds %d fps with it too.",
+   "translation": "ALCANCE DE DESTRUCCIÓN DE ÁRBOLES (CPU) 300 M: la CPU también sostiene %d fps con eso."
+  },
+  {
+   "i": 119,
+   "msgid": "TREE DESTRUCTION RANGE (CPU) 160 M: the CPU can't spare the extra for 300 M.",
+   "translation": "ALCANCE DE DESTRUCCIÓN DE ÁRBOLES (CPU) 160 M: la CPU no puede ceder el extra para 300 M."
+  },
+  {
+   "i": 120,
+   "msgid": "The CPU sets the frame rate here, and MODEL DETAIL, SWARM ZOOM, BUILDING DETAIL, VIEW DISTANCE, VEGETATION and COCKPIT SCREENS cost CPU too: they get %.1f ms of it over their lightest (they take %.1f).",
+   "translation": "Aquí la CPU marca la tasa de fotogramas, y DETALLE DE MODELOS, ZOOM DEL ENJAMBRE, DETALLE DE EDIFICIOS, DISTANCIA DE VISIÓN, VEGETACIÓN y PANTALLAS DE CABINA también cuestan CPU: reciben %.1f ms por encima de su mínimo (toman %.1f)."
+  },
+  {
+   "i": 121,
+   "msgid": "GPU measured %s ms a frame; at %dx%d it may take up to %.1f ms without costing frames -> %s.",
+   "translation": "La GPU midió %s ms por fotograma; a %dx%d puede tomar hasta %.1f ms sin costar fotogramas -> %s."
+  },
+  {
+   "i": 122,
+   "msgid": "%s GPU settings",
+   "translation": "ajustes de GPU: %s"
+  },
+  {
+   "i": 123,
+   "msgid": "the lightest GPU settings (POTATO)",
+   "translation": "los ajustes de GPU más ligeros (PAPA)"
+  },
+  {
+   "i": 124,
+   "msgid": "The GPU couldn't be timed here (read off the frame times instead) -> %s GPU settings.",
+   "translation": "No se pudo cronometrar la GPU aquí (se leyó de los tiempos de fotograma en su lugar) -> ajustes de GPU: %s."
+  },
+  {
+   "i": 125,
+   "msgid": "Spare time spent on: %s.",
+   "translation": "Tiempo sobrante dedicado a: %s."
+  },
+  {
+   "i": 126,
+   "msgid": "CONTACT SHADING",
+   "translation": "SOMBREADO DE CONTACTO"
+  },
+  {
+   "i": 127,
+   "msgid": "SKY QUALITY",
+   "translation": "CALIDAD DEL CIELO"
+  },
+  {
+   "i": 128,
+   "msgid": "%s off: the GPU can't fit %s's picture with %s on, and off costs less of the picture than the next step down.",
+   "translation": "%s desactivado: la GPU no puede con la imagen de %s si %s está activado, y desactivado cuesta menos imagen que el siguiente nivel inferior."
+  },
+  {
+   "i": 129,
+   "msgid": "SKY / WEATHER FX left as it is (part of your LOOK ORIGINAL).",
+   "translation": "EFECTOS DE CIELO / CLIMA se deja como está (parte de tu LOOK ORIGINAL)."
+  },
+  {
+   "i": 130,
+   "msgid": "RENDER THREAD SEPARATE: on one thread the CPU side can't reach %d fps; the renderer on its own thread takes the drawing work off it. Applies the next time the game starts.",
+   "translation": "HILO DE RENDERIZADO SEPARADO: en un solo hilo el lado de la CPU no alcanza los %d fps; el renderizador en su propio hilo le quita el trabajo de dibujo. Se aplica la próxima vez que se inicie el juego."
+  },
+  {
+   "i": 131,
+   "msgid": "Left alone: LOOK and every style, VSYNC / FPS CAP / WINDOW / FOV, SHADOWS%s.",
+   "translation": "Sin tocar: LOOK y todos los estilos, VSYNC / FPS CAP / WINDOW / FOV, SOMBRAS%s."
+  },
+  {
+   "i": 132,
+   "msgid": ", CROWD DENSITY",
+   "translation": ", DENSIDAD DE MULTITUD"
+  },
+  {
+   "i": 133,
+   "msgid": "POTATO all round: CROWD DENSITY %s too (fewer figures drawn for the same refugees).",
+   "translation": "POTATO en todo: DENSIDAD DE MULTITUD %s también (se dibujan menos figuras para los mismos refugiados)."
+  },
+  {
+   "i": 134,
+   "msgid": "// AUTO-CONFIGURE GRAPHICS",
+   "translation": "// CONFIGURACIÓN AUTOMÁTICA DE GRÁFICOS"
+  },
+  {
+   "i": 135,
+   "msgid": "A short test flight, about 3 minutes: your machine flies itself through the heaviest fight in the game (the FPS benchmark's fly-through) while you watch. Then it picks the graphics settings for this PC: the best picture that keeps a steady frame rate.",
+   "translation": "Un vuelo de prueba corto, de unos 3 minutos: tu máquina vuela sola por el combate más pesado del juego (el recorrido del benchmark de FPS) mientras miras. Después elige la configuración de gráficos para esta PC: la mejor imagen que mantenga una tasa de fotogramas estable."
+  },
+  {
+   "i": 136,
+   "msgid": "%s PASS 2 flies a probe: lighter or heavier GPU settings, to tell what your CPU and your graphics card each cost. PASS 3 flies the settings it picked, to check them: if they run slower than predicted, it picks lighter ones. All run uncapped.",
+   "translation": "%s La PASADA 2 vuela una sonda: ajustes de GPU más livianos o más pesados, para determinar cuánto cuesta tu CPU y cuánto tu tarjeta gráfica. La PASADA 3 vuela los ajustes que eligió, para comprobarlos: si corren más lento de lo previsto, elige unos más livianos. Todas corren sin límite."
+  },
+  {
+   "i": 137,
+   "msgid": "It only touches quality settings: resolution, anti-aliasing, detail and range, sky effects, EFFECTS & ANIMATION (CPU), gore and particles. Never your LOOK or styles, VSYNC, FPS CAP, WINDOW or FOV. Nothing is saved until you press APPLY on the results. Esc during a pass cancels.",
+   "translation": "Solo toca ajustes de calidad: resolución, antialiasing, detalle y distancia, efectos de cielo, EFECTOS Y ANIMACIÓN (CPU), gore y partículas. Nunca tu LOOK ni los estilos, VSYNC, FPS CAP, WINDOW ni FOV. No se guarda nada hasta que presiones APLICAR en los resultados. Esc durante una pasada cancela."
+  },
+  {
+   "i": 138,
+   "msgid": "START TEST FLIGHT",
+   "translation": "INICIAR VUELO DE PRUEBA"
+  },
+  {
+   "i": 139,
+   "msgid": "CANCEL",
+   "translation": "CANCELAR"
+  },
+  {
+   "i": 140,
+   "msgid": "// AUTO-CONFIGURE GRAPHICS: RESULTS",
+   "translation": "// CONFIGURACIÓN AUTOMÁTICA DE GRÁFICOS: RESULTADOS"
+  },
+  {
+   "i": 141,
+   "msgid": "KEEP YOUR CURRENT SETTINGS: they ran faster than the ones picked",
+   "translation": "MANTENER TUS AJUSTES ACTUALES: corrieron más rápido que los elegidos"
+  },
+  {
+   "i": 142,
+   "msgid": "TARGET  a steady %d fps",
+   "translation": "OBJETIVO  %d fps estables"
+  },
+  {
+   "i": 143,
+   "msgid": "TARGET  as smooth as this PC goes (it can't hold 30 fps in the heaviest fight)",
+   "translation": "OBJETIVO  la mayor fluidez que da esta PC (no puede sostener 30 fps en el combate más pesado)"
+  },
+  {
+   "i": 144,
+   "msgid": "FPS AVERAGE",
+   "translation": "PROMEDIO DE FPS"
+  },
+  {
+   "i": 145,
+   "msgid": "1% LOW",
+   "translation": "1% BAJO"
+  },
+  {
+   "i": 146,
+   "msgid": "BEFORE  your settings (%s), %s",
+   "translation": "ANTES  tus ajustes (%s), %s"
+  },
+  {
+   "i": 147,
+   "msgid": "PICKED (%s)  measured: slower than yours",
+   "translation": "ELEGIDOS (%s)  medido: más lento que los tuyos"
+  },
+  {
+   "i": 148,
+   "msgid": "FIRST PICK (%s)  measured: slower than predicted, so lighter settings below",
+   "translation": "PRIMERA ELECCIÓN (%s)  medido: más lento de lo previsto, así que abajo hay ajustes más livianos"
+  },
+  {
+   "i": 149,
+   "msgid": "AFTER  predicted",
+   "translation": "DESPUÉS  previsto"
+  },
+  {
+   "i": 150,
+   "msgid": "AFTER  measured",
+   "translation": "DESPUÉS  medido"
+  },
+  {
+   "i": 151,
+   "msgid": "The heaviest fight in the game, uncapped. With VSYNC on you see at most your monitor's %s.",
+   "translation": "El combate más pesado del juego, sin límite. Con VSYNC activado ves como máximo los %s de tu monitor."
+  },
+  {
+   "i": 152,
+   "msgid": "%d Hz",
+   "translation": "%d Hz"
+  },
+  {
+   "i": 153,
+   "msgid": "refresh rate",
+   "translation": "tasa de refresco"
+  },
+  {
+   "i": 154,
+   "msgid": "MEASURED  %dx%d   PREDICTED FOR  %dx%d",
+   "translation": "MEDIDO  %dx%d   PREVISTO PARA  %dx%d"
+  },
+  {
+   "i": 155,
+   "msgid": "MEASURED AND PREDICTED AT  %dx%d",
+   "translation": "MEDIDO Y PREVISTO A  %dx%d"
+  },
+  {
+   "i": 156,
+   "msgid": "RESOLUTION  ",
+   "translation": "RESOLUCIÓN  "
+  },
+  {
+   "i": 157,
+   "msgid": "CHANGES  (%d)",
+   "translation": "CAMBIOS  (%d)"
+  },
+  {
+   "i": 158,
+   "msgid": "NO CHANGES",
+   "translation": "SIN CAMBIOS"
+  },
+  {
+   "i": 159,
+   "msgid": "NO CHANGES: your settings already fit this PC",
+   "translation": "SIN CAMBIOS: tus ajustes ya van bien para esta PC"
+  },
+  {
+   "i": 160,
+   "msgid": "RUN THE TEST AGAIN",
+   "translation": "REPETIR LA PRUEBA"
+  },
+  {
+   "i": 161,
+   "msgid": "APPLY",
+   "translation": "APLICAR"
+  },
+  {
+   "i": 162,
+   "msgid": "RUN AGAIN TO VERIFY",
+   "translation": "REPETIR PARA VERIFICAR"
+  },
+  {
+   "i": 163,
+   "msgid": "One more pass (under a minute) at the new settings, to measure the AFTER. Still nothing saved.",
+   "translation": "Una pasada más (menos de un minuto) con los nuevos ajustes, para medir el DESPUÉS. Sigue sin guardarse nada."
+  },
+  {
+   "i": 164,
+   "msgid": "KEEP MY CURRENT SETTINGS",
+   "translation": "MANTENER MIS AJUSTES ACTUALES"
+  },
+  {
+   "i": 165,
+   "msgid": "CUSTOM",
+   "translation": "PERSONALIZADO"
+  },
+  {
+   "i": 166,
+   "msgid": "OPERATION: ",
+   "translation": "OPERACIÓN: "
+  },
+  {
+   "i": 167,
+   "msgid": "%s Ribbon",
+   "translation": "Cinta %s"
+  },
+  {
+   "i": 168,
+   "msgid": ", %d sorties",
+   "translation": ", %d salidas"
+  },
+  {
+   "i": 169,
+   "msgid": "Took part in %s.",
+   "translation": "Participó en %s."
+  },
+  {
+   "i": 170,
+   "msgid": "Took part in %d sorties of %s.",
+   "translation": "Participó en %d salidas de %s."
+  },
+  {
+   "i": 171,
+   "msgid": "2ND LT.",
+   "translation": "SUBTTE."
+  },
+  {
+   "i": 172,
+   "msgid": "KAGARI",
+   "translation": "KAGARI"
+  },
+  {
+   "i": 173,
+   "msgid": "TSUKIKAGE",
+   "translation": "TSUKIKAGE"
+  },
+  {
+   "i": 174,
+   "msgid": "HAYABUSA",
+   "translation": "HAYABUSA"
+  },
+  {
+   "i": 175,
+   "msgid": "%d kills",
+   "translation": "%d derribos"
+  },
+  {
+   "i": 176,
+   "msgid": "%d Laser-class",
+   "translation": "%d Clase Láser"
+  },
+  {
+   "i": 177,
+   "msgid": "%d Destroyer-class",
+   "translation": "%d Clase Destructor"
+  },
+  {
+   "i": 178,
+   "msgid": "AWARDED: %s  (%s)  -  the captain will present it in the hangar corridor",
+   "translation": "OTORGADA: %s  (%s)  -  la capitana lo entregará en el pasillo del hangar"
+  },
+  {
+   "i": 179,
+   "msgid": "RIBBONS:  ",
+   "translation": "CINTAS:  "
+  },
+  {
+   "i": 180,
+   "msgid": "BADGES:  ",
+   "translation": "INSIGNIAS:  "
+  },
+  {
+   "i": 181,
+   "msgid": "(see them on the uniform display in your quarters)",
+   "translation": "(míralos en el expositor del uniforme en tu habitación)"
+  },
+  {
+   "i": 182,
+   "msgid": "AOI SAEKI",
+   "translation": "AOI SAEKI"
+  },
+  {
+   "i": 183,
+   "msgid": "REAPER",
+   "translation": "REAPER"
+  },
+  {
+   "i": 184,
+   "msgid": "Second Lieutenant",
+   "translation": "Subteniente"
+  },
+  {
+   "i": 185,
+   "msgid": "First Lieutenant",
+   "translation": "Teniente"
+  },
+  {
+   "i": 186,
+   "msgid": "CAPT. KURENAI",
+   "translation": "CAP. KURENAI"
+  },
+  {
+   "i": 187,
+   "msgid": "UNIT CITATION",
+   "translation": "MENCIÓN DE UNIDAD"
+  },
+  {
+   "i": 188,
+   "msgid": "COMMENDATION",
+   "translation": "MENCIÓN HONORÍFICA"
+  },
+  {
+   "i": 189,
+   "msgid": "Space: skip",
+   "translation": "Space: saltar"
+  },
+  {
+   "i": 190,
+   "msgid": "DRESS UNIFORM  /  礼装   -   %s",
+   "translation": "UNIFORME DE GALA  /  礼装   -   %s"
+  },
+  {
+   "i": 191,
+   "msgid": "Nothing on it yet. Ribbons, badges and commendations are earned on sorties and shown here.",
+   "translation": "Todavía no hay nada. Las cintas, insignias y menciones se ganan en las salidas y se muestran aquí."
+  },
+  {
+   "i": 192,
+   "msgid": "COMMENDATIONS  /  賞詞",
+   "translation": "MENCIONES HONORÍFICAS  /  賞詞"
+  },
+  {
+   "i": 193,
+   "msgid": "RIBBONS  /  記章",
+   "translation": "CINTAS  /  記章"
+  },
+  {
+   "i": 194,
+   "msgid": "BADGES  /  徽章",
+   "translation": "INSIGNIAS  /  徽章"
+  },
+  {
+   "i": 195,
+   "msgid": "CLOSE  (Esc)",
+   "translation": "CERRAR  (Esc)"
+  },
+  {
+   "i": 196,
+   "msgid": "NEVER DIED",
+   "translation": "NUNCA MURIÓ"
+  },
+  {
+   "i": 197,
+   "msgid": "GIDS: %d EPISODE%s",
+   "translation": "GIDS: %d EPISODIO%s"
+  },
+  {
+   "i": 198,
+   "msgid": "Remembers dying: %s, %s",
+   "translation": "Recuerda haber muerto: %s, %s"
+  },
+  {
+   "i": 199,
+   "msgid": "Killed in action",
+   "translation": "Baja en combate"
+  },
+  {
+   "i": 200,
+   "msgid": "%s, %s (sortie %d)",
+   "translation": "%s, %s (salida %d)"
+  },
+  {
+   "i": 201,
+   "msgid": "Awarded: ;  ",
+   "translation": "Otorgada: ;  "
+  },
+  {
+   "i": 202,
+   "msgid": "DATALINK  BEACH FEED",
+   "translation": "ENLACE DE DATOS  SEÑAL DE PLAYA"
+  },
+  {
+   "i": 203,
+   "msgid": "LIVE",
+   "translation": "EN VIVO"
+  },
+  {
+   "i": 204,
+   "msgid": "EDIT MODE  -  click a piece to move it, R turn, Del store, click a frame to change its poster, Tab done",
+   "translation": "MODO EDICIÓN  -  haz clic en una pieza para moverla, R girar, Del guardar, haz clic en un marco para cambiar su póster, Tab terminar"
+  },
+  {
+   "i": 205,
+   "msgid": "MY QUARTERS  -  WASD walk, Shift run, F sit, Tab edit the room, N light: ",
+   "translation": "MI HABITACIÓN  -  WASD caminar, Shift correr, F sentarse, Tab editar la habitación, N luz: "
+  },
+  {
+   "i": 206,
+   "msgid": ", Esc quit",
+   "translation": ", Esc para salir"
+  },
+  {
+   "i": 207,
+   "msgid": "\n[E] the computer: TSF-NET",
+   "translation": "\n[E] la computadora: TSF-NET"
+  },
+  {
+   "i": 208,
+   "msgid": "\n[E] the wardrobe",
+   "translation": "\n[E] el ropero"
+  },
+  {
+   "i": 209,
+   "msgid": "\n[E] your BETA-BASH cards",
+   "translation": "\n[E] tus cartas de BETA-BASH"
+  },
+  {
+   "i": 210,
+   "msgid": "\n[F] get up",
+   "translation": "\n[F] levántate"
+  },
+  {
+   "i": 211,
+   "msgid": "    [L] lie down",
+   "translation": "    [L] acuéstate"
+  },
+  {
+   "i": 212,
+   "msgid": "    [E] the computer",
+   "translation": "    [E] la computadora"
+  },
+  {
+   "i": 213,
+   "msgid": "\n[F] sit ",
+   "translation": "\n[F] siéntate "
+  },
+  {
+   "i": 214,
+   "msgid": "[L] lie on the bed",
+   "translation": "[L] acuéstate en la cama"
+  },
+  {
+   "i": 215,
+   "msgid": "\nCOMMISSARY CREDITS  %d",
+   "translation": "\nCRÉDITOS DE COMISARÍA  %d"
+  },
+  {
+   "i": 216,
+   "msgid": "It won't go there.",
+   "translation": "Ahí no se puede poner."
+  },
+  {
+   "i": 217,
+   "msgid": "STORAGE:",
+   "translation": "ALMACENAMIENTO:"
+  },
+  {
+   "i": 218,
+   "msgid": "  (empty - buy more at the COMMISSARY on your computer)",
+   "translation": "  (vacío - compra más en la COMISARÍA en tu computadora)"
+  },
+  {
+   "i": 219,
+   "msgid": "(empty frame)",
+   "translation": "(marco vacío)"
+  },
+  {
+   "i": 220,
+   "msgid": "Your BETA-BASH collection: the box opens the card collection in the game.",
+   "translation": "Tu colección de BETA-BASH: la caja abre la colección de cartas en el juego."
+  },
+  {
+   "i": 221,
+   "msgid": "Changed into: ",
+   "translation": "Te pusiste: "
+  },
+  {
+   "i": 222,
+   "msgid": "POSTERS",
+   "translation": "PÓSTERS"
+  },
+  {
+   "i": 223,
+   "msgid": "FURNITURE",
+   "translation": "MUEBLES"
+  },
+  {
+   "i": 224,
+   "msgid": "RUGS",
+   "translation": "ALFOMBRAS"
+  },
+  {
+   "i": 225,
+   "msgid": "Bought: %s. %s",
+   "translation": "Comprado: %s. %s"
+  },
+  {
+   "i": 226,
+   "msgid": "Hang it in EDIT MODE (Tab).",
+   "translation": "Cuélgalo en MODO DE EDICIÓN (Tab)."
+  },
+  {
+   "i": 227,
+   "msgid": "It's in storage: place it in EDIT MODE (Tab).",
+   "translation": "Está en almacenamiento: colócalo en MODO DE EDICIÓN (Tab)."
+  },
+  {
+   "i": 228,
+   "msgid": "%s waits.",
+   "translation": "%s espera."
+  },
+  {
+   "i": 229,
+   "msgid": "OVERTIME! The PEEPMASTER is out of COFEFE: every hit +%d.",
+   "translation": "¡TIEMPO EXTRA! La PEEPMASTER se quedó sin COFEFE: cada golpe +%d."
+  },
+  {
+   "i": 230,
+   "msgid": "CHARGED",
+   "translation": "CARGADO"
+  },
+  {
+   "i": 231,
+   "msgid": "LATCHED",
+   "translation": "TRABADO"
+  },
+  {
+   "i": 232,
+   "msgid": "DODGE",
+   "translation": "ESQUIVA"
+  },
+  {
+   "i": 233,
+   "msgid": "GUARD %d",
+   "translation": "GUARDIA %d"
+  },
+  {
+   "i": 234,
+   "msgid": "-%d NEXT",
+   "translation": "-%d PRÓXIMO"
+  },
+  {
+   "i": 235,
+   "msgid": "BLIND",
+   "translation": "CIEGO"
+  },
+  {
+   "i": 236,
+   "msgid": "BURN",
+   "translation": "QUEMADURA"
+  },
+  {
+   "i": 237,
+   "msgid": "STUN",
+   "translation": "ATURDIDO"
+  },
+  {
+   "i": 238,
+   "msgid": "too puffed to dodge",
+   "translation": "sin aliento para esquivar"
+  },
+  {
+   "i": 239,
+   "msgid": "guard %d",
+   "translation": "guardia %d"
+  },
+  {
+   "i": 240,
+   "msgid": "Snatched a +%d boost!",
+   "translation": "¡Arrebataste un impulso de +%d!"
+  },
+  {
+   "i": 241,
+   "msgid": "%s goes off. K, K.",
+   "translation": "%s se dispara. K, K."
+  },
+  {
+   "i": 242,
+   "msgid": "-%d next attack",
+   "translation": "-%d al siguiente ataque"
+  },
+  {
+   "i": 243,
+   "msgid": "latched: can't swap",
+   "translation": "trabado: no se puede cambiar"
+  },
+  {
+   "i": 244,
+   "msgid": "Lights out! Most HP left on the table wins.",
+   "translation": "¡Se apagan las luces! Gana quien tenga más HP en la mesa."
+  },
+  {
+   "i": 245,
+   "msgid": "%s folds.",
+   "translation": "%s se retira."
+  },
+  {
+   "i": 246,
+   "msgid": "%d HP",
+   "translation": "%d HP"
+  },
+  {
+   "i": 247,
+   "msgid": "LOCKED",
+   "translation": "BLOQUEADO"
+  },
+  {
+   "i": 248,
+   "msgid": "LOCKED  /  a grade %s sortie reward",
+   "translation": "BLOQUEADO  /  recompensa de salida con calificación %s"
+  },
+  {
+   "i": 249,
+   "msgid": "FOLD",
+   "translation": "RETIRARSE"
+  },
+  {
+   "i": 250,
+   "msgid": "%s %s %s out, %s in.",
+   "translation": "%s %s %s fuera, %s dentro."
+  },
+  {
+   "i": 251,
+   "msgid": "is shoved:",
+   "translation": "recibe un empujón:"
+  },
+  {
+   "i": 252,
+   "msgid": "%s's %s is knocked out!",
+   "translation": "%s: ¡su %s queda fuera de combate!"
+  },
+  {
+   "i": 253,
+   "msgid": "KNOCKED OUT!",
+   "translation": "¡FUERA DE COMBATE!"
+  },
+  {
+   "i": 254,
+   "msgid": "%s sends out %s.",
+   "translation": "%s envía a %s."
+  },
+  {
+   "i": 255,
+   "msgid": "BOOST +%d",
+   "translation": "IMPULSO +%d"
+  },
+  {
+   "i": 256,
+   "msgid": "%s's %s burns.",
+   "translation": "%s: su %s se quema."
+  },
+  {
+   "i": 257,
+   "msgid": "%s's %s is stunned and loses the turn!",
+   "translation": "%s: ¡su %s sufre aturdimiento y pierde el turno!"
+  },
+  {
+   "i": 258,
+   "msgid": "STUNNED!",
+   "translation": "¡ATURDIDO!"
+  },
+  {
+   "i": 259,
+   "msgid": "%s WINS!",
+   "translation": "¡%s GANA!"
+  },
+  {
+   "i": 260,
+   "msgid": "%s wins the match.",
+   "translation": "%s gana la partida."
+  },
+  {
+   "i": 261,
+   "msgid": "MISS",
+   "translation": "FALLO"
+  },
+  {
+   "i": 262,
+   "msgid": "DODGED",
+   "translation": "ESQUIVADO"
+  },
+  {
+   "i": 263,
+   "msgid": "WEAK SPOT! x2",
+   "translation": "¡PUNTO DÉBIL! x2"
+  },
+  {
+   "i": 264,
+   "msgid": "GUARDED",
+   "translation": "PROTEGIDO"
+  },
+  {
+   "i": 265,
+   "msgid": "%d  SWAP: %s",
+   "translation": "%d  CAMBIO: %s"
+  },
+  {
+   "i": 266,
+   "msgid": "Swap your active with this bench monster (uses your turn).",
+   "translation": "Cambia tu activo por este monstruo de reserva (consume tu turno)."
+  },
+  {
+   "i": 267,
+   "msgid": "YOU WIN!  Esc / FOLD to leave the table",
+   "translation": "¡GANASTE!  Esc / RETIRARSE para salir de la mesa"
+  },
+  {
+   "i": 268,
+   "msgid": "YOU LOSE.  Esc / FOLD to leave the table",
+   "translation": "PERDISTE.  Esc / RETIRARSE para salir de la mesa"
+  },
+  {
+   "i": 269,
+   "msgid": "MATCH OVER",
+   "translation": "FIN DE LA PARTIDA"
+  },
+  {
+   "i": 270,
+   "msgid": "YOUR TURN:  1 / 2 attack    3 / 4 swap",
+   "translation": "TU TURNO:  1 / 2 atacar    3 / 4 cambiar"
+  },
+  {
+   "i": 271,
+   "msgid": "BETA-BASH  /  ベータバッシュ",
+   "translation": "BETA-BASH  /  ベータバッシュ"
+  },
+  {
+   "i": 272,
+   "msgid": "deck %d",
+   "translation": "mazo %d"
+  },
+  {
+   "i": 273,
+   "msgid": "%d / %d HP   %s   weak: %s",
+   "translation": "%d / %d HP   %s   débil: %s"
+  },
+  {
+   "i": 279,
+   "msgid": "RECRUITMENT  /  補充",
+   "translation": "RECLUTAMIENTO  /  補充"
+  },
+  {
+   "i": 280,
+   "msgid": "FLIGHT 2  /  第2小隊",
+   "translation": "ESCUADRILLA 2  /  第2小隊"
+  },
+  {
+   "i": 281,
+   "msgid": "THE WING: %d OF %d AI PILOTS   FLIGHT 1: %d / %d  +  YOU   FLIGHT 2 (%s): %d / %d   VACANCIES: %d",
+   "translation": "EL ALA: %d DE %d PILOTOS IA   ESCUADRILLA 1: %d / %d  +  TÚ   ESCUADRILLA 2 (%s): %d / %d   VACANTES: %d"
+  },
+  {
+   "i": 282,
+   "msgid": "Captain Kurenai's wing: two flights of four, you the fourth of flight 1. Command keeps at least %d generated pilots on the roster and assigns a flight lead when nobody is fit to lead; every other vacancy is yours to fill from the candidates below. The list changes after every sortie: the ones you pass over are posted to other units.",
+   "translation": "El ala de la Capitana Kurenai: dos escuadrillas de cuatro, y tú ocupas el cuarto puesto de la escuadrilla 1. El mando mantiene al menos %d pilotos generados en la plantilla y asigna un líder de escuadrilla cuando nadie está en condiciones de liderar; el resto de las vacantes las cubres tú con los candidatos de abajo. La lista cambia después de cada salida: los que descartas son destinados a otras unidades."
+  },
+  {
+   "i": 283,
+   "msgid": "ASSIGNED BY COMMAND",
+   "translation": "ASIGNADO POR EL MANDO"
+  },
+  {
+   "i": 284,
+   "msgid": "ASSIGNED BY COMMAND: FLIGHT LEAD",
+   "translation": "ASIGNADO POR EL MANDO: LÍDER DE ESCUADRILLA"
+  },
+  {
+   "i": 285,
+   "msgid": "A replacement: the wing fell below its floor.",
+   "translation": "Un reemplazo: el ala cayó por debajo de su mínimo."
+  },
+  {
+   "i": 286,
+   "msgid": "CANDIDATES",
+   "translation": "CANDIDATOS"
+  },
+  {
+   "i": 287,
+   "msgid": "No candidates listed: the wing is at full strength.",
+   "translation": "No hay candidatos en la lista: el ala tiene su dotación completa."
+  },
+  {
+   "i": 288,
+   "msgid": "No candidates yet: the list is drawn when the host opens this board.",
+   "translation": "Aún no hay candidatos: la lista se sortea cuando el anfitrión abre este tablero."
+  },
+  {
+   "i": 289,
+   "msgid": "THE HOST RECRUITS",
+   "translation": "EL ANFITRIÓN RECLUTA"
+  },
+  {
+   "i": 290,
+   "msgid": "   (TRANSFER)",
+   "translation": "   (TRANSFERENCIA)"
+  },
+  {
+   "i": 291,
+   "msgid": "%s   %s   %s   AGE %d   FROM %s%s",
+   "translation": "%s   %s   %s   EDAD %d   DE %s%s"
+  },
+  {
+   "i": 292,
+   "msgid": "   %d SORTIES  %d KILLS",
+   "translation": "   %d SALIDAS  %d DERRIBOS"
+  },
+  {
+   "i": 293,
+   "msgid": "RECRUIT",
+   "translation": "RECLUTAR"
+  },
+  {
+   "i": 294,
+   "msgid": "NO VACANCY",
+   "translation": "SIN VACANTES"
+  },
+  {
+   "i": 295,
+   "msgid": "RECRUIT  (%s)",
+   "translation": "RECLUTAR  (%s)"
+  },
+  {
+   "i": 296,
+   "msgid": "VOICE SAMPLE",
+   "translation": "MUESTRA DE VOZ"
+  },
+  {
+   "i": 297,
+   "msgid": "THE ROSTER",
+   "translation": "LA PLANTILLA"
+  },
+  {
+   "i": 298,
+   "msgid": " (NEW)",
+   "translation": " (NUEVO)"
+  },
+  {
+   "i": 299,
+   "msgid": "FLIGHT 1 (YOURS)",
+   "translation": "ESCUADRILLA 1 (LA TUYA)"
+  },
+  {
+   "i": 300,
+   "msgid": "FLIGHT 2 (%s)",
+   "translation": "ESCUADRILLA 2 (%s)"
+  },
+  {
+   "i": 301,
+   "msgid": "Asked the host to recruit them.",
+   "translation": "Le pediste al anfitrión que los reclutara."
+  },
+  {
+   "i": 302,
+   "msgid": "FLIGHT 2: %s  /  第2小隊",
+   "translation": "ESCUADRILLA 2: %s  /  第2小隊"
+  },
+  {
+   "i": 303,
+   "msgid": "The other flight of Captain Kurenai's wing. It flies its own sorties when it's its turn: after yours, never on top of each other.",
+   "translation": "La otra escuadrilla del ala de la Capitana Kurenai. Vuela sus propias salidas cuando le toca: después de las tuyas, nunca superpuestas."
+  },
+  {
+   "i": 304,
+   "msgid": "  LEAD",
+   "translation": "  LÍDER"
+  },
+  {
+   "i": 305,
+   "msgid": "Nobody: RECRUITMENT has candidates.",
+   "translation": "Nadie: RECLUTAMIENTO tiene candidatos."
+  },
+  {
+   "i": 306,
+   "msgid": "SEND THEM",
+   "translation": "ENVIARLOS"
+  },
+  {
+   "i": 307,
+   "msgid": "NOT THIS TIME",
+   "translation": "AHORA NO"
+  },
+  {
+   "i": 308,
+   "msgid": "SEND THEM NOW",
+   "translation": "ENVIARLOS AHORA"
+  },
+  {
+   "i": 309,
+   "msgid": "DEBRIEFS",
+   "translation": "DEBRIEFINGS"
+  },
+  {
+   "i": 310,
+   "msgid": "%s hasn't flown a sortie of its own yet.",
+   "translation": "%s todavía no ha volado ninguna salida por su cuenta."
+  },
+  {
+   "i": 312,
+   "msgid": "everyone came home",
+   "translation": "todos volvieron a casa"
+  },
+  {
+   "i": 313,
+   "msgid": "   %d KILLS",
+   "translation": "   %d DERRIBOS"
+  },
+  {
+   "i": 314,
+   "msgid": "SCHEDULE",
+   "translation": "HORARIO"
+  },
+  {
+   "i": 315,
+   "msgid": "FLIGHT 2 SORTIES   ",
+   "translation": "SALIDAS DE LA ESCUADRILLA 2   "
+  },
+  {
+   "i": 316,
+   "msgid": "     ASK ME FIRST   ",
+   "translation": "     PREGÚNTAME PRIMERO   "
+  },
+  {
+   "i": 317,
+   "msgid": "OFF",
+   "translation": "DESACTIVADO"
+  },
+  {
+   "i": 318,
+   "msgid": "OFF: flight 2 stays at base.",
+   "translation": "DESACTIVADO: la escuadrilla 2 se queda en la base."
+  },
+  {
+   "i": 319,
+   "msgid": "Their turn comes after every %s; due %d min after you're back, at least %d min after their last landing; out %d-%d min.",
+   "translation": "Su turno llega después de cada %s; toca %d min después de que vuelvas, como mínimo %d min después de su último aterrizaje; fuera %d-%d min."
+  },
+  {
+   "i": 320,
+   "msgid": "sortie of yours",
+   "translation": "salida tuya"
+  },
+  {
+   "i": 321,
+   "msgid": "%d sorties of yours",
+   "translation": "%d salidas tuyas"
+  },
+  {
+   "i": 322,
+   "msgid": "  (the host's setting)",
+   "translation": "  (ajuste del anfitrión)"
+  },
+  {
+   "i": 323,
+   "msgid": "STATUS: AT BASE.   ",
+   "translation": "ESTADO: EN LA BASE.   "
+  },
+  {
+   "i": 324,
+   "msgid": "Stood down until the flight is back to strength: RECRUITMENT has candidates.",
+   "translation": "De baja hasta que la escuadrilla recupere efectivos: RECLUTAMIENTO tiene candidatos."
+  },
+  {
+   "i": 325,
+   "msgid": "ON SORTIE:  %s   [%s TIER]   MAP: %s",
+   "translation": "EN SALIDA:  %s   [NIVEL %s]   MAPA: %s"
+  },
+  {
+   "i": 326,
+   "msgid": "FLYING: %s",
+   "translation": "VOLANDO: %s"
+  },
+  {
+   "i": 327,
+   "msgid": "LAUNCHED %d MIN AGO   ETA %s",
+   "translation": "DESPEGÓ HACE %d MIN   LLEGADA %s"
+  },
+  {
+   "i": 328,
+   "msgid": "%d MIN",
+   "translation": "%d MIN"
+  },
+  {
+   "i": 329,
+   "msgid": "NOW",
+   "translation": "AHORA"
+  },
+  {
+   "i": 330,
+   "msgid": "STATUS:  ",
+   "translation": "ESTADO:  "
+  },
+  {
+   "i": 331,
+   "msgid": "RADIO LOG",
+   "translation": "REGISTRO DE RADIO"
+  },
+  {
+   "i": 332,
+   "msgid": "FLEET BOMBARDMENT  camera: %s%s   %s   t %.1f   salvos %d  landed %d  shot down %d  BETA %d\n0 director  1 fleet  2 broadside  3 barrels  4 overhead  5 shore  6 lasers  7 carrier  8 orbit   R restart  T time of day  Esc menu",
+   "translation": "BOMBARDEO DE FLOTA  cámara: %s%s   %s   t %.1f   salvas %d  impactos %d  derribados %d  BETA %d\n0 director  1 flota  2 andanada  3 cañones  4 cenital  5 costa  6 láseres  7 portaaviones  8 órbita   R reiniciar  T hora del día  Esc menú"
+  },
+  {
+   "i": 333,
+   "msgid": "CARPET BOMBING",
+   "translation": "BOMBARDEO EN ALFOMBRA"
+  },
+  {
+   "i": 334,
+   "msgid": "ZERO",
+   "translation": "CERO"
+  },
+  {
+   "i": 335,
+   "msgid": ", +%.0f dB",
+   "translation": ", +%.0f dB"
+  },
+  {
+   "i": 336,
+   "msgid": "MUTED",
+   "translation": "SILENCIADO"
+  },
+  {
+   "i": 337,
+   "msgid": "VISUAL first bite (%s, jaw snaps)",
+   "translation": "VISUAL primera mordida (%s, chasquido de mandíbula)"
+  },
+  {
+   "i": 338,
+   "msgid": "VISUAL eaten: the figure gone, %s",
+   "translation": "VISUAL engullido: la figura ya no está, %s"
+  },
+  {
+   "i": 339,
+   "msgid": "black (HatchCam)",
+   "translation": "negro (HatchCam)"
+  },
+  {
+   "i": 340,
+   "msgid": "DATALINK - %s",
+   "translation": "ENLACE DE DATOS - %s"
+  },
+  {
+   "i": 341,
+   "msgid": "REC",
+   "translation": "REC"
+  },
+  {
+   "i": 344,
+   "msgid": "HATCH BREACHED",
+   "translation": "ESCOTILLA VIOLADA"
+  },
+  {
+   "i": 345,
+   "msgid": "PILOT EXTRACTED BY BETA",
+   "translation": "PILOTO EXTRAÍDO POR BETA"
+  },
+  {
+   "i": 346,
+   "msgid": "FLIGHT LEAD",
+   "translation": "LÍDER DE ESCUADRILLA"
+  },
+  {
+   "i": 347,
+   "msgid": "TACTICAL BRIEFING  作戦説明",
+   "translation": "BRIEFING TÁCTICO  作戦説明"
+  },
+  {
+   "i": 348,
+   "msgid": "SIMULATOR  演習",
+   "translation": "SIMULADOR  演習"
+  },
+  {
+   "i": 349,
+   "msgid": "STEP %02d/%02d",
+   "translation": "PASO %02d/%02d"
+  },
+  {
+   "i": 350,
+   "msgid": "MISSION PARAMETERS  作戦諸元",
+   "translation": "PARÁMETROS DE LA MISIÓN  作戦諸元"
+  },
+  {
+   "i": 351,
+   "msgid": "SORTIE PHASES  作戦段階",
+   "translation": "FASES DE SALIDA  作戦段階"
+  },
+  {
+   "i": 352,
+   "msgid": "OVERVIEW",
+   "translation": "RESUMEN"
+  },
+  {
+   "i": 353,
+   "msgid": "PHASE  ",
+   "translation": "FASE  "
+  },
+  {
+   "i": 355,
+   "msgid": "WING: %s",
+   "translation": "ALA: %s"
+  },
+  {
+   "i": 356,
+   "msgid": "%d KM",
+   "translation": "%d KM"
+  },
+  {
+   "i": 357,
+   "msgid": "%s  %+.1fE %+.1fN  %.1f KM",
+   "translation": "%s  %+.1fE %+.1fN  %.1f KM"
+  },
+  {
+   "i": 358,
+   "msgid": "CORRIDOR SECTOR",
+   "translation": "SECTOR DEL CORREDOR"
+  },
+  {
+   "i": 359,
+   "msgid": "DATALINK ............ OK",
+   "translation": "ENLACE DE DATOS ............ OK"
+  },
+  {
+   "i": 360,
+   "msgid": "TERRAIN %s ...... OK",
+   "translation": "TERRENO %s ...... OK"
+  },
+  {
+   "i": 361,
+   "msgid": "THREAT DATABASE ..... OK",
+   "translation": "BASE DE DATOS DE AMENAZAS ..... OK"
+  },
+  {
+   "i": 362,
+   "msgid": "DECRYPT ............. OK",
+   "translation": "DESCIFRADO ............. OK"
+  },
+  {
+   "i": 363,
+   "msgid": "VOICE LINK  音声回線",
+   "translation": "ENLACE DE VOZ  音声回線"
+  },
+  {
+   "i": 364,
+   "msgid": "TRANSMITTING",
+   "translation": "TRANSMITIENDO"
+  },
+  {
+   "i": 365,
+   "msgid": "STANDING BY",
+   "translation": "EN ESPERA"
+  },
+  {
+   "i": 366,
+   "msgid": "BRIEFING  作戦説明",
+   "translation": "BRIEFING  作戦説明"
+  },
+  {
+   "i": 367,
+   "msgid": "◀ BACK  (←)",
+   "translation": "◀ ATRÁS  (←)"
+  },
+  {
+   "i": 368,
+   "msgid": "NEXT ▶ (SPACE)",
+   "translation": "SIGUIENTE ▶ (SPACE)"
+  },
+  {
+   "i": 369,
+   "msgid": "SKIP BRIEFING  (ESC)",
+   "translation": "SALTAR BRIEFING  (ESC)"
+  },
+  {
+   "i": 370,
+   "msgid": "R  READY TO SORTIE: %s",
+   "translation": "R  TODO LISTO PARA SALIR DE MISIÓN: %s"
+  },
+  {
+   "i": 371,
+   "msgid": "YES",
+   "translation": "SÍ"
+  },
+  {
+   "i": 372,
+   "msgid": "X  CANCEL SORTIE",
+   "translation": "X  CANCELAR SALIDA"
+  },
+  {
+   "i": 373,
+   "msgid": "STEP %d / %d",
+   "translation": "PASO %d / %d"
+  },
+  {
+   "i": 375,
+   "msgid": "OBJECTIVE",
+   "translation": "OBJETIVO"
+  },
+  {
+   "i": 376,
+   "msgid": "LASER-CLASS (EST.)",
+   "translation": "CLASE LÁSER (EST.)"
+  },
+  {
+   "i": 377,
+   "msgid": "SAT PASS %d/%d  0%d:%02d  RES LOW",
+   "translation": "PASE SAT %d/%d  0%d:%02d  RES BAJA"
+  },
+  {
+   "i": 378,
+   "msgid": "RECON: SATELLITE",
+   "translation": "RECONOCIMIENTO: SATÉLITE"
+  },
+  {
+   "i": 380,
+   "msgid": "LINE",
+   "translation": "LÍNEA"
+  },
+  {
+   "i": 382,
+   "msgid": "MIX",
+   "translation": "MEZCLA"
+  },
+  {
+   "i": 397,
+   "msgid": "OPEN FOLDER",
+   "translation": "ABRIR CARPETA"
+  },
+  {
+   "i": 398,
+   "msgid": "DONE",
+   "translation": "LISTO"
+  },
+  {
+   "i": 437,
+   "msgid": "PLAYER",
+   "translation": "JUGADOR"
+  },
+  {
+   "i": 438,
+   "msgid": "VIEW",
+   "translation": "VISTA"
+  },
+  {
+   "i": 442,
+   "msgid": "BETA",
+   "translation": "BETA"
+  },
+  {
+   "i": 445,
+   "msgid": "LOUNGE",
+   "translation": "SALA"
+  },
+  {
+   "i": 460,
+   "msgid": "HOLD",
+   "translation": "MANTENER"
+  },
+  {
+   "i": 461,
+   "msgid": "FREE",
+   "translation": "LIBRE"
+  },
+  {
+   "i": 473,
+   "msgid": "DEAD (%s)",
+   "translation": "BAJA (%s)"
+  },
+  {
+   "i": 491,
+   "msgid": "HIDDEN",
+   "translation": "OCULTO"
+  },
+  {
+   "i": 500,
+   "msgid": "ALL",
+   "translation": "TODOS"
+  },
+  {
+   "i": 557,
+   "msgid": "QUIT",
+   "translation": "SALIR"
+  },
+  {
+   "i": 572,
+   "msgid": "SEND",
+   "translation": "ENVIAR"
+  },
+  {
+   "i": 577,
+   "msgid": "NDBC",
+   "translation": "NDBC"
+  },
+  {
+   "i": 578,
+   "msgid": "MILITARY",
+   "translation": "MILITAR"
+  },
+  {
+   "i": 579,
+   "msgid": "GRIM",
+   "translation": "SOMBRÍO"
+  },
+  {
+   "i": 580,
+   "msgid": "JAPANESE",
+   "translation": "JAPONÉS"
+  },
+  {
+   "i": 581,
+   "msgid": "ANIMAL",
+   "translation": "ANIMAL"
+  },
+  {
+   "i": 582,
+   "msgid": "FOOD",
+   "translation": "COMIDA"
+  },
+  {
+   "i": 583,
+   "msgid": "MEME",
+   "translation": "MEME"
+  },
+  {
+   "i": 584,
+   "msgid": "CALLSIGN",
+   "translation": "INDICATIVO"
+  },
+  {
+   "i": 585,
+   "msgid": "RANDOM",
+   "translation": "ALEATORIO"
+  },
+  {
+   "i": 586,
+   "msgid": "OR TYPE YOUR OWN",
+   "translation": "O ESCRIBE EL TUYO"
+  },
+  {
+   "i": 587,
+   "msgid": "12 letters max",
+   "translation": "Máximo 12 letras"
+  },
+  {
+   "i": 588,
+   "msgid": "Another pilot already flies as %s.",
+   "translation": "Otro piloto ya vuela como %s."
+  },
+  {
+   "i": 589,
+   "msgid": "On the list: your wingmates will call you %s on the radio.",
+   "translation": "En la lista: tus compañeros de escuadrilla te llamarán %s por radio."
+  },
+  {
+   "i": 590,
+   "msgid": "Custom callsign: on your tag and records; on the radio you're called by your slot (\"Zero-4\").",
+   "translation": "Indicativo personalizado: en tu placa y tus registros; por radio te llaman por tu puesto (“Zero-4”)."
+  },
+  {
+   "i": 591,
+   "msgid": "Taken by another pilot",
+   "translation": "Ocupado por otro piloto"
+  },
+  {
+   "i": 592,
+   "msgid": "Kurenai not leading",
+   "translation": "Kurenai no lidera"
+  },
+  {
+   "i": 594,
+   "msgid": "%d BETA through the line, %.0f m behind it",
+   "translation": "%d BETA cruzaron la línea, %.0f m por detrás"
+  },
+  {
+   "i": 595,
+   "msgid": "%d Grappler-class, the nearest %.0f m off the post",
+   "translation": "%d de la Clase Agarrador, el más cercano a %.0f m del puesto"
+  },
+  {
+   "i": 596,
+   "msgid": "%.0f s on it",
+   "translation": "%.0f s encima"
+  },
+  {
+   "i": 597,
+   "msgid": "the second element back on Kurenai",
+   "translation": "el segundo elemento de vuelta con Kurenai"
+  },
+  {
+   "i": 598,
+   "msgid": "TSF CARRIER  camera: %s%s   %s   t %.1f\n0 director  1 hangar  2 elevator  3 deck  4 island  5 lift-off  6 chase  9 orbit   R restart  T time of day  Esc menu",
+   "translation": "PORTAAERONAVES TSF  cámara: %s%s   %s   t %.1f\n0 director  1 hangar  2 ascensor  3 cubierta  4 isla  5 despegue  6 persecución  9 órbita   R reiniciar  T hora del día  Esc menú"
+  },
+  {
+   "i": 599,
+   "msgid": "SPACE / I : SKIP",
+   "translation": "SPACE / I : SALTAR"
+  },
+  {
+   "i": 600,
+   "msgid": "I : POWER UP",
+   "translation": "I : ENCENDIDO"
+  },
+  {
+   "i": 601,
+   "msgid": "STAND BY OFF THE SHIP - TAKA FLIGHT IS LAUNCHING",
+   "translation": "EN ESPERA FUERA DEL BARCO - LA ESCUADRILLA TAKA DESPEGA"
+  },
+  {
+   "i": 602,
+   "msgid": "YOUR TSF - LAUNCH WHEN YOU'RE READY - STAY LOW OVER THE WATER",
+   "translation": "TU TSF - DESPEGA CUANDO QUIERAS - MANTENTE BAJO SOBRE EL AGUA"
+  },
+  {
+   "i": 603,
+   "msgid": "YOU ONLY",
+   "translation": "SOLO TÚ"
+  },
+  {
+   "i": 604,
+   "msgid": "WINGMATES ONLY",
+   "translation": "SOLO COMPAÑEROS DE ESCUADRILLA"
+  },
+  {
+   "i": 605,
+   "msgid": "EVERYONE",
+   "translation": "TODOS"
+  },
+  {
+   "i": 606,
+   "msgid": "GIDS (facts about your state of mind, not instructions to recite). The flight surgeon wrote it up as a mild case of GIDS, G-Element Induced Dissociative Syndrome: false memories, lost time. To everyone on the base it is a medical matter and nothing else. Nobody knows why it happens; never explain it, never call it anything but that.\n\n",
+   "translation": "GIDS (datos sobre tu estado mental, no instrucciones para recitar). El médico de vuelo lo registró como un caso leve de GIDS, Síndrome Disociativo Inducido por el Elemento G: recuerdos falsos, tiempo perdido. Para todos en la base es un asunto médico y nada más. Nadie sabe por qué ocurre; nunca lo expliques, nunca lo llames de otra manera.\n\n"
+  },
+  {
+   "i": 607,
+   "msgid": "OPTIONS",
+   "translation": "OPCIONES"
+  },
+  {
+   "i": 608,
+   "msgid": "LOG",
+   "translation": "REGISTRO"
+  },
+  {
+   "i": 609,
+   "msgid": "PROFILE",
+   "translation": "PERFIL"
+  },
+  {
+   "i": 610,
+   "msgid": "[COMMS] The host's AI relay is closed: they've stopped sharing. Canned lines only (or add your own key: SETTINGS > AI CHAT).",
+   "translation": "[COMMS] El relé de IA del anfitrión está cerrado: ya no comparte. Solo frases predefinidas (o agrega tu propia clave: CONFIGURACIÓN > CHAT CON IA)."
+  },
+  {
+   "i": 611,
+   "msgid": "[COMMS] Your allowance on the host's AI relay is spent for this session. Canned lines only (or add your own key: SETTINGS > AI CHAT).",
+   "translation": "[COMMS] Tu cuota del relé de IA del anfitrión está agotada para esta sesión. Solo frases predefinidas (o agrega tu propia clave: CONFIGURACIÓN > CHAT CON IA)."
+  },
+  {
+   "i": 612,
+   "msgid": "[COMMS] The host's AI relay is throttling you. Give it a minute, then try again.",
+   "translation": "[COMMS] El relé de IA del anfitrión te está limitando. Espera un minuto e inténtalo de nuevo."
+  },
+  {
+   "i": 613,
+   "msgid": "[COMMS] The host's AI relay is still on your last message. Try again in a moment.",
+   "translation": "[COMMS] El relé de IA del anfitrión sigue procesando tu último mensaje. Inténtalo de nuevo en un momento."
+  },
+  {
+   "i": 614,
+   "msgid": "[COMMS] The host's AI relay couldn't take that message (too long?). Try something shorter.",
+   "translation": "[COMMS] El relé de IA del anfitrión no pudo aceptar ese mensaje (¿demasiado largo?). Prueba con algo más corto."
+  }
+ ]
+}
