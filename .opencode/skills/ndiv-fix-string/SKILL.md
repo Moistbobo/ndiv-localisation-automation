@@ -50,8 +50,9 @@ Edit `translations/ndiv_translation_<lang>/work/fix_requests.json` (create it wi
   complaint in `"problem"`; the workflow asks the model for a corrected translation with
   the current translation and the problem.
 - Use a unique `id` (e.g. date + short slug, or the next integer for that language).
-- Commit only the workspace change on `main` in repository style
-  (`git -c commit.gpgSign=false -c user.name=... -c user.email=... commit`) and push.
+- Commit only the workspace change on `main` in repository style (`git commit -m ...`) and push.
+  Never disable signing (`-c commit.gpgSign=false`, `--no-gpg-sign`) or override the author identity;
+  commits must stay signed with the machine's configured SSH key.
   Do not edit `work/units.json`, translations or maps by hand.
 
 ### Inline manual dispatch (no repo edit)
