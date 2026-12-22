@@ -10,9 +10,10 @@ from pathlib import Path
 from .plan import github_matrix, plan_all, render_plan
 from .pot import derive_pot_version
 from .providers import FakeProvider, OpenAICompatProvider
-from .publish import branch_name, publish_run
+from .publish import branch_name, open_pr_work, publish_run
 from .report import render_report, write_reports
 from .translate import RunOptions, run_language
+from .triage import find_suspects, previous_pot, render_triage
 
 
 def _log(message: str) -> None:
@@ -87,7 +88,11 @@ def cmd_plan(args) -> int:
     if args.summary:
         summary = Path(args.summary)
         summary.parent.mkdir(parents=True, exist_ok=True)
-        summary.write_text(render_plan(plans, pot, args.pot_version or ""), encoding="utf-8")
+        text = render_plan(plans, pot, args.pot_version or "")
+        older = previous_pot(repo, pot)
+        if older:
+            text += "\n" + render_triage(find_suspects(pot, older), pot, older)
+        summary.write_text(text, encoding="utf-8")
     if args.github_output:
         _append_github_output(args.github_output, {
             "matrix": matrix,
@@ -95,6 +100,13 @@ def cmd_plan(args) -> int:
         })
     if not args.out and not args.github_output:
         print(json.dumps(payload, ensure_ascii=False))
+    return 0
+
+
+def cmd_triage(args) -> int:
+    new, old = Path(args.pot), Path(args.against)
+    sys.stdout.reconfigure(encoding="utf-8")
+    print(render_triage(find_suspects(new, old), new, old, limit=None))
     return 0
 
 
@@ -119,13 +131,16 @@ def cmd_run(args) -> int:
         fix_msgid=args.fix_msgid,
         fix_problem=args.fix_problem or "",
         fix_translation=args.fix_translation,
+        reword_hints=args.reword_hints,
     )
-    run = run_language(repo, args.lang, pot, pot_version, provider, options, logger=_log)
+    offline = args.no_publish or args.dry_run
+    resume = None if offline else open_pr_work(repo, args.lang, pot_version)
+    run = run_language(repo, args.lang, pot, pot_version, provider, options, logger=_log, resume=resume)
     if run.status != "up_to_date":
         run.branch = branch_name(run)
     body = render_report(run)
 
-    should_publish = not args.no_publish and not args.dry_run and run.status != "up_to_date"
+    should_publish = not offline and run.status != "up_to_date"
     if should_publish:
         try:
             result = publish_run(repo, run, body, base=args.base_branch)
@@ -185,10 +200,17 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--fix-msgid", help="inline fix request: exact English msgid of the string to fix")
     p.add_argument("--fix-problem", help="inline fix request: what is wrong with the current translation")
     p.add_argument("--fix-translation", help="inline fix request: exact replacement translation (skips the model)")
+    p.add_argument("--reword-hints", action="store_true",
+                   help="show the model the old source and translation of reworded strings (changes wording; off by default)")
     p.add_argument("--base-branch", default="main")
     p.add_argument("--report-dir", help="where to write <lang>.md and <lang>.json (default: .loc-auto/reports)")
     p.add_argument("--github-output", help="append status/pr_url/... to this $GITHUB_OUTPUT file")
     p.set_defaults(func=cmd_run)
+
+    p = sub.add_parser("triage", help="list added strings that look like non-player text (advice only)")
+    p.add_argument("--pot", required=True, help="new POT file")
+    p.add_argument("--against", required=True, help="previous POT file")
+    p.set_defaults(func=cmd_triage)
     return ap
 
 

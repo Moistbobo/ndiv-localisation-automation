@@ -10,13 +10,13 @@ Everything lives here: the runner, the language workspaces (`translations/ndiv_t
 2. The **Localise** workflow runs:
    - **plan** — runs `build` in a scratch copy of every workspace, counts pending player entries per language; a language with 0 pending is validated in the scratch copy so old validator errors still schedule a repair run. A language with pending entries or validation errors is scheduled when it already has existing translations and is enabled. A **completely new language** (no translated player entries yet) is never scheduled automatically on a POT push — it requires a manual start (see [New languages require a manual start](#new-languages-require-a-manual-start)).
    - **translate** — one job per scheduled language (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja`, `zh_TW`, `la`, `ru`, and `pt_BR`):
-     1. archive the outgoing `data/source.pot` to `data/archive/ndiv-<sha12>.pot`, install the new POT
+     1. install the new POT; if this version's language PR is still open, continue from the translations on its branch
      2. `build` → `chunks` (only new/changed msgids are pending; unchanged ones keep their translations)
-     3. per chunk: LLM batch → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds, with the rejected translation and error message)
+     3. per chunk: LLM batches (sharing one pool of `LLM_CONCURRENCY` requests) → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds, with the rejected translation and error message)
      4. `apply --batch <this run's batches>` → `export` → `validate --complete`
      5. **validation repair pass** over the whole catalogue (`runner/translate.py`):
-        - entries whose only validator error is a dropped English grammar placeholder (plural `%s`, pronoun slots such as `{her}`, `{them}`, `{theyre}`, `{THEY}`, `{HAS}`, `{s}`) are accepted as-is and their indices are added to `placeholder_exceptions` in `work/config.json` (reported as "auto-waived"; no model call, natural translation kept)
-        - every other flagged entry (kept or newly translated) is sent back to the model with its rejected translation and the validator message, through `repair-map`, for up to 2 rounds
+        - a kept translation that drops only an English grammar placeholder (plural `%s`, pronoun slots such as `{her}`, `{them}`, `{theyre}`, `{THEY}`, `{HAS}`, `{s}`) is accepted by the validator and listed as a warning
+        - every flagged entry (kept or newly translated) is sent back to the model with its rejected translation and the validator message, through `repair-map`, for up to 2 rounds
         - entries still failing fall back to the English source and are listed as "fell back to English (needs review)"
      6. `consistency`
      7. bump `translation_version` → `translations/ndiv_translation_<lang>/dist/<po_language>_<version>.po`
@@ -163,8 +163,8 @@ flipped to `true`, so a POT push never translates a language with draft document
 
 ### New languages require a manual start
 
-`runner/plan.py` marks a workspace as `is_new` when its real `work/units.json` has no translated
-player entry yet. New languages are kept out of the automatic matrix even after `enabled: true`:
+`runner/plan.py` marks a workspace as `is_new` when its `out/<lang>.po` has no translated
+entry yet. New languages are kept out of the automatic matrix even after `enabled: true`:
 a `pot/*.pot` push translates only languages that already have existing translations. To start a
 new language:
 
@@ -172,15 +172,15 @@ new language:
 2. Run **Actions ↁELocalise ↁERun workflow**, set `languages` to that language code (e.g. `la`) and
    run it. Only a `workflow_dispatch` with an explicit `languages` value passes `--start-new`
    to `plan`, so a manual dispatch with empty `languages` never starts new languages either.
-3. Once its first translated commit is merged (so `work/units.json` contains translations), later
+3. Once its first translated commit is merged (so `out/<lang>.po` contains translations), later
    `pot/*.pot` pushes schedule it automatically like every other existing language.
 
 `plan` still reports new languages in its summary table with
 `skip (new language: manual start required; dispatch with languages=<code>)`.
 
 A finished workspace needs `work/config.json`,
-`profile.json`, `glossary.md`, `TRANSLATOR_BRIEF.md`, `speaker_map.md` and `data/source.pot`;
-`units.json` is built by the first run. The CLI (`tools/ndiv_loc.py`) is shared at the repository root and runs
+`profile.json`, `glossary.md`, `TRANSLATOR_BRIEF.md` and `speaker_map.md`; `out/<lang>.po` is written by the
+first run. The CLI (`tools/ndiv_loc.py`) is shared at the repository root and runs
 against any workspace with `--root translations/ndiv_translation_<lang>`; workspaces do not carry their own copy.
 
 ## Running locally
@@ -191,6 +191,9 @@ python -m pytest -q
 
 # what would run for a POT?
 python -m runner plan --repo . --pot pot/ndiv-0.7.8.pot --pot-version 0.7.8 --out plan.json
+
+# which new strings look like debug text or AI prompts? (advice only)
+python -m runner triage --pot pot/ndiv-0.7.10.pot --against pot/ndiv-0.7.9.pot
 
 # one language, offline, first chunk only, no push
 python -m runner run --repo . --pot pot/ndiv-0.7.8.pot --lang ja --pot-version 0.7.8 \
@@ -203,22 +206,27 @@ Environment for real runs (flags `--model`, `--base-url`, `--provider` override 
 
 ## What a run changes in a language workspace
 
-- `data/source.pot` — replaced; outgoing POT archived as `data/archive/ndiv-<sha12>.pot`.
-- `work/units.json` — rebuilt by `build`; unchanged msgids keep their translations.
-- `work/chunks/`, `work/maps/`, `work/translations/` — the new run's chunks, maps and batches (audit trail).
-  Old `tr_*` batches stay for history; `apply` uses `--batch` restricted to this run's files so stale indices
-  from earlier POT versions cannot break it.
-- `out/<lang>.po`, `out/validate_report.txt`, `out/consistency_report.txt` — rendered catalogue and reports.
-- `dist/<po_language>_<version>.po` — deliverable for this release, named like the in-game file.
+Committed:
+
+- `out/<lang>.po` — the translations. This is the only stored copy; `build` reads it back on the next run.
 - `work/config.json` — `translation_version` bumped (plain strictly increasing integer: `2` → `3`); legacy
   `vM.m.p` values migrate through their patch number (`v1.0.2` → `3`), and existing numeric versions in
-  `dist/`/`releases/` raise the baseline so a new output never reuses an old number. `placeholder_exceptions`
-  gains any auto-waived indices.
-- `work/maps/validation_repair.json` — last map used by the validation repair / fix-request pass (audit trail).
+  `dist/`/`releases/` raise the baseline so a new output never reuses an old number.
 - `work/fix_requests.json` — present only when fix requests exist; applied/unresolved requests update their
   `status`/`error`/`applied_version` fields in the language PR.
 
+Scratch files, rebuilt by every run and ignored by git (model output and reports are attached to the workflow run):
+
+- `data/source.pot` — copy of the POT being localised; `pot/` holds the originals.
+- `work/units.json`, `work/chunks/`, `work/maps/`, `work/translations/` — entries, chunks, model output and batches.
+- `out/validate_report.txt`, `out/consistency_report.txt` — reports.
+- `dist/<po_language>_<version>.po` — deliverable for this release, named like the in-game file.
+
+When working by hand, run `export` before the next `build`: `build` starts from `out/<lang>.po`.
+
 PR branch: `loc/<lang>/<game-version>`, reused on re-runs of the same POT so a fixed re-run updates the open PR.
+While that PR is open, a re-run or fix request keeps the translations and applied fixes already on the branch and only
+sends what is still missing. Merged and closed PRs are ignored.
 Labels `localisation` and `lang:<code>` are created and added (best effort).
 
 ## Repository layout
@@ -242,14 +250,15 @@ translations/
   ndiv-fix-string/        project skill: submit a fix request (fix_requests.json or inline dispatch)
   ndiv-fix-issue/         project skill: turn a reviewed fix-request issue into a fix request
 runner/
-  cli.py              python -m runner plan | run
+  cli.py              python -m runner plan | run | triage
   plan.py             discover languages, count pending entries / fix requests in scratch copies, matrix + summary
-  workspace.py        workspace access, shared tools/ndiv_loc.py subprocess wrapper, POT install/archive, fix_requests.json
+  workspace.py        workspace access, shared tools/ndiv_loc.py subprocess wrapper, POT install, fix_requests.json
   pot.py              version derivation and bump
   prompt.py           static system prompt (brief, glossary, speaker map, profile, term checks) + batch payload
   batching.py         token-bounded batching inside a chunk
   translate.py        per-language pipeline, per-chunk repair/fallback loop, validation repair, fix requests
-  placeholders.py     grammar-only placeholder classification (auto-waive policy)
+  placeholders.py     grammar-only placeholder classification (what a translation may drop)
+  triage.py           lists new strings that look like non-player text
   providers/          base contract + JSON parser, openai_compat.py, fake.py
   models.py           result dataclasses
   report.py           markdown / JSON reports for PR body and job summary
@@ -264,4 +273,5 @@ tests/                pytest suite: fixture POTs, fixture workspace, fake provid
 - **Knowledge bank** (`knowledge/` distilled lore cards, entity lookup, file-context cards, gap report in PRs),
   built separately from the Muv-Luv Codex; only the distilled, cited bank would be committed here.
 - **LLM QA/fix pass** generating `zz_fixes` batches from consistency findings before publishing.
-- Reuse hints for changed msgids (previous translation suggested to the model).
+- Reuse hints for changed msgids: `run --reword-hints` shows the model the earlier source and translation. Off by
+  default until a side-by-side comparison is approved. The report always lists reworded strings.

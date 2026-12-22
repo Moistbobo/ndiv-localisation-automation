@@ -89,6 +89,9 @@ class OpenAICompatProvider:
                         translations=translations,
                         input_tokens=int(usage.get("prompt_tokens") or 0),
                         output_tokens=int(usage.get("completion_tokens") or 0),
+                        cached_tokens=int((usage.get("prompt_tokens_details") or {}).get("cached_tokens")
+                                          or usage.get("prompt_cache_hit_tokens") or 0),
+                        reasoning_tokens=int((usage.get("completion_tokens_details") or {}).get("reasoning_tokens") or 0),
                         model=str(data.get("model") or self.model),
                     )
             if attempt < self.max_attempts - 1:

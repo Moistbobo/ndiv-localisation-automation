@@ -26,12 +26,39 @@ def branch_name(run: LanguageRun) -> str:
     return f"loc/{run.lang}/{run.pot_version}"
 
 
+@dataclass
+class Resume:
+    """Work already committed on a language PR that is still open."""
+    catalogue: str
+    fix_requests: list[dict]
+
+
 def _run(cmd: list[str], cwd: Path, check: bool = True) -> subprocess.CompletedProcess:
     proc = subprocess.run(cmd, cwd=str(cwd), capture_output=True, text=True, encoding="utf-8", errors="replace")
     if check and proc.returncode != 0:
         detail = (proc.stderr or proc.stdout or "").strip()[:500]
         raise PublishError(f"{' '.join(cmd[:4])} failed ({proc.returncode}): {detail}")
     return proc
+
+
+def open_pr_work(repo: Path, lang: str, pot_version: str, *, remote: str = "origin", runner=_run) -> Resume | None:
+    """Catalogue and fix requests on loc/<lang>/<version> while its PR is open, else None.
+
+    Merged and closed PRs are ignored: their branch may hold older text than the base branch.
+    """
+    branch = f"loc/{lang}/{pot_version}"
+    listed = runner(["gh", "pr", "list", "--head", branch, "--state", "open", "--json", "number"], repo)
+    if not json.loads(listed.stdout or "[]"):
+        return None
+    ref = f"refs/remotes/{remote}/{branch}"
+    ws_rel = f"{WORKSPACES_DIR}/{WORKSPACE_PREFIX}{lang}"
+    runner(["git", "fetch", remote, f"+{branch}:{ref}"], repo)
+    catalogue = runner(["git", "show", f"{ref}:{ws_rel}/out/{lang}.po"], repo, check=False)
+    if catalogue.returncode != 0:
+        return None
+    fixes = runner(["git", "show", f"{ref}:{ws_rel}/work/fix_requests.json"], repo, check=False)
+    data = json.loads(fixes.stdout) if fixes.returncode == 0 else {}
+    return Resume(catalogue.stdout, data.get("requests", []) if isinstance(data, dict) else data)
 
 
 def publish_run(
