@@ -1,0 +1,376 @@
+{
+ "chunk": "i01_hud01",
+ "count": 24,
+ "chars": 351,
+ "main": "interface",
+ "note": "HUD/cockpit labels; keep them short",
+ "entries": [
+  {
+   "i": 955,
+   "msgid": "RDR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/cockpit_dress.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3274,
+   "msgid": "ACTUATOR OVERLOAD - SAFETY LOCKOUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3281,
+   "msgid": "AHEAD RIGHT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3282,
+   "msgid": "AHEAD LEFT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3283,
+   "msgid": "BEHIND RIGHT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3284,
+   "msgid": "BEHIND LEFT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3335,
+   "msgid": "SAFETY LOCKOUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3336,
+   "msgid": "SERVO",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3348,
+   "msgid": "OTHER FLIGHT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd",
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3477,
+   "msgid": "SIDEARM ONLY - NOWHERE TO HIDE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3493,
+   "msgid": "STYLE x%d    SCORE %d    BEST %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3494,
+   "msgid": "12 KM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3495,
+   "msgid": "6 KM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3496,
+   "msgid": "3 KM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3497,
+   "msgid": "1.5 KM",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3502,
+   "msgid": "高度注意  %d m BELOW CEILING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3517,
+   "msgid": "ANOTHER FLIGHT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3518,
+   "msgid": "SLOT %02d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 3519,
+   "msgid": "%s   %d / %d   SPACE / CLICK: next   RIGHT CLICK: back",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/hud.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 7054,
+   "msgid": "EXTRA",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/controls_card.json:caps.aux_auto.0"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 7055,
+   "msgid": "PYLONS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/controls_card.json:caps.aux_auto.1"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 7065,
+   "msgid": "RACKS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/controls_card.json:caps.rack_fire.0"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 7066,
+   "msgid": "SALVO",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/controls_card.json:caps.rack_fire.1"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 7153,
+   "msgid": "draw / sheathe (gun to hip and back)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "data/controls_card.json:combos.3.0.rows.0.1"
+   ],
+   "comment": "interface"
+  }
+ ]
+}

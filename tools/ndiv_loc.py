@@ -167,6 +167,31 @@ INTERNAL_MSGS_079 = {
     'fff4da',
 }
 
+# NDIV 0.7.10: the reworded mission-planner prompt, perf log lines, and lookup
+# keys/glyph strings that the POT comments label "interface".
+AI_PROMPT_IDS_0710 = {
+    "Return only one complete valid NDIV JSON game plan on the same map. Preserve unrelated groups. Use local [east,south] metres within ±16000, heading_deg clockwise north. Required plan {format:'ndiv.plan.1',title,map,seed:42,groups,start:{view:'spectator',takeover:[TSF group IDs]},objectives:[]}. IDs use lower snake case. Group {unit:f4/f15/mbt/a10/beta_mixed,count,at,heading_deg,formation:line/column/wedge/diamond/echelon,spacing_m:60,orders:[]}. BETA use width_m instead and front/cluster/column. Optional integer arrival_s. Endless waves: add repeat_s (5-86400 seconds) to beta_mixed without top-level lasers. For progressive waves add group ramp:{max_alive:120,add:10,every:2,mix:'mixed',lasers:2,laser_from:4,forts:1,fort_from:8}. First wave is count, then add per every intervals up to max_alive. Specialist limits are inside cap, from wave 2 or later. Optional plan supply:{interval_s:300,at:[0,150]} launches two resupply rockets on open ground every interval (60–86400 seconds). Optional plan beta_cap limits all living BETA, at least sum of starting counts. Live AI cap: at most ",
+    ' BETA think one by one at once across the whole battle (Destroyer-class may go ',
+    ' over; each Laser- or Fort-class takes a place), and ',
+    ' of those places are kept for BETA within ',
+    ' m of a TSF. Herds that wake together past the cap move as one mass and wait for places, so fights away from the pilots stall. Keep herds present at the start at least ',
+    " m apart, stagger their arrival_s, and hold later herds back as reserve:true groups brought on by spawn events. Use protect seconds:1800 for a 30-minute hold. Orders {do:move/withdraw,to:[x,z]}, {do:wait,seconds:30}, final hold. BETA advance instead of move. Protection {id,type:'protect',group,min_alive,seconds}. 16 TSFs, 128 ground units, 10000 BETA max. Optional events array with id, when from ",
+}
+
+DEV_MSGS_0710 = {
+    '%s %.0f us (max %d)%s',
+    ' | %s looks %d trees ahead %d hits %d dmg %.0f hemmed %d lanes %d brakes %d%s',
+    ' | its target moved %.0f m since the launch, the burst %.1f m from it, %.1f s flown',
+}
+
+INTERNAL_MSGS_0710 = {
+    '.armour.soak',
+    'custom pilot md5',
+    '低空維持 高度注意 TO SPARE BELOW CEILING m 0123456789',
+    'AWARDS:$.RECORD',
+    'RESEARCH:$.PROGRAMMES',
+}
+
 HUD_FILES = {
     "scripts/hud.gd", "scripts/cockpit.gd", "scripts/cockpit_dress.gd", "scripts/hud_lore.gd",
     "scripts/target_id.gd", "scripts/damage_holo.gd", "scripts/evac.gd", "scripts/weapon_meshes.gd",
@@ -409,13 +434,13 @@ def layer_of(u, cfg):
     i, msgid, files = u["i"], u["msgid"], {r["file"] for r in u["refs"]}
     stripped = msgid.lstrip()
     rules_076 = cfg.get("ndiv_076_rules", True)
-    if i in cfg.get("dev_ids", []) or msgid in DEV_MSGS_079 or (rules_076 and msgid in DEV_MSGS_076):
+    if i in cfg.get("dev_ids", []) or msgid in DEV_MSGS_079 or msgid in DEV_MSGS_0710 or (rules_076 and msgid in DEV_MSGS_076):
         return "dev"
     if i in cfg.get("skip_name_ids", []) or (rules_076 and msgid in NAME_MSGS_076):
         return "name"
-    if msgid in AI_PROMPT_IDS or msgid in AI_PROMPT_IDS_079 or stripped.startswith(AI_PROMPT_PREFIXES):
+    if msgid in AI_PROMPT_IDS or msgid in AI_PROMPT_IDS_079 or msgid in AI_PROMPT_IDS_0710 or stripped.startswith(AI_PROMPT_PREFIXES):
         return "ai_prompt"
-    if msgid in PROTOCOL_IDS or msgid in INTERNAL_MSGS_079 or stripped.startswith(SHADER_PREFIXES) or "ALPHA *=" in msgid:
+    if msgid in PROTOCOL_IDS or msgid in INTERNAL_MSGS_079 or msgid in INTERNAL_MSGS_0710 or stripped.startswith(SHADER_PREFIXES) or "ALPHA *=" in msgid:
         return "internal"
     if files and all(f in DEV_FILES for f in files):
         return "dev"

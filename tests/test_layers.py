@@ -71,3 +71,12 @@ def test_076_skip_rules_can_be_disabled_and_custom_index_lists_still_work(loc):
     assert loc.layer_of(_unit(340, "SHIRANUI"), {"ndiv_076_rules": False}) == "player"
     assert loc.layer_of(_unit(7, "Some custom dev label"), {"dev_ids": [7], "ndiv_076_rules": False}) == "dev"
     assert loc.layer_of(_unit(8, "Some custom fixed name"), {"skip_name_ids": [8], "ndiv_076_rules": False}) == "name"
+
+
+def test_0710_prompt_log_and_key_strings_stay_out_of_the_player_catalogue(loc):
+    cfg = {"ndiv_076_rules": True}
+    tools = ("scripts/custom_missions/mission_tools.gd",)
+    assert loc.layer_of(_unit(0, " of those places are kept for BETA within ", tools), cfg) == "ai_prompt"
+    assert loc.layer_of(_unit(0, "%s %.0f us (max %d)%s", ("scripts/collision_warn.gd",)), cfg) == "dev"
+    assert loc.layer_of(_unit(0, "AWARDS:$.RECORD", ("scripts/tsf_net.gd",)), cfg) == "internal"
+    assert loc.layer_of(_unit(0, "SERVICE AWARDS", ("scripts/tsf_net.gd",)), cfg) == "player"

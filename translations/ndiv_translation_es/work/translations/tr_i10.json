@@ -1,0 +1,2450 @@
+{
+ "batch": "i10",
+ "entries": [
+  {
+   "i": 4707,
+   "msgid": "Screen-space ambient occlusion on the machines and buildings. GPU cost.",
+   "translation": "Oclusión ambiental en espacio de pantalla sobre las máquinas y los edificios. Consume GPU."
+  },
+  {
+   "i": 4708,
+   "msgid": "SAVE AS A MOD (%s)",
+   "translation": "GUARDAR COMO MOD (%s)"
+  },
+  {
+   "i": 4709,
+   "msgid": "new mod's name, e.g. Shield fix",
+   "translation": "nombre del nuevo mod, p. ej. Arreglo de escudo"
+  },
+  {
+   "i": 4710,
+   "msgid": "+ NEW MOD...",
+   "translation": "+ NUEVO MOD..."
+  },
+  {
+   "i": 4711,
+   "msgid": "CREATE %s MOD AND SAVE",
+   "translation": "CREAR MOD %s Y GUARDAR"
+  },
+  {
+   "i": 4712,
+   "msgid": "A NEW",
+   "translation": "UN NUEVO"
+  },
+  {
+   "i": 4713,
+   "msgid": "SAVE TO %s MOD",
+   "translation": "GUARDAR EN EL MOD %s"
+  },
+  {
+   "i": 4714,
+   "msgid": "Writes into the mod's folder: %s",
+   "translation": "Escribe en la carpeta del mod: %s"
+  },
+  {
+   "i": 4715,
+   "msgid": "Couldn't make the mod: %s.",
+   "translation": "No se pudo crear el mod: %s."
+  },
+  {
+   "i": 4716,
+   "msgid": "NOT SAVED to %s: %s.",
+   "translation": "NO SE GUARDÓ en %s: %s."
+  },
+  {
+   "i": 4717,
+   "msgid": "SAVED to the %s mod (%s). It's ticked on the MODS page: restart the game to play with it.",
+   "translation": "GUARDADO en el mod %s (%s). Está marcado en la página MODS: reinicia el juego para usarlo."
+  },
+  {
+   "i": 4718,
+   "msgid": "STAND",
+   "translation": "DE PIE"
+  },
+  {
+   "i": 4719,
+   "msgid": "RUN",
+   "translation": "CORRER"
+  },
+  {
+   "i": 4720,
+   "msgid": "SKIM",
+   "translation": "PLANEAR"
+  },
+  {
+   "i": 4721,
+   "msgid": "LEAP",
+   "translation": "SALTAR"
+  },
+  {
+   "i": 4722,
+   "msgid": "ON FOOT",
+   "translation": "A PIE"
+  },
+  {
+   "i": 4723,
+   "msgid": "TEST OBJECTIVE",
+   "translation": "OBJETIVO DE PRUEBA"
+  },
+  {
+   "i": 4724,
+   "msgid": "where SPEED stood (ring sight layout)",
+   "translation": "donde estaba SPEED (disposición de mira circular)"
+  },
+  {
+   "i": 4725,
+   "msgid": "above SPEED",
+   "translation": "encima de SPEED"
+  },
+  {
+   "i": 4726,
+   "msgid": "right of SPEED",
+   "translation": "a la derecha de SPEED"
+  },
+  {
+   "i": 4727,
+   "msgid": "%s %.0f us (%d quads)",
+   "translation": "%s %.0f us (%d quads)"
+  },
+  {
+   "i": 4728,
+   "msgid": "SAFE MODE: the last launch with mods on didn't reach the menu, so every mod is off for this one",
+   "translation": "MODO SEGURO: el último inicio con mods activados no llegó al menú, así que todos los mods están desactivados en este arranque"
+  },
+  {
+   "i": 4729,
+   "msgid": "REFUSED: %s",
+   "translation": "RECHAZADO: %s"
+  },
+  {
+   "i": 4730,
+   "msgid": "FAILED: the zip couldn't be loaded",
+   "translation": "FALLÓ: no se pudo cargar el zip"
+  },
+  {
+   "i": 4731,
+   "msgid": "MODS PROBE %s  file %d bytes md5 %s",
+   "translation": "SONDEO DE MODS %s  archivo %d bytes md5 %s"
+  },
+  {
+   "i": 4732,
+   "msgid": "  + CODE MOD (%s)",
+   "translation": "  + MOD DE CÓDIGO (%s)"
+  },
+  {
+   "i": 4733,
+   "msgid": "REFUSED: a .pck can't be checked for scripts: export the mod as a .zip",
+   "translation": "RECHAZADO: no se pueden revisar los scripts de un .pck: exporta el mod como .zip"
+  },
+  {
+   "i": 4734,
+   "msgid": "SKIPPED: another mod already has the id \"%s\"",
+   "translation": "OMITIDO: otro mod ya tiene el id “%s”"
+  },
+  {
+   "i": 4735,
+   "msgid": "SKIPPED: not a readable zip",
+   "translation": "OMITIDO: no es un zip legible"
+  },
+  {
+   "i": 4736,
+   "msgid": "SKIPPED: no mod.json at the zip's root",
+   "translation": "OMITIDO: no hay mod.json en la raíz del zip"
+  },
+  {
+   "i": 4737,
+   "msgid": "SKIPPED: mod.json isn't valid JSON",
+   "translation": "OMITIDO: mod.json no es JSON válido"
+  },
+  {
+   "i": 4738,
+   "msgid": "SKIPPED: mod.json needs an \"id\" (lower case letters, digits, - and _)",
+   "translation": "OMITIDO: mod.json necesita un “id” (letras minúsculas, dígitos, - y _)"
+  },
+  {
+   "i": 4739,
+   "msgid": "SKIPPED: mod.json needs a \"version\"",
+   "translation": "OMITIDO: mod.json necesita una “version”"
+  },
+  {
+   "i": 4740,
+   "msgid": "SKIPPED: made for game version %s, this is %s",
+   "translation": "OMITIDO: hecho para la versión del juego %s, esta es %s"
+  },
+  {
+   "i": 4741,
+   "msgid": "(none given)",
+   "translation": "(ninguno indicado)"
+  },
+  {
+   "i": 4742,
+   "msgid": "give the mod a name",
+   "translation": "dale un nombre al mod"
+  },
+  {
+   "i": 4743,
+   "msgid": "couldn't make the folder %s",
+   "translation": "no se pudo crear la carpeta %s"
+  },
+  {
+   "i": 4744,
+   "msgid": "%s\n\n1.0  %s\n  - Made the mod.\n",
+   "translation": "%s\n\n1.0  %s\n  - Se creó el mod.\n"
+  },
+  {
+   "i": 4745,
+   "msgid": "no folder mod \"%s\"",
+   "translation": "no hay ningún mod en carpeta “%s”"
+  },
+  {
+   "i": 4746,
+   "msgid": "can't write %s into a mod",
+   "translation": "no se puede escribir %s en un mod"
+  },
+  {
+   "i": 4747,
+   "msgid": "couldn't write %s",
+   "translation": "no se pudo escribir %s"
+  },
+  {
+   "i": 4748,
+   "msgid": "{name}\n\nA mod for NEVER DIE IN VAIN (made in the game on {date}, game version {game}).\n\nWHAT IT CHANGES\n  (Say what this mod fixes or changes, so players know before they tick it.)\n\nHOW TO USE\n  Put this folder (or a .zip of it) in the game's mods folder, tick it on the MODS page, restart the game.\n\nFILES\n  mod.json        its id ({id}), name, version, author, the game version it's for\n  CHANGELOG.txt   what changed in each version (the game's tools add a line each save)\n  data/...        the game's own files this mod replaces, at the same paths\n\nTo share it: zip this folder's contents (mod.json at the zip's root) and send the zip.\n",
+   "translation": "{name}\n\nUn mod para NEVER DIE IN VAIN (hecho en el juego el {date}, versión del juego {game}).\n\nQUÉ CAMBIA\n  (Di qué corrige o cambia este mod, para que los jugadores lo sepan antes de activarlo.)\n\nCÓMO USARLO\n  Coloca esta carpeta (o un .zip de ella) en la carpeta de mods del juego, actívalo en la página MODS y reinicia el juego.\n\nARCHIVOS\n  mod.json        su id ({id}), nombre, versión, autor, la versión del juego para la que es\n  CHANGELOG.txt   qué cambió en cada versión (las herramientas del juego añaden una línea en cada guardado)\n  data/...        los archivos propios del juego que este mod reemplaza, en las mismas rutas\n\nPara compartirlo: comprime el contenido de esta carpeta (mod.json en la raíz del zip) y envía el zip.\n"
+  },
+  {
+   "i": 4749,
+   "msgid": "its folder couldn't be zipped",
+   "translation": "no se pudo comprimir su carpeta"
+  },
+  {
+   "i": 4750,
+   "msgid": "not a readable zip",
+   "translation": "no es un zip legible"
+  },
+  {
+   "i": 4751,
+   "msgid": "a file outside the game's folder: %s",
+   "translation": "un archivo fuera de la carpeta del juego: %s"
+  },
+  {
+   "i": 4752,
+   "msgid": "it carries code (%s): mods may only hold assets and data",
+   "translation": "contiene código (%s): los mods solo pueden contener recursos y datos"
+  },
+  {
+   "i": 4753,
+   "msgid": "it carries engine settings (%s)",
+   "translation": "contiene configuración del motor (%s)"
+  },
+  {
+   "i": 4754,
+   "msgid": "couldn't check the compressed resource %s",
+   "translation": "no se pudo comprobar el recurso comprimido %s"
+  },
+  {
+   "i": 4755,
+   "msgid": "a script inside %s: mods may only hold assets and data",
+   "translation": "un script dentro de %s: los mods solo pueden contener recursos y datos"
+  },
+  {
+   "i": 4756,
+   "msgid": "%s points outside the game (user://)",
+   "translation": "%s apunta fuera del juego (user://)"
+  },
+  {
+   "i": 4757,
+   "msgid": "couldn't read the resource %s",
+   "translation": "no se pudo leer el recurso %s"
+  },
+  {
+   "i": 4758,
+   "msgid": "%s points outside the game (%s)",
+   "translation": "%s apunta fuera del juego (%s)"
+  },
+  {
+   "i": 4759,
+   "msgid": "type=\"GDScript\"",
+   "translation": "type=\"GDScript\""
+  },
+  {
+   "i": 4760,
+   "msgid": "type=\"CSharpScript\"",
+   "translation": "type=\"CSharpScript\""
+  },
+  {
+   "i": 4761,
+   "msgid": "type=\"GDExtension\"",
+   "translation": "type=\"GDExtension\""
+  },
+  {
+   "i": 4762,
+   "msgid": "%s uses a script that isn't the game's (%s)",
+   "translation": "%s usa un script que no es del juego (%s)"
+  },
+  {
+   "i": 4763,
+   "msgid": "// MODS",
+   "translation": "// MODS"
+  },
+  {
+   "i": 4764,
+   "msgid": "APPLY: RESTART NOW",
+   "translation": "APLICAR: REINICIAR AHORA"
+  },
+  {
+   "i": 4765,
+   "msgid": "new mod's name",
+   "translation": "nombre del nuevo mod"
+  },
+  {
+   "i": 4766,
+   "msgid": "NEW MOD",
+   "translation": "NUEVO MOD"
+  },
+  {
+   "i": 4767,
+   "msgid": "CUSTOM PILOTS",
+   "translation": "PILOTOS PERSONALIZADOS"
+  },
+  {
+   "i": 4768,
+   "msgid": "TSF BUILDER",
+   "translation": "CONSTRUCTOR DE TSF"
+  },
+  {
+   "i": 4769,
+   "msgid": "OPEN MODS FOLDER",
+   "translation": "ABRIR CARPETA DE MODS"
+  },
+  {
+   "i": 4770,
+   "msgid": "Mods change the game's models, sounds, textures and data. They can't run code: a mod carrying any is refused.",
+   "translation": "Los mods cambian los modelos, sonidos, texturas y datos del juego. No pueden ejecutar código: se rechaza cualquier mod que lo contenga."
+  },
+  {
+   "i": 4771,
+   "msgid": "No mods found. Put mod .zip files in the mods folder (OPEN MODS FOLDER), or make your own: NEW MOD.",
+   "translation": "No se encontraron mods. Coloca archivos .zip de mods en la carpeta de mods (ABRIR CARPETA DE MODS) o crea el tuyo: NUEVO MOD."
+  },
+  {
+   "i": 4772,
+   "msgid": "FILE CLASH: %s and %s both change %s%s. %s's version is used because it's lower in the list.",
+   "translation": "CONFLICTO DE ARCHIVOS: %s y %s cambian ambos %s%s. Se usa la versión de %s porque está más abajo en la lista."
+  },
+  {
+   "i": 4773,
+   "msgid": " and %d more file%s",
+   "translation": " y %d archivo%s más"
+  },
+  {
+   "i": 4774,
+   "msgid": "RESTART THE GAME to apply your changes: APPLY: RESTART NOW does it for you.",
+   "translation": "REINICIA EL JUEGO para aplicar tus cambios: APLICAR: REINICIAR AHORA lo hace por ti."
+  },
+  {
+   "i": 4775,
+   "msgid": "Made mods/%s/ (mod.json, README.txt, CHANGELOG.txt). Save into it from POSE LAB, CLOTHING STUDIO or COCKPIT POSER (SAVE TO ... MOD), or put files in it at the game's paths. Tick it and restart to play with it.",
+   "translation": "Se creó mods/%s/ (mod.json, README.txt, CHANGELOG.txt). Guarda en ella desde POSE LAB, CLOTHING STUDIO o COCKPIT POSER (GUARDAR EN ... MOD), o coloca archivos en ella con las rutas del juego. Actívalo y reinicia para jugar con él."
+  },
+  {
+   "i": 4776,
+   "msgid": "LOADED",
+   "translation": "CARGADO"
+  },
+  {
+   "i": 4777,
+   "msgid": "LOADED (off from the next launch)",
+   "translation": "CARGADO (desactivado en el próximo inicio)"
+  },
+  {
+   "i": 4778,
+   "msgid": "ON from the next launch",
+   "translation": "ACTIVO desde el próximo inicio"
+  },
+  {
+   "i": 4779,
+   "msgid": "Checking %s...",
+   "translation": "Comprobando %s..."
+  },
+  {
+   "i": 4780,
+   "msgid": "EXT CAM",
+   "translation": "CÁM. EXT."
+  },
+  {
+   "i": 4781,
+   "msgid": "ANY",
+   "translation": "CUALQUIERA"
+  },
+  {
+   "i": 4782,
+   "msgid": "FIRST PERSON ONLY",
+   "translation": "SOLO PRIMERA PERSONA"
+  },
+  {
+   "i": 4783,
+   "msgid": "THIRD PERSON ONLY",
+   "translation": "SOLO TERCERA PERSONA"
+  },
+  {
+   "i": 4784,
+   "msgid": "VIEW: FIRST PERSON ONLY (THE HOST'S RULE)",
+   "translation": "VISTA: SOLO PRIMERA PERSONA (REGLA DEL ANFITRIÓN)"
+  },
+  {
+   "i": 4785,
+   "msgid": "MY MUSIC:  ",
+   "translation": "MI MÚSICA:  "
+  },
+  {
+   "i": 4786,
+   "msgid": "MY MUSIC: NO SONGS IN THE user-dropbox FOLDER",
+   "translation": "MI MÚSICA: NO HAY CANCIONES EN LA CARPETA user-dropbox"
+  },
+  {
+   "i": 4787,
+   "msgid": "YOUR OWN MUSIC\n\nPut your own music in this folder: MP3, OGG (Vorbis) or WAV, up to 100 MB a file.\n\nIn the game, press , (comma) in a sortie or at the base until it says MY MUSIC.\nPress . (full stop) for the next song. SETTINGS > AUDIO has the channel, the\norder the songs play in and a button that opens this folder. SETTINGS > CONTROLS\nhas the two keys.\n\nYou can add songs while the game is running.\n\nOnly you hear this music, in multiplayer too. The files are never sent anywhere.\n",
+   "translation": "TU PROPIA MÚSICA\n\nPon tu propia música en esta carpeta: MP3, OGG (Vorbis) o WAV, hasta 100 MB por archivo.\n\nEn el juego, pulsa , (coma) en una salida o en la base hasta que diga MI MÚSICA.\nPulsa . (punto) para la siguiente canción. CONFIGURACIÓN > AUDIO tiene el canal, el\norden en que suenan las canciones y un botón que abre esta carpeta. CONFIGURACIÓN > CONTROLES\ntiene las dos teclas.\n\nPuedes añadir canciones mientras el juego está en marcha.\n\nSolo tú oyes esta música, también en multijugador. Los archivos nunca se envían a ningún lado.\n"
+  },
+  {
+   "i": 4788,
+   "msgid": "too big",
+   "translation": "demasiado grande"
+  },
+  {
+   "i": 4789,
+   "msgid": "NO SONGS",
+   "translation": "SIN CANCIONES"
+  },
+  {
+   "i": 4790,
+   "msgid": "1 SONG",
+   "translation": "1 CANCIÓN"
+  },
+  {
+   "i": 4791,
+   "msgid": "%d SONGS",
+   "translation": "%d CANCIONES"
+  },
+  {
+   "i": 4792,
+   "msgid": ", %d CAN'T BE PLAYED",
+   "translation": ", %d NO SE PUEDEN REPRODUCIR"
+  },
+  {
+   "i": 4793,
+   "msgid": "NO NAME",
+   "translation": "SIN NOMBRE"
+  },
+  {
+   "i": 4794,
+   "msgid": "MY MUSIC",
+   "translation": "MI MÚSICA"
+  },
+  {
+   "i": 4795,
+   "msgid": "GAME MUSIC",
+   "translation": "MÚSICA DEL JUEGO"
+  },
+  {
+   "i": 4796,
+   "msgid": "MY MUSIC: NONE OF THE FILES CAN BE PLAYED",
+   "translation": "MI MÚSICA: NO SE PUEDE REPRODUCIR NINGUNO DE LOS ARCHIVOS"
+  },
+  {
+   "i": 4797,
+   "msgid": "  (%s IS OFF IN SETTINGS)",
+   "translation": "  (%s ESTÁ DESACTIVADO EN CONFIGURACIÓN)"
+  },
+  {
+   "i": 4799,
+   "msgid": "  (AFTER THIS SCENE)",
+   "translation": "  (DESPUÉS DE ESTA ESCENA)"
+  },
+  {
+   "i": 4800,
+   "msgid": "NEXT SONG: ONLY ON MY MUSIC   [%s] CHANGES CHANNEL",
+   "translation": "SIGUIENTE CANCIÓN: SOLO EN MI MÚSICA   [%s] CAMBIA DE CANAL"
+  },
+  {
+   "i": 4801,
+   "msgid": "not a readable %s",
+   "translation": "no es un %s legible"
+  },
+  {
+   "i": 4802,
+   "msgid": "under a second long",
+   "translation": "dura menos de un segundo"
+  },
+  {
+   "i": 4803,
+   "msgid": "MY MUSIC: a song",
+   "translation": "MI MÚSICA: una canción"
+  },
+  {
+   "i": 4804,
+   "msgid": "Mods differ: everyone needs the same mods that change the game's data (MODS in the menu). The host's: %s.",
+   "translation": "Los mods no coinciden: todos necesitan los mismos mods que cambian los datos del juego (MODS en el menú). Los del anfitrión: %s."
+  },
+  {
+   "i": 4805,
+   "msgid": "the lobby build (H3c)",
+   "translation": "la versión del vestíbulo (H3c)"
+  },
+  {
+   "i": 4806,
+   "msgid": "Lobby differs: the host runs %s, you run %s (MULTIPLAYER > LOBBY in the menu, or --lobby=iso|hub|h3c).",
+   "translation": "El vestíbulo no coincide: el anfitrión usa %s, tú usas %s (MULTIJUGADOR > VESTÍBULO en el menú, o --lobby=iso|hub|h3c)."
+  },
+  {
+   "i": 4807,
+   "msgid": "Bad handshake.",
+   "translation": "Handshake incorrecto."
+  },
+  {
+   "i": 4808,
+   "msgid": "Version mismatch: host is on %s, you are on %s",
+   "translation": "Versiones distintas: el anfitrión usa %s, tú usas %s"
+  },
+  {
+   "i": 4809,
+   "msgid": "Too many wrong passwords. Wait a minute, then try again.",
+   "translation": "Demasiadas contraseñas incorrectas. Espera un minuto e inténtalo de nuevo."
+  },
+  {
+   "i": 4810,
+   "msgid": "Wrong password",
+   "translation": "Contraseña incorrecta"
+  },
+  {
+   "i": 4811,
+   "msgid": "The host's wing is out on a sortie. Try again when they're back in the lounge.",
+   "translation": "El ala del anfitrión está de salida. Inténtalo de nuevo cuando regresen al vestíbulo."
+  },
+  {
+   "i": 4812,
+   "msgid": "The wing is full (%d/%d).",
+   "translation": "El ala está llena (%d/%d)."
+  },
+  {
+   "i": 4813,
+   "msgid": "The host removed you from the game.",
+   "translation": "El anfitrión te sacó de la partida."
+  },
+  {
+   "i": 4814,
+   "msgid": "The host removed you from this game. You can't rejoin it.",
+   "translation": "El anfitrión te sacó de esta partida. No puedes volver a unirte."
+  },
+  {
+   "i": 4815,
+   "msgid": "The wing is full",
+   "translation": "El ala está llena"
+  },
+  {
+   "i": 4816,
+   "msgid": "DOWNED",
+   "translation": "FUERA DE COMBATE"
+  },
+  {
+   "i": 4818,
+   "msgid": "CROUCH",
+   "translation": "AGACHARSE"
+  },
+  {
+   "i": 4819,
+   "msgid": "HATCH",
+   "translation": "ESCOTILLA"
+  },
+  {
+   "i": 4820,
+   "msgid": "LIFT",
+   "translation": "ELEVADOR"
+  },
+  {
+   "i": 4821,
+   "msgid": "NET %s s%d %.1fs |",
+   "translation": "NET %s s%d %.1fs |"
+  },
+  {
+   "i": 4822,
+   "msgid": " %s %.1fKB/s %dmsg/s [%s ] |",
+   "translation": " %s %.1fKB/s %dmsg/s [%s ] |"
+  },
+  {
+   "i": 4823,
+   "msgid": " | enet p%d rtt %dms loss %.1f%%",
+   "translation": " | enet p%d rtt %dms loss %.1f%%"
+  },
+  {
+   "i": 4824,
+   "msgid": " | wire tx %.1fKB/s rx %.1fKB/s",
+   "translation": " | wire tx %.1fKB/s rx %.1fKB/s"
+  },
+  {
+   "i": 4825,
+   "msgid": "SLOT",
+   "translation": "PUESTO"
+  },
+  {
+   "i": 4827,
+   "msgid": "PING",
+   "translation": "PING"
+  },
+  {
+   "i": 4828,
+   "msgid": "LOSS",
+   "translation": "PÉRDIDA"
+  },
+  {
+   "i": 4829,
+   "msgid": "MULTIPLAYER ONLY",
+   "translation": "SOLO MULTIJUGADOR"
+  },
+  {
+   "i": 4830,
+   "msgid": "THIS PC",
+   "translation": "ESTA PC"
+  },
+  {
+   "i": 4831,
+   "msgid": "DIRECT ADDRESS",
+   "translation": "DIRECCIÓN DIRECTA"
+  },
+  {
+   "i": 4832,
+   "msgid": "// MULTIPLAYER  -  %s",
+   "translation": "// MULTIJUGADOR  -  %s"
+  },
+  {
+   "i": 4833,
+   "msgid": "SERVER %s\nBUILD %s  -  NET PROTOCOL %d",
+   "translation": "SERVIDOR %s\nCOMPILACIÓN %s  -  PROTOCOLO DE RED %d"
+  },
+  {
+   "i": 4834,
+   "msgid": "F2 / Esc  close",
+   "translation": "F2 / Esc  cerrar"
+  },
+  {
+   "i": 4835,
+   "msgid": "      To remove a pilot: Esc > MULTIPLAYER",
+   "translation": "      Para quitar a un piloto: Esc > MULTIJUGADOR"
+  },
+  {
+   "i": 4836,
+   "msgid": "  (YOU)",
+   "translation": "  (TÚ)"
+  },
+  {
+   "i": 4837,
+   "msgid": "HOST",
+   "translation": "ANFITRIÓN"
+  },
+  {
+   "i": 4838,
+   "msgid": "SURE?",
+   "translation": "¿CONFIRMAS?"
+  },
+  {
+   "i": 4839,
+   "msgid": "KICK",
+   "translation": "EXPULSAR"
+  },
+  {
+   "i": 4840,
+   "msgid": "YOU  UP %.1f kB/s   DOWN %.1f kB/s",
+   "translation": "TÚ  SUBIDA %.1f kB/s   BAJADA %.1f kB/s"
+  },
+  {
+   "i": 4841,
+   "msgid": "FLYING",
+   "translation": "EN VUELO"
+  },
+  {
+   "i": 4842,
+   "msgid": "RELIEVED",
+   "translation": "RELEVO"
+  },
+  {
+   "i": 4843,
+   "msgid": "%02d %s %s ping=%s loss=%.1f %s",
+   "translation": "%02d %s %s ping=%s pérdida=%.1f %s"
+  },
+  {
+   "i": 4844,
+   "msgid": "BETA APPROACH",
+   "translation": "APROXIMACIÓN DE BETA"
+  },
+  {
+   "i": 4845,
+   "msgid": "STOP THEM HERE",
+   "translation": "DETENLOS AQUÍ"
+  },
+  {
+   "i": 4846,
+   "msgid": "OPERATION  作戦  -  OBJECTIVE",
+   "translation": "OPERACIÓN  作戦  -  OBJETIVO"
+  },
+  {
+   "i": 4847,
+   "msgid": "OUTSIDE THE DROP ZONE",
+   "translation": "FUERA DE LA ZONA DE LANZAMIENTO"
+  },
+  {
+   "i": 4848,
+   "msgid": "EN ROUTE",
+   "translation": "EN RUTA"
+  },
+  {
+   "i": 4849,
+   "msgid": "%s  LASER %d/%d",
+   "translation": "%s  LÁSER %d/%d"
+  },
+  {
+   "i": 4850,
+   "msgid": "DEPLOY - PUNCH THROUGH TO %s",
+   "translation": "DESPLIEGUE - ABRAN PASO HASTA %s"
+  },
+  {
+   "i": 4851,
+   "msgid": "ADVANCE TO %s",
+   "translation": "AVANCEN HASTA %s"
+  },
+  {
+   "i": 4852,
+   "msgid": "STAND BY FOR ORDERS",
+   "translation": "EN ESPERA DE ÓRDENES"
+  },
+  {
+   "i": 4853,
+   "msgid": "%.1f km   %s",
+   "translation": "%.1f km   %s"
+  },
+  {
+   "i": 4854,
+   "msgid": "%d LASER-CLASS  -  STAY UNDER THE CEILING",
+   "translation": "%d CLASE LÁSER  -  MANTÉNGANSE BAJO EL TECHO"
+  },
+  {
+   "i": 4855,
+   "msgid": "%s: KILL THE LASER-CLASS",
+   "translation": "%s: ELIMINEN A LA CLASE LÁSER"
+  },
+  {
+   "i": 4856,
+   "msgid": "%d OF %d LEFT   %.1f km",
+   "translation": "%d DE %d RESTANTES   %.1f km"
+  },
+  {
+   "i": 4857,
+   "msgid": "JUMP MODE IN  -  CANNONS ON THEM",
+   "translation": "MODO DE SALTO EN  -  CAÑONES SOBRE ELLOS"
+  },
+  {
+   "i": 4858,
+   "msgid": "   STRIKE COMMIT %d:%02d",
+   "translation": "   ATAQUE EN %d:%02d"
+  },
+  {
+   "i": 4859,
+   "msgid": "STAY LOW  -     ",
+   "translation": "VUELEN BAJO  -     "
+  },
+  {
+   "i": 4860,
+   "msgid": "RALLY",
+   "translation": "REUNIÓN"
+  },
+  {
+   "i": 4861,
+   "msgid": "ALL NESTS CLEAR",
+   "translation": "TODOS LOS NIDOS DESPEJADOS"
+  },
+  {
+   "i": 4862,
+   "msgid": "FALL BACK TO THE RALLY POINT",
+   "translation": "RETROCEDAN AL PUNTO DE REUNIÓN"
+  },
+  {
+   "i": 4863,
+   "msgid": "HOLD AT THE RALLY POINT",
+   "translation": "MANTÉNGANSE EN EL PUNTO DE REUNIÓN"
+  },
+  {
+   "i": 4864,
+   "msgid": "WATCH THE BOMBING RUN",
+   "translation": "ATENTOS A LA PASADA DE BOMBARDEO"
+  },
+  {
+   "i": 4865,
+   "msgid": "BOMBERS IN %d:%02d",
+   "translation": "BOMBARDEROS EN %d:%02d"
+  },
+  {
+   "i": 4866,
+   "msgid": "BOMBS FALLING",
+   "translation": "CAEN BOMBAS"
+  },
+  {
+   "i": 4867,
+   "msgid": "LEAVE THE DROP ZONE  -  RALLY %.1f km",
+   "translation": "SALGAN DE LA ZONA DE LANZAMIENTO  -  REUNIÓN %.1f km"
+  },
+  {
+   "i": 4868,
+   "msgid": "STRIKE ABORTED",
+   "translation": "ATAQUE ABORTADO"
+  },
+  {
+   "i": 4869,
+   "msgid": "NESTS DOWN",
+   "translation": "NIDOS ELIMINADOS"
+  },
+  {
+   "i": 4870,
+   "msgid": "%d/%d NESTS",
+   "translation": "%d/%d NIDOS"
+  },
+  {
+   "i": 4871,
+   "msgid": "ALLIES",
+   "translation": "ALIADOS"
+  },
+  {
+   "i": 4872,
+   "msgid": "%d OF %d OUT",
+   "translation": "%d DE %d FUERA"
+  },
+  {
+   "i": 4873,
+   "msgid": "%d OF %d LEFT",
+   "translation": "%d DE %d RESTANTES"
+  },
+  {
+   "i": 4874,
+   "msgid": "DIVERS",
+   "translation": "BUZOS"
+  },
+  {
+   "i": 4875,
+   "msgid": "ORBITAL DIVERS",
+   "translation": "BUZOS ORBITALES"
+  },
+  {
+   "i": 4876,
+   "msgid": "OBORO",
+   "translation": "OBORO"
+  },
+  {
+   "i": 4877,
+   "msgid": "%s: THE SECOND WING, ABREAST OF YOU (8 TSF)",
+   "translation": "%s: EL SEGUNDO ALA, A TU COSTADO (8 TSF)"
+  },
+  {
+   "i": 4878,
+   "msgid": "OTHERWING",
+   "translation": "OTHERWING"
+  },
+  {
+   "i": 4879,
+   "msgid": "%s, this is %s. %s",
+   "translation": "%s, aquí %s. %s"
+  },
+  {
+   "i": 4880,
+   "msgid": "  %d KIA",
+   "translation": "  %d BAJAS"
+  },
+  {
+   "i": 4881,
+   "msgid": " PIN",
+   "translation": " PIN"
+  },
+  {
+   "i": 4882,
+   "msgid": "CROSS",
+   "translation": "CRUZ"
+  },
+  {
+   "i": 4883,
+   "msgid": "CIRCLE",
+   "translation": "CÍRCULO"
+  },
+  {
+   "i": 4884,
+   "msgid": "SQUARE",
+   "translation": "CUADRADO"
+  },
+  {
+   "i": 4885,
+   "msgid": "TRIANGLE",
+   "translation": "TRIÁNGULO"
+  },
+  {
+   "i": 4886,
+   "msgid": "SHARE",
+   "translation": "COMPARTIR"
+  },
+  {
+   "i": 4888,
+   "msgid": "XBOX",
+   "translation": "XBOX"
+  },
+  {
+   "i": 4889,
+   "msgid": "PS",
+   "translation": "PS"
+  },
+  {
+   "i": 4890,
+   "msgid": "START",
+   "translation": "INICIO"
+  },
+  {
+   "i": 4891,
+   "msgid": "PLUS",
+   "translation": "MÁS"
+  },
+  {
+   "i": 4892,
+   "msgid": "D-PAD UP",
+   "translation": "CRUCETA ARRIBA"
+  },
+  {
+   "i": 4893,
+   "msgid": "D-PAD DOWN",
+   "translation": "CRUCETA ABAJO"
+  },
+  {
+   "i": 4894,
+   "msgid": "D-PAD LEFT",
+   "translation": "CRUCETA IZQUIERDA"
+  },
+  {
+   "i": 4895,
+   "msgid": "D-PAD RIGHT",
+   "translation": "CRUCETA DERECHA"
+  },
+  {
+   "i": 4896,
+   "msgid": "MIC",
+   "translation": "MIC"
+  },
+  {
+   "i": 4897,
+   "msgid": "CAPTURE",
+   "translation": "CAPTURA"
+  },
+  {
+   "i": 4898,
+   "msgid": "TOUCHPAD",
+   "translation": "PANEL TÁCTIL"
+  },
+  {
+   "i": 4899,
+   "msgid": "QUICK MENU",
+   "translation": "MENÚ RÁPIDO"
+  },
+  {
+   "i": 4900,
+   "msgid": "BUTTON %d",
+   "translation": "BOTÓN %d"
+  },
+  {
+   "i": 4901,
+   "msgid": "AXIS %d",
+   "translation": "EJE %d"
+  },
+  {
+   "i": 4902,
+   "msgid": "%s  QUICK MENU",
+   "translation": "%s  MENÚ RÁPIDO"
+  },
+  {
+   "i": 4903,
+   "msgid": "LEFT STICK",
+   "translation": "JOYSTICK IZQUIERDO"
+  },
+  {
+   "i": 4904,
+   "msgid": "LEFT STICK SIDEWAYS",
+   "translation": "JOYSTICK IZQUIERDO HORIZONTAL"
+  },
+  {
+   "i": 4905,
+   "msgid": "STICK UP",
+   "translation": "JOYSTICK ARRIBA"
+  },
+  {
+   "i": 4906,
+   "msgid": "STICK DOWN",
+   "translation": "JOYSTICK ABAJO"
+  },
+  {
+   "i": 4907,
+   "msgid": "STICK LEFT",
+   "translation": "JOYSTICK IZQUIERDA"
+  },
+  {
+   "i": 4908,
+   "msgid": "STICK RIGHT",
+   "translation": "JOYSTICK DERECHA"
+  },
+  {
+   "i": 4909,
+   "msgid": "RIGHT STICK",
+   "translation": "JOYSTICK DERECHO"
+  },
+  {
+   "i": 4910,
+   "msgid": "LEFT CLICK",
+   "translation": "CLIC IZQUIERDO"
+  },
+  {
+   "i": 4911,
+   "msgid": "RIGHT CLICK",
+   "translation": "CLIC DERECHO"
+  },
+  {
+   "i": 4912,
+   "msgid": "LEFT ALT",
+   "translation": "ALT IZQUIERDO"
+  },
+  {
+   "i": 4914,
+   "msgid": "STICKS",
+   "translation": "PALANCAS"
+  },
+  {
+   "i": 4915,
+   "msgid": "%s: move   %s: aim",
+   "translation": "%s: mover   %s: apuntar"
+  },
+  {
+   "i": 4916,
+   "msgid": "%s: every other switch (safeties, screens, cameras, sword, radio, eject ...)",
+   "translation": "%s: todos los demás interruptores (seguros, pantallas, cámaras, espada, radio, eyección ...)"
+  },
+  {
+   "i": 4917,
+   "msgid": "D-pad: choose and turn the page   %s: do it   %s: close it",
+   "translation": "Cruceta: elegir y pasar la página   %s: hacerlo   %s: cerrarlo"
+  },
+  {
+   "i": 4918,
+   "msgid": "GAME MENU",
+   "translation": "MENÚ DEL JUEGO"
+  },
+  {
+   "i": 4919,
+   "msgid": "%s.  Change the buttons: SETTINGS > CONTROLLER",
+   "translation": "%s.  Cambia los botones: CONFIGURACIÓN > CONTROL"
+  },
+  {
+   "i": 4920,
+   "msgid": "%s: QUICK MENU     %s: GAME MENU",
+   "translation": "%s: MENÚ RÁPIDO     %s: MENÚ DEL JUEGO"
+  },
+  {
+   "i": 4921,
+   "msgid": "// CONTROLLER BUTTONS",
+   "translation": "// BOTONES DEL CONTROL"
+  },
+  {
+   "i": 4922,
+   "msgid": "Pick a row, then press the button for it. START leaves it as it was. The sticks are set: one moves, one aims.",
+   "translation": "Elige una fila y pulsa el botón que quieras asignarle. START lo deja como estaba. Las palancas ya están fijadas: una mueve, la otra apunta."
+  },
+  {
+   "i": 4923,
+   "msgid": "ALL BACK TO DEFAULT",
+   "translation": "RESTABLECER TODO POR DEFECTO"
+  },
+  {
+   "i": 4924,
+   "msgid": ">  PRESS A BUTTON  <",
+   "translation": ">  PULSA UN BOTÓN  <"
+  },
+  {
+   "i": 4925,
+   "msgid": "NONE PLUGGED IN",
+   "translation": "NO HAY NINGUNO CONECTADO"
+  },
+  {
+   "i": 4926,
+   "msgid": "      LAST BUTTON: %s%s",
+   "translation": "      ÚLTIMO BOTÓN: %s%s"
+  },
+  {
+   "i": 4927,
+   "msgid": "%s: press a button on the controller  (START or Esc: leave it)",
+   "translation": "%s: pulsa un botón en el control  (START o Esc: dejarlo)"
+  },
+  {
+   "i": 4928,
+   "msgid": "on no button now",
+   "translation": "ahora no está en ningún botón"
+  },
+  {
+   "i": 4929,
+   "msgid": "COLOUR 4",
+   "translation": "COLOR 4"
+  },
+  {
+   "i": 4930,
+   "msgid": "COLOUR 5",
+   "translation": "COLOR 5"
+  },
+  {
+   "i": 4931,
+   "msgid": "COLOUR 6",
+   "translation": "COLOR 6"
+  },
+  {
+   "i": 4932,
+   "msgid": "COLOUR 7",
+   "translation": "COLOR 7"
+  },
+  {
+   "i": 4933,
+   "msgid": "COLOUR 8",
+   "translation": "COLOR 8"
+  },
+  {
+   "i": 4934,
+   "msgid": "FACE",
+   "translation": "CARA"
+  },
+  {
+   "i": 4935,
+   "msgid": "PLATE",
+   "translation": "PLACA"
+  },
+  {
+   "i": 4936,
+   "msgid": "WHOLE PART",
+   "translation": "PIEZA COMPLETA"
+  },
+  {
+   "i": 4937,
+   "msgid": "PAINT GOES ON THE TSF, NOT ITS WEAPONS OR HANDS",
+   "translation": "LA PINTURA VA EN EL TSF, NO EN SUS ARMAS NI EN SUS MANOS"
+  },
+  {
+   "i": 4938,
+   "msgid": "LIGHTS AND INTAKES DON'T TAKE PAINT",
+   "translation": "LAS LUCES Y LAS TOMAS DE AIRE NO ADMITEN PINTURA"
+  },
+  {
+   "i": 4939,
+   "msgid": "%d PAINTED AREAS AT MOST ON ONE TSF",
+   "translation": "%d ZONAS PINTADAS COMO MÁXIMO EN UN TSF"
+  },
+  {
+   "i": 4940,
+   "msgid": "%d PALETTES AT MOST: DELETE ONE FIRST",
+   "translation": "%d PALETAS COMO MÁXIMO: BORRA UNA PRIMERO"
+  },
+  {
+   "i": 4941,
+   "msgid": "This TSF can't be painted by part.",
+   "translation": "Este TSF no se puede pintar por piezas."
+  },
+  {
+   "i": 4942,
+   "msgid": "PALETTE",
+   "translation": "PALETA"
+  },
+  {
+   "i": 4943,
+   "msgid": "MY PALETTES",
+   "translation": "MIS PALETAS"
+  },
+  {
+   "i": 4944,
+   "msgid": "name this palette",
+   "translation": "nombra esta paleta"
+  },
+  {
+   "i": 4945,
+   "msgid": "BRUSH",
+   "translation": "PINCEL"
+  },
+  {
+   "i": 4946,
+   "msgid": "Click the TSF to paint what's lit up. Right click picks up the colour under the pointer.",
+   "translation": "Haz clic en el TSF para pintar lo que está iluminado. El clic derecho toma el color que está bajo el puntero."
+  },
+  {
+   "i": 4947,
+   "msgid": "Change a colour on the left and everything painted with it changes too. Each TSF keeps its own paint.",
+   "translation": "Cambia un color a la izquierda y todo lo pintado con él cambia también. Cada TSF conserva su propia pintura."
+  },
+  {
+   "i": 4948,
+   "msgid": "Delete this palette",
+   "translation": "Borrar esta paleta"
+  },
+  {
+   "i": 4949,
+   "msgid": "BOTH SIDES  [M]",
+   "translation": "AMBOS LADOS  [M]"
+  },
+  {
+   "i": 4950,
+   "msgid": "ERASER  [X]",
+   "translation": "BORRADOR  [X]"
+  },
+  {
+   "i": 4951,
+   "msgid": "UNDO  [Z]",
+   "translation": "DESHACER  [Z]"
+  },
+  {
+   "i": 4952,
+   "msgid": "CLEAR ALL",
+   "translation": "BORRAR TODO"
+  },
+  {
+   "i": 4953,
+   "msgid": "PAINTED AREAS  %d / %d",
+   "translation": "ZONAS PINTADAS  %d / %d"
+  },
+  {
+   "i": 4954,
+   "msgid": "Pick a colour, then click a part of the TSF",
+   "translation": "Elige un color y luego haz clic en una parte del TSF"
+  },
+  {
+   "i": 4955,
+   "msgid": "ERASER",
+   "translation": "BORRADOR"
+  },
+  {
+   "i": 4956,
+   "msgid": "CLICK  paint      RIGHT CLICK  pick up a colour      DRAG  turn the TSF      WHEEL  zoom      1 - 8  colour      Q / E  tabs      ESC  done",
+   "translation": "CLIC  pintar      CLIC DERECHO  tomar un color      ARRASTRAR  girar el TSF      RUEDA  zoom      1 - 8  color      Q / E  pestañas      ESC  listo"
+  },
+  {
+   "i": 4957,
+   "msgid": "FRONT",
+   "translation": "FRENTE"
+  },
+  {
+   "i": 4958,
+   "msgid": "REAR",
+   "translation": "ESPALDA"
+  },
+  {
+   "i": 4959,
+   "msgid": "PAUSED  一時停止",
+   "translation": "EN PAUSA  一時停止"
+  },
+  {
+   "i": 4960,
+   "msgid": "P  resume      Esc  menu",
+   "translation": "P  reanudar      Esc  menú"
+  },
+  {
+   "i": 4961,
+   "msgid": "CAN'T PAUSE IN MULTIPLAYER",
+   "translation": "NO SE PUEDE PAUSAR EN MULTIJUGADOR"
+  },
+  {
+   "i": 4962,
+   "msgid": "// SORTIE PAUSED",
+   "translation": "// SALIDA EN PAUSA"
+  },
+  {
+   "i": 4963,
+   "msgid": "// SORTIE  -  LIVE (MULTIPLAYER)",
+   "translation": "// SALIDA  -  EN VIVO (MULTIJUGADOR)"
+  },
+  {
+   "i": 4964,
+   "msgid": "// MENU",
+   "translation": "// MENÚ"
+  },
+  {
+   "i": 4965,
+   "msgid": "RESUME",
+   "translation": "REANUDAR"
+  },
+  {
+   "i": 4966,
+   "msgid": "RESTART MISSION",
+   "translation": "REINICIAR MISIÓN"
+  },
+  {
+   "i": 4967,
+   "msgid": "Restart the mission from the start?",
+   "translation": "¿Reiniciar la misión desde el principio?"
+  },
+  {
+   "i": 4968,
+   "msgid": "RETURN TO LOBBY",
+   "translation": "VOLVER AL VESTÍBULO"
+  },
+  {
+   "i": 4969,
+   "msgid": "RETURN WING TO BASE",
+   "translation": "VOLVER A LA BASE CON EL ALA"
+  },
+  {
+   "i": 4970,
+   "msgid": "ABANDON SORTIE",
+   "translation": "ABANDONAR SALIDA"
+  },
+  {
+   "i": 4971,
+   "msgid": "HOST: your game runs this sortie - you'll return when it ends.",
+   "translation": "ANFITRIÓN: tu partida ejecuta esta salida; volverás cuando termine."
+  },
+  {
+   "i": 4972,
+   "msgid": "You're going down: leaving now counts as killed in action.",
+   "translation": "Vas a caer: salir ahora cuenta como baja en combate."
+  },
+  {
+   "i": 4973,
+   "msgid": "QUIT TO DESKTOP",
+   "translation": "SALIR AL ESCRITORIO"
+  },
+  {
+   "i": 4974,
+   "msgid": "MAIN MENU",
+   "translation": "MENÚ PRINCIPAL"
+  },
+  {
+   "i": 4975,
+   "msgid": "Back to the main menu?",
+   "translation": "¿Volver al menú principal?"
+  },
+  {
+   "i": 4976,
+   "msgid": "\nYou leave the wing.",
+   "translation": "\nAbandonas el ala."
+  },
+  {
+   "i": 4977,
+   "msgid": "Quit the game?",
+   "translation": "¿Salir del juego?"
+  },
+  {
+   "i": 4978,
+   "msgid": "// CONFIRM",
+   "translation": "// CONFIRMAR"
+  },
+  {
+   "i": 4979,
+   "msgid": "The whole wing returns to base with you.",
+   "translation": "El ala completa regresa a la base contigo."
+  },
+  {
+   "i": 4980,
+   "msgid": "Leave the sortie and return to the lounge?",
+   "translation": "¿Abandonar la salida y volver al vestíbulo?"
+  },
+  {
+   "i": 4981,
+   "msgid": "Your game runs this sortie: this ENDS IT for the pilots still flying.\nThe whole wing returns to base.",
+   "translation": "Tu partida ejecuta esta salida: esto LA TERMINA para los pilotos que siguen volando.\nEl ala completa regresa a la base."
+  },
+  {
+   "i": 4982,
+   "msgid": "\nYou're down: it goes on your record as killed in action.",
+   "translation": "\nYa estás en el suelo: queda en tu historial como baja en combate."
+  },
+  {
+   "i": 4983,
+   "msgid": "\nYou're going down: this counts as KILLED IN ACTION.",
+   "translation": "\nVas a caer: esto cuenta como BAJA EN COMBATE."
+  },
+  {
+   "i": 4984,
+   "msgid": "\nIt goes on your record as a sortie flown.",
+   "translation": "\nQueda en tu historial como una salida realizada."
+  },
+  {
+   "i": 4985,
+   "msgid": "Return to the lobby?\nYour pilot is killed in action: their name goes on the wall, and you can enlist a new pilot.\nThe flight fights on without you; you'll hear how it ends.",
+   "translation": "¿Volver al vestíbulo?\nTu piloto muere en combate: su nombre queda en el muro y puedes alistar a un nuevo piloto.\nLa escuadrilla sigue luchando sin ti; oirás cómo termina."
+  },
+  {
+   "i": 4986,
+   "msgid": "RETURN TO LOBBY on the pause menu, dead, the sortie flown on",
+   "translation": "VOLVER AL VESTÍBULO en el menú de pausa, piloto muerto, la salida en curso"
+  },
+  {
+   "i": 4987,
+   "msgid": "Quit to the desktop?",
+   "translation": "¿Salir al escritorio?"
+  },
+  {
+   "i": 4988,
+   "msgid": "\nYou leave the wing",
+   "translation": "\nAbandonas el ala"
+  },
+  {
+   "i": 4989,
+   "msgid": " (you're the host: the session ends for everyone).",
+   "translation": " (tú iniciaste la partida: la sesión termina para todos)."
+  },
+  {
+   "i": 4990,
+   "msgid": "\nThe sortie goes on your record as flown.",
+   "translation": "\nLa salida queda en tu historial como realizada."
+  },
+  {
+   "i": 4991,
+   "msgid": "Keys: %s shows the controls card in a sortie, hold %s for the tactical map. %s pauses (solo). %s cycles the graphics presets. Delete: bug report (saved in the game's bugreports folder).",
+   "translation": "Teclas: %s muestra la tarjeta de controles en una salida, mantén %s para el mapa táctico. %s pausa (un jugador). %s cambia entre los preajustes gráficos. Delete: informe de errores (se guarda en la carpeta bugreports del juego)."
+  },
+  {
+   "i": 4992,
+   "msgid": "Multiplayer: no restarts.",
+   "translation": "Multijugador: sin reinicios."
+  },
+  {
+   "i": 4993,
+   "msgid": "Not while you're going down: that's on the record.",
+   "translation": "No mientras estás cayendo: eso queda en el registro."
+  },
+  {
+   "i": 4994,
+   "msgid": "Wingmates lost this sortie: no do-overs.",
+   "translation": "Compañeros de escuadrilla perdidos en esta salida: no se repite."
+  },
+  {
+   "i": 4995,
+   "msgid": "ABANDON SORTIE on the pause menu",
+   "translation": "ABANDONAR SALIDA en el menú de pausa"
+  },
+  {
+   "i": 4996,
+   "msgid": "QUIT TO DESKTOP on the pause menu: the record first",
+   "translation": "SALIR AL ESCRITORIO en el menú de pausa: primero el registro"
+  },
+  {
+   "i": 4997,
+   "msgid": "closing the game (QUIT TO DESKTOP on the pause menu)",
+   "translation": "cerrar el juego (SALIR AL ESCRITORIO en el menú de pausa)"
+  },
+  {
+   "i": 4998,
+   "msgid": "Free for pilots. Peep responsibly.  Click a letter, a number, then VEND.",
+   "translation": "Gratis para pilotos. Mira con responsabilidad.  Haz clic en una letra, un número y luego en VENDER."
+  },
+  {
+   "i": 4999,
+   "msgid": "ABC",
+   "translation": "ABC"
+  },
+  {
+   "i": 5000,
+   "msgid": "CLR",
+   "translation": "CLR"
+  },
+  {
+   "i": 5001,
+   "msgid": "VEND",
+   "translation": "VENDER"
+  },
+  {
+   "i": 5002,
+   "msgid": "SELECT",
+   "translation": "SELECCIONAR"
+  },
+  {
+   "i": 5003,
+   "msgid": "TAKE ITEM",
+   "translation": "RECOGER OBJETO"
+  },
+  {
+   "i": 5004,
+   "msgid": "%s: nothing there.",
+   "translation": "%s: no hay nada ahí."
+  },
+  {
+   "i": 5005,
+   "msgid": "BAD CODE",
+   "translation": "CÓDIGO INVÁLIDO"
+  },
+  {
+   "i": 5006,
+   "msgid": "GOT ONE",
+   "translation": "CONSEGUIDO"
+  },
+  {
+   "i": 5007,
+   "msgid": "You've already got a lighter. One's plenty.",
+   "translation": "Ya tienes un encendedor. Con uno basta."
+  },
+  {
+   "i": 5008,
+   "msgid": "VENDING",
+   "translation": "DISPENSANDO"
+  },
+  {
+   "i": 5009,
+   "msgid": "THANK YOU",
+   "translation": "GRACIAS"
+  },
+  {
+   "i": 5010,
+   "msgid": "%s went into your INVENTORY  (I).",
+   "translation": "%s se guardó en tu INVENTARIO  (I)."
+  },
+  {
+   "i": 5011,
+   "msgid": "PUSH",
+   "translation": "EMPUJAR"
+  },
+  {
+   "i": 5012,
+   "msgid": "Bright and spirited (f)",
+   "translation": "Vivaz y enérgica (f)"
+  },
+  {
+   "i": 5013,
+   "msgid": "Cool and composed (f)",
+   "translation": "Serena y calmada (f)"
+  },
+  {
+   "i": 5014,
+   "msgid": "Anime protagonist (m)",
+   "translation": "Protagonista de anime (m)"
+  },
+  {
+   "i": 5015,
+   "msgid": "Deep and gravelly (m)",
+   "translation": "Grave y áspera (m)"
+  },
+  {
+   "i": 5016,
+   "msgid": "ENLIST  /  新規登録",
+   "translation": "ALISTAMIENTO  /  新規登録"
+  },
+  {
+   "i": 5017,
+   "msgid": "COMM PORTRAIT  /  通信画像",
+   "translation": "RETRATO DE COMUNICACIONES  /  通信画像"
+  },
+  {
+   "i": 5018,
+   "msgid": "REPORTING FOR DUTY  /  着任申告\nKitayama airfield. Captain Kurenai's wing has a slot open: 04. Fill in your papers, pilot.",
+   "translation": "PRESENTÁNDOME AL SERVICIO  /  着任申告\nAeródromo de Kitayama. El Ala de la Capitana Kurenai tiene una plaza libre: 04. Completa tus papeles, piloto."
+  },
+  {
+   "i": 5019,
+   "msgid": "NAME",
+   "translation": "NOMBRE"
+  },
+  {
+   "i": 5020,
+   "msgid": "BODY",
+   "translation": "CUERPO"
+  },
+  {
+   "i": 5021,
+   "msgid": "HAIR",
+   "translation": "CABELLO"
+  },
+  {
+   "i": 5022,
+   "msgid": "HAIR COLOUR",
+   "translation": "COLOR DE CABELLO"
+  },
+  {
+   "i": 5023,
+   "msgid": "SKIN",
+   "translation": "PIEL"
+  },
+  {
+   "i": 5024,
+   "msgid": "Tone 1",
+   "translation": "Tono 1"
+  },
+  {
+   "i": 5025,
+   "msgid": "Tone 2",
+   "translation": "Tono 2"
+  },
+  {
+   "i": 5026,
+   "msgid": "Tone 3",
+   "translation": "Tono 3"
+  },
+  {
+   "i": 5027,
+   "msgid": "Tone 4",
+   "translation": "Tono 4"
+  },
+  {
+   "i": 5028,
+   "msgid": "EYES",
+   "translation": "OJOS"
+  },
+  {
+   "i": 5029,
+   "msgid": "SUIT",
+   "translation": "TRAJE"
+  },
+  {
+   "i": 5030,
+   "msgid": "Keep your current look (the WARDROBE's hat, hair, eyewear...)",
+   "translation": "Mantén tu apariencia actual (el sombrero, el cabello, las gafas del VESTUARIO...)"
+  },
+  {
+   "i": 5031,
+   "msgid": "NEXT: CALLSIGN  >",
+   "translation": "SIGUIENTE: INDICATIVO  >"
+  },
+  {
+   "i": 5032,
+   "msgid": "Pilots lost from your account: %d",
+   "translation": "Pilotos perdidos de tu cuenta: %d"
+  },
+  {
+   "i": 5033,
+   "msgid": "CALLSIGN  /  コールサイン",
+   "translation": "INDICATIVO  /  コールサイン"
+  },
+  {
+   "i": 5034,
+   "msgid": "Pick the name your wing will call you, from the whole list.",
+   "translation": "Elige el nombre con el que te llamará tu ala, de toda la lista."
+  },
+  {
+   "i": 5035,
+   "msgid": "Pick the name your wing will call you.",
+   "translation": "Elige el nombre con el que te llamará tu ala."
+  },
+  {
+   "i": 5036,
+   "msgid": "  List callsigns are spoken on the radio; a typed one is text only.",
+   "translation": "  Los indicativos de la lista se dicen por radio; uno escrito solo aparece como texto."
+  },
+  {
+   "i": 5037,
+   "msgid": "<  BACK",
+   "translation": "<  ATRÁS"
+  },
+  {
+   "i": 5038,
+   "msgid": "CONFIRM",
+   "translation": "CONFIRMAR"
+  },
+  {
+   "i": 5039,
+   "msgid": "ENLIST",
+   "translation": "ALISTARSE"
+  },
+  {
+   "i": 5040,
+   "msgid": "Pick a callsign nobody living flies as.",
+   "translation": "Elige un indicativo que no use ningún piloto vivo."
+  },
+  {
+   "i": 5041,
+   "msgid": "That's the story so far. More of it comes in a later update. The MISSION BOARD in the ready room has the sorties, and Captain Kurenai's simulator is open.",
+   "translation": "Eso es lo que hay de la historia hasta ahora. Llegará más en una actualización posterior. El TABLERO DE MISIONES de la sala de pilotos tiene las salidas, y el simulador de la Capitana Kurenai está abierto."
+  },
+  {
+   "i": 5042,
+   "msgid": "FLY ANOTHER PILOT",
+   "translation": "VOLAR CON OTRO PILOTO"
+  },
+  {
+   "i": 5043,
+   "msgid": "YOUR PILOTS  /  衛士",
+   "translation": "TUS PILOTOS  /  衛士"
+  },
+  {
+   "i": 5044,
+   "msgid": "\"%s\"   %s   %s, %d sorties",
+   "translation": "“%s”   %s   %s, %d salidas"
+  },
+  {
+   "i": 5045,
+   "msgid": "▶ PREVIEW",
+   "translation": "▶ VISTA PREVIA"
+  },
+  {
+   "i": 5046,
+   "msgid": "KITAYAMA AIRFIELD",
+   "translation": "AERÓDROMO KITAYAMA"
+  },
+  {
+   "i": 5047,
+   "msgid": "A NEW PILOT REPORTS FOR DUTY",
+   "translation": "UN NUEVO PILOTO SE PRESENTA A SERVICIO"
+  },
+  {
+   "i": 5048,
+   "msgid": "CAPT. KURENAI'S WING  /  SLOT 04",
+   "translation": "ALA DE LA CAP. KURENAI  /  PUESTO 04"
+  },
+  {
+   "i": 5049,
+   "msgid": "KILLED IN ACTION  /  戦死",
+   "translation": "MUERTO EN COMBATE  /  戦死"
+  },
+  {
+   "i": 5050,
+   "msgid": "%s\n%d sorties. %d BETA killed.\n\nTheir quarters have been sealed. Their name is on the wall.",
+   "translation": "%s\n%d salidas. %d BETA derribados.\n\nSu alojamiento quedó sellado. Su nombre está en el muro."
+  },
+  {
+   "i": 5051,
+   "msgid": "ENLIST A NEW PILOT",
+   "translation": "ALISTAR UN NUEVO PILOTO"
+  },
+  {
+   "i": 5052,
+   "msgid": "EXECUTED  /  銃殺刑",
+   "translation": "EJECUTADO  /  銃殺刑"
+  },
+  {
+   "i": 5053,
+   "msgid": "Court-martialled after %s, %s.\nFound guilty of %s.\nShot by firing squad at dawn.\n\nStruck from the roll. Their quarters have been cleared. Their name is not on the wall.",
+   "translation": "Consejo de guerra tras %s, %s.\nDeclarado culpable de %s.\nFusilado al amanecer.\n\nTachado de la lista. Su alojamiento quedó vaciado. Su nombre no está en el muro."
+  },
+  {
+   "i": 5054,
+   "msgid": "NEW PILOT%s  新任紹介",
+   "translation": "NUEVO PILOTO%s  新任紹介"
+  },
+  {
+   "i": 5055,
+   "msgid": "HEAD SENSOR",
+   "translation": "SENSOR DE CABEZA"
+  },
+  {
+   "i": 5056,
+   "msgid": "LEFT ARM",
+   "translation": "BRAZO IZQUIERDO"
+  },
+  {
+   "i": 5057,
+   "msgid": "RIGHT ARM",
+   "translation": "BRAZO DERECHO"
+  },
+  {
+   "i": 5058,
+   "msgid": "LEFT LEG",
+   "translation": "PIERNA IZQUIERDA"
+  },
+  {
+   "i": 5059,
+   "msgid": "RIGHT LEG",
+   "translation": "PIERNA DERECHA"
+  },
+  {
+   "i": 5060,
+   "msgid": "LEFT JUMP UNIT",
+   "translation": "UNIDAD DE SALTO IZQUIERDA"
+  },
+  {
+   "i": 5061,
+   "msgid": "RIGHT JUMP UNIT",
+   "translation": "UNIDAD DE SALTO DERECHA"
+  },
+  {
+   "i": 5062,
+   "msgid": "BACK ARMOUR",
+   "translation": "BLINDAJE DORSAL"
+  },
+  {
+   "i": 5063,
+   "msgid": "LEFT PINTLE",
+   "translation": "SOPORTE IZQUIERDO"
+  },
+  {
+   "i": 5064,
+   "msgid": "RIGHT PINTLE",
+   "translation": "SOPORTE DERECHO"
+  },
+  {
+   "i": 5065,
+   "msgid": "LEG TANK LOST: propellant %.0f%% -> %.0f%% (tanks %.0f%%)",
+   "translation": "TANQUE DE PIERNA PERDIDO: propelente %.0f%% -> %.0f%% (tanques %.0f%%)"
+  },
+  {
+   "i": 5066,
+   "msgid": "THROWN (%s): %.0f m/s, spin %.1f rad/s, %.1f s",
+   "translation": "LANZADO (%s): %.0f m/s, giro %.1f rad/s, %.1f s"
+  },
+  {
+   "i": 5067,
+   "msgid": "SLAMMED INTO THE GROUND (%s): falling %.0f m/s, roll %.0f deg",
+   "translation": "ESTRELLADO CONTRA EL SUELO (%s): caída %.0f m/s, alabeo %.0f deg"
+  },
+  {
+   "i": 5068,
+   "msgid": "SLAMMED INTO THE GROUND",
+   "translation": "ESTRELLADO CONTRA EL SUELO"
+  },
+  {
+   "i": 5069,
+   "msgid": "FALL",
+   "translation": "CAÍDA"
+  },
+  {
+   "i": 5070,
+   "msgid": "KNOCKED DOWN (%s %s)",
+   "translation": "TUMBADO (%s %s)"
+  },
+  {
+   "i": 5071,
+   "msgid": "PINNED (%s)",
+   "translation": "INMOVILIZADO (%s)"
+  },
+  {
+   "i": 5072,
+   "msgid": "FELL",
+   "translation": "CAÍDA"
+  },
+  {
+   "i": 5073,
+   "msgid": "its Fort-class is gone",
+   "translation": "su Clase Fortaleza ya no está"
+  },
+  {
+   "i": 5074,
+   "msgid": "up (Space)",
+   "translation": "subir (Space)"
+  },
+  {
+   "i": 5075,
+   "msgid": "ALT+",
+   "translation": "ALT+"
+  },
+  {
+   "i": 5076,
+   "msgid": "SEA COLLISION",
+   "translation": "COLISIÓN CON EL MAR"
+  },
+  {
+   "i": 5077,
+   "msgid": "GROUND COLLISION",
+   "translation": "COLISIÓN CON EL SUELO"
+  },
+  {
+   "i": 5078,
+   "msgid": "FLOODED",
+   "translation": "INUNDACIÓN"
+  },
+  {
+   "i": 5079,
+   "msgid": "BETA within %.0f m",
+   "translation": "BETA a menos de %.0f m"
+  },
+  {
+   "i": 5080,
+   "msgid": "RADIO COLD %s %.1f ms (a voice bank loaded mid-mission)",
+   "translation": "RADIO EN FRÍO %s %.1f ms (un banco de voces cargado a mitad de misión)"
+  },
+  {
+   "i": 5081,
+   "msgid": "ZERO-1",
+   "translation": "ZERO-1"
+  },
+  {
+   "i": 5082,
+   "msgid": "ZERO-2",
+   "translation": "ZERO-2"
+  },
+  {
+   "i": 5083,
+   "msgid": "ZERO-3",
+   "translation": "ZERO-3"
+  },
+  {
+   "i": 5084,
+   "msgid": "That pilot already served. Choose another name or callsign.",
+   "translation": "Ese piloto ya prestó servicio. Elige otro nombre o indicativo."
+  },
+  {
+   "i": 5085,
+   "msgid": "CAPT",
+   "translation": "CAP."
+  },
+  {
+   "i": 5086,
+   "msgid": "COL",
+   "translation": "CNEL."
+  },
+  {
+   "i": 5087,
+   "msgid": "MAJ",
+   "translation": "MY."
+  },
+  {
+   "i": 5088,
+   "msgid": "SGT",
+   "translation": "SGTO."
+  },
+  {
+   "i": 5089,
+   "msgid": "Pick a callsign.",
+   "translation": "Elige un indicativo."
+  },
+  {
+   "i": 5090,
+   "msgid": "A living pilot already flies as %s. Choose another callsign.",
+   "translation": "Un piloto en servicio ya vuela con el indicativo %s. Elige otro indicativo."
+  },
+  {
+   "i": 5091,
+   "msgid": "FAILED",
+   "translation": "FALLÓ"
+  },
+  {
+   "i": 5092,
+   "msgid": "DEATH BY FIRING SQUAD",
+   "translation": "MUERTE POR FUSILAMIENTO"
+  },
+  {
+   "i": 5093,
+   "msgid": "Struck from the roll.",
+   "translation": "Nombre tachado del escalafón."
+  },
+  {
+   "i": 5094,
+   "msgid": "%s: %s, a pilot on this base, was relieved of command in the field, court-martialled for %s, and shot by firing squad at dawn. The name was struck from the roll; it is not on the Hall of Heroes. People don't say it out loud.",
+   "translation": "%s: %s, un piloto de esta base, perdió el mando en campaña, enfrentó un consejo de guerra por %s y murió ante el pelotón de fusilamiento al amanecer. El nombre fue tachado del escalafón; no está en el Hall of Heroes. La gente no lo dice en voz alta."
+  },
+  {
+   "i": 5095,
+   "msgid": "%s: you flew with %s on their last sortie (%s) and heard command take their machine. They were court-martialled for %s and shot by firing squad at dawn. Struck from the roll.",
+   "translation": "%s: volaste con %s en su última salida (%s) y oíste al mando quitarle la máquina. Enfrentó un consejo de guerra por %s y murió ante el pelotón de fusilamiento al amanecer. Nombre tachado del escalafón."
+  },
+  {
+   "i": 5096,
+   "msgid": "%s: %s, the pilot you were seeing, was court-martialled for %s and executed by firing squad at dawn. You were not allowed to see them before it. You don't talk about it; when you have to, it comes out as anger.",
+   "translation": "%s: %s, el piloto con el que salías, enfrentó un consejo de guerra por %s y murió ante el pelotón de fusilamiento al amanecer. No te permitieron despedirte. No hablas del tema; cuando tienes que hacerlo, sale como rabia."
+  },
+  {
+   "i": 5097,
+   "msgid": "// PILOTS",
+   "translation": "// PILOTOS"
+  },
+  {
+   "i": 5098,
+   "msgid": "They fly the offline sorties and multiplayer, each with their own record and TSF. Your room, clothing and cards are shared by all of them. The campaign has a character of its own.",
+   "translation": "Vuelan las salidas sin conexión y el multijugador, cada uno con su propio historial y su TSF. Tu habitación, tu ropa y tus cartas son compartidas por todos ellos. La campaña tiene su propio personaje."
+  },
+  {
+   "i": 5099,
+   "msgid": "CALLSIGN: the one they go by everywhere, from the whole list or typed.",
+   "translation": "INDICATIVO: el que usan en todas partes, de la lista completa o escrito a mano."
+  },
+  {
+   "i": 5100,
+   "msgid": "RETIRE: they leave the service for good. Their slot is free again. Your other pilots keep the room.",
+   "translation": "RETIRAR: dejan el servicio para siempre. Su casilla queda libre de nuevo. Tus otros pilotos conservan la habitación."
+  },
+  {
+   "i": 5101,
+   "msgid": "FLY THIS PILOT: the one you walk the base with, offline and in multiplayer.",
+   "translation": "VOLAR ESTE PILOTO: el que usas para caminar por la base, sin conexión y en multijugador."
+  },
+  {
+   "i": 5102,
+   "msgid": "NEW PILOT: to the base, to sign one up.",
+   "translation": "NUEVO PILOTO: ir a la base a alistar a uno nuevo."
+  },
+  {
+   "i": 5103,
+   "msgid": "SLOT %d   FLYING",
+   "translation": "CASILLA %d   EN VUELO"
+  },
+  {
+   "i": 5104,
+   "msgid": "SLOT %d",
+   "translation": "CASILLA %d"
+  },
+  {
+   "i": 5105,
+   "msgid": "%d sorties   %d kills",
+   "translation": "%d salidas   %d derribos"
+  },
+  {
+   "i": 5106,
+   "msgid": "NEW PILOT",
+   "translation": "NUEVO PILOTO"
+  },
+  {
+   "i": 5107,
+   "msgid": "FLY THIS PILOT",
+   "translation": "VOLAR ESTE PILOTO"
+  },
+  {
+   "i": 5108,
+   "msgid": "PRESS AGAIN: RETIRE",
+   "translation": "PULSA OTRA VEZ: RETIRAR"
+  },
+  {
+   "i": 5109,
+   "msgid": "RETIRE",
+   "translation": "RETIRAR"
+  },
+  {
+   "i": 5110,
+   "msgid": "%s has left the service.",
+   "translation": "%s ha dejado el servicio."
+  },
+  {
+   "i": 5111,
+   "msgid": "%s couldn't be retired: their file couldn't be moved.",
+   "translation": "%s no pudo retirarse: no se pudo mover su expediente."
+  },
+  {
+   "i": 5112,
+   "msgid": "// CALLSIGN: %s",
+   "translation": "// INDICATIVO: %s"
+  },
+  {
+   "i": 5113,
+   "msgid": "Any callsign from the list (the wing's voices say it on the radio), or type your own (text only: the radio calls you by your slot). Online, the host turns away one another pilot there already holds.",
+   "translation": "Cualquier indicativo de la lista (las voces del ala lo dicen por radio) o escribe el tuyo (solo texto: por radio te llaman por tu puesto). En línea, el anfitrión rechaza a otro piloto si ese indicativo ya está en uso."
+  },
+  {
+   "i": 5114,
+   "msgid": "Ha! Again?",
+   "translation": "¡Ja! ¿Otra vez?"
+  },
+  {
+   "i": 5115,
+   "msgid": "Too slow, rookie.",
+   "translation": "Demasiado lento, recluta."
+  },
+  {
+   "i": 5116,
+   "msgid": "You'll get there. Maybe.",
+   "translation": "Ya lo lograrás. Tal vez."
+  },
+  {
+   "i": 5117,
+   "msgid": "That's a point for me.",
+   "translation": "Un punto para mí."
+  },
+  {
+   "i": 5118,
+   "msgid": "Hey, lucky shot!",
+   "translation": "¡Oye, qué tiro de suerte!"
+  },
+  {
+   "i": 5119,
+   "msgid": "Okay, okay, I see you.",
+   "translation": "Está bien, está bien, ya te vi."
+  },
+  {
+   "i": 5120,
+   "msgid": "Damn it!",
+   "translation": "¡Maldita sea!"
+  },
+  {
+   "i": 5121,
+   "msgid": "Where'd that come from?",
+   "translation": "¿De dónde salió eso?"
+  },
+  {
+   "i": 5122,
+   "msgid": "REMATCH",
+   "translation": "REVANCHA"
+  },
+  {
+   "i": 5123,
+   "msgid": "CLOSE  (ESC)",
+   "translation": "CERRAR  (ESC)"
+  },
+  {
+   "i": 5124,
+   "msgid": "YOUR SERVE: SPACE to toss, then hit it as it drops",
+   "translation": "TU SAQUE: SPACE para lanzar, luego golpea cuando caiga"
+  },
+  {
+   "i": 5125,
+   "msgid": "%s TO SERVE",
+   "translation": "%s AL SAQUE"
+  },
+  {
+   "i": 5126,
+   "msgid": "%s MISSES",
+   "translation": "%s FALLA"
+  },
+  {
+   "i": 5127,
+   "msgid": "%s WINS",
+   "translation": "%s GANA"
+  },
+  {
+   "i": 5128,
+   "msgid": "Good game. Come back when you've practised.",
+   "translation": "Buen juego. Vuelve cuando hayas practicado."
+  },
+  {
+   "i": 5129,
+   "msgid": "WHIFF",
+   "translation": "GOLPE AL AIRE"
+  },
+  {
+   "i": 5130,
+   "msgid": "MISSED THE SERVE",
+   "translation": "SAQUE FALLADO"
+  },
+  {
+   "i": 5131,
+   "msgid": "TOO EARLY",
+   "translation": "MUY PRONTO"
+  },
+  {
+   "i": 5132,
+   "msgid": "PERFECT",
+   "translation": "PERFECTO"
+  },
+  {
+   "i": 5133,
+   "msgid": "GOOD",
+   "translation": "BIEN"
+  },
+  {
+   "i": 5134,
+   "msgid": "LATE",
+   "translation": "TARDE"
+  },
+  {
+   "i": 5135,
+   "msgid": "EARLY",
+   "translation": "PRONTO"
+  },
+  {
+   "i": 5136,
+   "msgid": "MISSED",
+   "translation": "FALLASTE"
+  },
+  {
+   "i": 5137,
+   "msgid": "PING-PONG  /  卓球",
+   "translation": "PING-PONG  /  卓球"
+  },
+  {
+   "i": 5138,
+   "msgid": "RALLY %d     BEST %d     FIRST TO %d, TWO CLEAR",
+   "translation": "PELOTEO %d     MEJOR %d     PRIMERO A %d, DOS DE VENTAJA"
+  },
+  {
+   "i": 5139,
+   "msgid": "SPACE / CLICK  swing as the ring closes     ESC  leave the table",
+   "translation": "SPACE / CLICK  golpea cuando el anillo se cierre     ESC  salir de la mesa"
+  },
+  {
+   "i": 5141,
+   "msgid": "PINTLE AUTO",
+   "translation": "SOPORTE AUTO"
+  },
+  {
+   "i": 5142,
+   "msgid": "FIRING",
+   "translation": "DISPARANDO"
+  },
+  {
+   "i": 5143,
+   "msgid": "TRACKING",
+   "translation": "RASTREANDO"
+  },
+  {
+   "i": 5144,
+   "msgid": "POD SECURED - RETURN TO BASE",
+   "translation": "CÁPSULA ASEGURADA - REGRESA A LA BASE"
+  },
+  {
+   "i": 5145,
+   "msgid": "POD CAM 1  緊急カメラ",
+   "translation": "CÁMARA CÁPSULA 1  緊急カメラ"
+  },
+  {
+   "i": 5146,
+   "msgid": "ALT %3d  %3d km/h",
+   "translation": "ALT %3d  %3d km/h"
+  },
+  {
+   "i": 5147,
+   "msgid": "POD OUT OF REACH",
+   "translation": "CÁPSULA FUERA DE ALCANCE"
+  },
+  {
+   "i": 5148,
+   "msgid": "SETTING THE POD DOWN",
+   "translation": "DEPOSITANDO LA CÁPSULA"
+  },
+  {
+   "i": 5149,
+   "msgid": "PICKING UP THE POD",
+   "translation": "RECOGIENDO LA CÁPSULA"
+  },
+  {
+   "i": 5150,
+   "msgid": "HOLD %s  SET THE POD DOWN",
+   "translation": "MANTÉN %s  DEPOSITA LA CÁPSULA"
+  },
+  {
+   "i": 5151,
+   "msgid": "HOLD %s  PICK UP THE POD",
+   "translation": "MANTÉN %s  RECOGE LA CÁPSULA"
+  },
+  {
+   "i": 5152,
+   "msgid": "POD %d m  -  GET BESIDE IT",
+   "translation": "CÁPSULA %d m  -  COLÓCATE A SU LADO"
+  },
+  {
+   "i": 5153,
+   "msgid": "POD  -  COME LOW AND SLOW",
+   "translation": "CÁPSULA  -  VEN BAJO Y LENTO"
+  },
+  {
+   "i": 5154,
+   "msgid": "SET IT DOWN LOW AND SLOW",
+   "translation": "DÉJALA BAJO Y LENTO"
+  },
+  {
+   "i": 5155,
+   "msgid": "POD SET DOWN - PILOT SAFE",
+   "translation": "CÁPSULA EN SUELO - PILOTO A SALVO"
+  },
+  {
+   "i": 5156,
+   "msgid": "POD SET DOWN - PILOT WAITS FOR PICKUP",
+   "translation": "CÁPSULA EN SUELO - PILOTO ESPERA RECOGIDA"
+  },
+  {
+   "i": 5157,
+   "msgid": "CPL. ANDO (motor pool)",
+   "translation": "Cbo. ANDO (parque automotor)"
+  },
+  {
+   "i": 5158,
+   "msgid": "PFC. SATO (supply)",
+   "translation": "Soldado de primera clase SATO (suministros)"
+  },
+  {
+   "i": 5159,
+   "msgid": "Steady",
+   "translation": "Tranquilo"
+  },
+  {
+   "i": 5160,
+   "msgid": "Nice and clean.",
+   "translation": "Limpio y preciso."
+  },
+  {
+   "i": 5161,
+   "msgid": "Let's see what we've got.",
+   "translation": "A ver qué tenemos."
+  },
+  {
+   "i": 5162,
+   "msgid": "One down.",
+   "translation": "Uno menos."
+  },
+  {
+   "i": 5163,
+   "msgid": "As planned.",
+   "translation": "Según lo previsto."
+  },
+  {
+   "i": 5164,
+   "msgid": "Hm. Too thin.",
+   "translation": "Hm. Demasiado fino."
+  },
+  {
+   "i": 5165,
+   "msgid": "...My mistake. Ball in hand.",
+   "translation": "...Error mío. Bola en mano."
+  },
+  {
+   "i": 5166,
+   "msgid": "Ball in hand. Thank you.",
+   "translation": "Bola en mano. Gracias."
+  },
+  {
+   "i": 5167,
+   "msgid": "I'll take that.",
+   "translation": "Eso lo tomo yo."
+  },
+  {
+   "i": 5168,
+   "msgid": "Good game. Same time tomorrow?",
+   "translation": "Buen juego. ¿Mañana a la misma hora?"
+  },
+  {
+   "i": 5169,
+   "msgid": "Well played. Really.",
+   "translation": "Bien jugado. De verdad."
+  },
+  {
+   "i": 5170,
+   "msgid": "Hothead",
+   "translation": "Impulsivo"
+  },
+  {
+   "i": 5171,
+   "msgid": "BREAK! Ha!",
+   "translation": "¡QUIEBRE! ¡Ja!"
+  },
+  {
+   "i": 5172,
+   "msgid": "Scatter, you little--!",
+   "translation": "¡Dispérsense, pequeños--!"
+  },
+  {
+   "i": 5173,
+   "msgid": "IN! Did you see that?!",
+   "translation": "¡ENTRÓ! ¿Viste eso?!"
+  },
+  {
+   "i": 5174,
+   "msgid": "Get in there!",
+   "translation": "¡Entra ahí!"
+  },
+  {
+   "i": 5175,
+   "msgid": "Oh come ON!",
+   "translation": "¡Ay, VAMOS!"
+  },
+  {
+   "i": 5176,
+   "msgid": "That table's crooked!",
+   "translation": "¡Esa mesa está chueca!"
+  },
+  {
+   "i": 5177,
+   "msgid": "WHAT? No, no, no!",
+   "translation": "¿QUÉ? ¡No, no, no!"
+  },
+  {
+   "i": 5178,
+   "msgid": "Ha! Choke!",
+   "translation": "¡Ja! ¡Fallaste!"
+  },
+  {
+   "i": 5179,
+   "msgid": "My table now!",
+   "translation": "¡Ahora la mesa es mía!"
+  },
+  {
+   "i": 5180,
+   "msgid": "Undefeated! Who's next?!",
+   "translation": "¡Nadie me gana! ¿Quién sigue?"
+  },
+  {
+   "i": 5181,
+   "msgid": "Rematch. NOW.",
+   "translation": "Revancha. AHORA."
+  },
+  {
+   "i": 5182,
+   "msgid": "Joker",
+   "translation": "Bromista"
+  },
+  {
+   "i": 5183,
+   "msgid": "Ladies and gentlemen... the break!",
+   "translation": "Damas y caballeros... ¡el quiebre!"
+  },
+  {
+   "i": 5184,
+   "msgid": "Aaand they're off!",
+   "translation": "¡Y arrancaron!"
+  },
+  {
+   "i": 5185,
+   "msgid": "Called it. Totally called it.",
+   "translation": "Lo dije. Lo dije totalmente."
+  },
+  {
+   "i": 5186,
+   "msgid": "Skill. Pure skill.",
+   "translation": "Habilidad. Pura habilidad."
+  },
+  {
+   "i": 5187,
+   "msgid": "I meant to do that.",
+   "translation": "Lo hice a propósito."
+  },
+  {
+   "i": 5188,
+   "msgid": "Strategic miss. You wouldn't understand.",
+   "translation": "Fallo estratégico. No lo entenderías."
+  },
+  {
+   "i": 5189,
+   "msgid": "The cue ball wanted a nap.",
+   "translation": "La bola blanca quería echarse una siesta."
+  },
+  {
+   "i": 5190,
+   "msgid": "Oof. Want me to look away?",
+   "translation": "Uf. ¿Quieres que mire para otro lado?"
+  },
+  {
+   "i": 5191,
+   "msgid": "Hey, happens to the best of us. Not me, though.",
+   "translation": "Oye, le pasa a los mejores. Aunque no a mí."
+  },
+  {
+   "i": 5192,
+   "msgid": "Drinks are on you, champ!",
+   "translation": "¡Las bebidas van por tu cuenta, crack!"
+  },
+  {
+   "i": 5193,
+   "msgid": "I let you win. Morale is important.",
+   "translation": "Te dejé ganar. La moral es importante."
+  },
+  {
+   "i": 5194,
+   "msgid": "Rookie",
+   "translation": "Principiante"
+  },
+  {
+   "i": 5195,
+   "msgid": "H-here goes...",
+   "translation": "A-aquí va..."
+  },
+  {
+   "i": 5196,
+   "msgid": "Please go in, please go in...",
+   "translation": "Por favor, entra, entra..."
+  },
+  {
+   "i": 5197,
+   "msgid": "It went in! It actually went in!",
+   "translation": "¡Entró! ¡Entró de verdad!"
+  },
+  {
+   "i": 5198,
+   "msgid": "Oh! Oh wow!",
+   "translation": "¡Oh! ¡Vaya!"
+  },
+  {
+   "i": 5199,
+   "msgid": "Sorry, sorry...",
+   "translation": "Perdón, perdón..."
+  },
+  {
+   "i": 5200,
+   "msgid": "I'm still learning...",
+   "translation": "Todavía estoy aprendiendo..."
+  },
+  {
+   "i": 5201,
+   "msgid": "Oh no. I'm so sorry.",
+   "translation": "Oh, no. Lo siento mucho."
+  }
+ ]
+}

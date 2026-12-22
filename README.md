@@ -138,7 +138,7 @@ available language — an enabled workspace with a translated catalogue:
 `runner/release.py` builds the notes, title and assets (dry run:
 `python -m runner.release prepare --repo . --tag 1700000000 --out-dir .release`), and the workflow
 passes them to `gh release create`. A new language needs `.github/release_notes/<lang>.md` before
-its first release.
+its first release; `tests/test_release.py` fails in CI for any enabled workspace missing one.
 
 ## Languages
 
@@ -151,6 +151,7 @@ A language exists if `translations/ndiv_translation_<lang>/work/config.json` exi
 | Latin (`la`) | `translations/ndiv_translation_la/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
 | Russian (`ru`) | `translations/ndiv_translation_ru/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
 | Brazilian Portuguese (`pt_BR`) | `translations/ndiv_translation_pt_BR/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
+| Spanish (`es`) | `translations/ndiv_translation_es/` | ready, enabled; 0 translated yet (first manual run pending) |
 
 To add a new language, use the project skill in `.opencode/skills/ndiv-add-language/` (OpenCode loads it
 automatically when asked to add a language). `scripts/new_language.py` scaffolds the workspace from bundled
@@ -264,4 +265,3 @@ tests/                pytest suite: fixture POTs, fixture workspace, fake provid
   built separately from the Muv-Luv Codex; only the distilled, cited bank would be committed here.
 - **LLM QA/fix pass** generating `zz_fixes` batches from consistency findings before publishing.
 - Reuse hints for changed msgids (previous translation suggested to the model).
-- Add the missing release notes for `ru` and `pt_BR`.
