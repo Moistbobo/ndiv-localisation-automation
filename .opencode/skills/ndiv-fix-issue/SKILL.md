@@ -27,7 +27,7 @@ If the language is "Not sure / other", identify it from the screenshot or ask.
 ## 2. Locate the string
 
 Find the matching player-layer entry in
-`translations/ndiv_translation_<lang>/work/units.json`: match the English `msgid` against
+`translations/ndiv_translation_<lang>/out/<lang>.po`: match the English `msgid` against
 the screenshot text (accounting for formatting/placeholders) and check the current
 `msgstr`. If several entries match or the screenshot text is partial, ask the user to
 confirm the exact `msgid` with candidate quotes. Never guess silently.

@@ -40,7 +40,7 @@ does that after all chunks are in.
   `{name}`, `{mission}`, `[happy]`, `[E]`, `[%s]`, `<...>`. Same count, same order. Rephrase around them
   rather than swapping two placeholders. If a placeholder is an English grammar word (`{their}`, `{her}`,
   `{them}`, `{HAS}`, `{s}`? check the chunk), prefer a natural sentence that drops it over leaving English
-  words in the sentence, and tell the coordinator which indices need a placeholder exception in config.
+  words in the sentence, and tell the coordinator which strings dropped a placeholder.
 - Keep the **same number of real newlines** (`\n`). Preserve leading/trailing spaces exactly, including runs
   of spaces used for aligned HUD/console text. If the source has a literal backslash-n (`\\n` in JSON), keep
   it literal.

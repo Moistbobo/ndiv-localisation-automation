@@ -14,6 +14,11 @@ _STATUS_LABEL = {
 }
 
 
+def _short(text: str, limit: int = 110) -> str:
+    text = text.replace("\n", "\\n")
+    return text if len(text) <= limit else text[:limit - 3] + "..."
+
+
 def render_report(run: LanguageRun) -> str:
     title = f"## Localisation: {run.language_name} (`{run.lang}`) — {_STATUS_LABEL.get(run.status, run.status)}"
     lines = [title, ""]
@@ -30,15 +35,17 @@ def render_report(run: LanguageRun) -> str:
         ("Fell back to English (needs review)", f"{len(run.fallbacks)}"),
         ("Still untranslated", f"{run.pending_after}"),
         ("Kept from previous translations", f"{run.kept}"),
+        ("Resumed from the open PR", f"{run.resumed}"),
         ("Non-player entries left English by design", f"{run.non_player}"),
         ("Chunks translated / planned", f"{run.chunks_run} / {run.chunks_planned}"),
         ("Model requests", f"{run.requests}"),
         ("Repaired after validator feedback", f"{run.repaired}"),
         ("Repaired by validation pass", f"{run.validation_repaired}"),
-        ("Auto-waived placeholders", f"{len(run.auto_waived)}"),
+        ("Reworded strings", f"{len(run.reworded)}"),
         ("Fix requests applied", f"{len(run.fixes_applied)}"),
         ("Fix requests unresolved", f"{len(run.fixes_unresolved)}"),
         ("Tokens in / out", f"{run.tokens_in} / {run.tokens_out}"),
+        ("Cached input / reasoning output tokens", f"{run.tokens_cached} / {run.tokens_reasoning} (0 if not reported)"),
         ("Model", f"`{run.model or '—'}` via `{run.provider or '—'}`"),
         ("Output catalogue", f"`{run.dist_file}`" if run.dist_file else "—"),
     ]
@@ -68,21 +75,15 @@ def render_report(run: LanguageRun) -> str:
             lines.append(f"- `{c.name}`: {c.error or 'unknown error'}")
         lines.append("")
 
-    if run.auto_waived:
-        lines.append("### Auto-waived placeholders")
+    if run.reworded:
+        lines.append("### Reworded strings (compare with the earlier translation)")
         lines.append("")
-        lines.append("These translations naturally drop only English grammar placeholders (plural `%s`, pronoun slots "
-                     "such as `{her}`/`{them}`) and keep every data placeholder. Their indices were added to "
-                     "`placeholder_exceptions` in `work/config.json` so the validator accepts them from now on.")
-        lines.append("")
-        for w in run.auto_waived[:50]:
-            src = w.msgid.replace("\n", "\\n")
-            if len(src) > 110:
-                src = src[:107] + "..."
-            dropped = ", ".join(f"`{d}`" for d in w.dropped)
-            lines.append(f"- `[{w.i}]` dropped {dropped} :: `{src}`")
-        if len(run.auto_waived) > 50:
-            lines.append(f"- ... and {len(run.auto_waived) - 50} more")
+        for r in run.reworded[:50]:
+            mark = "**hotfixed earlier** " if r.hotfixed else ""
+            lines.append(f"- {mark}`[{r.i}]` `{_short(r.old_msgid)}` -> `{_short(r.msgid)}` "
+                         f":: earlier translation `{_short(r.old_translation)}`")
+        if len(run.reworded) > 50:
+            lines.append(f"- ... and {len(run.reworded) - 50} more")
         lines.append("")
 
     if run.fixes_applied or run.fixes_unresolved:

@@ -18,7 +18,7 @@ reason in the report.
 - Determine the language code from the user (`ja`, `zh_TW`, `la`, ...) and confirm the
   workspace exists: `translations/ndiv_translation_<lang>/work/config.json`.
 - Find the English source `msgid` and current translation in
-  `translations/ndiv_translation_<lang>/work/units.json` (match player-layer entries,
+  `translations/ndiv_translation_<lang>/out/<lang>.po` (match translated entries,
   case-insensitively or by a distinctive substring). If several entries could match, ask
   the user which one, quoting the candidates and their current translations.
 - The `msgid` is the stable key — never use a POT index in a request.
@@ -53,7 +53,7 @@ Edit `translations/ndiv_translation_<lang>/work/fix_requests.json` (create it wi
 - Commit only the workspace change on `main` in repository style (`git commit -m ...`) and push.
   Never disable signing (`-c commit.gpgSign=false`, `--no-gpg-sign`) or override the author identity;
   commits must stay signed with the machine's configured SSH key.
-  Do not edit `work/units.json`, translations or maps by hand.
+  Do not edit `out/<lang>.po` by hand.
 
 ### Inline manual dispatch (no repo edit)
 

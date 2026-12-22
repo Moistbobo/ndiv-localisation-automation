@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-import json
-
 import pytest
 
 from runner.plan import github_matrix, plan_all
@@ -9,7 +7,7 @@ from runner.providers import FakeProvider
 from runner.translate import run_language
 from runner.workspace import discover_languages, pending_units
 
-from conftest import make_repo
+from conftest import make_repo, set_translations
 
 
 def test_plan_first_run_counts_pending_without_mutating(repo, pot_v1):
@@ -70,12 +68,7 @@ def test_plan_includes_language_with_only_validation_errors(repo, pot_v1):
     from runner.workspace import load_workspace
 
     run_language(repo, "zh_CN", pot_v1, "0.7.6", FakeProvider(), logger=lambda *_: None)
-    ws = load_workspace(repo, "zh_CN")
-    units = ws.units
-    for u in units:
-        if u["msgid"] == "Destroy %s targets":
-            u["msgstr"] = "【译文】Destroy targets"
-    (ws.work / "units.json").write_text(__import__("json").dumps(units, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    set_translations(load_workspace(repo, "zh_CN"), {"Destroy %s targets": "【译文】Destroy targets"})
     p = plan_all(repo, pot_v1)[0]
     assert (p.pending, p.validation_errors) == (0, 1)
     assert github_matrix([p]) == {"include": [{"lang": "zh_CN", "language_name": "Simplified Chinese", "pending": 0}]}

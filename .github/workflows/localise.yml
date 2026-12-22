@@ -7,7 +7,8 @@ name: Localise
 # The workflow plans every translations/ndiv_translation_* workspace in this repository, runs one
 # translation job per language with pending entries, validation errors or fix requests, and
 # opens/updates one pull request per language (branch loc/<lang>/<game-version>) with the
-# updated workspace and the rendered catalogue under translations/ndiv_translation_<lang>/dist/.
+# updated catalogue translations/ndiv_translation_<lang>/out/<lang>.po. While that pull request is
+# open, a re-run or fix request continues from its branch instead of translating again.
 #
 # Providers:
 #   openai_compat (default) - direct POST {LLM_BASE_URL}/chat/completions (OpenAI, OpenRouter, OpenCode gateway, ...)
@@ -279,3 +280,5 @@ jobs:
             translations/ndiv_translation_${{ matrix.lang }}/dist/*.po
             translations/ndiv_translation_${{ matrix.lang }}/out/validate_report.txt
             translations/ndiv_translation_${{ matrix.lang }}/out/consistency_report.txt
+            translations/ndiv_translation_${{ matrix.lang }}/work/maps/
+            translations/ndiv_translation_${{ matrix.lang }}/work/translations/

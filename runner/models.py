@@ -12,10 +12,13 @@ class Fallback:
 
 
 @dataclass
-class AutoWaiver:
+class Reworded:
+    """A pending string that closely matches one the new POT removed."""
     i: int
     msgid: str
-    dropped: list[str] = field(default_factory=list)
+    old_msgid: str
+    old_translation: str
+    hotfixed: bool = False      # the old string had an applied fix request
 
 
 @dataclass
@@ -47,6 +50,8 @@ class ChunkOutcome:
     requests: int = 0
     tokens_in: int = 0
     tokens_out: int = 0
+    tokens_cached: int = 0
+    tokens_reasoning: int = 0
     fallbacks: list[Fallback] = field(default_factory=list)
 
 
@@ -81,6 +86,7 @@ class LanguageRun:
     translation_version: str = ""
     previous_version: str = ""
     kept: int = 0
+    resumed: int = 0
     pending_before: int = 0
     pending_after: int = 0
     player_total: int = 0
@@ -93,9 +99,11 @@ class LanguageRun:
     requests: int = 0
     tokens_in: int = 0
     tokens_out: int = 0
+    tokens_cached: int = 0
+    tokens_reasoning: int = 0
     repaired: int = 0
     validation_repaired: int = 0
-    auto_waived: list[AutoWaiver] = field(default_factory=list)
+    reworded: list[Reworded] = field(default_factory=list)
     fallbacks: list[Fallback] = field(default_factory=list)
     fixes_applied: list[FixApplied] = field(default_factory=list)
     fixes_unresolved: list[FixUnresolved] = field(default_factory=list)

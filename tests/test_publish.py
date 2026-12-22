@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 from runner.models import LanguageRun
-from runner.publish import PublishError, branch_name, publish_run
+from runner.publish import PublishError, branch_name, open_pr_work, publish_run
 
 
 class FakeRunner:
@@ -102,3 +102,22 @@ def test_nothing_to_publish_raises(repo):
     with pytest.raises(PublishError, match="nothing to publish"):
         publish_run(repo, _run(), "body", runner=runner)
     assert not any(c[:2] == ["git", "push"] for c in runner.cmds)
+
+
+def test_open_pr_work_reads_only_open_prs(tmp_path):
+    class Git(FakeRunner):
+        def __call__(self, cmd, cwd, check=True):
+            if cmd[:2] == ["git", "show"]:
+                self.cmds.append(list(cmd))
+                if cmd[2].endswith("out/ja.po"):
+                    return _proc(cmd, 0, "catalogue")
+                return _proc(cmd, 128)
+            return super().__call__(cmd, cwd, check)
+
+    merged = Git(pr_list="[]")
+    assert open_pr_work(tmp_path, "ja", "0.7.10", runner=merged) is None
+    assert not any(c[0] == "git" for c in merged.cmds)
+    opened = Git(pr_list='[{"number": 7}]')
+    work = open_pr_work(tmp_path, "ja", "0.7.10", runner=opened)
+    assert (work.catalogue, work.fix_requests) == ("catalogue", [])
+    assert "loc/ja/0.7.10" in opened.cmds[0] and "open" in opened.cmds[0]
