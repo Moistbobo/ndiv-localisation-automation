@@ -1,0 +1,11 @@
+{
+ "name": "fr_CA",
+ "question_mark": "?",
+ "forbid_ascii_question": false,
+ "accented_uppercase_chars": "",
+ "target_script_regex": "[A-Za-z\\u00C0-\\u024F]",
+ "target_script_name": "Latin",
+ "transliteration_traps": [],
+ "notes": "Quebec/Canadian French with OQLF vocabulary (breffage, clavardage, courriel). UI addresses the player as vous; peers use tu, subordinates vous. No space before ; ? !, but U+00A0 before : and inside « », never U+202F. ASCII '?' is correct. Canadian Forces ranks: Major, Major-général, feminine forms (Lieutenante, Colonelle), never 'mon capitaine'. AI = IA. No France slang; sacres only for hard swearing; no inclusive midpoints. Use work/speaker_map.md for character gender. Keep placeholders, face tags, newlines and decorative Japanese unchanged.",
+ "language": "Canadian French"
+}

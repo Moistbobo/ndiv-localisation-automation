@@ -1,0 +1,255 @@
+{
+ "lang": "pl",
+ "language_name": "Polish",
+ "po_language": "Polski",
+ "pot": "data/source.pot",
+ "output": "out/pl.po",
+ "install_dir": "",
+ "install_filename": "Polski_{version}.po",
+ "names": [
+  "Yuma",
+  "Kirishima",
+  "Kagari",
+  "Tsukikage",
+  "Hayabusa",
+  "Kurenai",
+  "Shirasagi",
+  "Kogarashi",
+  "Ibuki",
+  "Shigure",
+  "Yashiro",
+  "Tachibana",
+  "Morishita",
+  "Ogata",
+  "Kurosawa",
+  "Iwasaki",
+  "Fujimura",
+  "Asakura",
+  "Kuze",
+  "Oba",
+  "Arima",
+  "Kitayama",
+  "Kashgar",
+  "Kamiyama",
+  "Minamida",
+  "Ayane",
+  "Kaede",
+  "Shun",
+  "Rin",
+  "Haruto",
+  "Daichi",
+  "Hinata",
+  "Seiichiro",
+  "Hagane"
+ ],
+ "terms": [
+  {
+   "label": "sortie",
+   "source": "(?i)\\bsorties?\\b",
+   "target": "wylot|wylec|wylatu"
+  },
+  {
+   "label": "mission",
+   "source": "(?i)\\bmissions?\\b",
+   "target": "misj|misyjn"
+  },
+  {
+   "label": "operation",
+   "source": "(?i)\\boperations?\\b",
+   "target": "operacj|operacyjn"
+  },
+  {
+   "label": "wing",
+   "source": "(?i)\\bwings?\\b",
+   "target": "skrzyd"
+  },
+  {
+   "label": "wingman/wingmate",
+   "source": "(?i)\\bwing(?:man|men|mates?)\\b",
+   "target": "skrzyd"
+  },
+  {
+   "label": "flight lead",
+   "source": "(?i)\\bflight leads?\\b",
+   "target": "dowod\\w* klucz|prowadzac"
+  },
+  {
+   "label": "pilot",
+   "source": "(?i)\\bpilots?\\b",
+   "target": "pilot"
+  },
+  {
+   "label": "cadet",
+   "source": "(?i)\\bcadets?\\b",
+   "target": "kadet|kadec"
+  },
+  {
+   "label": "AI",
+   "source": "\\bAI\\b",
+   "target": "\\bsi\\b|sztuczn\\w* inteligencj"
+  },
+  {
+   "label": "Tactical Surface Fighter",
+   "source": "(?i)\\btactical surface fighters?\\b",
+   "target": "mysliw"
+  },
+  {
+   "label": "Soldier-class",
+   "source": "(?i)\\bsoldier-class\\b",
+   "target": "zo[łl]nierz"
+  },
+  {
+   "label": "Warrior-class",
+   "source": "(?i)\\bwarrior-class\\b",
+   "target": "wojownik"
+  },
+  {
+   "label": "Tank-class",
+   "source": "(?i)\\btank-class\\b",
+   "target": "czo[łl]g"
+  },
+  {
+   "label": "Grappler-class",
+   "source": "(?i)\\bgrappler-class\\b",
+   "target": "chwytacz"
+  },
+  {
+   "label": "Destroyer-class",
+   "source": "(?i)\\bdestroyer-class\\b",
+   "target": "niszczyciel"
+  },
+  {
+   "label": "Laser-class",
+   "source": "(?i)(?<!heavy )\\blaser-class\\b",
+   "target": "laser"
+  },
+  {
+   "label": "Heavy Laser-class",
+   "source": "(?i)\\bheavy laser-class\\b",
+   "target": "ciezki\\w* laser"
+  },
+  {
+   "label": "Fort-class",
+   "source": "(?i)\\bfort-class\\b",
+   "target": "fortec"
+  },
+  {
+   "label": "Hive",
+   "source": "(?i)\\bhives?\\b",
+   "target": "\\bul(?:a|e|i|u|em|owi|ow|om|ami|ach)?\\b"
+  },
+  {
+   "label": "jump unit",
+   "source": "(?i)\\bjump units?\\b",
+   "target": "modu[łl]\\w* skok"
+  },
+  {
+   "label": "jump mode",
+   "source": "(?i)\\bjump mode\\b",
+   "target": "tryb\\w* skok"
+  },
+  {
+   "label": "terrain assist",
+   "source": "(?i)\\bterrain assist\\b",
+   "target": "teren"
+  },
+  {
+   "label": "formation lock",
+   "source": "(?i)\\bformation lock\\b",
+   "target": "formacj"
+  },
+  {
+   "label": "aim assist",
+   "source": "(?i)\\baim assist\\b",
+   "target": "celowani"
+  },
+  {
+   "label": "Eight Minutes of Death",
+   "source": "(?i)\\beight minutes of death\\b",
+   "target": "os(?:iem|miu) minut\\w* smierci"
+  }
+ ],
+ "keep_latin": [
+  {
+   "label": "BETA",
+   "source": "\\bBETA\\b",
+   "target": "BETA"
+  },
+  {
+   "label": "TSF",
+   "source": "\\bTSF\\b",
+   "target": "TSF"
+  },
+  {
+   "label": "NOE",
+   "source": "\\bNOE\\b",
+   "target": "NOE"
+  },
+  {
+   "label": "HAF",
+   "source": "\\bHAF\\b",
+   "target": "HAF"
+  },
+  {
+   "label": "RTB",
+   "source": "\\bRTB\\b",
+   "target": "RTB"
+  },
+  {
+   "label": "FARP",
+   "source": "\\bFARP\\b",
+   "target": "FARP"
+  },
+  {
+   "label": "GIDS",
+   "source": "\\bGIDS\\b",
+   "target": "GIDS"
+  },
+  {
+   "label": "TSF OS",
+   "source": "\\bTSF OS\\b",
+   "target": "TSF OS"
+  },
+  {
+   "label": "PEEPMASTER",
+   "source": "\\bPEEPMASTER\\b",
+   "target": "PEEPMASTER"
+  },
+  {
+   "label": "COFEFE",
+   "source": "\\bCOFEFE\\b",
+   "target": "COFEFE"
+  },
+  {
+   "label": "Croaka-Cola",
+   "source": "\\bCroaka-Cola\\b",
+   "target": "Croaka-Cola"
+  },
+  {
+   "label": "BETA-BASH",
+   "source": "\\bBETA-BASH\\b",
+   "target": "BETA-BASH"
+  },
+  {
+   "label": "CP",
+   "source": "\\bCP\\b",
+   "target": "CP"
+  },
+  {
+   "label": "HUD",
+   "source": "\\bHUD\\b",
+   "target": "HUD"
+  },
+  {
+   "label": "FPS",
+   "source": "\\bFPS\\b",
+   "target": "FPS"
+  }
+ ],
+ "dev_ids": [],
+ "skip_name_ids": [],
+ "ndiv_076_rules": true,
+ "chunk_targets": {},
+ "translation_version": "0",
+ "enabled": true
+}

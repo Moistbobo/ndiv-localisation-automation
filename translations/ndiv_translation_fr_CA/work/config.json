@@ -1,0 +1,255 @@
+{
+ "lang": "fr_CA",
+ "language_name": "Canadian French",
+ "po_language": "Français (Québec)",
+ "pot": "data/source.pot",
+ "output": "out/fr_CA.po",
+ "install_dir": "",
+ "install_filename": "Français_Québec_{version}.po",
+ "names": [
+  "Yuma",
+  "Kirishima",
+  "Kagari",
+  "Tsukikage",
+  "Hayabusa",
+  "Kurenai",
+  "Shirasagi",
+  "Kogarashi",
+  "Ibuki",
+  "Shigure",
+  "Yashiro",
+  "Tachibana",
+  "Morishita",
+  "Ogata",
+  "Kurosawa",
+  "Iwasaki",
+  "Fujimura",
+  "Asakura",
+  "Kuze",
+  "Oba",
+  "Arima",
+  "Kitayama",
+  "Kashgar",
+  "Kamiyama",
+  "Minamida",
+  "Ayane",
+  "Kaede",
+  "Shun",
+  "Rin",
+  "Haruto",
+  "Daichi",
+  "Hinata",
+  "Seiichiro",
+  "Hagane"
+ ],
+ "terms": [
+  {
+   "label": "sortie",
+   "source": "(?i)\\bsorties?\\b",
+   "target": "sortie"
+  },
+  {
+   "label": "mission",
+   "source": "(?i)\\bmissions?\\b",
+   "target": "mission"
+  },
+  {
+   "label": "operation",
+   "source": "(?i)\\boperations?\\b",
+   "target": "operation"
+  },
+  {
+   "label": "wing",
+   "source": "(?i)\\bwings?\\b",
+   "target": "escadre|\\bailes?\\b"
+  },
+  {
+   "label": "wingman/wingmate",
+   "source": "(?i)\\bwing(?:man|men|mates?)\\b",
+   "target": "aili|equipi"
+  },
+  {
+   "label": "flight lead",
+   "source": "(?i)\\bflight leads?\\b",
+   "target": "cheff?e?s? d.escadrille|\\bchef"
+  },
+  {
+   "label": "pilot",
+   "source": "(?i)\\bpilots?\\b",
+   "target": "pilot"
+  },
+  {
+   "label": "cadet",
+   "source": "(?i)\\bcadets?\\b",
+   "target": "cadet"
+  },
+  {
+   "label": "AI",
+   "source": "\\bAI\\b",
+   "target": "\\bia\\b|intelligence artificielle"
+  },
+  {
+   "label": "Tactical Surface Fighter",
+   "source": "(?i)\\btactical surface fighters?\\b",
+   "target": "chasseurs? tactiques? de surface"
+  },
+  {
+   "label": "Soldier-class",
+   "source": "(?i)\\bsoldier-class\\b",
+   "target": "soldat"
+  },
+  {
+   "label": "Warrior-class",
+   "source": "(?i)\\bwarrior-class\\b",
+   "target": "guerrier"
+  },
+  {
+   "label": "Tank-class",
+   "source": "(?i)\\btank-class\\b",
+   "target": "\\bchars?\\b"
+  },
+  {
+   "label": "Grappler-class",
+   "source": "(?i)\\bgrappler-class\\b",
+   "target": "agrippeur"
+  },
+  {
+   "label": "Destroyer-class",
+   "source": "(?i)\\bdestroyer-class\\b",
+   "target": "destructeur"
+  },
+  {
+   "label": "Laser-class",
+   "source": "(?i)(?<!heavy )\\blaser-class\\b",
+   "target": "laser"
+  },
+  {
+   "label": "Heavy Laser-class",
+   "source": "(?i)\\bheavy laser-class\\b",
+   "target": "lasers? lourd"
+  },
+  {
+   "label": "Fort-class",
+   "source": "(?i)\\bfort-class\\b",
+   "target": "forteresse"
+  },
+  {
+   "label": "Hive",
+   "source": "(?i)\\bhives?\\b",
+   "target": "ruche"
+  },
+  {
+   "label": "jump unit",
+   "source": "(?i)\\bjump units?\\b",
+   "target": "unites? de saut"
+  },
+  {
+   "label": "jump mode",
+   "source": "(?i)\\bjump mode\\b",
+   "target": "mode (?:de )?saut"
+  },
+  {
+   "label": "terrain assist",
+   "source": "(?i)\\bterrain assist\\b",
+   "target": "terrain"
+  },
+  {
+   "label": "formation lock",
+   "source": "(?i)\\bformation lock\\b",
+   "target": "formation"
+  },
+  {
+   "label": "aim assist",
+   "source": "(?i)\\baim assist\\b",
+   "target": "visee"
+  },
+  {
+   "label": "Eight Minutes of Death",
+   "source": "(?i)\\beight minutes of death\\b",
+   "target": "huit minutes de la mort"
+  }
+ ],
+ "keep_latin": [
+  {
+   "label": "BETA",
+   "source": "\\bBETA\\b",
+   "target": "BETA"
+  },
+  {
+   "label": "TSF",
+   "source": "\\bTSF\\b",
+   "target": "TSF"
+  },
+  {
+   "label": "NOE",
+   "source": "\\bNOE\\b",
+   "target": "NOE"
+  },
+  {
+   "label": "HAF",
+   "source": "\\bHAF\\b",
+   "target": "HAF"
+  },
+  {
+   "label": "RTB",
+   "source": "\\bRTB\\b",
+   "target": "RTB"
+  },
+  {
+   "label": "FARP",
+   "source": "\\bFARP\\b",
+   "target": "FARP"
+  },
+  {
+   "label": "GIDS",
+   "source": "\\bGIDS\\b",
+   "target": "GIDS"
+  },
+  {
+   "label": "TSF OS",
+   "source": "\\bTSF OS\\b",
+   "target": "TSF OS"
+  },
+  {
+   "label": "PEEPMASTER",
+   "source": "\\bPEEPMASTER\\b",
+   "target": "PEEPMASTER"
+  },
+  {
+   "label": "COFEFE",
+   "source": "\\bCOFEFE\\b",
+   "target": "COFEFE"
+  },
+  {
+   "label": "Croaka-Cola",
+   "source": "\\bCroaka-Cola\\b",
+   "target": "Croaka-Cola"
+  },
+  {
+   "label": "BETA-BASH",
+   "source": "\\bBETA-BASH\\b",
+   "target": "BETA-BASH"
+  },
+  {
+   "label": "CP",
+   "source": "\\bCP\\b",
+   "target": "CP"
+  },
+  {
+   "label": "HUD",
+   "source": "\\bHUD\\b",
+   "target": "HUD"
+  },
+  {
+   "label": "FPS",
+   "source": "\\bFPS\\b",
+   "target": "FPS"
+  }
+ ],
+ "dev_ids": [],
+ "skip_name_ids": [],
+ "ndiv_076_rules": true,
+ "chunk_targets": {},
+ "translation_version": "0",
+ "enabled": true
+}
