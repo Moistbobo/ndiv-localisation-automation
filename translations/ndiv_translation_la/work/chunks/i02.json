@@ -1,13 +1,13 @@
 {
  "chunk": "i02",
- "count": 413,
- "chars": 13986,
+ "count": 261,
+ "chars": 9683,
  "main": "interface",
  "note": "interface and UI text",
  "entries": [
   {
-   "i": 1487,
-   "msgid": "Type 87 and sword",
+   "i": 2498,
+   "msgid": "B  /  EAST",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -16,418 +16,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/mission_tools.gd"
+    "scripts/dive/telemetry.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1488,
-   "msgid": "Two swords",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1489,
-   "msgid": "Twin 57 mm",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1490,
-   "msgid": "AI fire policy",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1491,
-   "msgid": "Guard within 450 m",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1492,
-   "msgid": "Hold fire",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1493,
-   "msgid": "AI gunnery",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1494,
-   "msgid": "Wing standard repeats every four seats. Two carry shields, one carries a sword and one carries two rifles.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1495,
-   "msgid": "Reset this member",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1496,
-   "msgid": "Recurring supply rockets • shared by all flights",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1497,
-   "msgid": "Seconds between launches",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1498,
-   "msgid": "Pick drop zone   ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1499,
-   "msgid": "Two rockets per launch. Choose open ground away from your units. Land within 15 m of a pod and stand still to reload.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1500,
-   "msgid": "Positive offsets go right and back. All edits are undoable.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1501,
-   "msgid": "Refill every (seconds)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1502,
-   "msgid": "Progressive waves",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1503,
-   "msgid": "Replace losses at the original position. Survivors keep fighting. Enable Progressive waves to change the mix, raise the live limit or introduce special units later.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1504,
-   "msgid": "For a 30-minute hold, protect an allied group for 1800 seconds. A separate Win event overrides automatic victory.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1505,
-   "msgid": "Starting mix",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1506,
-   "msgid": "Max alive • herd",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1507,
-   "msgid": "Add BETA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1508,
-   "msgid": "Every N waves",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1509,
-   "msgid": "Laser-class max",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1510,
-   "msgid": "First laser wave",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1511,
-   "msgid": "Fort-class max",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1512,
-   "msgid": "First Fort wave",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1513,
-   "msgid": "Wave 1 uses Units. Special units take free slots inside the cap. Set a class to 0 to disable it. Survivors stay in battle.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1514,
-   "msgid": "Target alive from deployment    /         •     ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1515,
-   "msgid": "Updated member %d",
+   "i": 2523,
+   "msgid": "\"picker\" must be one of %s: left out",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -438,13 +33,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/mission_tools.gd"
+    "scripts/equipment.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1516,
-   "msgid": "+   Add event",
+   "i": 2524,
+   "msgid": "\"pylon\" must be an object: left out",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -453,1877 +48,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/mission_tools.gd"
+    "scripts/equipment.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1517,
-   "msgid": "Events run once, in list order. Use After to link them into branches.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1518,
-   "msgid": "Try a group entering an area, then a reserve arriving or a new objective appearing.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1519,
-   "msgid": "A win event replaces automatic victory. Losing a protected group still ends the mission immediately.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1520,
-   "msgid": "Mission start",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1521,
-   "msgid": "Trigger group",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1522,
-   "msgid": "Seconds since activation",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1523,
-   "msgid": "Casualties (%)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1524,
-   "msgid": "Radius (m)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1525,
-   "msgid": "Pick area   ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1526,
-   "msgid": "Receiving group",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1527,
-   "msgid": "Pick destination   ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1528,
-   "msgid": "New objective text",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1529,
-   "msgid": "No announcement",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1530,
-   "msgid": "CP radio line",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1531,
-   "msgid": "Listen",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1532,
-   "msgid": "Choose a cue for a subtitle and the corresponding recorded line.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1533,
-   "msgid": "Optional CP caption • replaces the stock line and its audio",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1534,
-   "msgid": "Apply event",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1535,
-   "msgid": "Cancel",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1536,
-   "msgid": "Custom CP captions are text only.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1537,
-   "msgid": "No recording installed. The battle will display the subtitle.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1538,
-   "msgid": "Check terrain",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1539,
-   "msgid": "Route on dry ground",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1540,
-   "msgid": "Prefer roads",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1541,
-   "msgid": "Routing keeps the selected group's destinations and waits. It samples the heightmap and water mask. Small props and bridge decks require a playtest.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1542,
-   "msgid": "Run AI trial   /   4×",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1543,
-   "msgid": "Apply balance suggestion",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1544,
-   "msgid": "− 20% BETA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1545,
-   "msgid": "+ 20% BETA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1546,
-   "msgid": "An AI trial runs the actual mission for up to four simulated minutes, then returns a casualty report. A suggested change can be undone.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1547,
-   "msgid": "Selected group    /    ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1548,
-   "msgid": "None",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1549,
-   "msgid": "Herd sizes updated. Use Undo to restore them.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1550,
-   "msgid": "Describe a mission or ask for a revision. Generate sends the prompt, recent instructions, current plan and map summary to ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1551,
-   "msgid": ". Your configured provider may charge for requests.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1552,
-   "msgid": "Give Raven a second flight. Bring it in after 45 seconds and cover the convoy.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1553,
-   "msgid": "Generating…",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1554,
-   "msgid": "Generate proposal",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1555,
-   "msgid": "Apply proposal",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1556,
-   "msgid": "Clear conversation",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1557,
-   "msgid": "Review each proposed revision before applying. Existing placements stay in your undo history.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1558,
-   "msgid": "Choose a provider and model in the game's AI settings to generate missions.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1559,
-   "msgid": "Enter an instruction first.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1560,
-   "msgid": "Configure the AI service in the main menu first.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1565,
-   "msgid": "This plan is too large for the in-game request. Export it for offline editing.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1566,
-   "msgid": "Awaiting a proposal from ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1567,
-   "msgid": "The draft changed during generation. Send a new request.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1568,
-   "msgid": "The model ran out of space for the full plan. Try fewer groups or shorter routes.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1569,
-   "msgid": "No proposal received. Check the provider, model and request quota.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1570,
-   "msgid": "Proposal rejected. ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1571,
-   "msgid": "The proposal switched maps. Use Templates to choose another map first.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1572,
-   "msgid": "The draft changed. Request a fresh proposal before applying.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1573,
-   "msgid": "Applied. Describe another change or undo it on the map.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1574,
-   "msgid": "Create a folder mod",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1575,
-   "msgid": "Mod name",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1576,
-   "msgid": "Save to Mod",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1577,
-   "msgid": "Adds a mission, enables the mod and puts it last in load order. Restart to find it under My Missions. Saving again adds a separate copy.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1578,
-   "msgid": "Mission package   /   ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1579,
-   "msgid": "Export Mod ZIP saves this mission to Downloads for sharing. Send the ZIP as it is. Recipients put it in mods, enable it in Mods and restart.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1580,
-   "msgid": "Fly Mission opening",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1581,
-   "msgid": "Start in cockpit",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1582,
-   "msgid": "Orbital drop",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1583,
-   "msgid": "Orbital drop uses eight TSFs in the opening flight. Other flight sizes and Watch Battle start on the ground.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1584,
-   "msgid": "Write a briefing for players (500 characters)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1585,
-   "msgid": "Export Mod ZIP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1586,
-   "msgid": "Share the current mission without installing or enabling a mod.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1587,
-   "msgid": "Export .ndiv",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1588,
-   "msgid": "Import .ndiv",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1589,
-   "msgid": "Use .ndiv for an editable mission without installing a mod. Both formats include the briefing, orders and events. Maps and recordings stay in the game.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1590,
-   "msgid": "Could not create a folder for mission exports.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1591,
-   "msgid": "Saved ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1592,
-   "msgid": "The ZIP has moved or been removed. Export again for a new copy.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1593,
-   "msgid": ". Restart for My Missions.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1594,
-   "msgid": "Choose a valid plan and an .ndiv filename.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1595,
-   "msgid": "Package saved to ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/mission_tools.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1596,
-   "msgid": "TANKS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1597,
-   "msgid": "IFVs",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1598,
-   "msgid": "SP GUNS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1599,
-   "msgid": "HOWITZERS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1600,
-   "msgid": "ROCKET LAUNCHERS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1601,
-   "msgid": "TRUCKS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1602,
-   "msgid": "JEEPS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1603,
-   "msgid": "A-10s",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1606,
-   "msgid": "SP GUN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1607,
-   "msgid": "HOWITZER",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1608,
-   "msgid": "ROCKET LAUNCHER",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1610,
-   "msgid": "JEEP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1611,
-   "msgid": "STRONGPOINT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1612,
-   "msgid": "BUNKER",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1613,
-   "msgid": "PILLBOX",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1615,
-   "msgid": "AUTOCANNON",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1616,
-   "msgid": "HEAVY GUN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1617,
-   "msgid": "MORTAR",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1618,
-   "msgid": "MORTAR BATTERY",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1619,
-   "msgid": "GUN BATTERY",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1621,
-   "msgid": "AMMUNITION DUMP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1625,
-   "msgid": "MOSTLY TANK-CLASS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1626,
-   "msgid": "MIXED",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1628,
-   "msgid": "GRAPPLERS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1629,
-   "msgid": "WARRIORS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1630,
-   "msgid": "DESTROYERS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1631,
-   "msgid": "TIGHT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd",
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1633,
-   "msgid": "LOOSE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd",
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1634,
-   "msgid": "SCATTERED",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd",
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1636,
-   "msgid": "NORTH-EAST",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1638,
-   "msgid": "SOUTH-EAST",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1642,
-   "msgid": "NORTH-WEST",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1643,
-   "msgid": "A tank platoon. Holds where you put it.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1644,
-   "msgid": "Infantry fighting vehicles.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1645,
-   "msgid": "A-10 Thunderbolts: slow, heavy, and they hold a line. They stand far apart, like THE SEAWALL's on the wall.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1647,
-   "msgid": "Self-propelled guns, firing on the BETA they can see.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1648,
-   "msgid": "DEFENCE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1649,
-   "msgid": "A fixed position: a strongpoint, bunker, gun or battery.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1651,
-   "msgid": "A herd that waits till something comes near, or attacks at a set time.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1652,
-   "msgid": "BETA SPAWN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1653,
-   "msgid": "Where the mission's waves form up and set off. Place two or more and they take turns.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1654,
-   "msgid": "// OPERATION MAP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1655,
-   "msgid": "UNITS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd",
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1656,
-   "msgid": "EVENTS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1657,
-   "msgid": "ADD",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1658,
-   "msgid": "UNDO",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1659,
-   "msgid": "Ctrl+Z",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1660,
-   "msgid": "RESET MAP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1661,
-   "msgid": "Put every unit back as the mission has it.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1662,
-   "msgid": "%d BETA herd%s",
+   "i": 2525,
+   "msgid": "pylon \"%s\" must be [x, y, z] (each within %d): left out",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2334,13 +65,28 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/equipment.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1663,
-   "msgid": "%d BETA spawn points",
+   "i": 2528,
+   "msgid": "\"drag\" must be a number: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/equipment.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2529,
+   "msgid": "\"drag\" %s -> %s (%s to %s)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2351,13 +97,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/equipment.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1664,
-   "msgid": "1 BETA spawn point",
+   "i": 2541,
+   "msgid": "\"muzzle\" must be [x, y, z] in metres (each within 50): the model's origin",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2366,13 +112,133 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/equipment.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1665,
-   "msgid": ".  %d change%s to the mission's map.",
+   "i": 2542,
+   "msgid": "FAVOURITES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/equipment_picker.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2545,
+   "msgid": "BLADE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/equipment_picker.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2546,
+   "msgid": "CLOSE  [ESC]",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/equipment_picker.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2547,
+   "msgid": "search: name, description or id",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/equipment_picker.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2548,
+   "msgid": "NOTHING MATCHES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/equipment_picker.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2550,
+   "msgid": "%s  fit      %s  favourite      %s / %s  filter      %s  search      %s  close",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/equipment_picker.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2551,
+   "msgid": "CLOSE  [%s]",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/equipment_picker.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2552,
+   "msgid": "CLICK / ENTER  fit      STAR / F  favourite      TAB  filter      ARROWS  move      TYPE  search      ESC  close",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/equipment_picker.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 2676,
+   "msgid": "   STYLE x%d",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2383,45 +249,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1666,
-   "msgid": "  Waves come from the mission's own lines.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/evac_scooter.gd"
    ],
    "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1667,
-   "msgid": "EVENTS (%d)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1668,
-   "msgid": "EVENT POINT",
+   "i": 2677,
+   "msgid": "   BETA CLOSE x2",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2430,135 +264,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1669,
-   "msgid": "Click the map where it should happen. Right-click to cancel.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1670,
-   "msgid": "%d BETA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1671,
-   "msgid": "OWN MIX",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1672,
-   "msgid": "ARRIVES ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1673,
-   "msgid": "ATTACKS ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1674,
-   "msgid": "ON AN EVENT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1675,
-   "msgid": "EVERY WAVE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1676,
-   "msgid": " WAVES",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/evac_scooter.gd"
    ],
    "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1677,
-   "msgid": "Click a unit on the map to pick it, and drag it to move it. ADD puts a new one down where you click next.",
+   "i": 2809,
+   "msgid": "FORMATION RELEASED - COLLISION WARNING",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2567,13 +279,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/formation.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1678,
-   "msgid": "The mission's own. The story needs it, so it can move but can't go.",
+   "i": 3094,
+   "msgid": "TSA — NO NOE, LOW HOVER ONLY",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2582,13 +294,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/haf.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1679,
-   "msgid": "The mission's own.",
+   "i": 3095,
+   "msgid": "TSA — NO HAF",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2597,13 +309,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/haf.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1681,
-   "msgid": "COUNT",
+   "i": 3096,
+   "msgid": "TSA — NO DASHES",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2612,13 +324,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/haf.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1682,
-   "msgid": "ARRIVES",
+   "i": 3097,
+   "msgid": "TSA — NO SPINS OR VAULTS",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2627,13 +339,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/haf.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1683,
-   "msgid": "AT THE START",
+   "i": 3155,
+   "msgid": "WING SIZE",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2642,13 +354,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/host_settings.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1684,
-   "msgid": "SIZE",
+   "i": 3156,
+   "msgid": "4 PILOTS",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2657,13 +369,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/host_settings.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1685,
-   "msgid": "AS THE MIX",
+   "i": 3157,
+   "msgid": "8 PILOTS (EXPERIMENTAL)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2672,13 +384,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/host_settings.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1686,
-   "msgid": "SPREAD",
+   "i": 3158,
+   "msgid": "   LEAD",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2687,13 +399,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/host_settings.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1687,
-   "msgid": "ATTACKS",
+   "i": 3159,
+   "msgid": "AI (YOU FLY 04)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2702,13 +414,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/host_settings.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1688,
-   "msgid": "WHEN DISTURBED",
+   "i": 3160,
+   "msgid": "YOU (YOU FLY 01)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2717,13 +429,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/host_settings.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1689,
-   "msgid": "WAVES",
+   "i": 3161,
+   "msgid": "8 PILOTS: one flight of up to eight. The AI fill 01-04 only. Missions are tuned for four. LEAD YOU: you fly 01, the others follow you; it applies the next time you host.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2732,104 +444,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd",
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/host_settings.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1690,
-   "msgid": "REMOVE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1691,
-   "msgid": "REMOVE  (STORY UNIT)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1692,
-   "msgid": "FACING",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1693,
-   "msgid": "FLIES IN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1694,
-   "msgid": "DRIVES IN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1695,
-   "msgid": "NO: APPEARS THERE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1696,
-   "msgid": "FROM %d KM BEHIND",
+   "i": 3180,
+   "msgid": "\nWing: %d pilots%s     Lead: %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -2840,169 +461,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1697,
-   "msgid": "Another event waits for this arrival (AFTER). Change that one first.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1698,
-   "msgid": "That's event %d in EVENTS, where it can do more too (CP calling it in).",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1699,
-   "msgid": "The roll is fixed now, so the mission's own units stay where you put them.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1700,
-   "msgid": "The story needs this one. Move it instead.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1701,
-   "msgid": "One of the operation's events uses this unit. Take it out of the events first.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1702,
-   "msgid": "That's the most an operation can add (%d).",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1703,
-   "msgid": "Click the map to put the %s down. Right-click to cancel.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1704,
-   "msgid": "Some of your events use your units. Take those events out first (EVENTS).",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1705,
-   "msgid": "Every unit is back where the mission has it. UNDO brings your changes back.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1706,
-   "msgid": "  (DONE again to go back anyway.)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_editor.gd"
+    "scripts/host_settings.gd"
    ],
    "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1707,
-   "msgid": "AT A TIME",
+   "i": 3181,
+   "msgid": "you (01)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3011,13 +476,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/host_settings.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1708,
-   "msgid": "AFTER KILLS",
+   "i": 3182,
+   "msgid": "AI (you fly 04)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3026,13 +491,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/host_settings.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1709,
-   "msgid": "A UNIT IS LOST",
+   "i": 3183,
+   "msgid": " (applies the next time you host)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3041,358 +506,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/host_settings.gd"
    ],
-   "comment": "interface"
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1710,
-   "msgid": "BETA REACH A POINT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1711,
-   "msgid": "CIVILIANS SAVED",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1712,
-   "msgid": "CIVILIANS LOST",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1713,
-   "msgid": "AT ONCE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1714,
-   "msgid": "A STAGE STARTS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1715,
-   "msgid": "BRING ON A RESERVE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1716,
-   "msgid": "ORDER A UNIT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1717,
-   "msgid": "WAKE A HERD",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1718,
-   "msgid": "CP SAYS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1719,
-   "msgid": "NEW OBJECTIVE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1721,
-   "msgid": "ARTILLERY BARRAGE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1722,
-   "msgid": "BOMBER RUN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1724,
-   "msgid": "YOU LOSE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1725,
-   "msgid": "PLAY MUSIC",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1726,
-   "msgid": "MUSIC FADES OUT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1727,
-   "msgid": "Events change the fight as it goes: tanks arriving at 5:00, a new objective when the BETA reach a town, a win after 400 kills.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1728,
-   "msgid": "NEW EVENT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1729,
-   "msgid": "Written in the operation's file. It stays as it is: remove it here, or change it in the file.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1730,
-   "msgid": "REMOVE EVENT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1731,
-   "msgid": "ALL EVENTS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1732,
-   "msgid": "WHEN",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1733,
-   "msgid": "TIME",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1734,
-   "msgid": "FROM",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1735,
-   "msgid": "From when the objective reads %s.",
+   "i": 3753,
+   "msgid": "%s: %s.\nYou carry it out of the machine.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3403,13 +523,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/iso_quarters.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1736,
-   "msgid": "STAGE",
+   "i": 3754,
+   "msgid": "Bought",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3418,30 +538,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/iso_quarters.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1737,
-   "msgid": "When the objective changes to %s.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1740,
-   "msgid": "ALL OF IT",
+   "i": 3755,
+   "msgid": "Carried",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3450,13 +553,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/iso_quarters.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1742,
-   "msgid": "YOUR FLIGHT",
+   "i": 3792,
+   "msgid": "EXTRA PYLONS: AUTO / FORWARD",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3465,30 +568,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/key_binds.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1743,
-   "msgid": "PICK THE POINT ON THE MAP   (%s)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1744,
-   "msgid": "WITHIN",
+   "i": 3800,
+   "msgid": "PAULDRON RACKS: SALVO",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3497,31 +583,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/key_binds.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1745,
-   "msgid": "%s km",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd",
-    "scripts/custom_missions/operation_map.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1746,
-   "msgid": "AFTER",
+   "i": 3811,
+   "msgid": "RADAR RANGE",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3530,13 +598,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/key_binds.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1747,
-   "msgid": "REMOVE THIS ACTION",
+   "i": 3965,
+   "msgid": "L HAND %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3545,13 +613,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/livery.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1748,
-   "msgid": "ADD AN ACTION",
+   "i": 3966,
+   "msgid": "   R HAND %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3560,13 +628,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/livery.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1749,
-   "msgid": "REPEAT",
+   "i": 3999,
+   "msgid": "Pylon gun",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3575,13 +643,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/loadout_editor.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1750,
-   "msgid": "ONCE",
+   "i": 4004,
+   "msgid": "PAULDRON RACKS",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3590,13 +658,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/loadout_editor.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1751,
-   "msgid": "EVERY ",
+   "i": 4005,
+   "msgid": "EXTRA LEFT PYLON",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3605,13 +673,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/loadout_editor.gd"
    ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
+   "comment": "interface"
   },
   {
-   "i": 1752,
-   "msgid": "TIMES",
+   "i": 4006,
+   "msgid": "EXTRA RIGHT PYLON",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3620,73 +688,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/loadout_editor.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1753,
-   "msgid": "NO LIMIT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1755,
-   "msgid": "Nothing waits off the map yet. Set one of your units' ARRIVES (or a herd's ATTACKS) to ON AN EVENT.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1756,
-   "msgid": "Wakes one of your BETA herds. Put one on the map first.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1757,
-   "msgid": "HERD",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1758,
-   "msgid": "PICK FROM THE LIST  (%d LINES)",
+   "i": 4014,
+   "msgid": "%s NOW HOLDS THE %s TOO",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3697,13 +705,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/loadout_editor.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1759,
-   "msgid": "TRACK",
+   "i": 4027,
+   "msgid": "DRAG  turn      WHEEL  zoom      F / B  front / back      CTRL + MIDDLE DRAG  pan      R  reset view      Q / E  tabs      ESC  done",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3712,13 +720,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/loadout_editor.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1760,
-   "msgid": "It loops till another track or MUSIC FADES OUT. The track playing fades out under it.",
+   "i": 4029,
+   "msgid": "No shield on this TSF: rifle carried",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3727,13 +735,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/loadout_editor.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1761,
-   "msgid": "The track fades out, and the mission's own music comes back.",
+   "i": 4035,
+   "msgid": "Fixed to the hull: rotaries only",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3742,88 +750,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/loadout_editor.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1762,
-   "msgid": "HOLD THE BRIDGE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1763,
-   "msgid": "CP's lines. Pick one for this event:",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1764,
-   "msgid": "BACK TO THE EVENT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1765,
-   "msgid": "  (cuts in)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1766,
-   "msgid": "Another event waits for this one (AFTER). Change that one first.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1768,
-   "msgid": "THE MISSION'S OWN %d %s",
+   "i": 4042,
+   "msgid": "AUTO all round or FORWARD on the triggers: %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3834,13 +767,58 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/loadout_editor.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1769,
-   "msgid": "THE MISSION'S OWN %s",
+   "i": 4043,
+   "msgid": "Nothing on the shoulders",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/loadout_editor.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4628,
+   "msgid": "EXTRA PYLONS: AUTO, THEIR OWN TARGETS ALL ROUND",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/main.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4629,
+   "msgid": "EXTRA PYLONS: FORWARD, WITH THE PYLONS ON THE TRIGGERS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/main.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4654,
+   "msgid": " DEAD (%s)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3851,13 +829,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/main_combat.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1770,
-   "msgid": "THE FIGHT",
+   "i": 4876,
+   "msgid": "This PC is low on memory (%s GB, %s GB free).\nThe POTATO or LOW preset in GRAPHICS uses less of it.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3866,47 +844,28 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/menu.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1771,
-   "msgid": "EVENT %d",
+   "i": 4925,
+   "msgid": "MISSILE LOCK",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [
-    "c-format"
-   ],
+   "flags": [],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/missile_lock.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1772,
-   "msgid": "%.1f km %s, %.1f km %s",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [
-    "c-format"
-   ],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1773,
-   "msgid": "After %d kills",
+   "i": 4926,
+   "msgid": "LOCK %d / %d",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3917,13 +876,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/missile_lock.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1774,
-   "msgid": "When %s is lost",
+   "i": 4932,
+   "msgid": "%s   %s   ACE   MERC: THIS SORTIE ONLY",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3934,13 +893,73 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/mission_board.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1775,
-   "msgid": "When %d%% of %s is lost",
+   "i": 4942,
+   "msgid": "CUSTOM MISSION",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/mission_board.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4943,
+   "msgid": "OFF THE RECORD: no awards, nobody dies.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/mission_board.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4955,
+   "msgid": "MERC ACES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/mission_board.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4956,
+   "msgid": "Hire ACE mercenaries for this sortie only. They fly AI wing slots and never go down.\nThe more you hire, the less the sortie pays: 1 halves it, 2 quarter it, 3 leave nothing.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/mission_board.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 4957,
+   "msgid": "   PAY: %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3951,13 +970,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/mission_board.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1776,
-   "msgid": "When %d civilians are out",
+   "i": 4962,
+   "msgid": "A MERC ACE flies 0%d this sortie. Hire fewer in MERC ACES to pick a pilot here.",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3968,13 +987,43 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/mission_board.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1777,
-   "msgid": "When %d civilians have died",
+   "i": 5057,
+   "msgid": "network settings can't be modded",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/mods.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5059,
+   "msgid": "SKIPPED: needs , ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/mods.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5063,
+   "msgid": "  (%s has a plain file here)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -3985,13 +1034,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/mods.gd"
    ],
-   "comment": "interface"
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1778,
-   "msgid": "When %s reach %s",
+   "i": 5065,
+   "msgid": " +%d more",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -4002,28 +1051,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1779,
-   "msgid": "When the fight starts",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1780,
-   "msgid": "When %s starts",
+   "i": 5066,
+   "msgid": "MODS: patch %s %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -4034,13 +1068,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1781,
-   "msgid": "When the mission reaches %s",
+   "i": 5067,
+   "msgid": "\"%s\" must stand alone in its object (the list's records go inside it)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -4051,13 +1085,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1782,
-   "msgid": "At %s",
+   "i": 5068,
+   "msgid": "\"%s\" stands where the file has no list",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -4068,13 +1102,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1783,
-   "msgid": "Right after %s",
+   "i": 5069,
+   "msgid": "\"%s\" must be a list of records",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -4085,28 +1119,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1784,
-   "msgid": "At the start",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1785,
-   "msgid": "CP: “%s”",
+   "i": 5070,
+   "msgid": "a record in \"%s\" has no \"id\" (a word or a number)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -4117,1439 +1136,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operation_events.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1786,
-   "msgid": "CP speaks",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_events.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1787,
-   "msgid": "OFF THE MAP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operation_map.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1789,
-   "msgid": "Kitayama Valley",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1790,
-   "msgid": "Asagiri Basin",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1791,
-   "msgid": "Hamanoura Coast",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1792,
-   "msgid": "Kunihara",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1793,
-   "msgid": "Sakaigawa Line",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1794,
-   "msgid": "The Seawall",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1795,
-   "msgid": "Sado Island",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1796,
-   "msgid": "Takane",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1797,
-   "msgid": "Dustbowl",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1798,
-   "msgid": "Dustbowl Flat",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1799,
-   "msgid": "Hive perimeter",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1800,
-   "msgid": "Hive Coast",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1801,
-   "msgid": "Ashfall",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1802,
-   "msgid": "City Lab",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1803,
-   "msgid": "Seconds elapsed",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1804,
-   "msgid": "Group enters area",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1805,
-   "msgid": "Pilot enters area",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1806,
-   "msgid": "Casualties reach %",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1807,
-   "msgid": "Group destroyed",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1808,
-   "msgid": "Laser-class eliminated",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1809,
-   "msgid": "Last waypoint reached",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1810,
-   "msgid": "Player takes control",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1811,
-   "msgid": "Protection timer met",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1812,
-   "msgid": "Radio call",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1813,
-   "msgid": "New objective",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1814,
-   "msgid": "Deploy reserve",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1815,
-   "msgid": "Redirect allies",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1816,
-   "msgid": "Order withdrawal",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1817,
-   "msgid": "Redirect BETA",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1818,
-   "msgid": "Halt group",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1819,
-   "msgid": "Win mission",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1820,
-   "msgid": "Fail mission",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1821,
-   "msgid": " needs either an event reserve or a timed arrival.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1822,
-   "msgid": " needs a Laser-class count within the herd size.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1823,
-   "msgid": " needs a herd without Laser-class and a wave interval of 5 to 86400 seconds.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1824,
-   "msgid": " has invalid formation slots.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1825,
-   "msgid": " has a slot outside its unit count.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1826,
-   "msgid": " has an invalid offset.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1827,
-   "msgid": "Only TSF slots support pilot settings.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1828,
-   "msgid": "Call signs can use up to 24 characters.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1829,
-   "msgid": "STRIKER",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd",
-    "scripts/custom_missions/sortie.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1830,
-   "msgid": "VANGUARD",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1831,
-   "msgid": "GUNNER",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1832,
-   "msgid": "Unknown TSF equipment.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1833,
-   "msgid": "Unknown pilot behaviour.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1834,
-   "msgid": "Use at most 128 mission events.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1835,
-   "msgid": "Each event needs a unique ID, trigger and action.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1836,
-   "msgid": " must depend on an earlier event.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1837,
-   "msgid": " references a missing group.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1838,
-   "msgid": " needs a trigger group.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1839,
-   "msgid": " needs a receiving group.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1840,
-   "msgid": " needs a herd containing Laser-class.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1841,
-   "msgid": " needs a flyable group.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1842,
-   "msgid": " needs a protection objective.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1843,
-   "msgid": " needs a time or loss threshold.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1844,
-   "msgid": " has an invalid threshold.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1845,
-   "msgid": " needs a map position.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1846,
-   "msgid": " has an invalid map position.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1847,
-   "msgid": " needs a valid radius.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1848,
-   "msgid": " must deploy a group marked as a reserve.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1849,
-   "msgid": "Use advance for BETA and move or withdraw for allies.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1850,
-   "msgid": " needs a single radio line of 1–150 characters.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1851,
-   "msgid": " has an unknown CP cue.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1852,
-   "msgid": " needs an objective or radio cue.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1853,
-   "msgid": "Add a Deploy reserve event for ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations.gd"
-   ],
-   "comment": "interface\nPart of a longer text: joined to other words in the game."
-  },
-  {
-   "i": 1854,
-   "msgid": "WHAT IT MAKES",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1855,
-   "msgid": "An operation is one of the game's own missions, flown on its own map, with your changes. It still runs on its own wave director, line, allies and radio. You change what happens, not how the game plays.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1856,
-   "msgid": "MAKING ONE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1857,
-   "msgid": "CHOOSE SORTIE and CHOOSE MAP pick the mission and where it's flown.\nCHANGE ORDERS sets the rules the mission allows: GRADE, SCRIPTED BREACH, HOLD (a time, or NO END), WAVES (STANDARD or ENDLESS), the waves' SIZE, SPREAD and GAPS, their share of GRAPPLER-, WARRIOR- and DESTROYER-CLASS (STANDARD keeps the mission's own mix), LASER + HEAVY, FORT-CLASS, WEATHER and ROLL (FRESH for a new roll each flight, FIXED to fly the same one).\nEDIT MAP opens the tactical map. SAVE AS… names it and keeps it.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1858,
-   "msgid": "EDIT MAP: UNITS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1859,
-   "msgid": "Click a unit to select it, drag it to move it. The panel on the right changes its orders, size and facing.\nADD puts down TANKS, IFVs, A-10s, ARTILLERY, a DEFENCE, a BETA HERD or a BETA SPAWN where you click. Right-click cancels.\nA BETA HERD has a SIZE (300 to 2000), a MIX, its own share of GRAPPLERS, WARRIORS and DESTROYERS if you want one, and a SPREAD from TIGHT to SCATTERED.\nARRIVES (ATTACKS for a herd) holds your unit back until a time in the fight, or until an event brings it on.\nDelete removes your own units. The mission's own can be moved, but the ones its story needs can't be removed.\nCtrl+Z undoes. RESET MAP puts everything back. The wheel zooms, right-drag pans.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1860,
-   "msgid": "EDIT MAP: EVENTS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1861,
-   "msgid": "An event is WHEN something happens, DO something.\nWHEN: AT A TIME, A STAGE STARTS, AFTER KILLS, A UNIT IS LOST, BETA REACH A POINT (PICK THE POINT ON THE MAP) or AT ONCE. On a mission with an evacuation, also CIVILIANS SAVED or CIVILIANS LOST.\nAFTER waits for another event first. That's how chains are built, and a time then counts from that event.\nDO: BRING ON A RESERVE, ORDER A UNIT, WAKE A HERD, CP SAYS, NEW OBJECTIVE, PLAY MUSIC, MUSIC FADES OUT, SUPPLY DROP, ARTILLERY BARRAGE, BOMBER RUN, YOU WIN or YOU LOSE. ADD AN ACTION does more than one at once: CP calls it, and the tanks arrive.\nBRING ON A RESERVE can also bring the mission's own reserves in sooner, such as THE SEAWALL's three A-10s. Their radio calls come with them.\nREPEAT fires it again every so often, as many TIMES as you set.\nTimes count from the start of the fight, not from the hangar. FROM can start the clock at a later stage instead, such as TOWN HOLD on THE SEAWALL.\nCP SAYS uses lines CP has already recorded: 43 general ones for any map, plus the mission's own.\nPLAY MUSIC picks one of the game's own tracks. It loops until another track takes over, or MUSIC FADES OUT brings the mission's own music back.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1862,
-   "msgid": "FLYING IT",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1863,
-   "msgid": "Alone: FLY OPERATION here, or CUSTOM MISSIONS on the main menu.\nWATCH OPERATION plays it with your TSF on the autopilot and a free camera: WASD moves, the mouse looks, the wheel zooms. Nothing can hurt your TSF while you watch. TAB follows each TSF of your flight in turn. F6 hands you the controls: on a wingmate, you take its place, and its pilot takes yours. F6 again goes back to watching. It works in FLY OPERATION too.\nWith your wing: on the mission board, pick it under ORDERS, then prime the sortie as usual. Everyone flies the same operation, even without the file.\nOperations are off the record. Nobody's pilot is lost, and nothing is credited.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1864,
-   "msgid": "SHARING",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1865,
-   "msgid": "An operation is one small file in %APPDATA%\\Godot\\app_userdata\\NDIV\\operations. Send the file, and the other player puts it in the same folder.\nAn AI agent can write one for you: see MISSION_KIT in the game folder.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1866,
-   "msgid": "GAME OPERATIONS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1867,
-   "msgid": "AREA OF OPERATIONS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1868,
-   "msgid": "SAVED OPERATIONS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1869,
-   "msgid": "SAVE OPERATION",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1870,
-   "msgid": "MISSION BUILDER HELP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1871,
-   "msgid": "FLY OPERATION",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1872,
-   "msgid": "WATCH OPERATION",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1873,
-   "msgid": "CHANGE ORDERS",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1874,
-   "msgid": "EDIT MAP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1875,
-   "msgid": "CHOOSE MAP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1876,
-   "msgid": "CHOOSE SORTIE",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1877,
-   "msgid": "SAVE AS…",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1878,
-   "msgid": "HELP",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1879,
-   "msgid": "OPERATION NAME",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1880,
-   "msgid": "SAVE NEW COPY",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1881,
-   "msgid": "No sorties are available.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1882,
-   "msgid": "Hold for %s.",
+   "i": 5071,
+   "msgid": "patch %s:%s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5560,13 +1153,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1883,
-   "msgid": "No end: hold till the flight withdraws or falls.",
+   "i": 5072,
+   "msgid": "not a PNG, JPEG or WebP picture of at most 8192 pixels a side",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5575,88 +1168,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1884,
-   "msgid": "Continuous waves.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1885,
-   "msgid": "No scripted breach.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1886,
-   "msgid": "Laser-class (incl. Heavy)",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1887,
-   "msgid": "No  or ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1888,
-   "msgid": "Waves: , ",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1889,
-   "msgid": "%d change%s to the map.",
+   "i": 5073,
+   "msgid": "not a %s sound the game can read (save it in the format its name says)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5667,13 +1185,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1890,
-   "msgid": "%d event%s.",
+   "i": 5083,
+   "msgid": "\"%s\" (not in the mods folder)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5684,73 +1202,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1891,
-   "msgid": "Standard orders.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1892,
-   "msgid": "Fixed roll",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1893,
-   "msgid": "Off the record.  * Unsaved orders.",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1894,
-   "msgid": "CHOOSE ANOTHER",
-   "main": "interface",
-   "speaker": "",
-   "speaker_name": "",
-   "cats": [
-    "interface"
-   ],
-   "flags": [],
-   "refs": [
-    "scripts/custom_missions/operations_page.gd"
-   ],
-   "comment": "interface"
-  },
-  {
-   "i": 1895,
-   "msgid": "This operation's map changes and events belong to %s. Choose the sortie again for a fresh one.",
+   "i": 5084,
+   "msgid": "%s (not ticked)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5761,13 +1219,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1896,
-   "msgid": "Replace unsaved orders for %s with %s?",
+   "i": 5085,
+   "msgid": "%s (didn't load before it)",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5778,13 +1236,13 @@
     "c-format"
    ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1897,
-   "msgid": "KEEP EDITING",
+   "i": 5092,
+   "msgid": "{name}\n\nA mod for NEVER DIE IN VAIN (made in the game on {date}, game version {game}).\n\nWHAT IT CHANGES\n  (Say what this mod fixes or changes, so players know before they tick it.)\n\nHOW TO USE\n  Put this folder (or a .zip of it) in the game's mods folder, tick it on the MODS page, restart the game.\n\nFILES\n  mod.json        its id ({id}), name, version, author, the game version it's for\n  CHANGELOG.txt   what changed in each version (the game's tools add a line each save)\n  data/...        the game's own files this mod replaces, at the same paths\n  patches/{id}/data/...   only the keys this mod changes in the game's data files (see \"Patch files\" in the kit's README)\n\nTo share it: zip this folder's contents (mod.json at the zip's root) and send the zip.\n",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5793,13 +1251,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/mods.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1898,
-   "msgid": "REPLACE DRAFT",
+   "i": 5118,
+   "msgid": "%s WON'T LOAD: it needs %s.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/mods_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5120,
+   "msgid": "NEEDS , ",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5808,13 +1283,14 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/mods_page.gd",
+    "scripts/research.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1899,
-   "msgid": "GRADE",
+   "i": 5121,
+   "msgid": "needs: , ",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5823,13 +1299,47 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/mods_page.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1900,
-   "msgid": "SCRIPTED BREACH",
+   "i": 5126,
+   "msgid": "Ticked %s too: %s needs %s.\n",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/mods_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5127,
+   "msgid": "Unticked %s too: %s %s %s.\n",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/mods_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5198,
+   "msgid": "MOZU",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5838,13 +1348,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/op_flights.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1902,
-   "msgid": "NO END",
+   "i": 5199,
+   "msgid": "FUKURO",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5853,13 +1363,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/op_flights.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1903,
-   "msgid": "ENDLESS",
+   "i": 5200,
+   "msgid": "OPFLIGHT",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5868,13 +1378,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/op_flights.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1904,
-   "msgid": "WAVE SIZE",
+   "i": 5201,
+   "msgid": "BETA in reach: down to fight",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5883,13 +1393,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/op_flights.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1905,
-   "msgid": "WAVE SPREAD",
+   "i": 5202,
+   "msgid": "%s: RESERVE PILOT %s IN A FRESH TSF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_respawn.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5203,
+   "msgid": "RESERVE",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5898,13 +1425,98 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/op_respawn.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1906,
-   "msgid": "WAVE GAPS",
+   "i": 5204,
+   "msgid": "YOU NOW FLY %s: %s %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_respawn.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5205,
+   "msgid": "RESERVE PILOT: %s %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_respawn.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5206,
+   "msgid": "FORWARD COMMAND POST   REFITTED   [%s] LOADOUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_respawn.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5207,
+   "msgid": "FORWARD COMMAND POST   REFIT %d%%   [%s] LOADOUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_respawn.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5208,
+   "msgid": "FORWARD COMMAND POST   STAND STILL TO REFIT   [%s] LOADOUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_respawn.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5209,
+   "msgid": "FORWARD COMMAND POST: REFITTED",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5913,13 +1525,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/op_respawn.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1907,
-   "msgid": "x1.5 LONGER",
+   "i": 5210,
+   "msgid": "LOADOUT: NEEDS YOUR OWN PILOT",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5928,13 +1540,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/op_respawn.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1908,
-   "msgid": "x2 LONGER",
+   "i": 5211,
+   "msgid": "FORWARD COMMAND POST   on your machine as you close this",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5943,13 +1555,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/op_respawn.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1909,
-   "msgid": "x0.5 SHORTER",
+   "i": 5212,
+   "msgid": "RESERVE TSF IN %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_respawn.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5213,
+   "msgid": "RESPAWNS: UNLIMITED",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5958,13 +1587,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/op_respawn.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1910,
-   "msgid": "x0.75 SHORTER",
+   "i": 5214,
+   "msgid": "RESPAWNS LEFT %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_respawn.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5215,
+   "msgid": "NO RESPAWNS LEFT",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5973,13 +1619,115 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/op_respawn.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1912,
-   "msgid": "WARRIOR-CLASS",
+   "i": 5216,
+   "msgid": "TAKE OVER %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_takeover.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5217,
+   "msgid": "TAKING OVER %s...",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_takeover.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5218,
+   "msgid": "%s  NEXT (%d FREE)     HOLD %s  TAKE CONTROL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_takeover.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5219,
+   "msgid": "TSF %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_takeover.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5220,
+   "msgid": "%s TOOK OVER %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/op_takeover.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5333,
+   "msgid": "%s %d / %d   [%s] SALVO",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/pauldron_rack.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5334,
+   "msgid": "MSL RACK",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -5988,13 +1736,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pauldron_rack.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1914,
-   "msgid": "LASER + HEAVY",
+   "i": 5335,
+   "msgid": "RKT RACK",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -6003,13 +1751,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pauldron_rack.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1916,
-   "msgid": "AS BRIEFED",
+   "i": 5529,
+   "msgid": "NOT ON THE WATER - FIND LAND OR A DECK",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -6018,13 +1766,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1917,
-   "msgid": "WEATHER",
+   "i": 5530,
+   "msgid": "POD",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -6033,13 +1781,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pod_pickup.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1918,
-   "msgid": "ROLL",
+   "i": 5694,
+   "msgid": "ALPHA",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -6048,88 +1796,166 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1919,
-   "msgid": "FRESH",
+   "i": 5696,
+   "msgid": "HIT: %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1920,
-   "msgid": "FIXED",
+   "i": 5697,
+   "msgid": "%s [color=%s]KILLED[/color] %s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1921,
-   "msgid": "Left / right to adjust. Select to advance.",
+   "i": 5698,
+   "msgid": "%s [color=%s]DOWN: BETA[/color]",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1922,
-   "msgid": "Previous ",
+   "i": 5699,
+   "msgid": "%s [color=%s]EJECTED[/color]",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5700,
+   "msgid": "%s [color=%s]DOWN[/color]",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/pvp_match.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5701,
+   "msgid": "YOU KILLED %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/pvp_match.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5702,
+   "msgid": "KILLED BY %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/pvp_match.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5704,
+   "msgid": "[color=%s]PVP RESULTS   /   %s   /   OFF THE RECORD[/color]\n",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1923,
-   "msgid": "EDIT MAP has changed the mission's own units, so the grade and the roll stay as they are. RESET MAP there frees them.",
+   "i": 5705,
+   "msgid": "FIRST TO %d KILL%s",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1924,
-   "msgid": ": HOLD OUT",
+   "i": 5706,
+   "msgid": "THE MISSION'S END",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -6138,28 +1964,30 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1925,
-   "msgid": ": NO END",
+   "i": 5707,
+   "msgid": "[%s] RETURN TO BASE",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1927,
-   "msgid": "Existing operations are kept.",
+   "i": 5708,
+   "msgid": "WAITING FOR THE HOST",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -6168,73 +1996,81 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1928,
-   "msgid": "Choose a name with letters or numbers.",
+   "i": 5709,
+   "msgid": "[color=%s]FREE FOR ALL[/color]",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1929,
-   "msgid": "Cannot open the operations folder.",
+   "i": 5710,
+   "msgid": "[color=%s]FIRST TO %d[/color]",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1930,
-   "msgid": "Could not verify the saved operation.",
+   "i": 5711,
+   "msgid": "[color=%s]NO KILL GOAL[/color]",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1931,
-   "msgid": "EXAMPLE: ",
+   "i": 5712,
+   "msgid": "[color=%s]YOU %d[/color] [color=%s]-[/color] [color=%s]%s[/color]",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
    "cats": [
     "interface"
    ],
-   "flags": [],
+   "flags": [
+    "c-format"
+   ],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1932,
-   "msgid": "Invalid field in operation   /   ",
+   "i": 5713,
+   "msgid": "NO RIVALS",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -6243,13 +2079,137 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/pvp_match.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5714,
+   "msgid": "FIRST TO %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/pvp_match.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5715,
+   "msgid": "NO KILL GOAL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/pvp_match.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5716,
+   "msgid": "PYLON FCS: profile \"%s\"",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/pylon_fcs.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5724,
+   "msgid": "EXTRA PYLONS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/quick_menu.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5800,
+   "msgid": "ALREADY IN THE WING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/recruitment.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5801,
+   "msgid": "THE HOST DECIDES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/recruitment.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5802,
+   "msgid": "NOT IN THE WING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/recruitment.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5803,
+   "msgid": "OUT WITH ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/recruitment.gd"
    ],
    "comment": "interface\nPart of a longer text: joined to other words in the game."
   },
   {
-   "i": 1933,
-   "msgid": "Invalid operation seed.",
+   "i": 5838,
+   "msgid": "skipped: not a JSON object",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -6258,13 +2218,13 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/research.gd"
    ],
    "comment": "interface"
   },
   {
-   "i": 1934,
-   "msgid": "Invalid operation orders.",
+   "i": 5839,
+   "msgid": "skipped: \"tree\" (or the file name) must be 1-40 of a-z, 0-9, - and _",
    "main": "interface",
    "speaker": "",
    "speaker_name": "",
@@ -6273,7 +2233,1869 @@
    ],
    "flags": [],
    "refs": [
-    "scripts/custom_missions/operations_page.gd"
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5840,
+   "msgid": "\"currencies\" must be a list: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5841,
+   "msgid": "earn \"%s\": left out (an id of a-z, 0-9, - and _, and an object)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5842,
+   "msgid": "earn \"%s\": replaces the row read before",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5843,
+   "msgid": "\"earn\" must be an object: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5844,
+   "msgid": "\"nodes\" must be a list: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5845,
+   "msgid": "a currency's \"id\" must be 1-40 of a-z, 0-9, - and _: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5846,
+   "msgid": "currency %s: \"icon\" must be a res:// picture in the game or the mod: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5847,
+   "msgid": "currency %s: replaces the one read before (tree %s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5848,
+   "msgid": "\"%s\" must be an object: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5849,
+   "msgid": "\"%s\": \"%s\" isn't one of %s: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5850,
+   "msgid": "a node's \"id\" must be 1-40 of a-z, 0-9, - and _: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5851,
+   "msgid": "node %s: \"cost\" must be an object: free",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5852,
+   "msgid": "node %s: \"%s\" holds \"%s\", not an id: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5853,
+   "msgid": "node %s: replaces the one read before (tree %s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5854,
+   "msgid": "node %s can't be researched: it %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5855,
+   "msgid": "earn \"%s\": no tree declares that currency: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5856,
+   "msgid": "\"%s\" must be a number: %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5857,
+   "msgid": "\"%s\" %s -> %s (%s to %s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5858,
+   "msgid": "RESEARCHED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research.gd",
+    "scripts/research_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5859,
+   "msgid": "UNAVAILABLE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5860,
+   "msgid": "NOT ENOUGH ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 5861,
+   "msgid": " (FULL)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5862,
+   "msgid": "%s RESEARCHED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/research_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5863,
+   "msgid": "RESEARCH",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research_page.gd",
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5864,
+   "msgid": "Earn points on sorties. Research stays with your account.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/research_page.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5877,
+   "msgid": "ALREADY FITTED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/resupply.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5880,
+   "msgid": "[%s] TAKE %s SHIELD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/resupply.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5881,
+   "msgid": "SHIELD: %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/resupply.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5883,
+   "msgid": "TYPE-79: %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/resupply.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5884,
+   "msgid": "RIFLE RACK: NO SHIELD OR SWORD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/resupply.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5885,
+   "msgid": "RACK SMASHED: NOTHING TO TAKE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/resupply.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5886,
+   "msgid": "NONE LEFT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/resupply.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5887,
+   "msgid": "LAND AND STAND STILL TO TAKE GEAR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/resupply.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5888,
+   "msgid": "STAND STILL TO TAKE GEAR",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/resupply.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5889,
+   "msgid": "WAIT FOR IT TO OPEN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/resupply.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5935,
+   "msgid": "Kept by your account",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/reward_strip.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5936,
+   "msgid": "Card binder in quarters",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/reward_strip.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5937,
+   "msgid": "Wardrobe in quarters",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/reward_strip.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5938,
+   "msgid": "REWARDS  /  報酬",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/reward_strip.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 5939,
+   "msgid": "REWARDS  /  報酬   -   Kept by your account",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/reward_strip.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6023,
+   "msgid": " Public list: couldn't reach it (%s).",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/server_browser.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6061,
+   "msgid": "You can't join %s: your mods that change the game's data aren't the same as theirs. Ask them which ones they have.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/server_browser.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6062,
+   "msgid": "Couldn't get through to %s's game: too many tries through the relay. Wait an hour, then try again.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/server_browser.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6063,
+   "msgid": "ACTUATOR OVERLOAD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/servo_strain.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6064,
+   "msgid": "isn't a move the game knows: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/servo_strain.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6065,
+   "msgid": "isn't a number 0 to 100 (strain) or one of %s (joints): left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/servo_strain.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6094,
+   "msgid": "SCOOTER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6126,
+   "msgid": "SCOOTER STYLE METER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6127,
+   "msgid": "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6141,
+   "msgid": "COCKPIT VOICE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6142,
+   "msgid": "The language your TSF's computer speaks. On JAPANESE, a modded TSF may bring its own.  Applies at once.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6155,
+   "msgid": "AIR DRAG (TRIAL)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6156,
+   "msgid": "A trial (0.7.10). ON: in NOE each TSF's shape and what it carries set its drag: the chunky F-4 or a shield and pylon guns top out slower and coast down sooner, the slim Shiranui goes faster. A sideways slide you aren't pushing bleeds off harder, so a skid or a turn-round is shorter and easier to judge; A / D and the dodges keep their reach. OFF: as before.  Applies at once.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6164,
+   "msgid": "JUMP SLASH ASSIST",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6165,
+   "msgid": "In Jump Mode, lower normal sword swings for short BETA in front of you. Aim up to keep the cut high. Switch OFF for manual aim.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6178,
+   "msgid": "OTHER PLAYERS' PICTURES",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6179,
+   "msgid": "The pictures other players chose for their pilots (MODS > CUSTOM PILOTS), on the radio and in the base. HIDDEN: none are taken, their usual faces show. Back to SHOWN: from your next time in the base.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6189,
+   "msgid": "CHASE CAMERA ROLL",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6190,
+   "msgid": "Third person only. HORIZON: the view keeps the horizon level. FOLLOW TSF: the view rolls with your TSF, so upside down it stays the right way up on screen and the world turns over instead. The cockpit is the same either way.  Applies at once.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6191,
+   "msgid": "FOLLOW TSF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6192,
+   "msgid": "HORIZON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6193,
+   "msgid": "FLIGHT PATH MARKER",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6194,
+   "msgid": "ON: a small winged circle on the HUD shows where your TSF is actually going, apart from where it points and aims. A crossed circle: you're flying backwards. Only when flying or jumping at speed.  Applies at once.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6195,
+   "msgid": "COLLISION WARNING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6196,
+   "msgid": "ON: if your course will hit a big BETA, a wall, a building or the ground in about 2 seconds, the flight path marker turns red with COLLISION, and a red arrow points to it when it's off the screen, with a tone.  Applies at once.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6197,
+   "msgid": "NORTH UP: the scope stays fixed, N at the top. HEADING UP: the scope turns so the way your TSF faces is always up, and N moves round the edge. The zoom key changes the range.  Applies at once.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6198,
+   "msgid": "HEADING UP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6199,
+   "msgid": "NORTH UP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6203,
+   "msgid": "ONE LINE: the other flight shows as one line on the roster, \"SHIDEN FLIGHT 3/4\". EACH PILOT: a row for every pilot of it, under your own flight's.  Applies at once.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6204,
+   "msgid": "EACH PILOT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6205,
+   "msgid": "ONE LINE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/settings_rows.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6239,
+   "msgid": "SIDEARM: [%s] DRAW   [%s] FIRE   [%s] RELOAD",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/sidearm.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6241,
+   "msgid": "HOLSTERED   [%s] DRAW",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/sidearm.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6242,
+   "msgid": "ROUNDS %d   MAGS %d",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/sidearm.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6418,
+   "msgid": "  %s %+.0f m up %.0f %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/story_groups.gd"
+   ],
+   "comment": "interface\nPart of a longer text: joined to other words in the game."
+  },
+  {
+   "i": 6419,
+   "msgid": " NOT ON THE LINE'S",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/story_groups.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6420,
+   "msgid": " REARMING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/story_groups.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6495,
+   "msgid": "%s RIFLE HOLSTERED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/sword_cqb.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6514,
+   "msgid": "%s DRAWN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/sword_cqb.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6552,
+   "msgid": "AMERICAN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/sys_voice.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6553,
+   "msgid": "RUSSIAN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/sys_voice.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6554,
+   "msgid": "GERMAN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/sys_voice.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6555,
+   "msgid": "CHINESE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/sys_voice.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6738,
+   "msgid": "NOZZLE PLUME",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6739,
+   "msgid": "PLUME OUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6740,
+   "msgid": "The flame's place, moved from the nozzle. Both units.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6741,
+   "msgid": "PLUME UP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6742,
+   "msgid": "PLUME BACK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6743,
+   "msgid": "PLUME PITCH",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6744,
+   "msgid": "Tip the flame up (+) or down (-), in degrees.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6745,
+   "msgid": "PLUME YAW",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6746,
+   "msgid": "Turn the flame outward (+) or inward (-), in degrees.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6747,
+   "msgid": "PLUME SIZE",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6748,
+   "msgid": "The flame's width and length, a multiple.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6756,
+   "msgid": "BASE COCKPIT BLOCK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6757,
+   "msgid": "BLOCK OUT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6758,
+   "msgid": "The base's cockpit block moved sideways.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6759,
+   "msgid": "BLOCK UP",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6760,
+   "msgid": "BLOCK BACK",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6768,
+   "msgid": "Leave without saving?\nThe changes since the last save are lost.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6769,
+   "msgid": "STAY",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6777,
+   "msgid": "HIDE BASE COCKPIT",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6778,
+   "msgid": "Don't draw the base machine's cockpit block, bay and hatch face on the outside. The cockpit view is unaffected.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6783,
+   "msgid": "PLUMES ON",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6784,
+   "msgid": "PLUMES OFF",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6785,
+   "msgid": "The jump units' plumes lit in every view, to place them by eye.",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6792,
+   "msgid": "%.0f deg",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_builder.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6796,
+   "msgid": "\"cockpit_voice\" %s isn't one of japanese, american, russian, german, chinese: left Japanese",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_custom.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6834,
+   "msgid": "AWARDS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6889,
+   "msgid": "CARRIED",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6893,
+   "msgid": "SERVICE AWARDS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_net.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6919,
+   "msgid": "%s \"%s\" isn't one the game knows: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_stats.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6920,
+   "msgid": "%s \"%s\" must be a number: left out",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_stats.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6921,
+   "msgid": "%s \"%s\" %s -> %s (%s to %s)",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_stats.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6922,
+   "msgid": "TSF STATS %s: %s",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [
+    "c-format"
+   ],
+   "refs": [
+    "scripts/tsf_stats.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6923,
+   "msgid": "LIMBS",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_stats.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6924,
+   "msgid": "HANDLING",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_stats.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6925,
+   "msgid": "TURN",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_stats.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6926,
+   "msgid": "DASH",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_stats.gd"
+   ],
+   "comment": "interface"
+  },
+  {
+   "i": 6927,
+   "msgid": "TSF STATS: , ",
+   "main": "interface",
+   "speaker": "",
+   "speaker_name": "",
+   "cats": [
+    "interface"
+   ],
+   "flags": [],
+   "refs": [
+    "scripts/tsf_stats.gd"
    ],
    "comment": "interface"
   }
