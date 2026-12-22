@@ -4,7 +4,8 @@ name: Prepare release
 # updates the pull request into `release`. Merging that pull request publishes the release (release.yml).
 
 on:
-  workflow_dispatch:
+  push:
+    branches: [test/prepare-release]
 
 permissions:
   contents: write
@@ -20,8 +21,8 @@ jobs:
     env:
       PYTHONUTF8: "1"
       GH_TOKEN: ${{ github.token }}
-      SOURCE_BRANCH: main
-      TARGET_BRANCH: release
+      SOURCE_BRANCH: test/prepare-release
+      TARGET_BRANCH: test/release-copy
     steps:
       - uses: actions/checkout@v4
         with:
