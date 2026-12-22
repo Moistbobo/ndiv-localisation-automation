@@ -9,7 +9,7 @@ Everything lives here: the runner, the language workspaces (`translations/ndiv_t
 1. Drop the new template as `pot/ndiv-<game-version>.pot` (e.g. `pot/ndiv-0.7.8.pot`) on `main`.
 2. The **Localise** workflow runs:
    - **plan** — runs `build` in a scratch copy of every workspace, counts pending player entries per language; a language with 0 pending is validated in the scratch copy so old validator errors still schedule a repair run. A language with pending entries or validation errors is scheduled when it already has existing translations and is enabled. A **completely new language** (no translated player entries yet) is never scheduled automatically on a POT push — it requires a manual start (see [New languages require a manual start](#new-languages-require-a-manual-start)).
-   - **translate** — one job per scheduled language (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja`, `zh_TW`, `la`, `ru`, and `pt_BR`):
+   - **translate** — one job per scheduled language (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja`, `zh_TW`, `es`, `ru`, and `pt_BR`; `la` is disabled):
      1. install the new POT; if this version's language PR is still open, continue from the translations on its branch
      2. `build` → `chunks` (only new/changed msgids are pending; unchanged ones keep their translations)
      3. per chunk: LLM batches (sharing one pool of `LLM_CONCURRENCY` requests) → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds, with the rejected translation and error message)
@@ -146,12 +146,15 @@ A language exists if `translations/ndiv_translation_<lang>/work/config.json` exi
 
 | Language | Folder | State |
 |---|---|---|
-| Japanese (`ja`) | `translations/ndiv_translation_ja/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
-| Traditional Chinese (`zh_TW`) | `translations/ndiv_translation_zh_TW/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
-| Latin (`la`) | `translations/ndiv_translation_la/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
-| Russian (`ru`) | `translations/ndiv_translation_ru/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
-| Brazilian Portuguese (`pt_BR`) | `translations/ndiv_translation_pt_BR/` | translated (12,709 player entries for NDIV 0.7.8; 0 pending) |
-| Spanish (`es`) | `translations/ndiv_translation_es/` | ready, enabled; 0 translated yet (first manual run pending) |
+| Japanese (`ja`) | `translations/ndiv_translation_ja/` | translated, enabled |
+| Traditional Chinese (`zh_TW`) | `translations/ndiv_translation_zh_TW/` | translated, enabled |
+| Latin (`la`) | `translations/ndiv_translation_la/` | translated, **disabled** (not translated or released) |
+| Russian (`ru`) | `translations/ndiv_translation_ru/` | translated, enabled |
+| Brazilian Portuguese (`pt_BR`) | `translations/ndiv_translation_pt_BR/` | translated, enabled |
+| Spanish (`es`) | `translations/ndiv_translation_es/` | translated, enabled |
+
+Setting `"enabled": false` in a workspace's `work/config.json` stops its translation runs (including fix requests
+and manual dispatches) and leaves it out of releases. The files stay in the repository; set it back to `true` to resume.
 
 To add a new language, use the project skill in `.opencode/skills/ndiv-add-language/` (OpenCode loads it
 automatically when asked to add a language). `scripts/new_language.py` scaffolds the workspace from bundled
@@ -169,7 +172,7 @@ a `pot/*.pot` push translates only languages that already have existing translat
 new language:
 
 1. Finish its documents and set `"enabled": true` in `work/config.json`; merge to `main`.
-2. Run **Actions ↁELocalise ↁERun workflow**, set `languages` to that language code (e.g. `la`) and
+2. Run **Actions → Localise → Run workflow**, set `languages` to that language code (e.g. `es`) and
    run it. Only a `workflow_dispatch` with an explicit `languages` value passes `--start-new`
    to `plan`, so a manual dispatch with empty `languages` never starts new languages either.
 3. Once its first translated commit is merged (so `out/<lang>.po` contains translations), later
@@ -190,13 +193,13 @@ uv venv --python 3.12 && uv pip install -e ".[dev]"
 python -m pytest -q
 
 # what would run for a POT?
-python -m runner plan --repo . --pot pot/ndiv-0.7.8.pot --pot-version 0.7.8 --out plan.json
+python -m runner plan --repo . --pot pot/ndiv-0.7.10.pot --pot-version 0.7.10 --out plan.json
 
 # which new strings look like debug text or AI prompts? (advice only)
 python -m runner triage --pot pot/ndiv-0.7.10.pot --against pot/ndiv-0.7.9.pot
 
 # one language, offline, first chunk only, no push
-python -m runner run --repo . --pot pot/ndiv-0.7.8.pot --lang ja --pot-version 0.7.8 \
+python -m runner run --repo . --pot pot/ndiv-0.7.10.pot --lang ja --pot-version 0.7.10 \
     --provider fake --limit 50 --dry-run
 ```
 
@@ -238,9 +241,10 @@ tools/
 translations/
   ndiv_translation_ja/    Japanese workspace (binding glossary, profile, units, audit trail)
   ndiv_translation_zh_TW/ Traditional Chinese workspace
-  ndiv_translation_la/    Latin workspace
+  ndiv_translation_la/    Latin workspace (disabled)
   ndiv_translation_ru/    Russian workspace
   ndiv_translation_pt_BR/ Brazilian Portuguese workspace
+  ndiv_translation_es/    Spanish workspace
 .github/ISSUE_TEMPLATE/
   localisation-fix.yml    user fix-request issue form (screenshot + optional correction; human-reviewed intake)
 .github/release_notes/
