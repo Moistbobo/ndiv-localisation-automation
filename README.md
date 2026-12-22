@@ -122,7 +122,12 @@ the two capture methods above). Issues are never passed to the translation workf
 
 ## Releases
 
-Merging to the `release` branch (normally by merging `main` into `release`) runs the **Release**
+To publish a release, run **Actions → Prepare release → Run workflow**. It builds the release files as a check and
+opens or updates a PR into `release` that lists every language and its version. Review and merge that PR. Do not open a
+`main` → `release` PR by hand: earlier release PRs were squashed, so git reports conflicts. The prepared PR branch
+(`prepare-release`) holds exactly the files of `main` and cannot conflict.
+
+Merging to the `release` branch runs the **Release**
 workflow (`.github/workflows/release.yml`). It publishes one GitHub release containing every
 available language — an enabled workspace with a translated catalogue:
 
@@ -281,8 +286,9 @@ runner/
   report.py           markdown / JSON reports for PR body and job summary
   publish.py          git branch/commit/push per language, draft PR on non-updated status
   collect.py          one PR for all clean languages of a game version
+  release_pr.py       opens the PR into the release branch
   release.py          release branch helper: per-language .po zips, timestamp tag/title, multilingual notes
-.github/workflows/    localise.yml (push POT -> plan -> translate -> collect -> PR), release.yml (push to release -> GitHub release), ci.yml (tests)
+.github/workflows/    localise.yml (push POT -> plan -> translate -> collect -> PR), prepare-release.yml (manual: open the PR into release), release.yml (push to release -> GitHub release), ci.yml (tests)
 tests/                pytest suite: fixture POTs, fixture workspace, fake provider, real tools/ndiv_loc.py
 ```
 
