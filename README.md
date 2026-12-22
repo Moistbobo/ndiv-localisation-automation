@@ -1,6 +1,6 @@
 # NDIV localisation automation
 
-Push a new `ndiv.pot` to `pot/` → GitHub Actions translates it with AI, one pipeline per language → the updated workspace and the rendered `.po` come back as a pull request in this same repository.
+Push a new `ndiv.pot` to `pot/` → GitHub Actions translates it with AI, one pipeline per language → the updated workspace and the rendered `.po` come back as one pull request in this same repository.
 
 Everything lives here: the runner, the language workspaces (`translations/ndiv_translation_<lang>/`), the POT drop folder (`pot/`).
 
@@ -10,7 +10,7 @@ Everything lives here: the runner, the language workspaces (`translations/ndiv_t
 2. The **Localise** workflow runs:
    - **plan** — runs `build` in a scratch copy of every workspace, counts pending player entries per language; a language with 0 pending is validated in the scratch copy so old validator errors still schedule a repair run. A language with pending entries or validation errors is scheduled when it already has existing translations and is enabled. A **completely new language** (no translated player entries yet) is never scheduled automatically on a POT push — it requires a manual start (see [New languages require a manual start](#new-languages-require-a-manual-start)).
    - **translate** — one job per scheduled language (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja`, `zh_TW`, `es`, `ru`, and `pt_BR`; `la` is disabled):
-     1. install the new POT; if this version's language PR is still open, continue from the translations on its branch
+     1. install the new POT; if this version already has translations that are not merged yet, continue from them
      2. `build` → `chunks` (only new/changed msgids are pending; unchanged ones keep their translations)
      3. per chunk: LLM batches (sharing one pool of `LLM_CONCURRENCY` requests) → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds, with the rejected translation and error message)
      4. `apply --batch <this run's batches>` → `export` → `validate --complete`
@@ -20,16 +20,17 @@ Everything lives here: the runner, the language workspaces (`translations/ndiv_t
         - entries still failing fall back to the English source and are listed as "fell back to English (needs review)"
      6. `consistency`
      7. bump `translation_version` → `translations/ndiv_translation_<lang>/dist/<po_language>_<version>.po`
-     8. commit the workspace on branch `loc/<lang>/<game-version>`, open/update the PR (an existing draft PR becomes ready when the re-run is clean)
-3. Review and merge the language PR. Artifacts on the run hold the report, `.po` and validation output.
+     8. commit the workspace on branch `loc/<lang>/<game-version>`; a partial or failed language also gets its own draft PR
+   - **collect** — after all languages finish, puts every clean one into a single PR on branch `loc/combined/<game-version>`, one commit per language, then deletes their branches and closes their draft PRs. Runs even if some languages failed.
+3. Review and merge the combined PR. Artifacts on the run hold the report, `.po` and validation output.
 
 Run statuses:
 
 | status | meaning | PR |
 |---|---|---|
-| `updated` | every player entry translated, `validate --complete` has 0 errors after the validation repair pass | ready PR |
-| `partial` | `--limit` smoke run or untranslated entries remain | draft PR |
-| `failed` | a chunk/apply call failed, the provider failed during validation repair, or validation still reports errors that could not be auto-repaired (non-entry/structural errors, or a fallback that itself was rejected) | draft PR with report |
+| `updated` | every player entry translated, `validate --complete` has 0 errors after the validation repair pass | in the combined PR |
+| `partial` | `--limit` smoke run or untranslated entries remain | own draft PR |
+| `failed` | a chunk/apply call failed, the provider failed during validation repair, or validation still reports errors that could not be auto-repaired (non-entry/structural errors, or a fallback that itself was rejected) | own draft PR with report |
 | `up_to_date` | nothing pending and 0 validation errors for this POT | no branch, no PR |
 
 If an entry still fails validation after the repair rounds, the runner keeps the **English source unchanged** for
@@ -55,7 +56,7 @@ Settings → Secrets and variables → Actions (in **this** repository):
 | Secret | `LLM_BASE_URL` | `openai_compat` base URL (optional, default `https://api.openai.com/v1`) |
 
 Settings → Actions → General → Workflow permissions: **Read and write permissions** and **Allow GitHub Actions to
-create and approve pull requests** (needed so the run can open the language PR).
+create and approve pull requests** (needed so the run can open pull requests).
 
 ### Manual runs
 
@@ -96,7 +97,7 @@ the same pipeline as new POT entries. There are two capture methods:
 
 2. **Inline manual dispatch** — Actions → **Localise** → Run workflow with `languages=<one code>` (e.g. `ja`),
    `fix_msgid`, optional `fix_problem` and/or `fix_translation`. Nothing is committed by hand; the fix and
-   its report land in the language PR.
+   its report land in the pull request.
 
 What the run does:
 
@@ -221,7 +222,7 @@ Committed:
   `vM.m.p` values migrate through their patch number (`v1.0.2` → `3`), and existing numeric versions in
   `dist/`/`releases/` raise the baseline so a new output never reuses an old number.
 - `work/fix_requests.json` — present only when fix requests exist; applied/unresolved requests update their
-  `status`/`error`/`applied_version` fields in the language PR.
+  `status`/`error`/`applied_version` fields in the pull request.
 
 Scratch files, rebuilt by every run and ignored by git (model output and reports are attached to the workflow run):
 
@@ -232,9 +233,11 @@ Scratch files, rebuilt by every run and ignored by git (model output and reports
 
 When working by hand, run `export` before the next `build`: `build` starts from `out/<lang>.po`.
 
-PR branch: `loc/<lang>/<game-version>`, reused on re-runs of the same POT so a fixed re-run updates the open PR.
-While that PR is open, a re-run or fix request keeps the translations and applied fixes already on the branch and only
-sends what is still missing. Merged and closed PRs are ignored.
+Combined PR branch: `loc/combined/<game-version>`. While it is open, later runs for the same game version (a fix request,
+a language that failed earlier, a new language) are added to it. After it is merged, the next run opens a new one.
+A re-run or fix request keeps the translations and applied fixes that are not merged yet and only sends what is still
+missing. It looks at the language branch first, then at the open combined PR. Merged and closed PRs are ignored.
+If `collect` fails, use **Re-run failed jobs**: the language branches are kept until they are in the PR.
 Labels `localisation` and `lang:<code>` are created and added (best effort).
 
 ## Repository layout
@@ -276,9 +279,10 @@ runner/
   providers/          base contract + JSON parser, openai_compat.py, fake.py
   models.py           result dataclasses
   report.py           markdown / JSON reports for PR body and job summary
-  publish.py          git branch/commit/push, gh PR create/edit, draft on non-updated status
+  publish.py          git branch/commit/push per language, draft PR on non-updated status
+  collect.py          one PR for all clean languages of a game version
   release.py          release branch helper: per-language .po zips, timestamp tag/title, multilingual notes
-.github/workflows/    localise.yml (push POT -> plan -> translate -> PR), release.yml (push to release -> GitHub release), ci.yml (tests)
+.github/workflows/    localise.yml (push POT -> plan -> translate -> collect -> PR), release.yml (push to release -> GitHub release), ci.yml (tests)
 tests/                pytest suite: fixture POTs, fixture workspace, fake provider, real tools/ndiv_loc.py
 ```
 

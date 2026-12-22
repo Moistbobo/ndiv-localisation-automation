@@ -1,6 +1,6 @@
 ---
 name: NDIV fix a localised string
-description: Use when the user says a translated string in a language workspace "looks wrong" or should say something specific — e.g. "in Japanese, the sortie button text is wrong", "change this Latin string to X". Turns the report into a per-language fix request (work/fix_requests.json push or inline Localise workflow_dispatch) so the workflow applies, validates and ships it through a language PR. Not for new POT files or new languages.
+description: Use when the user says a translated string in a language workspace "looks wrong" or should say something specific — e.g. "in Japanese, the sortie button text is wrong", "change this Latin string to X". Turns the report into a per-language fix request (work/fix_requests.json push or inline Localise workflow_dispatch) so the workflow applies, validates and ships it through the combined localisation PR. Not for new POT files or new languages.
 ---
 
 # Submit a localisation fix request
@@ -9,8 +9,8 @@ Fix requests are stored per existing language at
 `translations/ndiv_translation_<lang>/work/fix_requests.json`. The **Localise** workflow
 runs when that file changes on `main` and applies open requests to existing entries as
 well as pending ones, validates them, bumps the integer `translation_version` and opens or
-updates the language PR `loc/<lang>/<game-version>`. A clean fix produces a ready PR; an
-unresolved fix leaves the old translation untouched and produces a failed/draft PR with the
+updates the combined PR `loc/combined/<game-version>`. An unresolved fix leaves the old
+translation untouched and produces a separate draft PR `loc/<lang>/<game-version>` with the
 reason in the report.
 
 ## 1. Identify the string

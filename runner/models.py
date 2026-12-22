@@ -113,6 +113,7 @@ class LanguageRun:
 
     dist_file: str | None = None
     branch: str | None = None
+    commit: str | None = None
     pr_url: str | None = None
     draft: bool = False
     error: str | None = None

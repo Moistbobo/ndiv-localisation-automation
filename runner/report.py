@@ -35,7 +35,7 @@ def render_report(run: LanguageRun) -> str:
         ("Fell back to English (needs review)", f"{len(run.fallbacks)}"),
         ("Still untranslated", f"{run.pending_after}"),
         ("Kept from previous translations", f"{run.kept}"),
-        ("Resumed from the open PR", f"{run.resumed}"),
+        ("Resumed from unmerged work", f"{run.resumed}"),
         ("Non-player entries left English by design", f"{run.non_player}"),
         ("Chunks translated / planned", f"{run.chunks_run} / {run.chunks_planned}"),
         ("Model requests", f"{run.requests}"),

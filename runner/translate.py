@@ -629,7 +629,7 @@ def run_language(
     sleep=time.sleep,
     resume: Resume | None = None,
 ) -> LanguageRun:
-    """Translate what is pending. `resume` carries the work of this version's open language PR."""
+    """Translate what is pending. `resume` carries this version's work that is not merged yet."""
     options = options or RunOptions()
     repo, pot_path = Path(repo), Path(pot_path)
     ws = load_workspace(repo, lang)
@@ -660,7 +660,7 @@ def run_language(
         build = ws.cli("build", "--overlay", str(overlay))
         ws.adopt_applied_fixes(resume.fix_requests)
         run.resumed = int(RESUMED_RE.search(build.stdout).group(1))
-        logger(f"[{lang}] resumed {run.resumed} translation(s) from the open language PR")
+        logger(f"[{lang}] resumed {run.resumed} translation(s) from unmerged work")
     else:
         build = ws.cli("build")
     m = KEPT_RE.search(build.stdout)

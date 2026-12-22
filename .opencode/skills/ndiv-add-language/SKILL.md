@@ -9,7 +9,7 @@ A language exists in this repository when `translations/ndiv_translation_<lang>/
 exists. The workflow's plan job discovers it, but a brand-new language (no translated entries yet)
 is **not** translated by a `pot/*.pot` push: it must be started manually once via **Actions →
 Localise → Run workflow** with `languages=<lang>` and `enabled: true`. That first run opens a PR
-`loc/<lang>/<game-version>`; after it merges, later POT updates run automatically. Adding a
+`loc/combined/<game-version>` (a `limit` run opens a draft on `loc/<lang>/<game-version>` instead); after it merges, later POT updates run automatically. Adding a
 language is therefore a workspace-scaffolding task: no workflow, runner or test edits are needed.
 
 Use the bundled scripts (paths below are relative to this skill directory):
