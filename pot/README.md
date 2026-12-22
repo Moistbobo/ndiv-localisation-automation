@@ -9,7 +9,7 @@ Pushing it to `main` triggers `.github/workflows/localise.yml`:
    Languages with nothing new are skipped.
 2. `translate` — one job per enabled language with work: the new POT replaces `data/source.pot`, only
    new/changed msgids are translated by the AI, results are merged, validated and rendered.
-3. A pull request `loc/<lang>/<game-version>` is opened (or updated) with the refreshed workspace, including
+3. `collect` — one pull request (`loc/combined/<game-version>`) is opened or updated with every clean language, including
    `translations/ndiv_translation_<lang>/out/<lang>.po`. The versioned `<po_language>_<version>.po` is
    attached to the workflow run as an artifact.
 

@@ -1,4 +1,4 @@
-"""Command-line entry point: `loc-auto plan ...` and `loc-auto run ...`."""
+"""Command-line entry point: `loc-auto plan`, `run`, `collect` and `triage`."""
 from __future__ import annotations
 
 import argparse
@@ -7,10 +7,11 @@ import os
 import sys
 from pathlib import Path
 
+from .collect import collect, load_runs
 from .plan import github_matrix, plan_all, render_plan
 from .pot import derive_pot_version
 from .providers import FakeProvider, OpenAICompatProvider
-from .publish import branch_name, open_pr_work, publish_run
+from .publish import language_branch, publish_run, unmerged_work
 from .report import render_report, write_reports
 from .translate import RunOptions, run_language
 from .triage import find_suspects, previous_pot, render_triage
@@ -134,17 +135,17 @@ def cmd_run(args) -> int:
         reword_hints=args.reword_hints,
     )
     offline = args.no_publish or args.dry_run
-    resume = None if offline else open_pr_work(repo, args.lang, pot_version)
+    resume = None if offline else unmerged_work(repo, args.lang, pot_version)
     run = run_language(repo, args.lang, pot, pot_version, provider, options, logger=_log, resume=resume)
     if run.status != "up_to_date":
-        run.branch = branch_name(run)
+        run.branch = language_branch(run.lang, pot_version)
     body = render_report(run)
 
     should_publish = not offline and run.status != "up_to_date"
     if should_publish:
         try:
             result = publish_run(repo, run, body, base=args.base_branch)
-            run.pr_url, run.draft, run.branch = result.url, result.draft, result.branch
+            run.pr_url, run.draft, run.commit = result.url, result.draft, result.commit
         except Exception as exc:  # noqa: BLE001 - report the failure instead of losing the run record
             _log(f"[{args.lang}] publish failed: {exc}")
             run.error = f"{run.error + '; ' if run.error else ''}publish failed: {exc}"
@@ -166,6 +167,14 @@ def cmd_run(args) -> int:
     return 0 if run.status in ("updated", "partial", "up_to_date") else 1
 
 
+def cmd_collect(args) -> int:
+    result = collect(Path(args.repo).resolve(), args.pot_version, load_runs(Path(args.reports), args.pot_version),
+                     base=args.base_branch, logger=_log)
+    print(f"## Combined pull request\n\n{result.url} ({', '.join(result.languages)})" if result
+          else "## Combined pull request\n\nNo clean language to collect.")
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(prog="loc-auto", description="NDIV localisation automation runner")
     sub = ap.add_subparsers(dest="command", required=True)
@@ -183,7 +192,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--github-output", help="append matrix/any_pending to this $GITHUB_OUTPUT file")
     p.set_defaults(func=cmd_plan)
 
-    p = sub.add_parser("run", help="translate one language and publish its PR")
+    p = sub.add_parser("run", help="translate one language and push its branch")
     p.add_argument("--repo", required=True, help="localisation repo checkout")
     p.add_argument("--pot", required=True, help="new POT file (absolute or relative to --repo)")
     p.add_argument("--lang", required=True, help="language code, e.g. ja")
@@ -206,6 +215,13 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--report-dir", help="where to write <lang>.md and <lang>.json (default: .loc-auto/reports)")
     p.add_argument("--github-output", help="append status/pr_url/... to this $GITHUB_OUTPUT file")
     p.set_defaults(func=cmd_run)
+
+    p = sub.add_parser("collect", help="put the clean language branches of a workflow run into one PR")
+    p.add_argument("--repo", required=True, help="localisation repo checkout at the commit the languages were run from")
+    p.add_argument("--pot-version", required=True, help="game version label")
+    p.add_argument("--reports", required=True, help="folder with the downloaded language artifacts")
+    p.add_argument("--base-branch", default="main")
+    p.set_defaults(func=cmd_collect)
 
     p = sub.add_parser("triage", help="list added strings that look like non-player text (advice only)")
     p.add_argument("--pot", required=True, help="new POT file")
