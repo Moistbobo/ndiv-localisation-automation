@@ -5,9 +5,11 @@ name: Localise
 # ad-hoc string fixes are applied to the existing catalogue; workflow_dispatch accepts an inline
 # fix request (languages=<one code>, fix_msgid, optional fix_problem / fix_translation).
 # The workflow plans every translations/ndiv_translation_* workspace in this repository, runs one
-# translation job per language with pending entries, validation errors or fix requests, and
-# opens/updates one pull request per language (branch loc/<lang>/<game-version>) with the
-# updated workspace and the rendered catalogue under translations/ndiv_translation_<lang>/dist/.
+# translation job per language with pending entries, validation errors or fix requests. Each job pushes
+# translations/ndiv_translation_<lang>/out/<lang>.po to loc/<lang>/<game-version>. When all jobs are done,
+# `collect` puts the clean languages into one pull request (branch loc/combined/<game-version>) and deletes
+# their branches. A partial or failed language gets its own draft pull request instead. Until the work is
+# merged, a re-run or fix request continues from it instead of translating again.
 #
 # Providers:
 #   openai_compat (default) - direct POST {LLM_BASE_URL}/chat/completions (OpenAI, OpenRouter, OpenCode gateway, ...)
@@ -279,3 +281,48 @@ jobs:
             translations/ndiv_translation_${{ matrix.lang }}/dist/*.po
             translations/ndiv_translation_${{ matrix.lang }}/out/validate_report.txt
             translations/ndiv_translation_${{ matrix.lang }}/out/consistency_report.txt
+            translations/ndiv_translation_${{ matrix.lang }}/work/maps/
+            translations/ndiv_translation_${{ matrix.lang }}/work/translations/
+
+  collect:
+    needs: [plan, translate]
+    # Also runs when some languages failed: the clean ones are still collected.
+    if: ${{ !cancelled() && needs.plan.result == 'success' && needs.translate.result != 'skipped' && inputs.dry_run != true }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: loc-collect
+      cancel-in-progress: false
+    env:
+      PYTHONUTF8: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install runner
+        run: python -m pip install --quiet .
+
+      - name: Configure git author
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Download language reports
+        uses: actions/download-artifact@v4
+        with:
+          pattern: loc-*
+          path: ${{ runner.temp }}/loc-artifacts
+
+      - name: Open or update the combined pull request
+        shell: bash
+        env:
+          POT_VERSION: ${{ needs.plan.outputs.pot_version }}
+        run: |
+          set -euo pipefail
+          python -m runner collect --repo "$GITHUB_WORKSPACE" --pot-version "$POT_VERSION" \
+            --reports "$RUNNER_TEMP/loc-artifacts" --base-branch main | tee -a "$GITHUB_STEP_SUMMARY"

@@ -9,7 +9,7 @@ A language exists in this repository when `translations/ndiv_translation_<lang>/
 exists. The workflow's plan job discovers it, but a brand-new language (no translated entries yet)
 is **not** translated by a `pot/*.pot` push: it must be started manually once via **Actions →
 Localise → Run workflow** with `languages=<lang>` and `enabled: true`. That first run opens a PR
-`loc/<lang>/<game-version>`; after it merges, later POT updates run automatically. Adding a
+`loc/combined/<game-version>` (a `limit` run opens a draft on `loc/<lang>/<game-version>` instead); after it merges, later POT updates run automatically. Adding a
 language is therefore a workspace-scaffolding task: no workflow, runner or test edits are needed.
 
 Use the bundled scripts (paths below are relative to this skill directory):
@@ -52,8 +52,7 @@ Ask only for what you cannot infer; sensible defaults are in brackets.
 
 Options: `--pot <file>` (default newest `pot/ndiv-*.pot`), `--translation-version <label>`
 (default `0`, so the first output is integer `1`), `--profile <path>` (default bundled generic
-profile), `--force` (rewrite the scaffold of an existing workspace, keeping `units.json` and audit
-files), `--enabled` (skip the draft guard; normally you set `enabled: true` in step 3 instead). The
+profile), `--force` (rewrite the scaffold of an existing workspace, keeping its translations), `--enabled` (skip the draft guard; normally you set `enabled: true` in step 3 instead). The
 script refuses to overwrite an existing `work/config.json` without `--force`.
 
 It creates:
@@ -61,12 +60,12 @@ It creates:
 ```
 translations/ndiv_translation_<lang>/
   work/config.json            language settings, 34 neutral names, keep_latin acronyms, terms [],
-                              placeholder_exceptions [], translation_version "0", enabled false
+                              translation_version "0", enabled false
   work/profile.json           generic profile: names the language, notes = TODO
   work/glossary.md            template with {{LANGUAGE}}/{{LANG}} replaced, Status: draft
   work/TRANSLATOR_BRIEF.md    template with language name filled
   work/speaker_map.md         language-neutral speaker code map
-  data/source.pot             copy of the chosen POT
+  data/source.pot             scratch copy of the chosen POT (not committed)
   config.example.json, requirements.txt, README.md
 ```
 
@@ -96,8 +95,7 @@ Read `references/glossary-guide.md` and `references/profile-fields.md` before fi
 - **`work/config.json`** — keep `lang`/`language_name`/`po_language`/`install_filename`/
   `translation_version` as set by the script; add `terms` entries (`{label, source, target}`
   regex rules) matching the glossary, adjust `names` only if the names policy differs from the
-  default, and add any extra `keep_latin` acronyms. Leave `placeholder_exceptions` empty, and
-  leave `dev_ids`, `skip_name_ids`, `ndiv_076_rules`, `chunk_targets` alone. Once the documents
+  default, and add any extra `keep_latin` acronyms. Leave `dev_ids`, `skip_name_ids`, `ndiv_076_rules`, `chunk_targets` alone. Once the documents
   are agreed, flip `"enabled": true` here so the workflow schedules the language.
 - **`work/README.md`** — replace the "draft" status note with a short "ready" state once glossary,
   profile and config are complete and `enabled` is true.
@@ -169,9 +167,8 @@ until someone flips `enabled`.
   `dist/<install_filename with 1>` and `Localisation <lang> 1 (NDIV <game-version>)`; later runs
   bump the integer.
 - **Validation.** The generic profile only enforces language-neutral checks until you add
-  profile rules. The runner auto-waives grammar-only placeholder drops (`%s` plural hack,
-  `{her}`/`{them}`/`{HAS}` slots) into `placeholder_exceptions` and sends other validator errors
-  back to the model, falling back to English only after repair rounds fail.
+  profile rules. Grammar-only placeholder drops (`%s` plural hack, `{her}`/`{them}`/`{HAS}` slots) in the
+  finished catalogue are warnings; the runner sends other validator errors back to the model, falling back to English only after repair rounds fail.
 
 ## Boundaries
 

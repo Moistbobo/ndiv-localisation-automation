@@ -11,19 +11,19 @@ from pathlib import Path
 
 from .batching import DEFAULT_MAX_BATCH_CHARS, DEFAULT_MAX_BATCH_ENTRIES, make_batches
 from .models import (
-    AutoWaiver,
     ChunkOutcome,
     ConsistencyReport,
     Fallback,
     FixApplied,
     FixUnresolved,
     LanguageRun,
+    Reworded,
     ValidationReport,
 )
-from .placeholders import dropped_grammar_placeholders
 from .pot import bump_version, version_to_int
 from .prompt import build_static_prompt, build_user_prompt
-from .providers.base import Provider, ProviderError, TranslationRequest
+from .providers.base import Provider, ProviderError, TranslationRequest, TranslationResponse
+from .publish import Resume
 from .workspace import (
     CliError,
     Workspace,
@@ -38,6 +38,7 @@ IMPORT_ERR_RE = re.compile(r"^\s+\[(\d+)\]\s+(.+)$")
 INDEXED_ERROR_RE = re.compile(r"^\[(\d+)\]\s+(.+)$")
 VERSION_SUFFIX_RE = re.compile(r"_v?(\d+(?:\.\d+){0,2})\.po$")
 KEPT_RE = re.compile(r"kept (\d+) translations")
+RESUMED_RE = re.compile(r"resumed from overlay: (\d+)")
 VALIDATION_FIRST_RE = re.compile(r"player-facing: (\d+) / (\d+) translated; left English by design: (\d+)")
 VALIDATION_SECOND_RE = re.compile(r"errors: (\d+)\s+warnings: (\d+)")
 
@@ -55,6 +56,7 @@ class RunOptions:
     fix_msgid: str | None = None
     fix_problem: str = ""
     fix_translation: str | None = None
+    reword_hints: bool = False
 
 
 def _request(provider: Provider, entries: list[dict], system: str, sleep=time.sleep, attempts: int = 3):
@@ -70,6 +72,14 @@ def _request(provider: Provider, entries: list[dict], system: str, sleep=time.sl
             sleep(min(2 ** attempt, 8))
     assert last is not None
     raise last
+
+
+def _count(target: ChunkOutcome | LanguageRun, response: TranslationResponse) -> None:
+    target.requests += 1
+    target.tokens_in += response.input_tokens
+    target.tokens_out += response.output_tokens
+    target.tokens_cached += response.cached_tokens
+    target.tokens_reasoning += response.reasoning_tokens
 
 
 def parse_import_errors(stdout: str) -> dict[int, str]:
@@ -215,15 +225,12 @@ def _repair_validation_errors(
 ) -> bool:
     """Repair entries flagged by the workspace validator (kept or just translated).
 
-    1. Entries whose only problem is a dropped English grammar placeholder (plural %s,
-       pronoun slots such as {her}/{them}) are accepted as-is: their index is added to
-       placeholder_exceptions so the natural translation is kept and no model call is spent.
-    2. Everything else goes back to the model (with its previous translation and the
+    1. Flagged entries go back to the model (with their previous translation and the
        validator message), through repair-map, for up to `validation_repair_rounds`.
-    3. Whatever still fails falls back to the English source so the run can finish; those
+    2. Whatever still fails falls back to the English source so the run can finish; those
        entries are listed in the report for a human.
 
-    Returns True when translated text (not just config) was changed.
+    Returns True when translated text was changed.
     """
     complete = opts.limit is None
     changed = False
@@ -236,39 +243,7 @@ def _repair_validation_errors(
         entry_errors, unattributed = index_validation_errors(run.validation.error_lines, units)
         return by_i, entry_errors, unattributed
 
-    def waive_grammar(by_i: dict[int, dict], entry_errors: dict[int, list[str]]) -> set[int]:
-        cfg = ws.config
-        exceptions = set(cfg.get("placeholder_exceptions", []))
-        added: dict[int, list[str]] = {}
-        for idx in sorted(entry_errors):
-            u = by_i.get(idx)
-            if u is None or idx in exceptions:
-                continue
-            errs = entry_errors[idx]
-            if not all(msg.startswith("placeholder mismatch") for msg in errs):
-                continue
-            dropped = dropped_grammar_placeholders(u["msgid"], u.get("msgstr", ""))
-            if dropped:
-                added[idx] = dropped
-        if not added:
-            return set()
-        exceptions.update(added)
-        cfg["placeholder_exceptions"] = sorted(exceptions)
-        ws.save_config(cfg)
-        for idx, dropped in sorted(added.items()):
-            run.auto_waived.append(AutoWaiver(i=idx, msgid=by_i[idx]["msgid"], dropped=dropped))
-        logger(f"[{ws.lang}] auto-waived grammar-only placeholders on {len(added)} entry(ies)")
-        return set(added)
-
-    # 1. Accept natural translations that only drop English grammar placeholders.
-    if run.validation and run.validation.errors:
-        by_i, entry_errors, _unattributed = read_errors()
-        if waive_grammar(by_i, entry_errors):
-            run.validation = _run_validate(ws, complete)
-    if run.error or not run.validation or not run.validation.errors:
-        return changed
-
-    # 2. Send every other flagged entry back to the model with validator feedback.
+    # 1. Send every flagged entry back to the model with validator feedback.
     while rounds < opts.validation_repair_rounds and run.validation and run.validation.errors:
         by_i, entry_errors, _unattributed = read_errors()
         targets = [idx for idx in sorted(entry_errors) if idx in by_i]
@@ -292,9 +267,7 @@ def _repair_validation_errors(
         try:
             for batch in make_batches(entries, opts.max_batch_entries, opts.max_batch_chars):
                 response = _request(provider, batch, system, sleep=sleep)
-                run.requests += 1
-                run.tokens_in += response.input_tokens or 0
-                run.tokens_out += response.output_tokens or 0
+                _count(run, response)
                 for entry in batch:
                     text = response.translations.get(entry["i"])
                     if isinstance(text, str) and text.strip():
@@ -329,16 +302,13 @@ def _repair_validation_errors(
     if run.error or not run.validation or not run.validation.errors:
         return changed
 
-    # 3. Resolve residual errors: newly exposed grammar drops are waived, everything else falls back.
+    # 2. Fall back to English for whatever is left.
     by_i, entry_errors, unattributed = read_errors()
     if unattributed:
         logger(f"[{ws.lang}] {len(unattributed)} validation error(s) are not tied to a single entry; "
                "they cannot be auto-repaired")
-    newly_waived = waive_grammar(by_i, entry_errors)
     fallback_errors: dict[int, str] = {}
     for idx in sorted(entry_errors):
-        if idx in newly_waived:
-            continue
         u = by_i.get(idx)
         if u is None:
             continue
@@ -362,7 +332,6 @@ def _repair_validation_errors(
 
     if fallback_applied:
         ws.cli("export")
-    if newly_waived or fallback_applied:
         run.validation = _run_validate(ws, complete)
     return changed
 
@@ -471,9 +440,7 @@ def _apply_fix_requests(
                     run.error = f"provider error during fix request: {exc}"
                     error = f"provider error: {exc}"
                     break
-                run.requests += 1
-                run.tokens_in += response.input_tokens or 0
-                run.tokens_out += response.output_tokens or 0
+                _count(run, response)
                 candidate = response.translations.get(idx)
                 if not isinstance(candidate, str) or not candidate.strip():
                     last_error = "model returned no translation"
@@ -541,8 +508,10 @@ def _translate_chunk(
     provider: Provider,
     system: str,
     opts: RunOptions,
+    requests: ThreadPoolExecutor,
     sleep=time.sleep,
 ) -> ChunkOutcome:
+    """Translate and import one chunk; its batches share the run-wide `requests` pool."""
     name = chunk["chunk"]
     entries = chunk["entries"]
     by_i = {e["i"]: e for e in entries}
@@ -554,11 +523,18 @@ def _translate_chunk(
     map_path = ws.work / "maps" / f"{name}.json"
 
     def call(entry_list: list[dict]) -> None:
-        for batch in make_batches(entry_list, opts.max_batch_entries, opts.max_batch_chars):
-            response = _request(provider, batch, system, sleep=sleep)
-            outcome.requests += 1
-            outcome.tokens_in += response.input_tokens or 0
-            outcome.tokens_out += response.output_tokens or 0
+        batches = make_batches(entry_list, opts.max_batch_entries, opts.max_batch_chars)
+        futures = [requests.submit(_request, provider, batch, system, sleep) for batch in batches]
+        error: ProviderError | None = None
+        for batch, future in zip(batches, futures):
+            if error and future.cancel():
+                continue
+            try:
+                response = future.result()
+            except ProviderError as exc:
+                error = error or exc
+                continue
+            _count(outcome, response)
             for entry in batch:
                 idx = entry["i"]
                 text = response.translations.get(idx)
@@ -566,6 +542,8 @@ def _translate_chunk(
                     results[idx] = text
                 else:
                     pending_repairs.setdefault(idx, "not returned by the model")
+        if error:
+            raise error
 
     def try_import():
         write_json(map_path, {str(i): results[i] for i in sorted(results)})
@@ -649,7 +627,9 @@ def run_language(
     options: RunOptions | None = None,
     logger=print,
     sleep=time.sleep,
+    resume: Resume | None = None,
 ) -> LanguageRun:
+    """Translate what is pending. `resume` carries this version's work that is not merged yet."""
     options = options or RunOptions()
     repo, pot_path = Path(repo), Path(pot_path)
     ws = load_workspace(repo, lang)
@@ -672,11 +652,17 @@ def run_language(
         translation_version=previous_version,
     )
 
-    archived = install_pot(ws, pot_path)
-    if archived:
-        logger(f"[{lang}] archived outgoing POT -> {archived}")
-
-    build = ws.cli("build")
+    install_pot(ws, pot_path)
+    if resume:
+        overlay = ws.work / "maps" / "resume.po"
+        overlay.parent.mkdir(parents=True, exist_ok=True)
+        overlay.write_text(resume.catalogue, encoding="utf-8")
+        build = ws.cli("build", "--overlay", str(overlay))
+        ws.adopt_applied_fixes(resume.fix_requests)
+        run.resumed = int(RESUMED_RE.search(build.stdout).group(1))
+        logger(f"[{lang}] resumed {run.resumed} translation(s) from unmerged work")
+    else:
+        build = ws.cli("build")
     m = KEPT_RE.search(build.stdout)
     run.kept = int(m.group(1)) if m else 0
     units = ws.units
@@ -685,12 +671,18 @@ def run_language(
     run.pending_before = len(pending)
     run.player_total = len(players)
     run.non_player = len(units) - len(players)
+    hotfixed = {r.get("msgid") for r in ws.load_fix_requests() if r.get("status") == "applied"}
+    run.reworded = [
+        Reworded(i=u["i"], msgid=u["msgid"], old_msgid=u["reworded_from"]["msgid"],
+                 old_translation=u["reworded_from"]["translation"],
+                 hotfixed=u["reworded_from"]["msgid"] in hotfixed)
+        for u in pending if u.get("reworded_from")
+    ]
     system = build_static_prompt(ws)
     content_repaired = False
-    waived_or_repaired = False
 
     if pending:
-        ws.cli("chunks")
+        ws.cli("chunks", *(["--reword-hints"] if options.reword_hints else []))
         names = read_manifest_names(ws.work / "chunks" / "manifest.tsv")
         chunks = [read_json(ws.work / "chunks" / f"{n}.json") for n in names]
         run.chunks_planned = len(chunks)
@@ -702,9 +694,11 @@ def run_language(
 
         order = [c["chunk"] for c in selected]
         outcomes: dict[str, ChunkOutcome] = {}
-        with ThreadPoolExecutor(max_workers=max(1, options.concurrency)) as pool:
+        # Chunk threads only wait and import; `requests` is what limits concurrent model calls.
+        with ThreadPoolExecutor(max_workers=max(1, options.concurrency)) as requests, \
+                ThreadPoolExecutor(max_workers=max(1, len(selected))) as pool:
             futures = {
-                pool.submit(_translate_chunk, ws, c, provider, system, options, sleep): c["chunk"]
+                pool.submit(_translate_chunk, ws, c, provider, system, options, requests, sleep): c["chunk"]
                 for c in selected
             }
             for fut in as_completed(futures):
@@ -717,6 +711,8 @@ def run_language(
         run.requests = sum(c.requests for c in run.chunks)
         run.tokens_in = sum(c.tokens_in for c in run.chunks)
         run.tokens_out = sum(c.tokens_out for c in run.chunks)
+        run.tokens_cached = sum(c.tokens_cached for c in run.chunks)
+        run.tokens_reasoning = sum(c.tokens_reasoning for c in run.chunks)
         run.repaired = sum(c.repaired for c in run.chunks)
         run.fallbacks = [fb for c in run.chunks for fb in c.fallbacks]
         for c in run.chunks:
@@ -751,10 +747,9 @@ def run_language(
     chunk_failed = any(not c.ok for c in run.chunks)
     if complete and run.validation.errors and not (run.error or chunk_failed):
         content_repaired = _repair_validation_errors(ws, run, provider, system, options, logger=logger, sleep=sleep)
-        waived_or_repaired = content_repaired or bool(run.auto_waived)
         run.pending_after = len(pending_units(ws.units))
 
-    if (run.pending_before == 0 and not waived_or_repaired and run.validation.errors == 0 and not run.error
+    if (run.pending_before == 0 and not run.resumed and not content_repaired and run.validation.errors == 0 and not run.error
             and not run.fixes_applied and not run.fixes_unresolved):
         run.status = "up_to_date"
         logger(f"[{lang}] up to date ({run.player_total} player entries already translated, 0 validation errors)")
@@ -770,10 +765,9 @@ def run_language(
     else:
         run.status = "updated"
 
-    if run.pending_before > run.pending_after or content_repaired or run.fixes_applied:
+    if run.pending_before > run.pending_after or run.resumed or content_repaired or run.fixes_applied:
         version = requested_version or next_translation_version(ws, previous_version)
         run.translation_version = version
-        cfg = ws.config  # reload: the repair pass may have added placeholder_exceptions
         cfg["translation_version"] = version
         ws.save_config(cfg)
         dist_name = ws.install_name(version)

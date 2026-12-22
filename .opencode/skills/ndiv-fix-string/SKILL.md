@@ -1,6 +1,6 @@
 ---
 name: NDIV fix a localised string
-description: Use when the user says a translated string in a language workspace "looks wrong" or should say something specific — e.g. "in Japanese, the sortie button text is wrong", "change this Latin string to X". Turns the report into a per-language fix request (work/fix_requests.json push or inline Localise workflow_dispatch) so the workflow applies, validates and ships it through a language PR. Not for new POT files or new languages.
+description: Use when the user says a translated string in a language workspace "looks wrong" or should say something specific — e.g. "in Japanese, the sortie button text is wrong", "change this Latin string to X". Turns the report into a per-language fix request (work/fix_requests.json push or inline Localise workflow_dispatch) so the workflow applies, validates and ships it through the combined localisation PR. Not for new POT files or new languages.
 ---
 
 # Submit a localisation fix request
@@ -9,8 +9,8 @@ Fix requests are stored per existing language at
 `translations/ndiv_translation_<lang>/work/fix_requests.json`. The **Localise** workflow
 runs when that file changes on `main` and applies open requests to existing entries as
 well as pending ones, validates them, bumps the integer `translation_version` and opens or
-updates the language PR `loc/<lang>/<game-version>`. A clean fix produces a ready PR; an
-unresolved fix leaves the old translation untouched and produces a failed/draft PR with the
+updates the combined PR `loc/combined/<game-version>`. An unresolved fix leaves the old
+translation untouched and produces a separate draft PR `loc/<lang>/<game-version>` with the
 reason in the report.
 
 ## 1. Identify the string
@@ -18,7 +18,7 @@ reason in the report.
 - Determine the language code from the user (`ja`, `zh_TW`, `la`, ...) and confirm the
   workspace exists: `translations/ndiv_translation_<lang>/work/config.json`.
 - Find the English source `msgid` and current translation in
-  `translations/ndiv_translation_<lang>/work/units.json` (match player-layer entries,
+  `translations/ndiv_translation_<lang>/out/<lang>.po` (match translated entries,
   case-insensitively or by a distinctive substring). If several entries could match, ask
   the user which one, quoting the candidates and their current translations.
 - The `msgid` is the stable key — never use a POT index in a request.
@@ -53,7 +53,7 @@ Edit `translations/ndiv_translation_<lang>/work/fix_requests.json` (create it wi
 - Commit only the workspace change on `main` in repository style (`git commit -m ...`) and push.
   Never disable signing (`-c commit.gpgSign=false`, `--no-gpg-sign`) or override the author identity;
   commits must stay signed with the machine's configured SSH key.
-  Do not edit `work/units.json`, translations or maps by hand.
+  Do not edit `out/<lang>.po` by hand.
 
 ### Inline manual dispatch (no repo edit)
 

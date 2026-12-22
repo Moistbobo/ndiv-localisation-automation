@@ -29,7 +29,6 @@ REQUIRED_FILES = (
     "work/glossary.md",
     "work/speaker_map.md",
     "work/TRANSLATOR_BRIEF.md",
-    "data/source.pot",
 )
 
 
@@ -120,7 +119,7 @@ def main(argv: list[str] | None = None) -> int:
         errors.append("work/config.json install_filename must contain {version}, e.g. 'Latina_{version}.po'")
     if not VERSION_LABEL_RE.match(str(cfg.get("translation_version", ""))):
         errors.append("work/config.json translation_version must be an integer or legacy vM.m.p label")
-    for key, kind in (("names", list), ("terms", list), ("keep_latin", list), ("placeholder_exceptions", list)):
+    for key, kind in (("names", list), ("terms", list), ("keep_latin", list)):
         if not isinstance(cfg.get(key, []), kind):
             errors.append(f"work/config.json {key} must be a JSON array")
 
@@ -154,7 +153,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"  profile: {profile.get('name')!r} target_script={profile.get('target_script_regex')!r} "
           f"forbid_ascii_question={profile.get('forbid_ascii_question')}")
     print(f"  scaffold: {len(cfg.get('names', []))} names, {len(cfg.get('terms', []))} terms, "
-          f"{len(cfg.get('keep_latin', []))} keep_latin, {len(cfg.get('placeholder_exceptions', []))} placeholder_exceptions")
+          f"{len(cfg.get('keep_latin', []))} keep_latin")
 
     pot = Path(args.pot) if args.pot else sorted((repo / "pot").glob("ndiv-*.pot"), key=_pot_sort_key)[-1]
     if not pot.is_absolute():

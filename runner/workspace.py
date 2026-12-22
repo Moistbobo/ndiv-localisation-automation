@@ -1,7 +1,6 @@
 """Access to a localisation workspace: files, config, and its ndiv_loc.py CLI."""
 from __future__ import annotations
 
-import hashlib
 import json
 import os
 import shutil
@@ -9,6 +8,8 @@ import subprocess
 import sys
 from dataclasses import dataclass
 from pathlib import Path
+
+import polib
 
 WORKSPACES_DIR = "translations"
 WORKSPACE_PREFIX = "ndiv_translation_"
@@ -132,6 +133,17 @@ class Workspace:
     def save_fix_requests(self, requests: list[dict]) -> None:
         write_json(self.fix_requests_path, {"requests": requests})
 
+    def adopt_applied_fixes(self, others: list[dict]) -> None:
+        """Mark open requests that `others` (the open PR's file) already applied, so they do not run twice."""
+        def key(req: dict) -> tuple:
+            return req.get("msgid"), req.get("problem") or "", req.get("translation") or ""
+
+        applied = {key(r): r for r in others if r.get("status") == "applied"}
+        requests = self.load_fix_requests()
+        merged = [applied.get(key(r), r) if str(r.get("status", "open")) == "open" else r for r in requests]
+        if merged != requests:
+            self.save_fix_requests(merged)
+
     # -- data -------------------------------------------------------------
     @property
     def units(self) -> list[dict]:
@@ -144,6 +156,12 @@ class Workspace:
     @property
     def out_po(self) -> Path:
         return self.root / self.config.get("output", f"out/{self.lang}.po")
+
+    def has_translations(self) -> bool:
+        """True when the committed catalogue holds at least one translated entry."""
+        if not self.out_po.is_file():
+            return False
+        return any(e.msgid and e.msgstr.strip() for e in polib.pofile(str(self.out_po)))
 
     def install_name(self, version: str) -> str:
         cfg = self.config
@@ -173,24 +191,7 @@ class Workspace:
         return result
 
 
-def install_pot(ws: Workspace, pot_path: Path) -> str | None:
-    """Replace the workspace's source POT; archive the outgoing one by content hash.
-
-    Returns the archived file name (relative to the workspace) if the POT changed.
-    """
-    pot_path = Path(pot_path)
-    dst = ws.pot_path
-    new_bytes = pot_path.read_bytes()
-    archived = None
-    if dst.exists():
-        old_bytes = dst.read_bytes()
-        if old_bytes != new_bytes:
-            digest = hashlib.sha256(old_bytes).hexdigest()[:12]
-            archive = ws.root / "data" / "archive" / f"ndiv-{digest}.pot"
-            archive.parent.mkdir(parents=True, exist_ok=True)
-            if not archive.exists():
-                shutil.copyfile(dst, archive)
-            archived = str(archive.relative_to(ws.root))
-    dst.parent.mkdir(parents=True, exist_ok=True)
-    dst.write_bytes(new_bytes)
-    return archived
+def install_pot(ws: Workspace, pot_path: Path) -> None:
+    """Copy the POT being localised into the workspace (a scratch copy; pot/ holds the originals)."""
+    ws.pot_path.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(pot_path, ws.pot_path)
