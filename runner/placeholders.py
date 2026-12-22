@@ -1,8 +1,7 @@
-"""Placeholder helpers for the automatic validation-repair pass.
+"""Placeholder classification shared by the validator (tools/ndiv_loc.py) and the runner.
 
-The validator (shared tools/ndiv_loc.py) requires the list of placeholders in a
-translation to equal the list in the English source. Some placeholders only exist for
-English grammar and are naturally dropped in other languages:
+A translation must keep the English source's placeholders in order. Some placeholders only
+exist for English grammar and are naturally dropped in other languages:
 
 * ``%s`` used as an English plural suffix, glued directly after a word or another
   placeholder (``TANK%s``, ``%d%s``, ``sortie%s``). It is substituted with ``"s"`` or

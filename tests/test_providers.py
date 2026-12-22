@@ -113,6 +113,18 @@ def test_openai_request_shape_and_parse():
     assert (resp.input_tokens, resp.output_tokens, resp.model) == (11, 7, "test-model-1")
 
 
+def test_openai_reports_cached_and_reasoning_tokens():
+    def reply(usage):
+        body = {"choices": [{"message": {"content": '{"translations": {"1": "甲"}}'}}], "usage": usage}
+        r = _provider(lambda _req: httpx.Response(200, json=body)).translate(_request())
+        return r.cached_tokens, r.reasoning_tokens
+
+    assert reply({"prompt_tokens": 9, "prompt_tokens_details": {"cached_tokens": 5},
+                  "completion_tokens_details": {"reasoning_tokens": 3}}) == (5, 3)
+    assert reply({"prompt_tokens": 9, "prompt_cache_hit_tokens": 4}) == (4, 0)
+    assert reply({"prompt_tokens": 9, "prompt_tokens_details": None}) == (0, 0)
+
+
 def test_openai_retries_5xx_then_succeeds():
     calls = {"n": 0}
 
