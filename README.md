@@ -152,6 +152,11 @@ A language exists if `translations/ndiv_translation_<lang>/work/config.json` exi
 | Russian (`ru`) | `translations/ndiv_translation_ru/` | translated, enabled |
 | Brazilian Portuguese (`pt_BR`) | `translations/ndiv_translation_pt_BR/` | translated, enabled |
 | Spanish (`es`) | `translations/ndiv_translation_es/` | translated, enabled |
+| German (`de`) | `translations/ndiv_translation_de/` | ready, enabled; first manual run pending |
+| French (France) (`fr`) | `translations/ndiv_translation_fr/` | ready, enabled; first manual run pending |
+| Canadian French (`fr_CA`) | `translations/ndiv_translation_fr_CA/` | ready, enabled; first manual run pending |
+| Polish (`pl`) | `translations/ndiv_translation_pl/` | ready, enabled; first manual run pending |
+| Ukrainian (`uk`) | `translations/ndiv_translation_uk/` | ready, enabled; first manual run pending |
 
 Setting `"enabled": false` in a workspace's `work/config.json` stops its translation runs (including fix requests
 and manual dispatches) and leaves it out of releases. The files stay in the repository; set it back to `true` to resume.
@@ -245,6 +250,11 @@ translations/
   ndiv_translation_ru/    Russian workspace
   ndiv_translation_pt_BR/ Brazilian Portuguese workspace
   ndiv_translation_es/    Spanish workspace
+  ndiv_translation_de/    German workspace
+  ndiv_translation_fr/    French (France) workspace
+  ndiv_translation_fr_CA/ Canadian French workspace
+  ndiv_translation_pl/    Polish workspace
+  ndiv_translation_uk/    Ukrainian workspace
 .github/ISSUE_TEMPLATE/
   localisation-fix.yml    user fix-request issue form (screenshot + optional correction; human-reviewed intake)
 .github/release_notes/
