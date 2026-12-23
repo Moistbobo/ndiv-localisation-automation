@@ -82,7 +82,7 @@ the English source and are not declined.**
 ## 4. Core terminology
 
 Keep these forms consistent. Russian case endings may change to fit the sentence (`вылет` /
-`вылета` / `вылете`; `улей` / `улья` / `ульев`); use the stem shown in the Notes where a term check
+`вылета` / `вылете`); use the stem shown in the Notes where a term check
 exists.
 
 ### Game and UI
@@ -119,19 +119,20 @@ exists.
 
 | English | Translation | Notes |
 |---|---|---|
-| Tactical Surface Fighter (TSF) | Тактический истребитель поверхности (TSF) | keep `TSF`; give the full term only where the source spells it out |
+| Tactical Surface Fighter (TSF) | unchanged | keep `TSF`; give the full term only where the source spells it out |
 | BETA | BETA | unchanged; indeclinable, avoid gender agreement where possible |
-| Soldier-class | Солдат-класс | |
-| Warrior-class | Воин-класс | |
-| Tank-class | Танк-класс | |
-| Grappler-class | Захватчик-класс | |
-| Destroyer-class | Разрушитель-класс | |
-| Laser-class | Лазер-класс | short HUD form `ЛАЗЕР` |
-| Heavy Laser-class | Тяжёлый лазер-класс | |
-| Fort-class | Крепость-класс | |
+| Soldier-class | unchanged |  |
+| Warrior-class | unchanged |  |
+| Tank-class | unchanged |  |
+| Grappler-class | unchanged |  |
+| Destroyer-class | unchanged |  |
+| Laser-class | unchanged | short HUD form `LASER` |
+| Heavy Laser-class | unchanged |  |
+| Fort-class | unchanged |  |
 | caste / herd / horde / swarm / wave | Каста / стадо / орда / рой / волна | |
-| Hive | Улей | |
-| jump unit / jump mode | Прыжковый блок / Режим прыжка | |
+| Hive | unchanged | |
+| jump unit | unchanged | |
+| jump mode | Режим прыжка | |
 | NOE / HAF / RTB / FARP | NOE / HAF / RTB / FARP | keep the acronyms |
 | chaff / propellant / heat | Диполи / Топливо / Нагрев | chaff = countermeasure, not flare |
 | safety / arms | Предохранитель / Оружие | safety = weapon safety |
@@ -144,6 +145,22 @@ exists.
 | hardsuit / cockpit / sensor | Жёсткий скафандр / Кабина / Датчик | |
 | TSF OS / PEEPMASTER / COFEFE / Croaka-Cola / BETA-BASH | unchanged | brands and titles |
 | Eight Minutes of Death / GIDS | Восемь минут смерти / GIDS | translate the term, keep `GIDS` |
+
+### Universe terms stay in English
+
+**Decision (user, December 2026): BETA class names, `Hive`, `jump unit`, `Tactical Surface Fighter` and
+callsigns stay in English, uninflected.** Russian players found the translated forms wrong.
+
+- Keep the source's form, number and capitals: `Laser-class`, `LASER-CLASS`, `Grapplers`, `jump units`.
+  Write `Hive` with a capital in prose.
+- This includes a bare name that means the BETA (`a Destroyer`, `Grapplers`). Ordinary tanks, fuel tanks,
+  human soldiers, laser beams, laser warnings and the laser ceiling are translated.
+- Short labels that can mean either (`TANK`, `TANKS`, `LASER`, `LASERS`, `SOLDIER`) stay in English.
+- **Number callsigns:** a pilot or ship called by number stays in English: `Хватит болтать, Three.`,
+  `Two, Three — на дорогу!`. So does Kurenai's `fireflies`. Counts (`две минуты`) and numbered places,
+  boats and units (`Ангар четыре`, `Вторая батарея`) are translated.
+- **Word order:** these names have no case endings, so put the subject first when a name is the object:
+  `Destroyer раздавил Four!`, not `Four раздавил Destroyer!`.
 
 ### Places, units, operations
 

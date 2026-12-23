@@ -15,12 +15,13 @@ These choices change hundreds of strings and are hard to fix after the fact:
    macrons or none; Brazilian vs European Portuguese), formal vs informal register.
 2. **Names policy** — default: proper names, callsigns, units, operations, models and
    brands stay in Latin exactly as in the English source; ranks, titles and descriptive
-   words are translated; countries use the normal target-language form. If names should
+   words are translated; countries use the normal target-language form. Universe terms
+   (BETA class names, Hive, jump unit, Tactical Surface Fighter, callsigns including pilots
+   called by number) also stay in English; Russian players rejected translated ones. If names should
    be localised, say so in the glossary and mirror it in `config.json` (`names`,
    `transliteration_traps`).
 3. **Word for recurring core terms** — sortie, mission, operation, wing, flight, wingman,
-   BETA class names, Hive, pilot, cadet, TSF, jump unit, aim assist, convoy (road vs
-   naval), etc. One form per concept; list accepted variants if any.
+   pilot, cadet, aim assist, convoy (road vs naval), etc. One form per concept; list accepted variants if any.
 4. **Punctuation and capitals** — question mark, quotation marks, dashes, ellipsis, how
    ALL-CAPS labels are rendered. Mirror mechanical rules in `work/profile.json`.
 5. **Voices and gender** — characters are listed in `work/speaker_map.md` (shared across
@@ -55,7 +56,7 @@ Keep the template's numbered sections; they map to the POT categories and make r
   may legitimately keep it (e.g. `"target": "出撃|sortie"`). `consistency` reports misses;
   the prompt lists every rule. Avoid rules for very common words where the translation
   legitimately varies.
-- Acronyms and brands listed in the `keep_latin` table are already in the scaffold's
+- Acronyms, brands and universe terms listed in the `keep_latin` table are already in the scaffold's
   `keep_latin` list; add any extra ones the language needs.
 - If you add `profile.json` rules (question mark, target script, transliteration traps),
   repeat the human-readable rule in the glossary so the model sees both.

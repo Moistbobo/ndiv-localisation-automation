@@ -103,19 +103,20 @@ Fill this table before bulk translation. Keep it in sync with the `terms` / `kee
 
 | English | Translation | Notes |
 |---|---|---|
-| Tactical Surface Fighter (TSF) | | usually keep `TSF`; decide whether to give the full term |
+| Tactical Surface Fighter (TSF) | unchanged | keep `TSF`; full term only where the source spells it out |
 | BETA | BETA | keep; decide article/gender/number in prose |
-| Soldier-class | | |
-| Warrior-class | | |
-| Tank-class | | |
-| Grappler-class | | |
-| Destroyer-class | | |
-| Laser-class | | decide one form for prose and one short form for HUD |
-| Heavy Laser-class | | |
-| Fort-class | | |
+| Soldier-class | unchanged |  |
+| Warrior-class | unchanged |  |
+| Tank-class | unchanged |  |
+| Grappler-class | unchanged |  |
+| Destroyer-class | unchanged |  |
+| Laser-class | unchanged | short HUD form `LASER` |
+| Heavy Laser-class | unchanged |  |
+| Fort-class | unchanged |  |
 | caste / herd / horde / swarm / wave | | |
-| Hive | | |
-| jump unit / jump mode | | |
+| Hive | unchanged | |
+| jump unit | unchanged | |
+| jump mode | | |
 | NOE / HAF / RTB / FARP | NOE / HAF / RTB / FARP | keep the acronyms |
 | chaff / propellant / heat | | chaff = countermeasure; not the same as "flare" |
 | safety / arms | | |
@@ -128,6 +129,22 @@ Fill this table before bulk translation. Keep it in sync with the `terms` / `kee
 | hardsuit / cockpit / sensor | | |
 | TSF OS / PEEPMASTER / COFEFE / Croaka-Cola / BETA-BASH | unchanged | brands and titles |
 | Eight Minutes of Death / GIDS | | translate term, keep acronym `GIDS` |
+
+### Universe terms stay in English
+
+**Default decision: BETA class names, `Hive`, `jump unit`, `Tactical Surface Fighter` and callsigns stay in
+English, uninflected.** Players reject translated forms. Change this only if the requester asks for it, for
+example where the language has established Muv-Luv terms (Japanese, Chinese).
+
+- Keep the source's form, number and capitals: `Laser-class`, `LASER-CLASS`, `Grapplers`, `jump units`.
+- This includes a bare name that means the BETA (`a Destroyer`, `Grapplers`). Ordinary tanks, fuel tanks,
+  human soldiers, laser beams, laser warnings and the laser ceiling are translated.
+- Short labels that can mean either (`TANK`, `TANKS`, `LASER`, `LASERS`, `SOLDIER`) stay in English.
+- **Number callsigns:** a pilot or ship called by number stays in English (`Cut the chatter, Three.`). So
+  does Kurenai's `fireflies`. Counts (`two minutes`) and numbered places, boats and units (`Hangar Four`,
+  `Battery Two`) are translated.
+- **Word order:** these names have no case endings. In a language that marks case, order the sentence so it
+  is clear who did what (`Four got run down by a Destroyer`).
 
 ### Places, units, operations (keep Latin unless requester decides otherwise)
 
