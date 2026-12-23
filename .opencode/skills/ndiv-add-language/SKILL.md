@@ -38,7 +38,9 @@ Ask only for what you cannot infer; sensible defaults are in brackets.
   `install_filename`, containing `{version}` [`{lang}_{version}.po`, e.g. `Latina_{version}.po`].
 - Names policy [proper names, callsigns, units, operations, models and brands stay in Latin as in
   the source; ranks/titles/descriptive words translated; countries use normal target-language form].
-- Core terminology for sortie/mission/operation/wing/flight, BETA classes, Hive, pilot/cadet, etc.
+- Universe terms [BETA class names, Hive, jump unit, Tactical Surface Fighter and callsigns, including pilots
+  called by number, stay in English; the templates are prefilled this way].
+- Core terminology for sortie/mission/operation/wing/flight, pilot/cadet, etc.
 - Whether the user wants only the scaffold now or a completed, ready-to-translate workspace.
   If terminology decisions are not settled, leave `work/glossary.md` as a clear draft, say so in the
   hand-off, and do not run a real translation.
@@ -59,7 +61,8 @@ It creates:
 
 ```
 translations/ndiv_translation_<lang>/
-  work/config.json            language settings, 34 neutral names, keep_latin acronyms, terms [],
+  work/config.json            language settings, 34 neutral names, keep_latin acronyms and universe
+                              terms, terms [],
                               translation_version "0", enabled false
   work/profile.json           generic profile: names the language, notes = TODO
   work/glossary.md            template with {{LANGUAGE}}/{{LANG}} replaced, Status: draft

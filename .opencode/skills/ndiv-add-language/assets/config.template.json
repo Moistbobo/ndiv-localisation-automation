@@ -103,6 +103,71 @@
       "label": "BETA-BASH",
       "source": "\\bBETA-BASH\\b",
       "target": "BETA-BASH"
+    },
+    {
+      "label": "Soldier-class",
+      "source": "(?i)\\bsoldier(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+      "target": "(?i)soldier"
+    },
+    {
+      "label": "Warrior-class",
+      "source": "(?i)\\bwarrior(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+      "target": "(?i)warrior"
+    },
+    {
+      "label": "Tank-class",
+      "source": "(?i)\\btank(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+      "target": "(?i)tank"
+    },
+    {
+      "label": "Grappler",
+      "source": "(?i)\\bgrapplers?\\b",
+      "target": "(?i)grappler"
+    },
+    {
+      "label": "Destroyer",
+      "source": "(?i)\\bdestroyers?\\b",
+      "target": "(?i)destroyer"
+    },
+    {
+      "label": "Laser-class",
+      "source": "(?i)\\blaser(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+      "target": "(?i)laser"
+    },
+    {
+      "label": "Heavy Laser",
+      "source": "(?i)\\b(?:heavy|hvy) lasers?\\b",
+      "target": "(?i)(?:heavy|hvy) laser"
+    },
+    {
+      "label": "Fort-class",
+      "source": "(?i)\\bfort(?:ress)?(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+      "target": "(?i)fort"
+    },
+    {
+      "label": "Reactor-class",
+      "source": "(?i)\\breactor(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+      "target": "(?i)reactor"
+    },
+    {
+      "label": "Hive",
+      "source": "(?i)\\bhives?\\b",
+      "target": "(?i)\\bhives?\\b"
+    },
+    {
+      "label": "jump unit",
+      "source": "(?i)\\bjump units?\\b",
+      "target": "(?i)\\bjump units?\\b"
+    },
+    {
+      "label": "Tactical Surface Fighter",
+      "source": "(?i)\\btactical surface fighters?\\b",
+      "target": "(?i)tactical surface fighter"
+    },
+    {
+      "label": "Firefly",
+      "source": "(?i)\\bfirefl(?:y|ies)\\b",
+      "target": "(?i)\\bfirefl(?:y|ies)\\b"
     }
   ],
   "dev_ids": [],
