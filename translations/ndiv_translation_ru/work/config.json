@@ -59,51 +59,6 @@
    "target": "операци"
   },
   {
-   "label": "Laser-class→Лазер-класс",
-   "source": "\\bLaser-class\\b",
-   "target": "лазер"
-  },
-  {
-   "label": "Heavy Laser-class→Тяжёлый лазер-класс",
-   "source": "\\bHeavy Laser-class\\b",
-   "target": "тяж[её]лый лазер|heavy"
-  },
-  {
-   "label": "Destroyer-class→Разрушитель-класс",
-   "source": "\\bDestroyer-class\\b",
-   "target": "разрушитель|destroyer"
-  },
-  {
-   "label": "Tank-class→Танк-класс",
-   "source": "\\bTank-class\\b",
-   "target": "танк"
-  },
-  {
-   "label": "Grappler-class→Захватчик-класс",
-   "source": "\\bGrappler-class\\b",
-   "target": "захватчик"
-  },
-  {
-   "label": "Fort-class→Крепость-класс",
-   "source": "\\bFort-class\\b",
-   "target": "крепост"
-  },
-  {
-   "label": "Soldier-class→Солдат-класс",
-   "source": "\\bSoldier-class\\b",
-   "target": "солдат"
-  },
-  {
-   "label": "Warrior-class→Воин-класс",
-   "source": "\\bWarrior-class\\b",
-   "target": "воин"
-  },
-  {
-   "label": "Hive→Улей",
-   "source": "\\bHives?\\b",
-   "target": "ул(?:ей|ья|ьев|ью|е|я|ю)"
-  },
-  {
    "label": "jump mode→Режим прыжка",
    "source": "\\bjump mode\\b",
    "target": "режим прыжка|прыжковый режим"
@@ -127,6 +82,66 @@
    "label": "soft lock→Мягкая фиксация",
    "source": "\\bsoft lock\\b",
    "target": "мягкая фиксация|фиксац"
+  },
+  {
+   "label": "TSF→ТНИ",
+   "source": "\\bTSFs?\\b(?! OS|-)",
+   "target": "тни"
+  },
+  {
+   "label": "Tactical Surface Fighter→Тактический Наземный Истребитель",
+   "source": "(?i)\\btactical surface fighters?\\b",
+   "target": "тактическ\\w+ наземн\\w+ истребител"
+  },
+  {
+   "label": "Soldier-class→Солдат",
+   "source": "(?i)\\bsoldier[- ]class\\b",
+   "target": "солдат"
+  },
+  {
+   "label": "Warrior-class→Воин",
+   "source": "(?i)\\bwarrior[- ]class\\b",
+   "target": "воин"
+  },
+  {
+   "label": "Tank-class→Танк",
+   "source": "(?i)\\btank[- ]class\\b",
+   "target": "танк"
+  },
+  {
+   "label": "Grappler→Грэпплер",
+   "source": "(?i)\\bgrapplers?\\b",
+   "target": "грэпплер"
+  },
+  {
+   "label": "Destroyer→Разрушитель",
+   "source": "(?i)\\bdestroyers?\\b",
+   "target": "разрушител"
+  },
+  {
+   "label": "Laser-class→Лазер",
+   "source": "(?i)\\blaser[- ]class\\b",
+   "target": "лазер"
+  },
+  {
+   "label": "Heavy Laser→Тяжёлый лазер",
+   "source": "(?i)\\b(?:heavy|hvy) lasers?\\b",
+   "target": "тяж\\w*\\.? лазер"
+  },
+  {
+   "label": "Fort-class→Форт",
+   "source": "(?i)\\bfort(?:ress)?[- ]class\\b",
+   "target": "форт"
+  },
+  {
+   "label": "Hive→Улей",
+   "source": "(?i)\\bhives?\\b(?! beach)",
+   "target": "ул(?:ей|еи|ья|ье|ьи|ью|ьям|ьев)"
+  },
+  {
+   "label": "jump unit→Прыжковый двигатель",
+   "source": "(?i)\\bjump units?\\b",
+   "target": "прыжков\\w+ двигател|пржк\\. двг|двигател"
   }
  ],
  "keep_latin": [
@@ -134,11 +149,6 @@
    "label": "BETA",
    "source": "\\bBETA\\b",
    "target": "BETA"
-  },
-  {
-   "label": "TSF",
-   "source": "\\bTSF\\b",
-   "target": "TSF"
   },
   {
    "label": "NOE",
@@ -209,12 +219,17 @@
    "label": "FPS",
    "source": "\\bFPS\\b",
    "target": "FPS"
+  },
+  {
+   "label": "Firefly",
+   "source": "(?i)\\bfirefl(?:y|ies)\\b",
+   "target": "(?i)\\bfirefl(?:y|ies)\\b"
   }
  ],
  "dev_ids": [],
  "skip_name_ids": [],
  "ndiv_076_rules": true,
  "chunk_targets": {},
- "translation_version": "3",
+ "translation_version": "4",
  "enabled": true
 }
