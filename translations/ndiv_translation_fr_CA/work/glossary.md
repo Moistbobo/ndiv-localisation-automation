@@ -108,14 +108,14 @@ lowercase text with accents removed.
 |---|---|---|
 | Tactical Surface Fighter (TSF) | unchanged | keep `TSF` (masculine, `le TSF`); full term only where the source spells it out |
 | BETA | BETA | unchanged; masculine plural (`les BETA`), never a plural `-s` |
-| Soldier-class | unchanged |  |
-| Warrior-class | unchanged |  |
-| Tank-class | unchanged |  |
-| Grappler-class | unchanged |  |
-| Destroyer-class | unchanged |  |
-| Laser-class | unchanged | short HUD form `LASER` |
-| Heavy Laser-class | unchanged |  |
-| Fort-class | unchanged |  |
+| Soldier-class | Soldier |  |
+| Warrior-class | Warrior |  |
+| Tank-class | Tank |  |
+| Grappler-class | Grappler |  |
+| Destroyer-class | Destroyer |  |
+| Laser-class | Laser | short HUD form `LASER` |
+| Heavy Laser-class | Heavy Laser |  |
+| Fort-class | Fort |  |
 | caste / herd / horde / swarm / wave | Caste / Troupeau / Horde / Essaim / Vague |  |
 | Hive | unchanged |  |
 | jump unit | unchanged |  |
@@ -139,14 +139,14 @@ lowercase text with accents removed.
 **Decision (user, December 2026): BETA class names, `Hive`, `jump unit`, `Tactical Surface Fighter` and
 callsigns stay in English, uninflected.** Russian players found the translated forms wrong.
 
-- Keep the source's form, number and capitals: `Laser-class`, `LASER-CLASS`, `Grapplers`, `jump units`.
-  Write `Hive` with a capital in prose.
+- **Drop the `-class` postfix:** `Laser-class` is `Laser`, or `Lasers` when the source means several; `LASER-CLASS` is
+  `LASER`. Otherwise keep the source's form, number and capitals: `Grapplers`, `jump units`. Write `Hive` with a capital in prose.
 - This includes a bare name that means the BETA (`a Destroyer`, `Grapplers`). Ordinary tanks, fuel tanks,
   human soldiers, laser beams, laser warnings and the laser ceiling are translated.
 - Short labels that can mean either (`TANK`, `TANKS`, `LASER`, `LASERS`, `SOLDIER`) stay in English.
 - **Number callsigns:** a pilot or ship called by number stays in English: `Ferme-la, Three.` So does
   Kurenai's `fireflies`. Counts (`deux minutes`) and numbered places, boats and units (`Batterie Trois`) are translated.
-- **Grammar:** `la Laser-class`, `le Grappler`, `le Destroyer`, `la Hive`, `la jump unit`. No elision before these names.
+- **Grammar:** BETA names are masculine and take the English plural: `le Laser`, `les Lasers`. `la Hive`, `la jump unit`.
 
 ### Places, units, operations
 

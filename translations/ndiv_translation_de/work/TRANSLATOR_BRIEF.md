@@ -75,7 +75,7 @@ does that after all chunks are in.
 - Country names use the normal target-language form (e.g. Greek `Ιαπωνία`, `Γερμανία`).
 - Fixed terms from `work/glossary.md`: follow it for sortie/mission/operation/wing/flight/wingman, BETA,
   TSF, BETA class names, NOE/HAF/RTB/FARP, ranks, units, UI labels and recurring verbs.
-- **Universe terms stay in English, uninflected:** BETA class names (`Laser-class`, `Grapplers`), `Hive`,
+- **Universe terms stay in English:** BETA names without `-class` (`Laser`, `Grapplers`), `Hive`,
   `jump unit`, `Tactical Surface Fighter` and callsigns, including pilots and ships called by number (`Three`).
   See `work/glossary.md` section 4.
 - Do not translate acronyms, callsigns, model designations, operation names, brands, `BETA`, `TSF`, `NOE`,
