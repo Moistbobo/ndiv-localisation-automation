@@ -106,19 +106,20 @@ lowercase text with accents removed.
 
 | English | Translation | Notes |
 |---|---|---|
-| Tactical Surface Fighter (TSF) | Тактичний поверхневий винищувач (TSF) | keep `TSF` (masculine, undeclined); full term only where the source spells it out |
+| Tactical Surface Fighter (TSF) | unchanged | keep `TSF` (masculine, undeclined); full term only where the source spells it out |
 | BETA | BETA | unchanged and undeclined, always in Latin letters; plural in prose (`BETA атакують`) |
-| Soldier-class | Клас «Солдат» |  |
-| Warrior-class | Клас «Воїн» |  |
-| Tank-class | Клас «Танк» |  |
-| Grappler-class | Клас «Хапальник» |  |
-| Destroyer-class | Клас «Руйнівник» |  |
-| Laser-class | Клас «Лазер» | short HUD form `ЛАЗЕР` |
-| Heavy Laser-class | Клас «Важкий лазер» |  |
-| Fort-class | Клас «Фортеця» |  |
+| Soldier-class | unchanged |  |
+| Warrior-class | unchanged |  |
+| Tank-class | unchanged |  |
+| Grappler-class | unchanged |  |
+| Destroyer-class | unchanged |  |
+| Laser-class | unchanged | short HUD form `LASER` |
+| Heavy Laser-class | unchanged |  |
+| Fort-class | unchanged |  |
 | caste / herd / horde / swarm / wave | Каста / Стадо / Орда / Рій / Хвиля |  |
-| Hive | Вулик |  |
-| jump unit / jump mode | Стрибковий блок / Режим стрибка |  |
+| Hive | unchanged |  |
+| jump unit | unchanged |  |
+| jump mode | Режим стрибка |  |
 | chaff / propellant / heat | Диполі / Паливо / Нагрів | chaff is not a flare (`теплова пастка`) |
 | safety / arms | Запобіжник / Озброєння | weapon safety |
 | terrain assist / formation lock / aim assist | Допомога з рельєфом / Фіксація строю / Допомога в прицілюванні |  |
@@ -132,6 +133,22 @@ lowercase text with accents removed.
 | AI | ШІ | never `AI` |
 | NOE / HAF / RTB / FARP / CP / HUD / FPS | unchanged | keep the acronyms |
 | TSF OS / PEEPMASTER / COFEFE / Croaka-Cola / BETA-BASH | unchanged | brands and titles |
+
+### Universe terms stay in English
+
+**Decision (user, December 2026): BETA class names, `Hive`, `jump unit`, `Tactical Surface Fighter` and
+callsigns stay in English, uninflected.** Russian players found the translated forms wrong.
+
+- Keep the source's form, number and capitals: `Laser-class`, `LASER-CLASS`, `Grapplers`, `jump units`.
+  Write `Hive` with a capital in prose.
+- This includes a bare name that means the BETA (`a Destroyer`, `Grapplers`). Ordinary tanks, fuel tanks,
+  human soldiers, laser beams, laser warnings and the laser ceiling are translated.
+- Short labels that can mean either (`TANK`, `TANKS`, `LASER`, `LASERS`, `SOLDIER`) stay in English.
+- **Number callsigns:** a pilot or ship called by number stays in English: `Досить балачок, Three.` So does
+  Kurenai's `fireflies`. Counts (`дві хвилини`) and numbered places, boats and units (`Батарея Три`) are translated.
+- **Word order:** these names have no case endings, so put the subject first when a name is the object:
+  `Destroyer розчавив Four!`, not `Four розчавив Destroyer!`. For `crushed by a Destroyer-class` write
+  `Роздавлено істотою Destroyer-class`. `Hive` and `jump unit` are masculine.
 
 ### Places, units, operations
 
