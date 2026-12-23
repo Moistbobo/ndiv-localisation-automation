@@ -17,7 +17,8 @@ These choices change hundreds of strings and are hard to fix after the fact:
    brands stay in Latin exactly as in the English source; ranks, titles and descriptive
    words are translated; countries use the normal target-language form. Universe terms
    (BETA class names, Hive, jump unit, Tactical Surface Fighter, callsigns including pilots
-   called by number) also stay in English; Russian players rejected translated ones. If names should
+   called by number) also stay in English, and BETA names drop the `-class` postfix (`Laser`).
+   Translate them only with a native speaker's word list, as Russian does. If names should
    be localised, say so in the glossary and mirror it in `config.json` (`names`,
    `transliteration_traps`).
 3. **Word for recurring core terms** — sortie, mission, operation, wing, flight, wingman,

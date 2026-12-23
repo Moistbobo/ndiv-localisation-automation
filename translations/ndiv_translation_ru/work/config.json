@@ -82,6 +82,66 @@
    "label": "soft lock→Мягкая фиксация",
    "source": "\\bsoft lock\\b",
    "target": "мягкая фиксация|фиксац"
+  },
+  {
+   "label": "TSF→ТНИ",
+   "source": "\\bTSFs?\\b(?! OS|-)",
+   "target": "тни"
+  },
+  {
+   "label": "Tactical Surface Fighter→Тактический Наземный Истребитель",
+   "source": "(?i)\\btactical surface fighters?\\b",
+   "target": "тактическ\\w+ наземн\\w+ истребител"
+  },
+  {
+   "label": "Soldier-class→Солдат",
+   "source": "(?i)\\bsoldier[- ]class\\b",
+   "target": "солдат"
+  },
+  {
+   "label": "Warrior-class→Воин",
+   "source": "(?i)\\bwarrior[- ]class\\b",
+   "target": "воин"
+  },
+  {
+   "label": "Tank-class→Танк",
+   "source": "(?i)\\btank[- ]class\\b",
+   "target": "танк"
+  },
+  {
+   "label": "Grappler→Грэпплер",
+   "source": "(?i)\\bgrapplers?\\b",
+   "target": "грэпплер"
+  },
+  {
+   "label": "Destroyer→Разрушитель",
+   "source": "(?i)\\bdestroyers?\\b",
+   "target": "разрушител"
+  },
+  {
+   "label": "Laser-class→Лазер",
+   "source": "(?i)\\blaser[- ]class\\b",
+   "target": "лазер"
+  },
+  {
+   "label": "Heavy Laser→Тяжёлый лазер",
+   "source": "(?i)\\b(?:heavy|hvy) lasers?\\b",
+   "target": "тяж\\w*\\.? лазер"
+  },
+  {
+   "label": "Fort-class→Форт",
+   "source": "(?i)\\bfort(?:ress)?[- ]class\\b",
+   "target": "форт"
+  },
+  {
+   "label": "Hive→Улей",
+   "source": "(?i)\\bhives?\\b(?! beach)",
+   "target": "ул(?:ей|еи|ья|ье|ьи|ью|ьям|ьев)"
+  },
+  {
+   "label": "jump unit→Прыжковый двигатель",
+   "source": "(?i)\\bjump units?\\b",
+   "target": "прыжков\\w+ двигател|пржк\\. двг|двигател"
   }
  ],
  "keep_latin": [
@@ -89,11 +149,6 @@
    "label": "BETA",
    "source": "\\bBETA\\b",
    "target": "BETA"
-  },
-  {
-   "label": "TSF",
-   "source": "\\bTSF\\b",
-   "target": "TSF"
   },
   {
    "label": "NOE",
@@ -164,66 +219,6 @@
    "label": "FPS",
    "source": "\\bFPS\\b",
    "target": "FPS"
-  },
-  {
-   "label": "Soldier-class",
-   "source": "(?i)\\bsoldier(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
-   "target": "(?i)soldier"
-  },
-  {
-   "label": "Warrior-class",
-   "source": "(?i)\\bwarrior(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
-   "target": "(?i)warrior"
-  },
-  {
-   "label": "Tank-class",
-   "source": "(?i)\\btank(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
-   "target": "(?i)tank"
-  },
-  {
-   "label": "Grappler",
-   "source": "(?i)\\bgrapplers?\\b",
-   "target": "(?i)grappler"
-  },
-  {
-   "label": "Destroyer",
-   "source": "(?i)\\bdestroyers?\\b",
-   "target": "(?i)destroyer"
-  },
-  {
-   "label": "Laser-class",
-   "source": "(?i)\\blaser(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
-   "target": "(?i)laser"
-  },
-  {
-   "label": "Heavy Laser",
-   "source": "(?i)\\b(?:heavy|hvy) lasers?\\b",
-   "target": "(?i)(?:heavy|hvy) laser"
-  },
-  {
-   "label": "Fort-class",
-   "source": "(?i)\\bfort(?:ress)?(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
-   "target": "(?i)fort"
-  },
-  {
-   "label": "Reactor-class",
-   "source": "(?i)\\breactor(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
-   "target": "(?i)reactor"
-  },
-  {
-   "label": "Hive",
-   "source": "(?i)\\bhives?\\b",
-   "target": "(?i)\\bhives?\\b"
-  },
-  {
-   "label": "jump unit",
-   "source": "(?i)\\bjump units?\\b",
-   "target": "(?i)\\bjump units?\\b"
-  },
-  {
-   "label": "Tactical Surface Fighter",
-   "source": "(?i)\\btactical surface fighters?\\b",
-   "target": "(?i)tactical surface fighter"
   },
   {
    "label": "Firefly",

@@ -106,7 +106,7 @@ exists.
 | wingman / wingmate | Ведомый / товарищ по звену | |
 | flight lead | Ведущий звена | |
 | lobby / hangar / loadout | Лобби / Ангар / Оснащение | |
-| TSF model | Модель TSF | |
+| TSF model | Модель ТНИ | |
 | pilot / cadet | Пилот / Курсант | |
 | simulator | Симулятор | |
 | mission complete | Миссия выполнена | |
@@ -119,19 +119,19 @@ exists.
 
 | English | Translation | Notes |
 |---|---|---|
-| Tactical Surface Fighter (TSF) | unchanged | keep `TSF`; give the full term only where the source spells it out |
+| Tactical Surface Fighter (TSF) | Тактический Наземный Истребитель (ТНИ) | `ТНИ` everywhere, undeclined, masculine; full term only where the source spells it out |
 | BETA | BETA | unchanged; indeclinable, avoid gender agreement where possible |
-| Soldier-class | unchanged |  |
-| Warrior-class | unchanged |  |
-| Tank-class | unchanged |  |
-| Grappler-class | unchanged |  |
-| Destroyer-class | unchanged |  |
-| Laser-class | unchanged | short HUD form `LASER` |
-| Heavy Laser-class | unchanged |  |
-| Fort-class | unchanged |  |
+| Soldier-class | Солдат |  |
+| Warrior-class | Воин |  |
+| Tank-class | Танк |  |
+| Grappler-class | Грэпплер | never `Захватчик` |
+| Destroyer-class | Разрушитель | never `Эсминец`; `Destroyer charge` is `Рывок Разрушителя`, never `Заряд` |
+| Laser-class | Лазер | short HUD form `ЛАЗЕР` |
+| Heavy Laser-class | Тяжёлый лазер |  |
+| Fort-class | Форт | never `Крепость` |
 | caste / herd / horde / swarm / wave | Каста / стадо / орда / рой / волна | |
-| Hive | unchanged | |
-| jump unit | unchanged | |
+| Hive | Улей |  |
+| jump unit | Прыжковый двигатель | HUD messages and labels in capitals: `ПРЖК. ДВГ`; never `блок` |
 | jump mode | Режим прыжка | |
 | NOE / HAF / RTB / FARP | NOE / HAF / RTB / FARP | keep the acronyms |
 | chaff / propellant / heat | Диполи / Топливо / Нагрев | chaff = countermeasure, not flare |
@@ -146,21 +146,21 @@ exists.
 | TSF OS / PEEPMASTER / COFEFE / Croaka-Cola / BETA-BASH | unchanged | brands and titles |
 | Eight Minutes of Death / GIDS | Восемь минут смерти / GIDS | translate the term, keep `GIDS` |
 
-### Universe terms stay in English
+### Universe terms
 
-**Decision (user, December 2026): BETA class names, `Hive`, `jump unit`, `Tactical Surface Fighter` and
-callsigns stay in English, uninflected.** Russian players found the translated forms wrong.
+**Decision (user, December 2026, from a Russian speaker's review): these terms are Russian, in the forms in the table
+above.** Other languages keep them in English.
 
-- Keep the source's form, number and capitals: `Laser-class`, `LASER-CLASS`, `Grapplers`, `jump units`.
-  Write `Hive` with a capital in prose.
-- This includes a bare name that means the BETA (`a Destroyer`, `Grapplers`). Ordinary tanks, fuel tanks,
-  human soldiers, laser beams, laser warnings and the laser ceiling are translated.
-- Short labels that can mean either (`TANK`, `TANKS`, `LASER`, `LASERS`, `SOLDIER`) stay in English.
-- **Number callsigns:** a pilot or ship called by number stays in English: `Хватит болтать, Three.`,
-  `Two, Three — на дорогу!`. So does Kurenai's `fireflies`. Counts (`две минуты`) and numbered places,
-  boats and units (`Ангар четыре`, `Вторая батарея`) are translated.
-- **Word order:** these names have no case endings, so put the subject first when a name is the object:
-  `Destroyer раздавил Four!`, not `Four раздавил Destroyer!`.
+- **Never add `-класс`.** `Laser-class` is `Лазер`, `Tank-class` is `Танк`. Write BETA names with a capital in prose:
+  `Лазеры видят корабли!`.
+- Decline the names and follow the number of the source: `четыре Лазера`, `группа Лазеров`, `Вас раздавил Форт`.
+  `Солдат`, `Воин`, `Грэпплер` and `Разрушитель` are animate (`остановите Грэпплеров`); `Лазер`, `Танк` and `Форт`
+  are not (`уничтожьте Лазеры`).
+- For a HUD count, put the number last: `ЛАЗЕРЫ: %d`.
+- `TSF OS` and `TSF-NET` are product names and stay in English.
+- **Number callsigns** stay in English: a pilot or ship called by number (`Хватит болтать, Three.`,
+  `Two, Three — на дорогу!`) and Kurenai's `fireflies`. Counts (`две минуты`) and numbered places, boats and units
+  (`Ангар четыре`, `Вторая батарея`) are translated.
 
 ### Places, units, operations
 

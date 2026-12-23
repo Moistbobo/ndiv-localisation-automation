@@ -302,4 +302,4 @@ tests/                pytest suite: fixture POTs, fixture workspace, fake provid
 
 ## Credits
 
-- **Iggor Gearsanov**: insight on the Russian translation, which led to keeping universe terms and callsigns in English.
+- **Iggor Gearsanov**: insight on the Russian translation, which led to the review of universe terms and callsigns.
