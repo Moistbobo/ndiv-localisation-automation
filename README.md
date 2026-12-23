@@ -299,3 +299,7 @@ tests/                pytest suite: fixture POTs, fixture workspace, fake provid
 - **LLM QA/fix pass** generating `zz_fixes` batches from consistency findings before publishing.
 - Reuse hints for changed msgids: `run --reword-hints` shows the model the earlier source and translation. Off by
   default until a side-by-side comparison is approved. The report always lists reworded strings.
+
+## Credits
+
+- **Iggor Gearsanov**: insight on the Russian translation, which led to the review of universe terms and callsigns.

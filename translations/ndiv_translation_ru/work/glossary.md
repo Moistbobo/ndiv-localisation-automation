@@ -82,7 +82,7 @@ the English source and are not declined.**
 ## 4. Core terminology
 
 Keep these forms consistent. Russian case endings may change to fit the sentence (`вылет` /
-`вылета` / `вылете`; `улей` / `улья` / `ульев`); use the stem shown in the Notes where a term check
+`вылета` / `вылете`); use the stem shown in the Notes where a term check
 exists.
 
 ### Game and UI
@@ -106,7 +106,7 @@ exists.
 | wingman / wingmate | Ведомый / товарищ по звену | |
 | flight lead | Ведущий звена | |
 | lobby / hangar / loadout | Лобби / Ангар / Оснащение | |
-| TSF model | Модель TSF | |
+| TSF model | Модель ТНИ | |
 | pilot / cadet | Пилот / Курсант | |
 | simulator | Симулятор | |
 | mission complete | Миссия выполнена | |
@@ -119,19 +119,20 @@ exists.
 
 | English | Translation | Notes |
 |---|---|---|
-| Tactical Surface Fighter (TSF) | Тактический истребитель поверхности (TSF) | keep `TSF`; give the full term only where the source spells it out |
+| Tactical Surface Fighter (TSF) | Тактический Наземный Истребитель (ТНИ) | `ТНИ` everywhere, undeclined, masculine; full term only where the source spells it out |
 | BETA | BETA | unchanged; indeclinable, avoid gender agreement where possible |
-| Soldier-class | Солдат-класс | |
-| Warrior-class | Воин-класс | |
-| Tank-class | Танк-класс | |
-| Grappler-class | Захватчик-класс | |
-| Destroyer-class | Разрушитель-класс | |
-| Laser-class | Лазер-класс | short HUD form `ЛАЗЕР` |
-| Heavy Laser-class | Тяжёлый лазер-класс | |
-| Fort-class | Крепость-класс | |
+| Soldier-class | Солдат |  |
+| Warrior-class | Воин |  |
+| Tank-class | Танк |  |
+| Grappler-class | Грэпплер | never `Захватчик` |
+| Destroyer-class | Разрушитель | never `Эсминец`; `Destroyer charge` is `Рывок Разрушителя`, never `Заряд` |
+| Laser-class | Лазер | short HUD form `ЛАЗЕР` |
+| Heavy Laser-class | Тяжёлый лазер |  |
+| Fort-class | Форт | never `Крепость` |
 | caste / herd / horde / swarm / wave | Каста / стадо / орда / рой / волна | |
-| Hive | Улей | |
-| jump unit / jump mode | Прыжковый блок / Режим прыжка | |
+| Hive | Улей |  |
+| jump unit | Прыжковый двигатель | HUD messages and labels in capitals: `ПРЖК. ДВГ`; never `блок` |
+| jump mode | Режим прыжка | |
 | NOE / HAF / RTB / FARP | NOE / HAF / RTB / FARP | keep the acronyms |
 | chaff / propellant / heat | Диполи / Топливо / Нагрев | chaff = countermeasure, not flare |
 | safety / arms | Предохранитель / Оружие | safety = weapon safety |
@@ -144,6 +145,22 @@ exists.
 | hardsuit / cockpit / sensor | Жёсткий скафандр / Кабина / Датчик | |
 | TSF OS / PEEPMASTER / COFEFE / Croaka-Cola / BETA-BASH | unchanged | brands and titles |
 | Eight Minutes of Death / GIDS | Восемь минут смерти / GIDS | translate the term, keep `GIDS` |
+
+### Universe terms
+
+**Decision (user, December 2026, from a Russian speaker's review): these terms are Russian, in the forms in the table
+above.** Other languages keep them in English.
+
+- **Never add `-класс`.** `Laser-class` is `Лазер`, `Tank-class` is `Танк`. Write BETA names with a capital in prose:
+  `Лазеры видят корабли!`.
+- Decline the names and follow the number of the source: `четыре Лазера`, `группа Лазеров`, `Вас раздавил Форт`.
+  `Солдат`, `Воин`, `Грэпплер` and `Разрушитель` are animate (`остановите Грэпплеров`); `Лазер`, `Танк` and `Форт`
+  are not (`уничтожьте Лазеры`).
+- For a HUD count, put the number last: `ЛАЗЕРЫ: %d`.
+- `TSF OS` and `TSF-NET` are product names and stay in English.
+- **Number callsigns** stay in English: a pilot or ship called by number (`Хватит болтать, Three.`,
+  `Two, Three — на дорогу!`) and Kurenai's `fireflies`. Counts (`две минуты`) and numbered places, boats and units
+  (`Ангар четыре`, `Вторая батарея`) are translated.
 
 ### Places, units, operations
 

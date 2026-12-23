@@ -132,19 +132,20 @@ accent-stripped lowercase text (e.g. `misión` → `mision`, `operación` → `o
 
 | English | Translation | Notes |
 |---|---|---|
-| Tactical Surface Fighter (TSF) | Caza táctico de superficie (TSF) | keep `TSF`; give the full term only where the source spells it out |
+| Tactical Surface Fighter (TSF) | unchanged | keep `TSF`; give the full term only where the source spells it out |
 | BETA | BETA | unchanged; treat as masculine plural in prose (`los BETA`, `BETA derribados`), no plural `-s` |
-| Soldier-class | Clase Soldado | |
-| Warrior-class | Clase Guerrero | |
-| Tank-class | Clase Tanque | |
-| Grappler-class | Clase Agarrador | |
-| Destroyer-class | Clase Destructor | |
-| Laser-class | Clase Láser | short HUD form `LÁSER` |
-| Heavy Laser-class | Clase Láser Pesado | |
-| Fort-class | Clase Fortaleza | |
+| Soldier-class | Soldier | |
+| Warrior-class | Warrior | |
+| Tank-class | Tank | |
+| Grappler-class | Grappler | |
+| Destroyer-class | Destroyer | |
+| Laser-class | Laser | short HUD form `LASER` |
+| Heavy Laser-class | Heavy Laser | |
+| Fort-class | Fort | |
 | caste / herd / horde / swarm / wave | Casta / Manada / Horda / Enjambre / Oleada | |
-| Hive | Colmena | |
-| jump unit / jump mode | Unidad de salto / Modo de salto | |
+| Hive | unchanged | |
+| jump unit | unchanged | |
+| jump mode | Modo de salto | |
 | NOE / HAF / RTB / FARP | NOE / HAF / RTB / FARP | keep the acronyms |
 | chaff / propellant / heat | Chaff / Propelente / Calor | chaff stays `Chaff` (countermeasure, not flare/`bengala`) |
 | safety / arms | Seguro / Armamento | safety = seguro de armas |
@@ -158,6 +159,20 @@ accent-stripped lowercase text (e.g. `misión` → `mision`, `operación` → `o
 | TSF OS / PEEPMASTER / COFEFE / Croaka-Cola / BETA-BASH | unchanged | brands and titles |
 | Eight Minutes of Death / GIDS | Ocho Minutos de Muerte / GIDS | translate the term, keep `GIDS` |
 | AI | IA | Spanish acronym for artificial intelligence; never `AI` in prose |
+
+### Universe terms stay in English
+
+**Decision (user, December 2026): BETA class names, `Hive`, `jump unit`, `Tactical Surface Fighter` and
+callsigns stay in English, uninflected.** Russian players found the translated forms wrong.
+
+- **Drop the `-class` postfix:** `Laser-class` is `Laser`, or `Lasers` when the source means several; `LASER-CLASS` is
+  `LASER`. Otherwise keep the source's form, number and capitals: `Grapplers`, `jump units`. Write `Hive` with a capital in prose.
+- This includes a bare name that means the BETA (`a Destroyer`, `Grapplers`). Ordinary tanks, fuel tanks,
+  human soldiers, laser beams, laser warnings and the laser ceiling are translated.
+- Short labels that can mean either (`TANK`, `TANKS`, `LASER`, `LASERS`, `SOLDIER`) stay in English.
+- **Number callsigns:** a pilot or ship called by number stays in English: `Basta de charla, Three.` So does
+  Kurenai's `fireflies`. Counts (`dos minutos`) and numbered places, boats and units (`Batería Tres`) are translated.
+- **Grammar:** BETA names are masculine and take the English plural: `el Laser`, `los Lasers`. `la Hive`, `la jump unit`.
 
 ### Places, units, operations
 
