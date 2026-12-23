@@ -46,11 +46,11 @@
   {
    "label": "sortie",
    "source": "(?i)\\bsorties?\\b",
-   "target": "wylot|wylec|wylatu"
+   "target": "wylot|wyloc|wylec|wylatu"
   },
   {
    "label": "mission",
-   "source": "(?i)\\bmissions?\\b",
+   "source": "(?i)(?<!fire )(?<!\\{)\\bmissions?\\b",
    "target": "misj|misyjn"
   },
   {
@@ -76,7 +76,7 @@
   {
    "label": "pilot",
    "source": "(?i)\\bpilots?\\b",
-   "target": "pilot"
+   "target": "pilo[tc]"
   },
   {
    "label": "cadet",
