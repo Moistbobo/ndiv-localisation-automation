@@ -103,19 +103,20 @@ lowercase text with accents removed.
 
 | English | Translation | Notes |
 |---|---|---|
-| Tactical Surface Fighter (TSF) | Taktischer Oberflächenjäger (TSF) | keep `TSF` (masculine, `der TSF`); full term only where the source spells it out |
+| Tactical Surface Fighter (TSF) | unchanged | keep `TSF` (masculine, `der TSF`); full term only where the source spells it out |
 | BETA | BETA | unchanged; plural in prose (`die BETA`), no ending |
-| Soldier-class | Soldaten-Klasse |  |
-| Warrior-class | Krieger-Klasse |  |
-| Tank-class | Panzer-Klasse |  |
-| Grappler-class | Greifer-Klasse |  |
-| Destroyer-class | Zerstörer-Klasse |  |
-| Laser-class | Laser-Klasse | short HUD form `LASER` |
-| Heavy Laser-class | Schwerlaser-Klasse |  |
-| Fort-class | Festungs-Klasse |  |
+| Soldier-class | Soldier |  |
+| Warrior-class | Warrior |  |
+| Tank-class | Tank |  |
+| Grappler-class | Grappler |  |
+| Destroyer-class | Destroyer |  |
+| Laser-class | Laser | short HUD form `LASER` |
+| Heavy Laser-class | Heavy Laser |  |
+| Fort-class | Fort |  |
 | caste / herd / horde / swarm / wave | Kaste / Herde / Horde / Pulk / Welle | never `Schwarm` for BETA: it means flight here |
-| Hive | Nest |  |
-| jump unit / jump mode | Sprungeinheit / Sprungmodus |  |
+| Hive | unchanged |  |
+| jump unit | unchanged |  |
+| jump mode | Sprungmodus |  |
 | chaff / propellant / heat | Düppel / Treibstoff / Hitze | chaff is not a flare (`Leuchtkörper`) |
 | safety / arms | Sicherung / Bewaffnung | weapon safety |
 | terrain assist / formation lock / aim assist | Geländeassistent / Formationsbindung / Zielhilfe |  |
@@ -129,6 +130,22 @@ lowercase text with accents removed.
 | AI | KI | never `AI` |
 | NOE / HAF / RTB / FARP / CP / HUD / FPS | unchanged | keep the acronyms |
 | TSF OS / PEEPMASTER / COFEFE / Croaka-Cola / BETA-BASH | unchanged | brands and titles |
+
+### Universe terms stay in English
+
+**Decision (user, December 2026): BETA class names, `Hive`, `jump unit`, `Tactical Surface Fighter` and
+callsigns stay in English.** Russian players found the translated forms wrong.
+
+- **Drop the `-class` postfix:** `Laser-class` is `Laser`, with the German plural (see Grammar); `LASER-CLASS` is `LASER`.
+  Write `Hive` with a capital in prose.
+- This includes a bare name that means the BETA (`a Destroyer`, `Grapplers`). Ordinary tanks, fuel tanks,
+  human soldiers, laser beams, laser warnings and the laser ceiling are translated.
+- Short labels that can mean either (`TANK`, `TANKS`, `LASER`, `LASERS`, `SOLDIER`) stay in English.
+- **Number callsigns:** a pilot or ship called by number stays in English: `Schluss mit dem Gequatsche, Three.` So does
+  Kurenai's `fireflies`. Counts (`zwei Minuten`) and numbered places, boats and units (`Batterie Drei`) are translated.
+- **Grammar:** names are masculine (`der Laser`, `der Grappler`), except `das Fort`; `das Hive`, `die Jump-Unit`.
+  Plurals follow German: `die Laser`, `die Grappler`, `die Destroyer`, `die Tanks`, `die Forts`; add the dative `-n`
+  (`mit Grapplern`) and the genitive `-s`. Hyphenate compounds (`Laser-Gruppe`, `Hive-Eingang`, `Jump-Units`).
 
 ### Places, units, operations
 

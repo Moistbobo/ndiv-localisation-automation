@@ -89,61 +89,6 @@
    "target": "\\bsi\\b|sztuczn\\w* inteligencj"
   },
   {
-   "label": "Tactical Surface Fighter",
-   "source": "(?i)\\btactical surface fighters?\\b",
-   "target": "mysliw"
-  },
-  {
-   "label": "Soldier-class",
-   "source": "(?i)\\bsoldier-class\\b",
-   "target": "zo[łl]nierz"
-  },
-  {
-   "label": "Warrior-class",
-   "source": "(?i)\\bwarrior-class\\b",
-   "target": "wojownik"
-  },
-  {
-   "label": "Tank-class",
-   "source": "(?i)\\btank-class\\b",
-   "target": "czo[łl]g"
-  },
-  {
-   "label": "Grappler-class",
-   "source": "(?i)\\bgrappler-class\\b",
-   "target": "chwytacz"
-  },
-  {
-   "label": "Destroyer-class",
-   "source": "(?i)\\bdestroyer-class\\b",
-   "target": "niszczyciel"
-  },
-  {
-   "label": "Laser-class",
-   "source": "(?i)(?<!heavy )\\blaser-class\\b",
-   "target": "laser"
-  },
-  {
-   "label": "Heavy Laser-class",
-   "source": "(?i)\\bheavy laser-class\\b",
-   "target": "ciezki\\w* laser"
-  },
-  {
-   "label": "Fort-class",
-   "source": "(?i)\\bfort-class\\b",
-   "target": "fortec"
-  },
-  {
-   "label": "Hive",
-   "source": "(?i)\\bhives?\\b",
-   "target": "\\bul(?:a|e|i|u|em|owi|ow|om|ami|ach)?\\b"
-  },
-  {
-   "label": "jump unit",
-   "source": "(?i)\\bjump units?\\b",
-   "target": "modu[łl]\\w* skok"
-  },
-  {
    "label": "jump mode",
    "source": "(?i)\\bjump mode\\b",
    "target": "tryb\\w* skok"
@@ -244,12 +189,77 @@
    "label": "FPS",
    "source": "\\bFPS\\b",
    "target": "FPS"
+  },
+  {
+   "label": "Soldier-class",
+   "source": "(?i)\\bsoldier(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+   "target": "(?i)soldier"
+  },
+  {
+   "label": "Warrior-class",
+   "source": "(?i)\\bwarrior(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+   "target": "(?i)warrior"
+  },
+  {
+   "label": "Tank-class",
+   "source": "(?i)\\btank(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+   "target": "(?i)tank"
+  },
+  {
+   "label": "Grappler",
+   "source": "(?i)\\bgrapplers?\\b",
+   "target": "(?i)grappler"
+  },
+  {
+   "label": "Destroyer",
+   "source": "(?i)\\bdestroyers?\\b",
+   "target": "(?i)destroyer"
+  },
+  {
+   "label": "Laser-class",
+   "source": "(?i)\\blaser(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+   "target": "(?i)laser"
+  },
+  {
+   "label": "Heavy Laser",
+   "source": "(?i)\\b(?:heavy|hvy) lasers?\\b",
+   "target": "(?i)(?:heavy|hvy)[- ]laser"
+  },
+  {
+   "label": "Fort-class",
+   "source": "(?i)\\bfort(?:ress)?(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+   "target": "(?i)fort"
+  },
+  {
+   "label": "Reactor-class",
+   "source": "(?i)\\breactor(?:[- ]class\\b|-(?= and\\b| or\\b|/))",
+   "target": "(?i)reactor"
+  },
+  {
+   "label": "Hive",
+   "source": "(?i)\\bhives?\\b",
+   "target": "(?i)\\bhives?\\b"
+  },
+  {
+   "label": "jump unit",
+   "source": "(?i)\\bjump units?\\b",
+   "target": "(?i)\\bjump[- ]units?\\b"
+  },
+  {
+   "label": "Tactical Surface Fighter",
+   "source": "(?i)\\btactical surface fighters?\\b",
+   "target": "(?i)tactical surface fighter"
+  },
+  {
+   "label": "Firefly",
+   "source": "(?i)\\bfirefl(?:y|ies)\\b",
+   "target": "(?i)\\bfirefl(?:y|ies)\\b"
   }
  ],
  "dev_ids": [],
  "skip_name_ids": [],
  "ndiv_076_rules": true,
  "chunk_targets": {},
- "translation_version": "1",
+ "translation_version": "2",
  "enabled": true
 }
