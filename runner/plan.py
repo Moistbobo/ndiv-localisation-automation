@@ -19,7 +19,7 @@ from .workspace import (
 )
 
 # Directories not needed to run `build` in the scratch copy.
-_SCRATCH_IGNORE = {"__pycache__", ".venv", ".git", "out", "dist", "releases", "maps", "translations", "chunks"}
+_SCRATCH_IGNORE = {"__pycache__", ".venv", ".git", "dist", "releases", "maps", "translations", "chunks"}
 
 
 @dataclass
@@ -47,22 +47,6 @@ def _copy_workspace_for_scratch(src: Path, dst: Path) -> None:
     shutil.copytree(src, dst, ignore=ignore)
 
 
-def _has_existing_translations(ws: Workspace) -> bool:
-    """True when the real workspace already holds at least one translated player entry.
-
-    A completely new language workspace has no `work/units.json` yet, or only untranslated
-    entries, so it needs an explicit manual start before it enters the automatic matrix.
-    """
-    units_file = ws.work / "units.json"
-    if not units_file.is_file():
-        return False
-    try:
-        units = ws.units
-    except (OSError, ValueError):
-        return False
-    return any((u.get("msgstr") or "").strip() for u in units if u.get("layer") == "player")
-
-
 def plan_language(
     repo: Path,
     lang: str,
@@ -74,7 +58,8 @@ def plan_language(
     """Count pending player entries if `pot_path` replaced the workspace POT."""
     real = load_workspace(repo, lang)
     cfg = real.config
-    is_new = not _has_existing_translations(real)
+    # No translated catalogue yet: needs an explicit manual start before it enters the automatic matrix.
+    is_new = not real.has_translations()
     fix_requests = len(real.open_fix_requests()) + (1 if inline_fix else 0)
     with tempfile.TemporaryDirectory(prefix=f"loc-plan-{lang}-") as tmp:
         scratch_root = Path(tmp) / workspace_root(repo, lang).name

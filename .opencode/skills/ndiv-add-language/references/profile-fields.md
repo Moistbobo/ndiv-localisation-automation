@@ -24,15 +24,14 @@ and unambiguous: the whole file (minus `notes`) is pasted into the system prompt
 | `notes` | string | Free-text guidance appended to the system prompt as "Profile notes". Use it for register, spelling/variety, script and punctuation choices that the glossary also states. Remove any `TODO` before committing a finished language. |
 
 The validator also always enforces these language-neutral rules, regardless of profile:
-placeholders (except configured `placeholder_exceptions`), number of newlines, leading
+placeholders (except the grammar-only drops below), number of newlines, leading
 and trailing whitespace, leading face tags (`[sad]` etc.), no U+FFFD, non-empty translation.
 Warnings (not errors): identical-to-English, long UI translation, missing target script.
 
-The runner's whole-catalogue validation repair pass auto-waives grammar-only placeholder
-drops (English plural `%s` glued after a word, brace pronoun/aux slots like `{her}`,
-`{them}`, `{theyre}`, `{HAS}`) by adding their indices to `placeholder_exceptions`; every
-other validator error goes back to the model and, if still failing, falls back to English.
-So do not pre-fill `placeholder_exceptions` for entries that were never translated.
+In the finished catalogue, `validate` accepts a translation that drops only grammar placeholders
+(English plural `%s` glued after a word, brace pronoun/aux slots like `{her}`, `{them}`,
+`{theyre}`, `{HAS}`) and reports it as a warning. Newly translated strings must still keep them.
+Every other validator error goes back to the model and, if still failing, falls back to English.
 
 ## `work/config.json`
 
@@ -48,7 +47,6 @@ Never delete keys from the scaffolded file. The relevant fields:
 | `names` | Proper names that must survive untranslated. `consistency` reports `name-dropped` when a name occurs in the source but not in the translation (ASCII lookarounds, case-insensitive). |
 | `terms` | List of `{label, source, target}` regex rules. When `source` matches the English, `target` must match the normalized translation; otherwise `consistency` reports `term`. Each rule goes into the prompt's "Term checks" section. Keep targets conservative: alternatives separated by `|` may include the Latin term as a fallback. |
 | `keep_latin` | Same shape as `terms`, for acronyms and brand names that must stay in Latin (`BETA`, `TSF`, `NOE`, `HAF`, `RTB`, `FARP`, `GIDS`, `TSF OS`, `PEEPMASTER`, `COFEFE`, `Croaka-Cola`, `BETA-BASH`). Both the prompt and `consistency` use it. |
-| `placeholder_exceptions` | Indices waived from the placeholder check; start `[]`. |
 | `dev_ids`, `skip_name_ids`, `ndiv_076_rules`, `chunk_targets` | Layer/chunking controls copied from the template; leave untouched unless a language-specific skip list is genuinely needed. `dev_ids` and `skip_name_ids` are POT indices (they move when the game adds entries). The built-in NDIV 0.7.6 skip rules enabled by `ndiv_076_rules` match exact English `msgid` strings, so they keep working across POT updates. |
 
 The `names` and `keep_latin` defaults in the scaffold are language-neutral: names stay in

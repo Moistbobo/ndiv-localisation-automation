@@ -50,14 +50,6 @@ def latest_game_version(repo: Path) -> str:
     return max(candidates)[1]
 
 
-def _has_translations(ws) -> bool:
-    try:
-        units = ws.units
-    except (OSError, ValueError):
-        return False
-    return any(u.get("layer") == "player" and (u.get("msgstr") or "").strip() for u in units)
-
-
 def available_languages(repo: Path) -> list:
     """Enabled workspaces that already contain a translated catalogue."""
     workspaces = []
@@ -66,7 +58,7 @@ def available_languages(repo: Path) -> list:
         cfg = ws.config
         if not cfg.get("enabled", True):
             continue
-        if not ws.out_po.is_file() or not _has_translations(ws):
+        if not ws.has_translations():
             continue
         workspaces.append(ws)
     return workspaces

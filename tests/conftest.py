@@ -26,6 +26,17 @@ def pot_index(pot_name: str = "mini.pot") -> dict[str, int]:
     return {e.msgid: i for i, e in enumerate(e for e in po if e.msgid)}
 
 
+def set_translations(ws, mapping: dict[str, str]) -> None:
+    """Overwrite translations in the committed catalogue, as a merged PR or hand edit would."""
+    po = polib.pofile(str(ws.out_po), wrapwidth=0)
+    remaining = dict(mapping)
+    for e in po:
+        if e.msgid in remaining:
+            e.msgstr = remaining.pop(e.msgid)
+    assert not remaining, f"msgids not found: {sorted(remaining)}"
+    po.save(str(ws.out_po))
+
+
 @pytest.fixture
 def repo(tmp_path: Path) -> Path:
     return make_repo(tmp_path)
