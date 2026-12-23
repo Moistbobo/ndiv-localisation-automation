@@ -80,13 +80,6 @@ def build_static_prompt(ws: Workspace) -> str:
         for k in keep:
             lines.append(f"- {k.get('label', '')}: source /{k.get('source', '')}/ -> target /{k.get('target', '')}/")
         checks.append("\n".join(lines))
-    exceptions = cfg.get("placeholder_exceptions", [])
-    if exceptions:
-        checks.append(
-            "Placeholder exceptions: for the author-approved indices " + ", ".join(str(i) for i in exceptions) +
-            " the placeholder check is waived, e.g. English grammar placeholders ({her}, {them}, {s}) may be rephrased "
-            "into natural sentences. For every other index keep placeholders exact."
-        )
     if checks:
         parts.append("## Mechanical checks\n\n" + "\n\n".join(checks))
 
@@ -99,6 +92,8 @@ def entry_payload(entry: dict) -> dict:
         value = entry.get(key)
         if value:
             item[key] = value
+    if entry.get("reworded_from"):
+        item["reworded_from"] = entry["reworded_from"]
     if entry.get("previous_translation"):
         item["previous_translation"] = entry["previous_translation"]
     if entry.get("problem"):
@@ -114,6 +109,11 @@ def build_user_prompt(entries: list[dict]) -> str:
             'Entries with a "problem" field need a corrected translation; "previous_translation" is the '
             "previous attempt. Fix the problem while preserving the source's placeholders, whitespace, "
             "newlines and face tags.\n\n"
+        )
+    if any(e.get("reworded_from") for e in entries):
+        note += (
+            'Entries with "reworded_from" replace an earlier English string that was already translated. Keep the '
+            "wording of that translation and change only what the English changed.\n\n"
         )
     return (
         f"Translate these {len(payload)} entries into the target language.\n\n"

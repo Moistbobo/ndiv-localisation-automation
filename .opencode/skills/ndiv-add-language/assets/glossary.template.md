@@ -142,8 +142,7 @@ List the names that occur in your chunks; do not translate them. Record tricky g
 - **Acronym-only strings:** leave identical or empty (the game falls back to English). Add them to
   `skip_name_ids` if the validator should treat them as non-player.
 - **Placeholders that are English grammar words** (`{their}`, `{her}`, `{them}`, `{HAS}`, `{THEY}`, `{s}`):
-  rewrite the sentence naturally without them and record the index in `placeholder_exceptions` in
-  `work/config.json`. Never leave an English pronoun/verb placeholder in a target-language sentence.
+  rewrite the sentence naturally without them. Never leave an English pronoun/verb placeholder in a target-language sentence.
 - **English plural suffix `%s`** (e.g. `%d sortie%s`): a target-language suffix cannot be appended to an
   English stem. Either choose a construction that works for both numbers, or keep the Latin word plus `%s`
   and flag it for a possible code-side fix. Record what you did.

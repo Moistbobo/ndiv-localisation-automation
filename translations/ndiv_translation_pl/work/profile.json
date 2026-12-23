@@ -1,0 +1,11 @@
+{
+ "name": "pl",
+ "question_mark": "?",
+ "forbid_ascii_question": false,
+ "accented_uppercase_chars": "",
+ "target_script_regex": "[A-Za-z\\u00C0-\\u024F]",
+ "target_script_name": "Latin",
+ "transliteration_traps": [],
+ "notes": "Standard Polish with full diacritics. UI uses second-person singular imperatives; subordinates use 'pani kapitan'/'panie pułkowniku'. Quotation marks „...”, spaced en dash. ASCII '?' is correct. Names stay in Latin script and are never inflected. No gendered past tense, adjective or participle for the unnamed playtesting/multiplayer pilot. Prefer number-neutral constructions with %d. Flight = klucz, wing = skrzydło, AI = SI. Use work/speaker_map.md for character gender. Keep placeholders, face tags, newlines and decorative Japanese unchanged.",
+ "language": "Polish"
+}

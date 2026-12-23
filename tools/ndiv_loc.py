@@ -2,8 +2,9 @@
 """ndiv_loc.py — localisation pipeline for Never Die in Vain (NDIV).
 
 Run from a language workspace created with `init`. The workspace holds
-work/config.json, work/profile.json and work/units.json; the game's POT is
-never modified.
+work/config.json and work/profile.json. Translations live in out/<lang>.po;
+work/units.json is a scratch file `build` recreates, so run `export` before `build`.
+The game's POT is never modified.
 
 Subcommands: init, build, classify, chunks, import-map, repair-map, apply, export,
 validate, consistency, status, review, install, quote.
@@ -11,6 +12,7 @@ validate, consistency, status, review, install, quote.
 from __future__ import annotations
 
 import argparse
+import difflib
 import hashlib
 import json
 import re
@@ -24,6 +26,9 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 SKILL_DIR = SCRIPT_DIR.parent
 PROFILE_DIR = SCRIPT_DIR / "profiles"
 ASSET_DIR = SKILL_DIR / "assets"
+
+sys.path.insert(0, str(SCRIPT_DIR.parent))
+from runner.placeholders import PLACEHOLDER_RE, dropped_grammar_placeholders  # noqa: E402
 
 # ---------------------------------------------------------------------------
 # NDIV 0.7.6 knowledge shared by every language
@@ -228,12 +233,6 @@ KNOWN_SPEAKERS = {
     "mum": "Yuma's mother (female)", "dad": "Yuma's father (male)", "driver": "Corporal driving the truck (neutral)",
 }
 
-PLACEHOLDER_RE = re.compile(
-    r"%(?:\d+\$)?[-+#0]*\d*(?:\.\d+)?[sdifuxXc%]"
-    r"|\{[A-Za-z_][A-Za-z0-9_]*\}"
-    r"|\[[A-Za-z_][A-Za-z0-9_]*\]"
-    r"|</?[A-Za-z][^>]*>"
-)
 LEADING_FACE_RE = re.compile(r"^(\[[A-Za-z_]+\])\s*")
 JAPANESE_RE = re.compile(r"[\u3040-\u30ff\u4e00-\u9fff]")
 WORD_RE = re.compile(r"[^\W\d_]+", re.UNICODE)
@@ -468,33 +467,69 @@ def build_units_from_pot(pot_path: Path, cfg):
     return units
 
 
+def read_catalogue(path: Path) -> dict:
+    """{msgid: msgstr} for every translated entry of a rendered .po (empty when there is none yet)."""
+    if not path.exists():
+        return {}
+    return {e.msgid: e.msgstr for e in polib_mod().pofile(str(path)) if e.msgid and e.msgstr.strip()}
+
+
 def merge_old(units, old):
-    by_src = {u["msgid"]: u for u in old}
+    """Keep the old translation of every player msgid; returns (kept, now non-player)."""
     kept = dropped = 0
     for u in units:
-        prev = by_src.get(u["msgid"])
-        if not prev:
+        text = old.get(u["msgid"])
+        if text is None:
             continue
         if u["layer"] == "player":
-            if prev.get("layer") == "player":
-                u["msgstr"] = prev.get("msgstr", "")
-                u["status"] = prev.get("status", "new")
-                u["note"] = prev.get("note", "")
-                if u["msgstr"].strip():
-                    kept += 1
+            u["msgstr"], u["status"] = text, "translated"
+            kept += 1
         else:
             dropped += 1
     return kept, dropped
+
+
+REWORD_MIN_RATIO = 0.75
+
+
+def link_reworded(units, old):
+    """Attach the closest removed string (and its translation) to each pending player entry."""
+    current = {u["msgid"] for u in units}
+    removed = [(src, text) for src, text in old.items() if src not in current]
+    linked = 0
+    for u in units:
+        if u["layer"] != "player" or u["msgstr"].strip():
+            continue
+        best, match = REWORD_MIN_RATIO, None
+        sm = difflib.SequenceMatcher(None, "", u["msgid"], autojunk=False)
+        for src, text in removed:
+            sm.set_seq1(src)
+            if sm.real_quick_ratio() < best or sm.quick_ratio() < best:
+                continue
+            ratio = sm.ratio()
+            if ratio >= best:
+                best, match = ratio, (src, text)
+        if match:
+            u["reworded_from"] = {"msgid": match[0], "translation": match[1]}
+            linked += 1
+    return linked
 
 
 def cmd_build(args):
     sys.stdout.reconfigure(encoding="utf-8")
     ws = WS(find_root(args.root))
     fresh = build_units_from_pot(ws.pot_path(), ws.config)
-    old = ws.units if ws.units_path.exists() else []
+    old = read_catalogue(ws.out_po())
+    resumed = {}
+    if args.overlay:
+        resumed = {k: v for k, v in read_catalogue(Path(args.overlay)).items() if old.get(k) != v}
+        old.update(resumed)
     kept, dropped = merge_old(fresh, old)
+    reworded = link_reworded(fresh, old)
     ws.save_units(fresh)
+    taken = sum(1 for u in fresh if u["layer"] == "player" and u["msgid"] in resumed)
     print(f"units: {len(fresh)} (kept {kept} translations; {dropped} now non-player)")
+    print(f"resumed from overlay: {taken}; reworded: {reworded}")
     print("layers:", dict(Counter(u["layer"] for u in fresh)))
     print("categories:", dict(Counter(u["main"] for u in fresh).most_common()))
     player = [u for u in fresh if u["layer"] == "player"]
@@ -523,7 +558,7 @@ def cmd_classify(args):
 # chunks
 # ---------------------------------------------------------------------------
 
-def decorate(u, speaker_names):
+def decorate(u, speaker_names, reword_hints=False):
     code = u.get("speaker") or ""
     if code:
         name = speaker_names.get(code) or KNOWN_SPEAKERS.get(code, "")
@@ -531,10 +566,13 @@ def decorate(u, speaker_names):
             name = f"{speaker_names[code]} — {KNOWN_SPEAKERS[code]}"
     else:
         name = ""
-    return {
+    entry = {
         "i": u["i"], "msgid": u["msgid"], "main": u["main"], "speaker": code, "speaker_name": name,
         "cats": u["cats"], "flags": u["flags"], "refs": [r["file"] for r in u["refs"][:6]], "comment": u.get("comment", ""),
     }
+    if reword_hints and u.get("reworded_from"):
+        entry["reworded_from"] = u["reworded_from"]
+    return entry
 
 
 def cmd_chunks(args):
@@ -561,7 +599,7 @@ def cmd_chunks(args):
         assert not (idx & set(assigned)), f"overlap in {name}"
         for u in items:
             assigned[u["i"]] = name
-        entries = [decorate(u, speaker_names) for u in items]
+        entries = [decorate(u, speaker_names, args.reword_hints) for u in items]
         chunks.append({"chunk": name, "count": len(entries), "chars": sum(len(e["msgid"]) for e in entries),
                        "main": items[0]["main"], "note": note, "entries": entries})
 
@@ -612,18 +650,11 @@ def cmd_chunks(args):
         raise SystemExit(f"internal error: missing units {missing[:10]}")
     cdir = ws.work / "chunks"
     cdir.mkdir(parents=True, exist_ok=True)
-    old_manifest = cdir / "manifest.tsv"
-    if old_manifest.exists():
-        # keep previous manifests so status can show old completed chunks; new run gets a numbered manifest
-        n = 2
-        while (cdir / f"manifest_{n}.tsv").exists():
-            n += 1
-        shutil.copyfile(old_manifest, cdir / f"manifest_{n}.tsv")
     lines = ["chunk\tentries\tchars\tmain\tnote"]
     for c in chunks:
         write_json(cdir / f"{c['chunk']}.json", c)
         lines.append(f"{c['chunk']}\t{c['count']}\t{c['chars']}\t{c['main']}\t{c['note']}")
-    old_manifest.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (cdir / "manifest.tsv").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"remaining units: {len(remaining)}; chunks: {len(chunks)}")
     for c in chunks:
         print(f"{c['chunk']:8} {c['count']:4} entries {c['chars']:6} chars  {c['main']}")
@@ -633,7 +664,7 @@ def cmd_chunks(args):
 # import-map / apply / export
 # ---------------------------------------------------------------------------
 
-def check_entry_translation(prof, exceptions, u, tgt, target_script, acc_chars):
+def check_entry_translation(prof, u, tgt, target_script, acc_chars, allow_grammar_drops=False):
     """Per-entry checks shared by import-map and repair-map. Returns (errors, warnings)."""
     i, src = u["i"], u["msgid"]
     errors, warnings = [], []
@@ -648,7 +679,8 @@ def check_entry_translation(prof, exceptions, u, tgt, target_script, acc_chars):
         errors.append(f"[{i}] trailing whitespace differs: {ts!r} -> {tt!r} :: {src[:60]!r}")
     if src.count("\n") != tgt.count("\n"):
         errors.append(f"[{i}] newline count {src.count(chr(10))} -> {tgt.count(chr(10))} :: {src[:70]!r}")
-    if i not in exceptions and PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt):
+    if PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt) and not (
+            allow_grammar_drops and dropped_grammar_placeholders(src, tgt)):
         errors.append(f"[{i}] placeholders differ: {PLACEHOLDER_RE.findall(src)} -> {PLACEHOLDER_RE.findall(tgt)} :: {src[:70]!r}")
     m = LEADING_FACE_RE.match(src)
     if m and not tgt.startswith(m.group(1)):
@@ -705,11 +737,10 @@ def cmd_import_map(args):
     if extra:
         errors.append(f"extra {len(extra)} indices not in chunk: {extra[:25]}")
     prof = ws.profile
-    exceptions = set(ws.config.get("placeholder_exceptions", []))
     target_script = safe_re(prof["target_script_regex"]) if prof.get("target_script_regex") else None
     acc_chars = accent_set(prof)
     for i in sorted(set(by_i) & set(mp)):
-        errs, warns = check_entry_translation(prof, exceptions, by_i[i], mp[i], target_script, acc_chars)
+        errs, warns = check_entry_translation(prof, by_i[i], mp[i], target_script, acc_chars)
         errors.extend(errs)
         warnings.extend(warns)
     if errors:
@@ -747,7 +778,6 @@ def cmd_repair_map(args):
     units = ws.units
     by_i = {u["i"]: u for u in units}
     prof = ws.profile
-    exceptions = set(ws.config.get("placeholder_exceptions", []))
     target_script = safe_re(prof["target_script_regex"]) if prof.get("target_script_regex") else None
     acc_chars = accent_set(prof)
     errors, applied = [], []
@@ -759,7 +789,9 @@ def cmd_repair_map(args):
         if u.get("layer") != "player":
             errors.append(f"[{i}] refusing to translate non-player unit ({u.get('layer')}): {u['msgid'][:70]!r}")
             continue
-        errs, _warns = check_entry_translation(prof, exceptions, u, mp[i], target_script, acc_chars)
+        # A string that already ships without an English grammar placeholder may be corrected without it.
+        natural = bool(dropped_grammar_placeholders(u["msgid"], u.get("msgstr", "")))
+        errs, _warns = check_entry_translation(prof, u, mp[i], target_script, acc_chars, natural)
         if errs:
             errors.extend(errs)
             continue
@@ -855,9 +887,8 @@ def cmd_validate(args):
     ws = WS(find_root(args.root))
     polib = polib_mod()
     units = ws.units
-    prof, cfg = ws.profile, ws.config
+    prof = ws.profile
     by_src = {u["msgid"]: u for u in units}
-    exceptions = set(cfg.get("placeholder_exceptions", []))
     target_script = safe_re(prof["target_script_regex"]) if prof.get("target_script_regex") else None
     acc_chars = accent_set(prof)
     errors, warnings = [], []
@@ -873,8 +904,12 @@ def cmd_validate(args):
             continue
         if tgt == src:
             warnings.append(f"identical to English: {src[:70]!r}")
-        if i not in exceptions and PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt):
-            errors.append(f"[{i}] placeholder mismatch: {PLACEHOLDER_RE.findall(src)} vs {PLACEHOLDER_RE.findall(tgt)} :: {src[:60]!r}")
+        if PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt):
+            dropped = dropped_grammar_placeholders(src, tgt)
+            if dropped:
+                warnings.append(f"English grammar placeholder dropped {dropped}: {src[:60]!r}")
+            else:
+                errors.append(f"[{i}] placeholder mismatch: {PLACEHOLDER_RE.findall(src)} vs {PLACEHOLDER_RE.findall(tgt)} :: {src[:60]!r}")
         m = LEADING_FACE_RE.match(src)
         if m and not tgt.startswith(m.group(1)):
             errors.append(f"[{i}] leading face tag {m.group(1)} missing: {src[:60]!r}")
@@ -1105,7 +1140,7 @@ def main():
     p.set_defaults(func=cmd_init)
 
     for name, fn, help_text in [
-        ("build", cmd_build, "build/rebuild work/units.json from data/source.pot"),
+        ("build", cmd_build, "rebuild work/units.json from data/source.pot, keeping the translations in out/<lang>.po"),
         ("classify", cmd_classify, "reapply layer rules to existing units"),
         ("chunks", cmd_chunks, "chunk untranslated player entries for parallel translation"),
         ("apply", cmd_apply, "apply work/translations/*.json to units.json (optionally --batch files)"),
@@ -1116,6 +1151,11 @@ def main():
     ]:
         p = sub.add_parser(name, help=help_text)
         p.set_defaults(func=fn)
+        if name == "build":
+            p.add_argument("--overlay", help="PO whose translations win over out/<lang>.po (an unmerged language PR)")
+        if name == "chunks":
+            p.add_argument("--reword-hints", action="store_true",
+                           help="give the translator the old source and translation of reworded strings")
         if name == "apply":
             p.add_argument("--batch", nargs="*", help="specific batch files (default: all in work/translations)")
         if name == "validate":

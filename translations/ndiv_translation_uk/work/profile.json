@@ -1,0 +1,11 @@
+{
+ "name": "uk",
+ "question_mark": "?",
+ "forbid_ascii_question": false,
+ "accented_uppercase_chars": "",
+ "target_script_regex": "[\\u0400-\\u04FF]",
+ "target_script_name": "Cyrillic",
+ "transliteration_traps": [],
+ "notes": "Modern standard Ukrainian (2019 orthography) in Cyrillic, free of Russian words, letters and calques. UI addresses the player as ви; subordinates use 'пані капітан'/'пане полковнику', never 'товариш'. Quotation marks «...», em dash, apostrophe ’. ASCII '?' is correct. Names, BETA and TSF stay in Latin script, never transliterated or inflected. No gendered past tense, adjective or participle for the unnamed playtesting/multiplayer pilot. Prefer number-neutral constructions with %d. Flight = ланка, wing = крило, AI = ШІ. Use work/speaker_map.md for character gender. Keep placeholders, face tags, newlines and decorative Japanese unchanged.",
+ "language": "Ukrainian"
+}

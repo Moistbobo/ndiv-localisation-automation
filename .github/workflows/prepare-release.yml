@@ -1,0 +1,47 @@
+name: Prepare release
+
+# Run by hand (Actions -> Prepare release -> Run workflow). Builds the release files as a check, then opens or
+# updates the pull request into `release`. Merging that pull request publishes the release (release.yml).
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: prepare-release
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONUTF8: "1"
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_BRANCH: main
+      TARGET_BRANCH: release
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.SOURCE_BRANCH }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install runner
+        run: python -m pip install --quiet .
+
+      - name: Configure git author
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Open or update the release pull request
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m runner.release_pr --source "$SOURCE_BRANCH" --target "$TARGET_BRANCH" | tee -a "$GITHUB_STEP_SUMMARY"

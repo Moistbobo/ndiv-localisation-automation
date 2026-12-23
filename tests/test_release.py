@@ -43,10 +43,8 @@ def _make_workspace(
         "enabled": enabled,
     }
     (ws / "work" / "config.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=1), encoding="utf-8")
-    units = [{"i": 0, "msgid": "Hello", "msgstr": "Translated" if translated else "", "layer": "player"}]
-    (ws / "work" / "units.json").write_text(json.dumps(units, ensure_ascii=False, indent=1), encoding="utf-8")
     if out_exists:
-        (ws / "out" / f"{lang}.po").write_text(po_body, encoding="utf-8")
+        (ws / "out" / f"{lang}.po").write_text(po_body if translated else 'msgid "Hello"\nmsgstr ""\n', encoding="utf-8")
     return ws
 
 
@@ -62,9 +60,9 @@ def _base_repo(tmp_path: Path) -> Path:
 def test_prepare_release_combines_available_languages(tmp_path):
     repo = _base_repo(tmp_path)
     _make_workspace(repo, "zh_TW", version="3", language_name="Traditional Chinese", po_language="繁體中文",
-                    install_filename="繁體中文_{version}.po", po_body="zh_TW v3 catalogue\n")
+                    install_filename="繁體中文_{version}.po", po_body='msgid "Hello"\nmsgstr "你好"\n')
     _make_workspace(repo, "ja", version="2", language_name="Japanese", po_language="日本語",
-                    install_filename="日本語_{version}.po", po_body="ja v2 catalogue\n")
+                    install_filename="日本語_{version}.po", po_body='msgid "Hello"\nmsgstr "こんにちは"\n')
     # Not available: disabled, untranslated/new, or missing output catalogue.
     _make_workspace(repo, "fr", enabled=False, version="4", language_name="French", po_language="Français")
     _make_workspace(repo, "la", translated=False, language_name="Latin", po_language="Latina")

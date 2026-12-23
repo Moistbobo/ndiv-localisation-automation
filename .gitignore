@@ -6,3 +6,11 @@ __pycache__/
 .loc-auto/
 dist/
 build/
+
+# Rebuilt by every run. out/<lang>.po is the committed translation; pot/ holds the templates.
+translations/*/data/
+translations/*/work/units.json
+translations/*/work/chunks/
+translations/*/work/maps/
+translations/*/work/translations/
+translations/*/out/*_report.txt

@@ -1,10 +1,12 @@
 from __future__ import annotations
 
-import json
+import shutil
+import threading
 
 import polib
 
 from runner.placeholders import dropped_grammar_placeholders
+from runner.publish import Resume
 from runner.providers import FakeProvider, ProviderError
 from runner.report import render_report
 from runner.translate import (
@@ -16,7 +18,7 @@ from runner.translate import (
 )
 from runner.workspace import load_workspace
 
-from conftest import make_repo, pot_index
+from conftest import make_repo, pot_index, set_translations
 
 QUIET = lambda *a, **k: None  # noqa: E731
 
@@ -170,9 +172,7 @@ def test_incremental_update_with_new_pot_translates_only_new_and_changed(repo, p
     assert run2.validation.errors == 0
 
     ws = load_workspace(repo, "zh_CN")
-    archived = list((ws.root / "data" / "archive").glob("ndiv-*.pot"))
-    assert len(archived) == 1
-    assert archived[0].read_bytes() == pot_v1.read_bytes()
+    assert ws.pot_path.read_bytes() == pot_v2.read_bytes()
 
     units = _units_by_msgid(repo)
     # unchanged msgids keep their previous translation verbatim
@@ -232,15 +232,7 @@ def test_retryable_provider_error_is_retried(repo, pot_v1):
 # -- whole-catalogue validation repair pass ----------------------------------
 
 def _set_translations(repo, mapping, lang="zh_CN"):
-    ws = load_workspace(repo, lang)
-    units = ws.units
-    remaining = dict(mapping)
-    for u in units:
-        if u["msgid"] in remaining:
-            u["msgstr"] = remaining.pop(u["msgid"])
-            u["status"] = "translated"
-    assert not remaining, f"msgids not found: {sorted(remaining)}"
-    (ws.work / "units.json").write_text(json.dumps(units, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    set_translations(load_workspace(repo, lang), mapping)
 
 
 def _write_pot(path, msgids):
@@ -319,17 +311,16 @@ def test_validation_pass_repairs_kept_entry(repo, pot_v1):
     assert run.status == "updated"
     assert run.validation.errors == 0
     assert run.validation_repaired == 1
-    assert run.fallbacks == [] and run.auto_waived == []
+    assert run.fallbacks == []
     assert run.requests == 1
     assert any(idx in call for call in provider.calls)
     assert (run.previous_version, run.translation_version) == ("2", "3")
     assert run.dist_file and (repo / run.dist_file).is_file()
     units = _units_by_msgid(repo)
     assert "%s" in units["Destroy %s targets"]["msgstr"]
-    assert load_workspace(repo, "zh_CN").config["placeholder_exceptions"] == []
 
 
-def test_validation_pass_auto_waives_grammar_placeholders_and_falls_back_for_data(tmp_path, pot_v1):
+def test_validation_accepts_grammar_drops_and_falls_back_for_data(tmp_path, pot_v1):
     repo = make_repo(tmp_path)
     ws = load_workspace(repo, "zh_CN")
     msgids = [
@@ -341,7 +332,6 @@ def test_validation_pass_auto_waives_grammar_placeholders_and_falls_back_for_dat
     ]
     pot = tmp_path / "grammar.pot"
     _write_pot(pot, msgids)
-    (ws.root / "data" / "source.pot").write_bytes(pot.read_bytes())
 
     run1 = _full(repo, pot)
     assert run1.status == "updated" and run1.validation.errors == 0
@@ -360,31 +350,54 @@ def test_validation_pass_auto_waives_grammar_placeholders_and_falls_back_for_dat
     run2 = _full(repo, pot, provider)
     assert run2.status == "updated"
     assert run2.validation.errors == 0
-    assert run2.validation_repaired == 0
-    assert run2.requests == 2  # two validation-repair rounds, each one batch of 4 entries
-    waived = {w.i: w.dropped for w in run2.auto_waived}
-    assert waived == {
-        idx["PACK %d%s"]: ["%s"],
-        idx["Ask {them} out"]: ["{them}"],
-        idx[list(broken)[2]]: ["{their}", "{them}", "{s}"],
-    }
-    assert [f.i for f in run2.fallbacks] == [idx["Destroy %s targets"]]
+    # only the string that lost a data placeholder is sent back, once per repair round
+    destroy = idx["Destroy %s targets"]
+    assert provider.calls == [[destroy], [destroy]]
+    assert [f.i for f in run2.fallbacks] == [destroy]
     assert "placeholder mismatch" in run2.fallbacks[0].error
-    assert (run2.previous_version, run2.translation_version) == ("2", "3")
 
-    saved = load_workspace(repo, "zh_CN").config
-    assert saved["placeholder_exceptions"] == sorted(idx[k] for k in list(broken)[:3])
     units = _units_by_msgid(repo)
-    assert units["PACK %d%s"]["msgstr"] == "包 %d"                 # natural translation kept
-    assert units["Ask {them} out"]["msgstr"] == "申请交往"
+    for msgid in list(broken)[:3]:
+        assert units[msgid]["msgstr"] == broken[msgid]                    # natural translation kept
     assert units["Destroy %s targets"]["msgstr"] == "Destroy %s targets"  # English fallback
-    assert units["Start Mission"]["msgstr"].startswith("【译文】")
+    report = (ws.root / "out" / "validate_report.txt").read_text(encoding="utf-8")
+    assert report.count("English grammar placeholder dropped") == 3
+    assert "### Entries that fell back to English" in render_report(run2)
 
-    body = render_report(run2)
-    assert "### Auto-waived placeholders" in body
-    assert "dropped `%s`" in body and "dropped `{them}`" in body
-    assert "### Entries that fell back to English" in body
-    assert "| Auto-waived placeholders | 3 |" in body
+    # a new POT that shifts every index neither re-flags those strings nor exempts others
+    shifted = tmp_path / "shifted.pot"
+    _write_pot(shifted, ["New first string", *msgids])
+    again = MappingProvider(broken)
+    run3 = _full(repo, shifted, again)
+    assert run3.validation.errors == 0 and run3.fallbacks == []
+    assert again.calls == [[0]]
+
+
+def test_new_string_must_keep_grammar_placeholders(tmp_path):
+    repo = make_repo(tmp_path)
+    pot = tmp_path / "new.pot"
+    _write_pot(pot, ["PACK %d%s"])
+    provider = FakeProvider(faults={0: "drop_placeholder"})
+    run = _full(repo, pot, provider)
+    assert run.repaired == 1 and run.requests == 2
+    dropped = MappingProvider({"PACK %d%s": "包 %d"})
+    repo2 = make_repo(tmp_path / "other")
+    assert _full(repo2, pot, dropped).fallbacks[0].msgid == "PACK %d%s"
+
+
+def test_fix_request_may_keep_a_shipped_grammar_drop(tmp_path):
+    repo = make_repo(tmp_path)
+    pot = tmp_path / "fix.pot"
+    _write_pot(pot, ["PACK %d%s", "TANK%s"])
+    _full(repo, pot)
+    _set_translations(repo, {"PACK %d%s": "包 %d"})
+    _add_fix_request(repo, {"id": "ok", "msgid": "PACK %d%s", "translation": "套装 %d"})
+    _add_fix_request(repo, {"id": "data", "msgid": "PACK %d%s", "translation": "套装"})
+    _add_fix_request(repo, {"id": "strict", "msgid": "TANK%s", "translation": "坦克"})
+    run = _full(repo, pot)
+    assert [f.id for f in run.fixes_applied] == ["ok"]
+    assert [f.id for f in run.fixes_unresolved] == ["data", "strict"]
+    assert _units_by_msgid(repo)["PACK %d%s"]["msgstr"] == "套装 %d"
 
 
 def test_validation_repair_provider_error_fails_run(repo, pot_v1):
@@ -399,7 +412,7 @@ def test_validation_repair_provider_error_fails_run(repo, pot_v1):
     run = _full(repo, pot_v1, DownProvider())
     assert run.status == "failed"
     assert "provider error during validation repair" in (run.error or "")
-    assert run.fallbacks == [] and run.auto_waived == []  # no fallback or waiver applied on an outage
+    assert run.fallbacks == []  # no fallback applied on an outage
     assert run.validation.errors >= 1
     units = _units_by_msgid(repo)
     assert units["Destroy %s targets"]["msgstr"] == "【译文】Destroy targets"  # untouched, no silent English
@@ -565,3 +578,119 @@ def test_unknown_msgid_fix_request_is_unresolved(repo, pot_v1):
     assert "not found" in run.fixes_unresolved[0].error
     saved = load_workspace(repo, "zh_CN").load_fix_requests()[0]
     assert saved["status"] == "open" and "not found" in saved["error"]
+
+
+# -- committed state, resuming an open PR, reworded strings -------------------
+
+def _only_committed(repo, lang="zh_CN"):
+    """Leave what a fresh checkout has: no scratch files."""
+    root = load_workspace(repo, lang).root
+    for name in ("data", "work/chunks", "work/maps", "work/translations", "dist"):
+        shutil.rmtree(root / name, ignore_errors=True)
+    for path in [root / "work" / "units.json", *(root / "out").glob("*_report.txt")]:
+        path.unlink(missing_ok=True)
+
+
+def _resume_from(repo):
+    ws = load_workspace(repo, "zh_CN")
+    return Resume(ws.out_po.read_text(encoding="utf-8"), ws.load_fix_requests())
+
+
+def test_next_run_needs_only_the_committed_catalogue(repo, pot_v1, pot_v2):
+    _full(repo, pot_v1)
+    before = {k: u["msgstr"] for k, u in _units_by_msgid(repo).items()}
+    _only_committed(repo)
+    run = _full(repo, pot_v2, version="0.7.7")
+    assert (run.kept, run.pending_before) == (22, 3)
+    after = {k: u["msgstr"] for k, u in _units_by_msgid(repo).items()}
+    assert all(after[k] == v for k, v in before.items() if k in after)
+
+
+def test_resume_keeps_open_pr_work_and_makes_no_model_call(repo, pot_v1, pot_v2, tmp_path):
+    _full(repo, pot_v1)
+    pr = tmp_path / "pr"
+    shutil.copytree(repo, pr)
+    _full(pr, pot_v2, version="0.7.7")
+    _full(pr, pot_v2, options=RunOptions(fix_msgid="Start Mission", fix_translation="【内联】Start Mission"))
+    pr_text = {k: u["msgstr"] for k, u in _units_by_msgid(pr).items()}
+
+    provider = FakeProvider()
+    run = run_language(repo, "zh_CN", pot_v2, "0.7.7", provider,
+                       RunOptions(fix_msgid="Confirm", fix_translation="【修正】Confirm"),
+                       logger=QUIET, resume=_resume_from(pr))
+    assert provider.calls == []
+    assert run.status == "updated" and run.resumed == 4      # 3 new strings + the inline fix
+    text = {k: u["msgstr"] for k, u in _units_by_msgid(repo).items()}
+    assert text == {**pr_text, "Confirm": "【修正】Confirm"}
+
+
+def test_resume_does_not_rerun_a_fix_the_open_pr_already_applied(repo, pot_v1, tmp_path):
+    _full(repo, pot_v1)
+    _add_fix_request(repo, {"id": "a", "msgid": "Start Mission", "problem": "wrong tone"})
+    pr = tmp_path / "pr"
+    shutil.copytree(repo, pr)
+    _full(pr, pot_v1, MappingProvider({"Start Mission": "【修改】开始任务"}))
+    _add_fix_request(repo, {"id": "b", "msgid": "BETA incoming!", "translation": "【修正】BETA incoming!"})
+
+    provider = FakeProvider()
+    run = run_language(repo, "zh_CN", pot_v1, "0.7.6", provider, logger=QUIET, resume=_resume_from(pr))
+    assert provider.calls == [] and [f.id for f in run.fixes_applied] == ["b"]
+    assert _units_by_msgid(repo)["Start Mission"]["msgstr"] == "【修改】开始任务"
+    assert {r["status"] for r in load_workspace(repo, "zh_CN").load_fix_requests()} == {"applied"}
+
+
+def test_reworded_strings_are_reported_and_hinted_only_on_request(tmp_path):
+    old, new = "Where the mission's waves form up.", "Where the BETA waves form up."
+    pots = [tmp_path / "a.pot", tmp_path / "b.pot"]
+    _write_pot(pots[0], [old, "Start Mission"])
+    _write_pot(pots[1], [new, "Start Mission", "Completely different text"])
+
+    class Capture(FakeProvider):
+        def translate(self, request):
+            self.user = request.user
+            return super().translate(request)
+
+    prompts = {}
+    for hints in (False, True):
+        repo = make_repo(tmp_path / str(hints))
+        _full(repo, pots[0])
+        _add_fix_request(repo, {"id": "x", "msgid": old, "translation": "【手工】波次集结处"})
+        _full(repo, pots[0])
+        provider = Capture()
+        run = _full(repo, pots[1], provider, RunOptions(reword_hints=hints))
+        assert [(r.msgid, r.old_msgid, r.old_translation, r.hotfixed) for r in run.reworded] == [
+            (new, old, "【手工】波次集结处", True)]
+        assert "**hotfixed earlier**" in render_report(run)
+        assert _units_by_msgid(repo)[new]["msgstr"].startswith("【译文】")   # never copied automatically
+        prompts[hints] = provider.user
+    assert "【手工】波次集结处" in prompts[True] and "reworded_from" in prompts[True]
+    assert "reworded" not in prompts[False] and old not in prompts[False]
+
+
+def test_batches_of_one_chunk_run_in_parallel_within_the_limit(tmp_path):
+    repo = make_repo(tmp_path)
+    ws = load_workspace(repo, "zh_CN")
+    cfg = ws.config
+    cfg["chunk_targets"] = {}
+    ws.save_config(cfg)
+    pot = tmp_path / "many.pot"
+    _write_pot(pot, [f"String number {n}" for n in range(12)])
+
+    class Meter(FakeProvider):
+        def __init__(self):
+            super().__init__()
+            self.both, self.lock, self.active, self.peak = threading.Barrier(2, timeout=20), threading.Lock(), 0, 0
+
+        def translate(self, request):
+            with self.lock:
+                self.active += 1
+                self.peak = max(self.peak, self.active)
+            self.both.wait()     # deadlocks (and fails) unless two batches are in flight together
+            with self.lock:
+                self.active -= 1
+            return super().translate(request)
+
+    provider = Meter()
+    run = _full(repo, pot, provider, RunOptions(concurrency=2, max_batch_entries=2))
+    assert run.chunks_planned == 1 and run.requests == 6
+    assert run.status == "updated" and provider.peak == 2

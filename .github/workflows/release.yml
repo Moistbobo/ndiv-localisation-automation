@@ -30,6 +30,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install runner
+        run: python -m pip install --quiet .
+
       - name: Prepare release assets and notes
         id: prepare
         shell: bash
