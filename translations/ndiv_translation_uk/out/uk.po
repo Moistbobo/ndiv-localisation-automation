@@ -2800,7 +2800,7 @@ msgstr "РОЗГОРНУТО"
 #. interface
 #: scripts/bug_note.gd scripts/cockpit_dress.gd scripts/hud.gd scripts/hud_lore.gd scripts/mfd.gd scripts/quick_menu.gd
 msgid "SAFE"
-msgstr "ЗАПОБІЖНИК"
+msgstr "SAFE"
 
 #. interface
 #: scripts/bug_note.gd scripts/cockpit_dress.gd scripts/mfd.gd scripts/quick_menu.gd
@@ -15438,7 +15438,7 @@ msgstr "СИГНАЛ ДАТЧИКІВ ........ ВИКЛ."
 #. interface
 #: scripts/feed_splash.gd
 msgid "FCS ................ SAFE"
-msgstr "FCS ................ ЗАПОБІЖНИК"
+msgstr "FCS ................ SAFE"
 
 #. interface
 #: scripts/feed_splash.gd
@@ -19303,18 +19303,18 @@ msgstr "   [%s] ПРАВА   [%s+%s] ЛІВА   [%s+обидві] ОБИДВІ"
 #: scripts/hud.gd
 #, c-format
 msgid "WEAPONS: SAFE (%s)"
-msgstr "ОЗБРОЄННЯ: ЗАПОБІЖНИК (%s)"
+msgstr "ОЗБРОЄННЯ: SAFE (%s)"
 
 #. interface
 #: scripts/hud.gd
 #, c-format
 msgid "PINTLES: SAFE (%s)"
-msgstr "КРІПЛЕННЯ: ЗАПОБІЖНИК (%s)"
+msgstr "КРІПЛЕННЯ: SAFE (%s)"
 
 #. interface
 #: scripts/hud.gd
 msgid "PINTLES SAFE"
-msgstr "КРІПЛЕННЯ НА ЗАПОБІЖНИКУ"
+msgstr "КРІПЛЕННЯ: SAFE"
 
 #. interface
 #: scripts/hud.gd
@@ -23708,12 +23708,12 @@ msgstr "R: ПЕРЕЗАРЯДЖЕННЯ  (2000 набоїв, 1 запасний 
 #. interface
 #: scripts/lore_graphic.gd
 msgid "1: ARMS  SAFE / ARMED"
-msgstr "1: ОЗБРОЄННЯ  ЗАПОБІЖНИК / БОЙОВИЙ"
+msgstr "1: ОЗБРОЄННЯ  SAFE / ОЗБРОЄНО"
 
 #. interface
 #: scripts/lore_graphic.gd
 msgid "2: PINTLES  SAFE / ARMED"
-msgstr "2: КРІПЛЕННЯ  ЗАПОБІЖНИК / БОЙОВИЙ"
+msgstr "2: КРІПЛЕННЯ  SAFE / ОЗБРОЄНО"
 
 #. interface
 #: scripts/lore_graphic.gd
@@ -23853,7 +23853,7 @@ msgstr "V огляд  F3 переслідування"
 #. interface
 #: scripts/lore_graphic.gd
 msgid "T pintles  1 2 safe"
-msgstr "T кріплення  1 2 запобіжник"
+msgstr "T кріплення  1 2 SAFE"
 
 #. interface
 #: scripts/lore_graphic.gd
@@ -42284,7 +42284,7 @@ msgid ""
 "(the HUD says SAFE / ARMED)"
 msgstr ""
 "1: ЗНЯТИ РУЧНІ ГАРМАТИ (TYPE 87) ІЗ ЗАПОБІЖНИКА\n"
-"(у HUD: ЗАПОБІЖНИК / ОЗБРОЄНО)"
+"(у HUD: SAFE / ОЗБРОЄНО)"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.16.keys.armed
@@ -43270,7 +43270,7 @@ msgstr "Виконайте, що вона просить, і крок одраз
 #. mission
 #: data/missions/training.json:briefing.2.slide.points.2
 msgid "Your guns stay SAFE until the range"
-msgstr "Гармати стоять на ЗАПОБІЖНИКУ, доки не вийдете на полігон"
+msgstr "До полігону ваші гармати — у режимі SAFE"
 
 #. mission
 #: data/missions/training.json:briefing.2.slide.points.3
@@ -43295,7 +43295,7 @@ msgstr "Симуляція на висоті 80 м над землею"
 #. mission
 #: data/missions/training.json:params.3.1
 msgid "AC Type 87 in each hand, SAFE until the range"
-msgstr "AC Type 87 у кожній руці, ЗАПОБІЖНИК до виходу на полігон"
+msgstr "AC Type 87 у кожній руці, до полігону — у режимі SAFE"
 
 #. mission
 #: data/missions/training.json:params.4.0 data/missions/training_cqb.json:params.3.0 data/missions/training_survival.json:params.3.0
@@ -84041,7 +84041,7 @@ msgstr ""
 "\n"
 "Кажуть про три покоління. Перше задумувалося як крокуючий танк і будувалося, щоб витримувати удар. Друге відмовилося від броні заради швидкості й навмисно трохи незбалансоване, щоб швидко розвертатися, а комп’ютер тримає його рівно. Третє ще легше й має значно кращу електроніку. Першим із них, що будь-де надійшов на озброєння, був наш власний Type-94.\n"
 "\n"
-"Ви літаєте в укріпленому костюмі, який не дає вам знепритомніти на різких розворотах і виводить дисплей прямо перед очима. Ви також літаєте в крилі з чотирьох машин — головно щоб було кому зняти Tanks із вашого хвоста."
+"Ви літаєте в броньованому костюмі, який не дає вам знепритомніти на різких розворотах і виводить дисплей прямо перед очима. Ви також літаєте в крилі з чотирьох машин — головно щоб було кому зняти Tanks із вашого хвоста."
 
 #. archive
 #: data/terminal_lore.json:entries.9.caption

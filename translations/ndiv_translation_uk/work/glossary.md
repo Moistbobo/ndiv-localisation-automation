@@ -122,13 +122,15 @@ lowercase text with accents removed.
 | jump mode | Режим стрибка |  |
 | chaff / propellant / heat | Диполі / Паливо / Нагрів | chaff is not a flare (`теплова пастка`) |
 | safety / arms | Запобіжник / Озброєння | weapon safety |
+| SAFE (weapon state on a display) | SAFE | unchanged, `ОЗБРОЄННЯ: SAFE`; `ЗАПОБІЖНИК` names the switch and is long for the HUD. `ARMED` is `ОЗБРОЄНО`. Speech stays Ukrainian |
 | terrain assist / formation lock / aim assist | Допомога з рельєфом / Фіксація строю / Допомога в прицілюванні |  |
 | soft lock / dash | М’яке захоплення / Ривок |  |
 | assault cannon / 120 mm cannon | Штурмова гармата / 120-мм гармата |  |
 | shoulder pintles | Плечові кріплення | short HUD form `КРІПЛЕННЯ` |
 | supply pod / resupply | Капсула постачання / Поповнення запасів |  |
 | forward base / firebase / evacuation / convoy | Передова база / Вогнева база / Евакуація / Колона (land), Конвой (naval) |  |
-| hardsuit / cockpit / sensor | Броньований костюм / Кабіна / Датчик |  |
+| hardsuit / fortified suit | Броньований костюм | the same suit, always this name |
+| cockpit / sensor | Кабіна / Датчик |  |
 | Eight Minutes of Death / GIDS | Вісім хвилин смерті / GIDS | keep `GIDS` |
 | AI | ШІ | never `AI` |
 | NOE / HAF / RTB / FARP / CP / HUD / FPS | unchanged | keep the acronyms |

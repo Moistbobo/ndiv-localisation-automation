@@ -119,13 +119,15 @@ lowercase text with accents removed.
 | jump mode | Sprungmodus |  |
 | chaff / propellant / heat | Düppel / Treibstoff / Hitze | chaff is not a flare (`Leuchtkörper`) |
 | safety / arms | Sicherung / Bewaffnung | weapon safety |
+| SAFE (weapon state on a display) | GESICHERT | never `SICHER`, which means free from danger; `ARMED` is `SCHARF` |
 | terrain assist / formation lock / aim assist | Geländeassistent / Formationsbindung / Zielhilfe |  |
 | soft lock / dash | Weiche Zielerfassung / Sprint |  |
 | assault cannon / 120 mm cannon | Sturmkanone / 120-mm-Kanone |  |
 | shoulder pintles | Schulterlafetten | short HUD form `LAFETTEN` |
 | supply pod / resupply | Versorgungskapsel / Nachschub |  |
 | forward base / firebase / evacuation / convoy | Vorgeschobene Basis / Feuerbasis / Evakuierung / Konvoi | `Geleitzug` for ships |
-| hardsuit / cockpit / sensor | Panzeranzug / Cockpit / Sensor |  |
+| hardsuit / fortified suit | Panzeranzug | the same suit, always this name |
+| cockpit / sensor | Cockpit / Sensor |  |
 | Eight Minutes of Death / GIDS | Acht Minuten des Todes / GIDS | keep `GIDS` |
 | AI | KI | never `AI` |
 | NOE / HAF / RTB / FARP / CP / HUD / FPS | unchanged | keep the acronyms |
