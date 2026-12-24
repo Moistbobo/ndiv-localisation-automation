@@ -112,9 +112,24 @@
    "label": "Eight Minutes of Death",
    "source": "(?i)\\beight minutes of death\\b",
    "target": "os(?:iem|miu) minut\\w* smierci"
+  },
+  {
+   "label": "hardsuit→Kombinezon pancerny",
+   "source": "(?i)\\b(?:hard ?suits?|fortified suits?)\\b",
+   "target": "kombinezon\\w* pancern"
+  },
+  {
+   "label": "no -class on BETA names",
+   "source": "(?i)\\b(?:soldier|warrior|tank|grappler|destroyer|laser|fort)-class\\b",
+   "target": "\\A(?![\\s\\S]*-class\\b)"
   }
  ],
  "keep_latin": [
+  {
+   "label": "SAFE (weapon state)",
+   "source": "^SAFE$|\\. SAFE$|: SAFE\\b|PINTLES +SAFE|SAFE / ARMED|SAFE until",
+   "target": "\\bSAFE\\b"
+  },
   {
    "label": "BETA",
    "source": "\\bBETA\\b",
@@ -260,6 +275,6 @@
  "skip_name_ids": [],
  "ndiv_076_rules": true,
  "chunk_targets": {},
- "translation_version": "3",
+ "translation_version": "4",
  "enabled": true
 }

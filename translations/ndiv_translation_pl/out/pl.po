@@ -2800,7 +2800,7 @@ msgstr "ROZMIESZCZONY"
 #. interface
 #: scripts/bug_note.gd scripts/cockpit_dress.gd scripts/hud.gd scripts/hud_lore.gd scripts/mfd.gd scripts/quick_menu.gd
 msgid "SAFE"
-msgstr "BEZPIECZNIK"
+msgstr "SAFE"
 
 #. interface
 #: scripts/bug_note.gd scripts/cockpit_dress.gd scripts/mfd.gd scripts/quick_menu.gd
@@ -11407,7 +11407,7 @@ msgid ""
 "COPY AS TEXT puts the whole mission on the clipboard, to send to someone or give to an AI. PASTE TEXT opens one that was sent to you."
 msgstr ""
 "MISJA wybiera misję i miejsce, gdzie się ją lata. Puste mapy na końcu listy nie mają BETA ani celów: wszystko na nich należy do ciebie.\n"
-"ZASADY ustalają, na co misja pozwala (zmieniona zasada zmienia kolor na bursztynowy): GRADE, SCRIPTED BREACH, HOLD (czas albo NO END), EVACUATION (UNTIL ALL ARE OUT utrzymuje wstrzymanie, aż miasto będzie puste), WAVES (STANDARD albo ENDLESS), SIZE, SPREAD i GAPS fal, ich udział TANK-, GRAPPLER-, WARRIOR- i DESTROYER-CLASS (STANDARD zostawia własną mieszankę misji), LASER-CLASS, HEAVY LASER, FORT-CLASS, WEATHER, START, RESPAWNS, TAKEOVER, MODE, KILL GOAL i ROLL (FRESH dla nowego losowania w każdym kluczu, FIXED, by latać to samo).\n"
+"ZASADY ustalają, na co misja pozwala (zmieniona zasada zmienia kolor na bursztynowy): GRADE, SCRIPTED BREACH, HOLD (czas albo NO END), EVACUATION (UNTIL ALL ARE OUT utrzymuje wstrzymanie, aż miasto będzie puste), WAVES (STANDARD albo ENDLESS), SIZE, SPREAD i GAPS fal, ich udział TANK, GRAPPLER, WARRIOR i DESTROYER (STANDARD zostawia własną mieszankę misji), LASER, HEAVY LASER, FORT, WEATHER, START, RESPAWNS, TAKEOVER, MODE, KILL GOAL i ROLL (FRESH dla nowego losowania w każdym kluczu, FIXED, by latać to samo).\n"
 "START: STANDARD albo ORBITAL DROP: twój klucz zstępuje z orbity blisko frontu, w miejsce swojego placu, hangaru lub lotniskowca, albo w twoim START POINT, jeśli jakiś postawisz (JEDNOSTKI). ENTER pomija zrzut. Ze skrzydłem wszyscy zaczynają tam na ziemi. Tylko CO-OP.\n"
 "RESPAWNS (OFF, 3, 5, 10 lub UNLIMITED, dla każdego gracza): gdy twój TSF zostanie utracony, pilot rezerwowy bierze świeżą maszynę kilka sekund później, w najbliższym RESPAWN POINT albo COMMAND POST, jeśli je postawiłeś, a w przeciwnym razie na starcie klucza.\n"
 "TAKEOVER (CO-OP): gdy twój TSF zostanie utracony, przejmij maszynę jednego ze swoich TSF FLIGHT (JEDNOSTKI). TAB wybiera którą, przytrzymaj T, by ją przejąć. Każdą maszynę można przejąć raz. Przy włączonych RESPAWNS działa to, co nastąpi pierwsze.\n"
@@ -11434,14 +11434,14 @@ msgid ""
 "RESET MAP puts everything back. The wheel zooms, right-drag pans."
 msgstr ""
 "Kliknij jednostkę, aby ją wybrać, przeciągnij, aby ją przesunąć. Panel po prawej zmienia jej rozkazy, rozmiar i kierunek, i wymienia zdarzenia, które jej używają.\n"
-"Lista ADD po lewej stawia TANKS, IFVs, A-10s, ARTILLERY, DEFENCE, BETA HERD, BETA SPAWN, grupę LASER-CLASS, HEAVY LASER, FORT-CLASS, START POINT, COMMAND POST, RESPAWN POINT, POD DROP POINT (gdzie piloci SI podejmują wyrzuconego pilota) albo TSF FLIGHT tam, gdzie klikniesz. Prawy przycisk myszy anuluje.\n"
+"Lista ADD po lewej stawia TANKS, IFVs, A-10s, ARTILLERY, DEFENCE, BETA HERD, BETA SPAWN, grupę LASER, HEAVY LASER, FORT, START POINT, COMMAND POST, RESPAWN POINT, POD DROP POINT (gdzie piloci SI podejmują wyrzuconego pilota) albo TSF FLIGHT tam, gdzie klikniesz. Prawy przycisk myszy anuluje.\n"
 "START POINT to miejsce, gdzie zaczyna twój klucz, zamiast własnego startu misji. ARRIVE: ON THE GROUND albo BY ORBITAL DROP. Jeden na misję.\n"
 "COMMAND POST naprawia i uzupełnia uzbrojenie każdego TSF, który stoi bez ruchu w jego stanowisku. BETA atakują go i mogą zniszczyć. IF LOST: CARRY ON albo YOU LOSE.\n"
-"BETA HERD ma SIZE (300 do 2000), MIX, własny udział TANKS, GRAPPLERS, WARRIORS i DESTROYERS, jeśli go chcesz (NONE pomija klasę), LASER-CLASS przy nim oraz SPREAD od TIGHT do SCATTERED.\n"
+"BETA HERD ma SIZE (300 do 2000), MIX, własny udział TANKS, GRAPPLERS, WARRIORS i DESTROYERS, jeśli go chcesz (NONE pomija klasę), LASER przy nim oraz SPREAD od TIGHT do SCATTERED.\n"
 "Twoja BETA HERD przyjmuje ORDERS: ATTACK (śpi, dopóki pilot się nie zbliży, albo do swojego czasu), HOLD (obudzona, trzyma pozycję) albo ADVANCE po ROUTE. Kliknij ROUTE, potem klikaj mapę dla każdego punktu, do którego ma iść. Prawy przycisk myszy, gdy skończysz.\n"
 "GROWS co jakiś czas dodaje do niej więcej BETA, poza oczami pilotów, dopóki żywych jest mniej niż UP TO. REPEATS co kilka minut wysyła z jej punktu świeżą kopię.\n"
 "TSF FLIGHT to 2 do 4 przyjaznych TSF SI. ORDERS: HOLD swojego punktu, PATROL po ROUTE (lata w kółko i zatrzymuje się walczyć z tym, co spotka), ESCORT YOUR FLIGHT albo ATTACK A HERD twojej hordy. Najwyżej dwa klucze.\n"
-"Grupa LASER-CLASS strzela od startu albo śpi do WAKE A HERD z jakiegoś zdarzenia. FORT-CLASS śpi, dopóki pilot nie zbliży się na 1.2 km, albo poluje od startu. HEAVY LASER strzela do każdego TSF, którego widzi.\n"
+"Grupa LASER strzela od startu albo śpi do WAKE A HERD z jakiegoś zdarzenia. FORT śpi, dopóki pilot nie zbliży się na 1.2 km, albo poluje od startu. HEAVY LASER strzela do każdego TSF, którego widzi.\n"
 "ARRIVES (ATTACKS dla hordy) wstrzymuje twoją jednostkę do jakiegoś czasu w walce albo do zdarzenia, które ją wprowadzi.\n"
 "Hordy blisko siebie budzą się razem. Tylko 320 BETA myśli naraz (200 na THE SEAWALL), 100 z nich zarezerwowane dla BETA blisko pilotów, a reszta czeka w masie. Panel ostrzega, gdy twoje hordy mają to przekroczyć: rozstaw je albo ustaw ATTACKS dla niektórych.\n"
 "DUPLICATE (Ctrl+D) stawia obok drugą kopię z tymi samymi ustawieniami. Delete usuwa. Własne jednostki misji można przesuwać, ale tych, których potrzebuje jej historia, nie da się usunąć.\n"
@@ -15438,7 +15438,7 @@ msgstr "OBRAZ CZUJNIKA ... WYŁ."
 #. interface
 #: scripts/feed_splash.gd
 msgid "FCS ................ SAFE"
-msgstr "FCS ............... ZABEZP."
+msgstr "FCS ................ SAFE"
 
 #. interface
 #: scripts/feed_splash.gd
@@ -19303,18 +19303,18 @@ msgstr "   [%s] PRAWĄ   [%s+%s] LEWĄ   [%s+oba] OBA"
 #: scripts/hud.gd
 #, c-format
 msgid "WEAPONS: SAFE (%s)"
-msgstr "UZBROJENIE: BEZPIECZNIK (%s)"
+msgstr "UZBROJENIE: SAFE (%s)"
 
 #. interface
 #: scripts/hud.gd
 #, c-format
 msgid "PINTLES: SAFE (%s)"
-msgstr "ZACZEPY: BEZPIECZNIK (%s)"
+msgstr "ZACZEPY: SAFE (%s)"
 
 #. interface
 #: scripts/hud.gd
 msgid "PINTLES SAFE"
-msgstr "ZACZEPY: BEZPIECZNIK"
+msgstr "ZACZEPY: SAFE"
 
 #. interface
 #: scripts/hud.gd
@@ -23022,7 +23022,7 @@ msgstr "To... siwy włos? Już?"
 #. interface
 #: scripts/lobby_consts.gd
 msgid "Fortified suit: still fortifying."
-msgstr "Kombinezon wzmocniony: wciąż się wzmacnia."
+msgstr "Kombinezon pancerny: wciąż się wzmacnia."
 
 #. interface
 #: scripts/lobby_consts.gd
@@ -23708,12 +23708,12 @@ msgstr "R: PRZEŁADUJ  (2000 naboi, po 1 zapasowym magazynku na biodro)"
 #. interface
 #: scripts/lore_graphic.gd
 msgid "1: ARMS  SAFE / ARMED"
-msgstr "1: UZBROJENIE  ZABEZPIECZONE / ODZABEZPIECZONE"
+msgstr "1: UZBROJENIE  SAFE / UZBROJONY"
 
 #. interface
 #: scripts/lore_graphic.gd
 msgid "2: PINTLES  SAFE / ARMED"
-msgstr "2: ZACZEPY  ZABEZPIECZONE / ODZABEZPIECZONE"
+msgstr "2: ZACZEPY  SAFE / UZBROJONY"
 
 #. interface
 #: scripts/lore_graphic.gd
@@ -23853,7 +23853,7 @@ msgstr "V rozglądanie  F3 kamera pościgowa"
 #. interface
 #: scripts/lore_graphic.gd
 msgid "T pintles  1 2 safe"
-msgstr "T zaczepy  1 2 bezpiecznik"
+msgstr "T zaczepy  1 2 SAFE"
 
 #. interface
 #: scripts/lore_graphic.gd
@@ -42284,7 +42284,7 @@ msgid ""
 "(the HUD says SAFE / ARMED)"
 msgstr ""
 "1: UZBROIĆ DZIAŁKA RĘCZNE (TYPE 87)\n"
-"(HUD pokazuje BEZPIECZNY / UZBROJONY)"
+"(HUD pokazuje SAFE / UZBROJONY)"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.16.keys.armed
@@ -43270,7 +43270,7 @@ msgstr "Zrób, co mówi, a przejdzie od razu dalej"
 #. mission
 #: data/missions/training.json:briefing.2.slide.points.2
 msgid "Your guns stay SAFE until the range"
-msgstr "Twoje działka pozostają na BEZPIECZNIKU aż do strzelnicy"
+msgstr "Twoje działka pozostają w trybie SAFE aż do strzelnicy"
 
 #. mission
 #: data/missions/training.json:briefing.2.slide.points.3
@@ -43295,7 +43295,7 @@ msgstr "Symulacja na wysokości 80 m nad ziemią"
 #. mission
 #: data/missions/training.json:params.3.1
 msgid "AC Type 87 in each hand, SAFE until the range"
-msgstr "AC Type 87 w każdej dłoni, BEZPIECZNIK aż do strzelnicy"
+msgstr "AC Type 87 w każdej dłoni, w trybie SAFE aż do strzelnicy"
 
 #. mission
 #: data/missions/training.json:params.4.0 data/missions/training_cqb.json:params.3.0 data/missions/training_survival.json:params.3.0
@@ -83390,7 +83390,7 @@ msgstr ""
 #. archive
 #: data/lore.json:categories.0.pages.9.title
 msgid "THE FORTIFIED SUIT"
-msgstr "WZMOCNIONY KOMBINEZON"
+msgstr "KOMBINEZON PANCERNY"
 
 #. archive
 #: data/lore.json:categories.0.pages.9.body
@@ -83399,7 +83399,7 @@ msgid ""
 "\n"
 "It is also your last line of protection. If the machine is lost and you get out, the suit is all that is between you and the swarm. It is not enough. Stay in the machine."
 msgstr ""
-"Pilot TSF walczy we wzmocnionym kombinezonie: przylegającym do ciała kombinezonie lotniczym z płytami pancernymi, warstwą ciśnieniową przeciw miażdżącym przeciążeniom, systemem podtrzymywania życia i interfejsem projektorowym, który maluje pole bitwy prosto na twoich oczach.\n"
+"Pilot TSF walczy w kombinezonie pancernym: przylegającym do ciała kombinezonie lotniczym z płytami pancernymi, warstwą ciśnieniową przeciw miażdżącym przeciążeniom, systemem podtrzymywania życia i interfejsem projektorowym, który maluje pole bitwy prosto na twoich oczach.\n"
 "\n"
 "To także twoja ostatnia linia obrony. Jeśli maszyna przepadnie i wyjdziesz z niej, kombinezon jest wszystkim, co dzieli cię od roju. To za mało. Zostań w maszynie."
 

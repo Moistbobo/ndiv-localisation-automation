@@ -2800,7 +2800,7 @@ msgstr "EINGESETZT"
 #. interface
 #: scripts/bug_note.gd scripts/cockpit_dress.gd scripts/hud.gd scripts/hud_lore.gd scripts/mfd.gd scripts/quick_menu.gd
 msgid "SAFE"
-msgstr "SICHER"
+msgstr "GESICHERT"
 
 #. interface
 #: scripts/bug_note.gd scripts/cockpit_dress.gd scripts/mfd.gd scripts/quick_menu.gd
@@ -11407,7 +11407,7 @@ msgid ""
 "COPY AS TEXT puts the whole mission on the clipboard, to send to someone or give to an AI. PASTE TEXT opens one that was sent to you."
 msgstr ""
 "MISSION wählt die Mission und wo sie geflogen wird. Die leeren Karten am Ende der Liste haben keine BETA und keine Ziele: Alles auf ihnen gehört dir.\n"
-"REGELN legt fest, was die Mission erlaubt (eine von dir geänderte Regel wird bernsteinfarben): GRAD, SCRIPTED BREACH, HALT (eine Zeit oder KEIN ENDE), EVAKUIERUNG (BIS ALLE DRAUSSEN SIND hält den Halt, bis die Stadt leer ist), WELLEN (STANDARD oder ENDLOS), die GRÖSSE, den ABSTAND und die ABSTÄNDE der Wellen, ihren Anteil an TANK-, GRAPPLER-, WARRIOR- und DESTROYER-CLASS (STANDARD behält die Mischung der Mission), LASER-CLASS, HEAVY LASER, FORT-CLASS, WETTER, START, WIEDERBELEBUNGEN, ÜBERNAHME, MODUS, ABSCHUSSZIEL und AUSWÜRFELN (FRISCH für einen neuen Wurf pro Einsatz, FEST, um denselben zu fliegen).\n"
+"REGELN legt fest, was die Mission erlaubt (eine von dir geänderte Regel wird bernsteinfarben): GRAD, SCRIPTED BREACH, HALT (eine Zeit oder KEIN ENDE), EVAKUIERUNG (BIS ALLE DRAUSSEN SIND hält den Halt, bis die Stadt leer ist), WELLEN (STANDARD oder ENDLOS), die GRÖSSE, den ABSTAND und die ABSTÄNDE der Wellen, ihren Anteil an TANK, GRAPPLER, WARRIOR und DESTROYER (STANDARD behält die Mischung der Mission), LASER, HEAVY LASER, FORT, WETTER, START, WIEDERBELEBUNGEN, ÜBERNAHME, MODUS, ABSCHUSSZIEL und AUSWÜRFELN (FRISCH für einen neuen Wurf pro Einsatz, FEST, um denselben zu fliegen).\n"
 "START: STANDARD oder ORBITALER ABWURF: Dein Schwarm kommt aus dem Orbit nahe der Front herunter, anstelle seiner Landeplattform, seines Hangars oder Trägers, oder an deinem STARTPUNKT, falls du einen gesetzt hast (EINHEITEN). ENTER überspringt den Abwurf. Mit deinem Verband starten alle dort am Boden. Nur CO-OP.\n"
 "WIEDERBELEBUNGEN (AUS, 3, 5, 10 oder UNBEGRENZT, für jeden Spieler): Wenn dein TSF verloren geht, übernimmt ein Reservepilot wenige Sekunden später eine frische Maschine, am nächsten WIEDERBELEBUNGSPUNKT oder KOMMANDOPOSTEN, falls du welche gesetzt hast, sonst am Start des Schwarms.\n"
 "ÜBERNAHME (CO-OP): Wenn dein TSF verloren geht, übernimm eine Maschine aus einem deiner TSF-SCHWÄRME (EINHEITEN). TAB wählt aus, welche, halte T, um sie zu übernehmen. Jede Maschine kann einmal übernommen werden. Ist WIEDERBELEBUNGEN ebenfalls an, gilt, was zuerst kommt.\n"
@@ -11434,14 +11434,14 @@ msgid ""
 "RESET MAP puts everything back. The wheel zooms, right-drag pans."
 msgstr ""
 "Klicke eine Einheit an, um sie zu wählen, und ziehe sie, um sie zu versetzen. Das Feld rechts ändert ihre Befehle, Größe und Blickrichtung und listet die Ereignisse auf, die sie verwenden.\n"
-"Die HINZUFÜGEN-Liste links setzt TANKS, IFVs, A-10s, ARTILLERIE, eine VERTEIDIGUNG, eine BETA-HERDE, einen BETA-SPAWN, eine LASER-CLASS-Gruppe, einen HEAVY LASER, FORT-CLASS, einen STARTPUNKT, einen KOMMANDOPOSTEN, einen WIEDERBELEBUNGSPUNKT, einen KAPSEL-ABWURFPUNKT (wo KI-Piloten einen ausgestiegenen Piloten aufnehmen) oder einen TSF-SCHWARM dorthin, wo du klickst. Rechtsklick bricht ab.\n"
+"Die HINZUFÜGEN-Liste links setzt TANKS, IFVs, A-10s, ARTILLERIE, eine VERTEIDIGUNG, eine BETA-HERDE, einen BETA-SPAWN, eine LASER-Gruppe, einen HEAVY LASER, FORT, einen STARTPUNKT, einen KOMMANDOPOSTEN, einen WIEDERBELEBUNGSPUNKT, einen KAPSEL-ABWURFPUNKT (wo KI-Piloten einen ausgestiegenen Piloten aufnehmen) oder einen TSF-SCHWARM dorthin, wo du klickst. Rechtsklick bricht ab.\n"
 "Der STARTPUNKT ist, wo dein Schwarm startet, anstelle des eigenen Starts der Mission. ANKUNFT: AM BODEN oder PER ORBITALEM ABWURF. Einer pro Mission.\n"
 "Ein KOMMANDOPOSTEN repariert und bewaffnet jeden TSF neu, der in seiner Bucht stillsteht. BETA greifen ihn an und können ihn zerstören. BEI VERLUST: WEITERMACHEN oder DU VERLIERST.\n"
-"Eine BETA-HERDE hat eine GRÖSSE (300 bis 2000), eine MISCHUNG, ihren eigenen Anteil an TANKS, GRAPPLERS, WARRIORS und DESTROYERS, wenn du einen willst (KEINE lässt eine Klasse weg), LASER-CLASS dabei und eine STREUUNG von ENG bis WEIT VERSTREUT.\n"
+"Eine BETA-HERDE hat eine GRÖSSE (300 bis 2000), eine MISCHUNG, ihren eigenen Anteil an TANKS, GRAPPLERS, WARRIORS und DESTROYERS, wenn du einen willst (KEINE lässt eine Klasse weg), LASER dabei und eine STREUUNG von ENG bis WEIT VERSTREUT.\n"
 "Eine BETA-HERDE von dir nimmt BEFEHLE an: ANGREIFEN (schläft, bis ein Pilot nahe kommt, oder bis zu ihrer Zeit), HALTEN (wach, bleibt auf ihrem Platz) oder VORRÜCKEN entlang einer ROUTE. Klicke ROUTE, dann die Karte für jeden Punkt, zu dem sie läuft. Rechtsklick, wenn sie fertig ist.\n"
 "WÄCHST fügt ihr regelmäßig mehr BETA hinzu, außerhalb der Sicht der Piloten, solange weniger als BIS ZU am Leben sind. WIEDERHOLT schickt alle paar Minuten eine frische Kopie von ihrem Punkt aus.\n"
 "Ein TSF-SCHWARM besteht aus 2 bis 4 verbündeten KI-TSFs. BEFEHLE: seinen Punkt HALTEN, eine ROUTE PATROUILLIEREN (er fliegt sie immer wieder ab und hält an, um zu bekämpfen, was er trifft), DEINEN SCHWARM GELEITEN oder eine HERDE von dir ANGREIFEN. Höchstens zwei Schwärme.\n"
-"Eine LASER-CLASS-Gruppe feuert von Anfang an oder schläft bis zum HERDE AUFWECKEN eines Ereignisses. FORT-CLASS schläft, bis ein Pilot innerhalb von 1.2 km ist, oder jagt von Anfang an. Ein HEAVY LASER feuert auf jeden TSF, den er sieht.\n"
+"Eine LASER-Gruppe feuert von Anfang an oder schläft bis zum HERDE AUFWECKEN eines Ereignisses. FORT schläft, bis ein Pilot innerhalb von 1.2 km ist, oder jagt von Anfang an. Ein HEAVY LASER feuert auf jeden TSF, den er sieht.\n"
 "ANKUNFT (ANGRIFF bei einer Herde) hält deine Einheit zurück, bis zu einem Zeitpunkt im Kampf oder bis ein Ereignis sie bringt.\n"
 "Nahe beieinanderliegende Herden erwachen gemeinsam. Nur 320 BETA denken gleichzeitig (200 auf THE SEAWALL), 100 davon für BETA nahe der Piloten reserviert, der Rest wartet in der Masse. Das Feld warnt, wenn deine Herden das überschreiten würden: Verteile sie oder setze für einige ANGRIFF.\n"
 "DUPLIZIEREN (Strg+D) setzt eine zweite daneben, mit denselben Einstellungen. Löschen entfernt sie. Die eigenen der Mission lassen sich versetzen, aber die, die ihre Geschichte braucht, nicht entfernen.\n"
@@ -23022,7 +23022,7 @@ msgstr "Ist das ... ein graues Haar? Schon jetzt?"
 #. interface
 #: scripts/lobby_consts.gd
 msgid "Fortified suit: still fortifying."
-msgstr "Gepanzerter Anzug: verstärkt sich noch."
+msgstr "Panzeranzug: verstärkt sich noch."
 
 #. interface
 #: scripts/lobby_consts.gd
@@ -23708,17 +23708,17 @@ msgstr "R: NACHLADEN  (2000 Schuss, 1 Ersatzmagazin pro Hüfte)"
 #. interface
 #: scripts/lore_graphic.gd
 msgid "1: ARMS  SAFE / ARMED"
-msgstr "1: BEWAFFNUNG  SICHER / SCHARF"
+msgstr "1: BEWAFFNUNG  GESICHERT / SCHARF"
 
 #. interface
 #: scripts/lore_graphic.gd
 msgid "2: PINTLES  SAFE / ARMED"
-msgstr "2: LAFETTEN  SICHER / SCHARF"
+msgstr "2: LAFETTEN  GESICHERT / SCHARF"
 
 #. interface
 #: scripts/lore_graphic.gd
 msgid "arms safe + pintles out"
-msgstr "Bewaffnung sicher + Lafetten aus"
+msgstr "Bewaffnung gesichert + Lafetten aus"
 
 #. interface
 #: scripts/lore_graphic.gd
@@ -42284,7 +42284,7 @@ msgid ""
 "(the HUD says SAFE / ARMED)"
 msgstr ""
 "1: DIE HANDWAFFEN SCHARF MACHEN (TYPE 87)\n"
-"(das HUD zeigt SICHER / SCHARF)"
+"(das HUD zeigt GESICHERT / SCHARF)"
 
 #. mission
 #: data/missions/prologue_01.json:story.beats.16.keys.armed
@@ -43270,7 +43270,7 @@ msgstr "Tu, was sie verlangt, und es geht direkt weiter"
 #. mission
 #: data/missions/training.json:briefing.2.slide.points.2
 msgid "Your guns stay SAFE until the range"
-msgstr "Deine Kanonen bleiben auf SICHERUNG bis zur Schießbahn"
+msgstr "Deine Kanonen bleiben GESICHERT bis zur Schießbahn"
 
 #. mission
 #: data/missions/training.json:briefing.2.slide.points.3
@@ -43295,7 +43295,7 @@ msgstr "Simuliert in 80 m über dem Boden"
 #. mission
 #: data/missions/training.json:params.3.1
 msgid "AC Type 87 in each hand, SAFE until the range"
-msgstr "AC Type 87 in jeder Hand, SICHERUNG bis zur Schießbahn"
+msgstr "AC Type 87 in jeder Hand, GESICHERT bis zur Schießbahn"
 
 #. mission
 #: data/missions/training.json:params.4.0 data/missions/training_cqb.json:params.3.0 data/missions/training_survival.json:params.3.0
@@ -84041,7 +84041,7 @@ msgstr ""
 "\n"
 "Man spricht von drei Generationen. Die erste war als laufender Panzer gedacht und wurde gebaut, um Treffer einzustecken. Die zweite opferte Panzerung für Geschwindigkeit und ist absichtlich etwas aus dem Gleichgewicht, damit sie schnell dreht, wobei ein Computer sie aufrecht hält. Die dritte ist noch leichter und hat viel bessere Elektronik. Die erste, die irgendwo in Dienst ging, war unsere eigene Type-94.\n"
 "\n"
-"Du fliegst in einem verstärkten Anzug, der dich in harten Kurven bei Bewusstsein hält und dir die Anzeige vor die Augen bringt. Du fliegst außerdem in einem Verband aus vier Maschinen, vor allem, damit jemand die Tanks von deinem Rücken schießt."
+"Du fliegst in einem Panzeranzug, der dich in harten Kurven bei Bewusstsein hält und dir die Anzeige vor die Augen bringt. Du fliegst außerdem in einem Verband aus vier Maschinen, vor allem, damit jemand die Tanks von deinem Rücken schießt."
 
 #. archive
 #: data/terminal_lore.json:entries.9.caption
