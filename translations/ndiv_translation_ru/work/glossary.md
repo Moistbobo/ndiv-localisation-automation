@@ -135,14 +135,17 @@ exists.
 | jump mode | Режим прыжка | |
 | NOE / HAF / RTB / FARP | NOE / HAF / RTB / FARP | keep the acronyms |
 | chaff / propellant / heat | Диполи / Топливо / Нагрев | chaff = countermeasure, not flare |
-| safety / arms | Предохранитель / Оружие | safety = weapon safety |
+| safety / arms | Предохранитель / Оружие | safety = weapon safety, the device and the key |
+| SAFE (weapon state on a display) | SAFE | unchanged, `ОРУЖИЕ: SAFE`; the Russian word is too long for the HUD. Speech stays `на предохранителе`. `ARMED` is `ВЗВЕДЕНО` |
 | terrain assist / formation lock / aim assist | Помощь рельефу / Фиксация строя / Помощь прицеливанию | |
 | soft lock / dash | Мягкая фиксация / Рывок | |
 | assault cannon / 120 mm cannon | Штурмовая пушка / 120-мм пушка | |
 | shoulder pintles | Плечевые крепления | short HUD form may be `КРЕПЛЕНИЯ` |
 | supply pod / resupply | Капсула снабжения / Пополнение припасов | |
 | forward base / firebase / evacuation / convoy | Передовая база / Огневая база / Эвакуация / Колонна (land), Конвой (naval) | choose convoy wording by context |
-| hardsuit / cockpit / sensor | Жёсткий скафандр / Кабина / Датчик | |
+| hardsuit / fortified suit | Укреплённый костюм | the same suit; `костюм` for short, never `скафандр` |
+| cockpit / sensor | Кабина / Датчик | |
+| SIMPLE / ADVANCED (options, labels) | ПРОСТОЙ / ПРОДВИНУТЫЙ | never `РАСШИРЕННО`; `ADVANCED MANOEUVRES` is `ПРОДВИНУТЫЕ МАНЁВРЫ` |
 | TSF OS / PEEPMASTER / COFEFE / Croaka-Cola / BETA-BASH | unchanged | brands and titles |
 | Eight Minutes of Death / GIDS | Восемь минут смерти / GIDS | translate the term, keep `GIDS` |
 
