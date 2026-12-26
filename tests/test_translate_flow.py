@@ -694,3 +694,77 @@ def test_batches_of_one_chunk_run_in_parallel_within_the_limit(tmp_path):
     run = _full(repo, pot, provider, RunOptions(concurrency=2, max_batch_entries=2))
     assert run.chunks_planned == 1 and run.requests == 6
     assert run.status == "updated" and provider.peak == 2
+
+
+def test_duplicate_pot_msgid_is_merged_into_one_unit(tmp_path):
+    repo = make_repo(tmp_path)
+    po = polib.POFile(wrapwidth=0)
+    po.metadata = {
+        "Project-Id-Version": "Never Die in Vain (fixture)",
+        "MIME-Version": "1.0",
+        "Content-Type": "text/plain; charset=UTF-8",
+        "Content-Transfer-Encoding": "8bit",
+    }
+    po.append(polib.POEntry(msgid="Start Mission", msgstr="", comment="interface",
+                            occurrences=[("scripts/menu.gd", "")]))
+    po.append(polib.POEntry(msgid="FACE", msgstr="", comment="interface\nBrush face of the armour.",
+                            occurrences=[("scripts/paint_editor.gd", "")]))
+    po.append(polib.POEntry(msgid="FACE", msgstr="", comment="interface",
+                            occurrences=[("scripts/pilot_enlist.gd", ""), ("scripts/room3d.gd", "")]))
+    pot = tmp_path / "dup.pot"
+    po.save(str(pot))
+
+    run = _full(repo, pot)
+    assert run.status == "updated" and run.validation.errors == 0
+    units = _units_by_msgid(repo)
+    assert len(units) == 2
+    assert {r["file"] for r in units["FACE"]["refs"]} == {
+        "scripts/paint_editor.gd", "scripts/pilot_enlist.gd", "scripts/room3d.gd"}
+    assert "Brush face of the armour." in units["FACE"]["comment"]
+    export = polib.pofile(str(load_workspace(repo, "zh_CN").out_po))
+    faces = [e for e in export if e.msgid == "FACE"]
+    assert len(faces) == 2 and faces[0].msgstr == faces[1].msgstr == units["FACE"]["msgstr"]
+
+
+def test_plural_entries_round_trip_and_keep_translations(tmp_path):
+    repo = make_repo(tmp_path)
+    ws = load_workspace(repo, "zh_CN")
+    cfg = ws.config
+    cfg["plural_forms"] = {"nplurals": 2, "plural": "(n != 1)"}
+    ws.save_config(cfg)
+
+    po = polib.POFile(wrapwidth=0)
+    po.metadata = {
+        "Project-Id-Version": "Never Die in Vain (fixture)",
+        "MIME-Version": "1.0",
+        "Content-Type": "text/plain; charset=UTF-8",
+        "Content-Transfer-Encoding": "8bit",
+        "Plural-Forms": "nplurals=INTEGER; plural=EXPRESSION;",
+    }
+    po.append(polib.POEntry(msgid="Start Mission", msgstr="", comment="interface",
+                            occurrences=[("scripts/menu.gd", "")]))
+    po.append(polib.POEntry(msgid="%d message left", msgid_plural="%d messages left", msgstr="",
+                            msgstr_plural={"0": "", "1": ""}, comment="interface",
+                            occurrences=[("scripts/inbox.gd", "")]))
+    pot = tmp_path / "plural.pot"
+    po.save(str(pot))
+
+    run = _full(repo, pot)
+    assert run.status == "updated" and run.validation.errors == 0
+    units = _units_by_msgid(repo)
+    assert units["%d message left"]["msgid_plural"] == "%d messages left"
+    assert len(units["%d message left"]["msgstr_plural"]) == 2
+    assert all(x and "%d" in x for x in units["%d message left"]["msgstr_plural"])
+
+    export = polib.pofile(str(ws.out_po))
+    assert export.metadata["Plural-Forms"] == "nplurals=2; plural=(n != 1);"
+    entry = next(e for e in export if e.msgid == "%d message left")
+    assert entry.msgstr_plural == {0: units["%d message left"]["msgstr_plural"][0],
+                                   1: units["%d message left"]["msgstr_plural"][1]}
+    assert entry.msgstr_plural[0] != entry.msgstr_plural[1]
+
+    # A later run on the same POT keeps both plural forms (not retranslated).
+    provider = FakeProvider()
+    run2 = _full(repo, pot, provider)
+    assert run2.status == "up_to_date" and provider.calls == []
+    assert _units_by_msgid(repo)["%d message left"]["msgstr_plural"] == units["%d message left"]["msgstr_plural"]

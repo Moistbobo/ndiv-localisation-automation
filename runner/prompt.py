@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from .plurals import plural_forms
 from .workspace import Workspace
 
 REFERENCE_FILES = ("TRANSLATOR_BRIEF.md", "glossary.md", "speaker_map.md")
@@ -22,6 +23,7 @@ def build_static_prompt(ws: Workspace) -> str:
     profile = ws.profile
     name = cfg.get("language_name", cfg.get("lang", ws.lang))
     lang = cfg.get("lang", ws.lang)
+    nplurals, plural_expr = plural_forms(cfg)
 
     rules = [
         f"You are the translation engine for the {name} ({lang}) localisation of the game Never Die in Vain.",
@@ -31,6 +33,12 @@ def build_static_prompt(ws: Workspace) -> str:
         '- Reply with exactly one JSON object and nothing else: {"translations": {"<i>": "<translation>", ...}}.',
         '- Each "<i>" is the entry\'s "i" value written as a string. Include every entry of the batch exactly once; no other keys.',
         "- No markdown fences, no commentary, no explanations outside the JSON.",
+        "",
+        "## Plural entries",
+        f"- This language has {nplurals} plural form(s): Plural-Forms: nplurals={nplurals}; plural={plural_expr};",
+        '- A plural entry has "msgid_plural" and "plural_forms": N. Return its translation as a JSON array of exactly N '
+        'strings in gettext order msgstr[0] .. msgstr[N-1] (the singular form uses "msgid", plural forms use "msgid_plural").',
+        "- Every plural form must keep the source's placeholders, newlines, face tags and whitespace rules. Non-plural entries stay a single string.",
         "",
         "## Translation rules",
         "- Follow the glossary, speaker map, profile and term checks below; they are binding.",
@@ -88,7 +96,7 @@ def build_static_prompt(ws: Workspace) -> str:
 
 def entry_payload(entry: dict) -> dict:
     item = {"i": entry["i"], "msgid": entry["msgid"]}
-    for key in ("main", "speaker_name", "refs", "comment"):
+    for key in ("msgid_plural", "plural_forms", "main", "speaker_name", "refs", "comment"):
         value = entry.get(key)
         if value:
             item[key] = value
@@ -114,6 +122,11 @@ def build_user_prompt(entries: list[dict]) -> str:
         note += (
             'Entries with "reworded_from" replace an earlier English string that was already translated. Keep the '
             "wording of that translation and change only what the English changed.\n\n"
+        )
+    if any(e.get("msgid_plural") for e in entries):
+        note += (
+            'Entries with "msgid_plural" and "plural_forms": N must be returned as a JSON array of exactly N '
+            "translation strings in msgstr[0]..msgstr[N-1] order.\n\n"
         )
     return (
         f"Translate these {len(payload)} entries into the target language.\n\n"

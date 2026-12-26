@@ -11,6 +11,8 @@ from pathlib import Path
 
 import polib
 
+from .plurals import unit_done
+
 WORKSPACES_DIR = "translations"
 WORKSPACE_PREFIX = "ndiv_translation_"
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -75,7 +77,7 @@ def load_workspace(repo: Path, lang: str) -> "Workspace":
 
 
 def pending_units(units: list[dict]) -> list[dict]:
-    return [u for u in units if u.get("layer") == "player" and not u.get("msgstr", "").strip()]
+    return [u for u in units if u.get("layer") == "player" and not unit_done(u)]
 
 
 def layer_counts(units: list[dict]) -> dict[str, int]:
@@ -161,7 +163,14 @@ class Workspace:
         """True when the committed catalogue holds at least one translated entry."""
         if not self.out_po.is_file():
             return False
-        return any(e.msgid and e.msgstr.strip() for e in polib.pofile(str(self.out_po)))
+        for e in polib.pofile(str(self.out_po)):
+            if not e.msgid:
+                continue
+            if e.msgstr.strip():
+                return True
+            if e.msgid_plural and any(str(v).strip() for v in (e.msgstr_plural or {}).values()):
+                return True
+        return False
 
     def install_name(self, version: str) -> str:
         cfg = self.config

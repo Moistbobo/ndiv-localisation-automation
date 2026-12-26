@@ -29,6 +29,15 @@ ASSET_DIR = SKILL_DIR / "assets"
 
 sys.path.insert(0, str(SCRIPT_DIR.parent))
 from runner.placeholders import PLACEHOLDER_RE, dropped_grammar_placeholders  # noqa: E402
+from runner.plurals import (  # noqa: E402
+    english_forms,
+    is_plural_unit,
+    plural_forms,
+    plural_header,
+    source_forms,
+    unit_done,
+    unit_pairs,
+)
 
 # ---------------------------------------------------------------------------
 # NDIV 0.7.6 knowledge shared by every language
@@ -446,40 +455,110 @@ def layer_of(u, cfg):
     return "player"
 
 
+def merge_comments(a: str, b: str) -> str:
+    """Combine two POT entry comments: category tokens union, distinct body lines kept."""
+    if not a:
+        return b or ""
+    if not b or a == b:
+        return a
+    la, lb = a.splitlines(), b.splitlines()
+    cats = first_line_categories(a)
+    for c in first_line_categories(b):
+        if c not in cats:
+            cats.append(c)
+    body = la[1:] + [ln for ln in lb[1:] if ln not in la[1:]]
+    return "\n".join([", ".join(cats)] + body)
+
+
 def build_units_from_pot(pot_path: Path, cfg):
     polib = polib_mod()
     pot = polib.pofile(str(pot_path), wrapwidth=0)
+    nplurals = plural_forms(cfg)[0]
     units = []
+    by_msgid = {}
     for e in pot:
         if not e.msgid:
             continue
         cats = first_line_categories(e.comment)
+        refs = [{"file": f, "key": k} for f, k in e.occurrences]
+        if e.msgid in by_msgid:
+            # The kit can emit the same English msgid from two source files. gettext keys
+            # translations by msgid, so merge both occurrences into one unit.
+            u = by_msgid[e.msgid]
+            seen_refs = {(r["file"], r["key"]) for r in u["refs"]}
+            for r in refs:
+                if (r["file"], r["key"]) not in seen_refs:
+                    u["refs"].append(r)
+                    seen_refs.add((r["file"], r["key"]))
+            for c in cats:
+                if c not in u["cats"]:
+                    u["cats"].append(c)
+            u["main"] = main_category(u["cats"])
+            u["speaker"] = speaker_code(u["cats"])
+            u["flags"] = list(dict.fromkeys([*u["flags"], *e.flags]))
+            u["comment"] = merge_comments(u.get("comment", ""), e.comment)
+            if not u.get("msgid_plural") and e.msgid_plural:
+                u["msgid_plural"] = e.msgid_plural
+                u["plural_forms"] = nplurals
+            u["layer"] = layer_of(u, cfg)
+            if u["layer"] != "player":
+                u["status"] = "skip"
+                u["note"] = u["layer"]
+            continue
         u = {
-            "i": len(units), "msgid": e.msgid, "msgstr": "", "refs": [{"file": f, "key": k} for f, k in e.occurrences],
+            "i": len(units), "msgid": e.msgid, "msgstr": "", "refs": refs,
             "cats": cats, "main": main_category(cats), "speaker": speaker_code(cats), "flags": list(e.flags),
             "comment": e.comment, "status": "new", "note": "",
         }
+        if e.msgid_plural:
+            u["msgid_plural"] = e.msgid_plural
+            u["plural_forms"] = nplurals
+            u["msgstr_plural"] = []
         u["layer"] = layer_of(u, cfg)
         if u["layer"] != "player":
             u["status"] = "skip"
             u["note"] = u["layer"]
+        by_msgid[e.msgid] = u
         units.append(u)
     return units
 
 
 def read_catalogue(path: Path) -> dict:
-    """{msgid: msgstr} for every translated entry of a rendered .po (empty when there is none yet)."""
+    """{msgid: msgstr | [plural forms]} for every translated entry of a rendered .po."""
     if not path.exists():
         return {}
-    return {e.msgid: e.msgstr for e in polib_mod().pofile(str(path)) if e.msgid and e.msgstr.strip()}
+    out = {}
+    for e in polib_mod().pofile(str(path)):
+        if not e.msgid:
+            continue
+        if e.msgid_plural:
+            if e.msgstr_plural:
+                forms = [e.msgstr_plural[k] for k in sorted(e.msgstr_plural)]
+                if any(isinstance(x, str) and x.strip() for x in forms):
+                    out[e.msgid] = forms
+        elif e.msgstr.strip():
+            out[e.msgid] = e.msgstr
+    return out
 
 
-def merge_old(units, old):
+def merge_old(units, old, nplurals: int = 2):
     """Keep the old translation of every player msgid; returns (kept, now non-player)."""
     kept = dropped = 0
     for u in units:
         text = old.get(u["msgid"])
         if text is None:
+            continue
+        if is_plural_unit(u):
+            if not isinstance(text, list) or len(text) != nplurals or not all(
+                    isinstance(x, str) and x.strip() for x in text):
+                continue
+            if u["layer"] == "player":
+                u["msgstr_plural"], u["status"] = list(text), "translated"
+                kept += 1
+            else:
+                dropped += 1
+            continue
+        if not isinstance(text, str):
             continue
         if u["layer"] == "player":
             u["msgstr"], u["status"] = text, "translated"
@@ -495,10 +574,10 @@ REWORD_MIN_RATIO = 0.75
 def link_reworded(units, old):
     """Attach the closest removed string (and its translation) to each pending player entry."""
     current = {u["msgid"] for u in units}
-    removed = [(src, text) for src, text in old.items() if src not in current]
+    removed = [(src, text) for src, text in old.items() if src not in current and isinstance(text, str)]
     linked = 0
     for u in units:
-        if u["layer"] != "player" or u["msgstr"].strip():
+        if u["layer"] != "player" or unit_done(u):
             continue
         best, match = REWORD_MIN_RATIO, None
         sm = difflib.SequenceMatcher(None, "", u["msgid"], autojunk=False)
@@ -524,7 +603,7 @@ def cmd_build(args):
     if args.overlay:
         resumed = {k: v for k, v in read_catalogue(Path(args.overlay)).items() if old.get(k) != v}
         old.update(resumed)
-    kept, dropped = merge_old(fresh, old)
+    kept, dropped = merge_old(fresh, old, plural_forms(ws.config)[0])
     reworded = link_reworded(fresh, old)
     ws.save_units(fresh)
     taken = sum(1 for u in fresh if u["layer"] == "player" and u["msgid"] in resumed)
@@ -533,7 +612,7 @@ def cmd_build(args):
     print("layers:", dict(Counter(u["layer"] for u in fresh)))
     print("categories:", dict(Counter(u["main"] for u in fresh).most_common()))
     player = [u for u in fresh if u["layer"] == "player"]
-    print(f"player-facing: {len(player)} entries; untranslated: {sum(1 for u in player if not u['msgstr'].strip())}")
+    print(f"player-facing: {len(player)} entries; untranslated: {sum(1 for u in player if not unit_done(u))}")
 
 
 def cmd_classify(args):
@@ -546,6 +625,8 @@ def cmd_classify(args):
         if layer != u["layer"]:
             u["layer"] = layer
             u["msgstr"] = ""
+            if is_plural_unit(u):
+                u["msgstr_plural"] = []
             u["status"] = "skip" if layer != "player" else "new"
             u["note"] = "" if layer == "player" else layer
             changed += 1
@@ -570,6 +651,9 @@ def decorate(u, speaker_names, reword_hints=False):
         "i": u["i"], "msgid": u["msgid"], "main": u["main"], "speaker": code, "speaker_name": name,
         "cats": u["cats"], "flags": u["flags"], "refs": [r["file"] for r in u["refs"][:6]], "comment": u.get("comment", ""),
     }
+    if is_plural_unit(u):
+        entry["msgid_plural"] = u["msgid_plural"]
+        entry["plural_forms"] = int(u.get("plural_forms") or 2)
     if reword_hints and u.get("reworded_from"):
         entry["reworded_from"] = u["reworded_from"]
     return entry
@@ -579,7 +663,7 @@ def cmd_chunks(args):
     sys.stdout.reconfigure(encoding="utf-8")
     ws = WS(find_root(args.root))
     units = ws.units
-    remaining = [u for u in units if u["layer"] == "player" and not u["msgstr"].strip()]
+    remaining = [u for u in units if u["layer"] == "player" and not unit_done(u)]
     if not remaining:
         print("Nothing to chunk: every player-facing entry already has a translation.")
         return
@@ -600,7 +684,8 @@ def cmd_chunks(args):
         for u in items:
             assigned[u["i"]] = name
         entries = [decorate(u, speaker_names, args.reword_hints) for u in items]
-        chunks.append({"chunk": name, "count": len(entries), "chars": sum(len(e["msgid"]) for e in entries),
+        chunks.append({"chunk": name, "count": len(entries),
+                       "chars": sum(len(e["msgid"]) + len(e.get("msgid_plural", "")) for e in entries),
                        "main": items[0]["main"], "note": note, "entries": entries})
 
     def split_sorted(items, prefix, limits, note=""):
@@ -608,7 +693,7 @@ def cmd_chunks(args):
         items = sorted(items, key=lambda u: u["i"])
         buf, chars, n = [], 0, 1
         for u in items:
-            L = len(u["msgid"])
+            L = len(u["msgid"]) + len(u.get("msgid_plural", ""))
             if buf and (chars + L > max_chars or len(buf) >= max_entries):
                 add_chunk(f"{prefix}{n:02d}", buf, note)
                 buf, chars, n = [], 0, n + 1
@@ -664,42 +749,73 @@ def cmd_chunks(args):
 # import-map / apply / export
 # ---------------------------------------------------------------------------
 
-def check_entry_translation(prof, u, tgt, target_script, acc_chars, allow_grammar_drops=False):
-    """Per-entry checks shared by import-map and repair-map. Returns (errors, warnings)."""
-    i, src = u["i"], u["msgid"]
+def _check_form(prof, i, src, tgt, target_script, acc_chars, allow_grammar_drops, suffix=""):
+    loc = f"[{i}]{suffix}"
     errors, warnings = [], []
     if not isinstance(tgt, str) or not tgt.strip():
-        errors.append(f"[{i}] empty translation (keep the English source unchanged and flag it if an entry must stay English)")
+        errors.append(f"{loc} empty translation (keep the English source unchanged and flag it if an entry must stay English)")
         return errors, warnings
     ls, lt = src[: len(src) - len(src.lstrip())], tgt[: len(tgt) - len(tgt.lstrip())]
     ts, tt = src[len(src.rstrip()):], tgt[len(tgt.rstrip()):]
     if ls != lt:
-        errors.append(f"[{i}] leading whitespace differs: {ls!r} -> {lt!r} :: {src[:60]!r}")
+        errors.append(f"{loc} leading whitespace differs: {ls!r} -> {lt!r} :: {src[:60]!r}")
     if ts != tt:
-        errors.append(f"[{i}] trailing whitespace differs: {ts!r} -> {tt!r} :: {src[:60]!r}")
+        errors.append(f"{loc} trailing whitespace differs: {ts!r} -> {tt!r} :: {src[:60]!r}")
     if src.count("\n") != tgt.count("\n"):
-        errors.append(f"[{i}] newline count {src.count(chr(10))} -> {tgt.count(chr(10))} :: {src[:70]!r}")
+        errors.append(f"{loc} newline count {src.count(chr(10))} -> {tgt.count(chr(10))} :: {src[:70]!r}")
     if PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt) and not (
             allow_grammar_drops and dropped_grammar_placeholders(src, tgt)):
-        errors.append(f"[{i}] placeholders differ: {PLACEHOLDER_RE.findall(src)} -> {PLACEHOLDER_RE.findall(tgt)} :: {src[:70]!r}")
+        errors.append(f"{loc} placeholders differ: {PLACEHOLDER_RE.findall(src)} -> {PLACEHOLDER_RE.findall(tgt)} :: {src[:70]!r}")
     m = LEADING_FACE_RE.match(src)
     if m and not tgt.startswith(m.group(1)):
-        errors.append(f"[{i}] leading face tag {m.group(1)} missing")
+        errors.append(f"{loc} leading face tag {m.group(1)} missing")
     if prof.get("forbid_ascii_question") and tgt != src and "?" in PLACEHOLDER_RE.sub("", tgt):
-        errors.append(f"[{i}] ASCII '?' used outside a placeholder; questions in this language use {prof.get('question_mark', '?')!r} :: {tgt[:70]!r}")
+        errors.append(f"{loc} ASCII '?' used outside a placeholder; questions in this language use {prof.get('question_mark', '?')!r} :: {tgt[:70]!r}")
     if "\ufffd" in tgt:
-        errors.append(f"[{i}] replacement character U+FFFD in translation")
+        errors.append(f"{loc} replacement character U+FFFD in translation")
     letters = [c for c in src if c.isalpha()]
     if acc_chars and letters and not any(c.islower() for c in letters if c.isascii()):
         acc = [w for w in WORD_RE.findall(tgt) if w.isupper() and any(c in acc_chars for c in w)]
         if acc:
-            errors.append(f"[{i}] accented capitals in an ALL-CAPS string: {acc} :: {tgt[:70]!r}")
+            errors.append(f"{loc} accented capitals in an ALL-CAPS string: {acc} :: {tgt[:70]!r}")
     if tgt == src:
-        warnings.append(f"[{i}] identical to English (only OK for acronyms, names, keys or flagged non-player text): {src[:60]!r}")
+        warnings.append(f"{loc} identical to English (only OK for acronyms, names, keys or flagged non-player text): {src[:60]!r}")
     if target_script and not target_script.search(tgt) and tgt != src:
-        warnings.append(f"[{i}] no {prof.get('target_script_name', 'target-script')} characters: {tgt[:60]!r}")
-    if u["main"] == "interface" and "\n" not in src and len(src) >= 8 and len(tgt) > 1.6 * len(src) + 6:
-        warnings.append(f"[{i}] long UI translation ({len(src)}->{len(tgt)}): {tgt[:60]!r}")
+        warnings.append(f"{loc} no {prof.get('target_script_name', 'target-script')} characters: {tgt[:60]!r}")
+    return errors, warnings
+
+
+def _check_interface_length(main, src, tgt, loc, warnings):
+    if main == "interface" and "\n" not in src and len(src) >= 8 and len(tgt) > 1.6 * len(src) + 6:
+        warnings.append(f"{loc} long UI translation ({len(src)}->{len(tgt)}): {tgt[:60]!r}")
+
+
+def check_entry_translation(prof, u, tgt, target_script, acc_chars, allow_grammar_drops=False):
+    """Per-entry checks shared by import-map and repair-map. Returns (errors, warnings)."""
+    i = u["i"]
+    errors, warnings = [], []
+    if is_plural_unit(u):
+        n = int(u.get("plural_forms") or (len(tgt) if isinstance(tgt, list) else 0) or 2)
+        if not isinstance(tgt, list):
+            errors.append(f"[{i}] expected {n} plural forms as a JSON array of strings, got {type(tgt).__name__}")
+            return errors, warnings
+        if len(tgt) != n:
+            errors.append(f"[{i}] plural forms count {len(tgt)} != {n}")
+        srcs = source_forms(u, n)
+        for k in range(min(len(tgt), n)):
+            suffix = f" form[{k}]"
+            errs, warns = _check_form(prof, i, srcs[k], tgt[k], target_script, acc_chars,
+                                      allow_grammar_drops, suffix)
+            errors.extend(errs)
+            warnings.extend(warns)
+            if isinstance(tgt[k], str):
+                _check_interface_length(u.get("main"), srcs[k], tgt[k], f"[{i}]{suffix}", warnings)
+        return errors, warnings
+    if not isinstance(tgt, str):
+        errors.append(f"[{i}] expected one string translation, got {type(tgt).__name__}")
+        return errors, warnings
+    errors, warnings = _check_form(prof, i, u["msgid"], tgt, target_script, acc_chars, allow_grammar_drops)
+    _check_interface_length(u.get("main"), u["msgid"], tgt, f"[{i}]", warnings)
     return errors, warnings
 
 
@@ -708,7 +824,7 @@ def _load_map(path: Path):
         raise SystemExit(f"missing map file: {path}")
     raw = read_json(path)
     if not isinstance(raw, dict):
-        raise SystemExit('map must be a JSON object: {"<index>": "<translation>"}')
+        raise SystemExit('map must be a JSON object: {"<index>": "<translation or [plural forms]>"}')
     mp = {}
     for k, v in raw.items():
         try:
@@ -752,8 +868,15 @@ def cmd_import_map(args):
         raise SystemExit(1)
     out = ws.work / "translations" / f"tr_{name}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
-    write_json(out, {"batch": name, "entries": [{"i": i, "msgid": by_i[i]["msgid"], "translation": mp[i]} for i in sorted(by_i)]})
-    print(f"OK: {name}: {len(entries)} entries, {sum(len(mp[i]) for i in by_i)} chars -> {out.name}")
+    tr_entries = []
+    for i in sorted(by_i):
+        item = {"i": i, "msgid": by_i[i]["msgid"], "translation": mp[i]}
+        if by_i[i].get("msgid_plural"):
+            item["msgid_plural"] = by_i[i]["msgid_plural"]
+        tr_entries.append(item)
+    write_json(out, {"batch": name, "entries": tr_entries})
+    chars = sum(sum(len(x) for x in v) if isinstance(v, list) else len(v) for v in mp.values())
+    print(f"OK: {name}: {len(entries)} entries, {chars} chars -> {out.name}")
     if warnings:
         print(f"warnings: {len(warnings)}")
         for w in warnings[:12]:
@@ -790,12 +913,25 @@ def cmd_repair_map(args):
             errors.append(f"[{i}] refusing to translate non-player unit ({u.get('layer')}): {u['msgid'][:70]!r}")
             continue
         # A string that already ships without an English grammar placeholder may be corrected without it.
-        natural = bool(dropped_grammar_placeholders(u["msgid"], u.get("msgstr", "")))
+        if is_plural_unit(u):
+            n = int(u.get("plural_forms") or (len(mp[i]) if isinstance(mp[i], list) else 0) or 2)
+            existing = u.get("msgstr_plural") or []
+            srcs = source_forms(u, n)
+            natural = any(
+                isinstance(existing[k], str) and dropped_grammar_placeholders(srcs[k], existing[k])
+                for k in range(min(len(existing), len(srcs)))
+            )
+        else:
+            natural = bool(dropped_grammar_placeholders(u["msgid"], u.get("msgstr", "")))
         errs, _warns = check_entry_translation(prof, u, mp[i], target_script, acc_chars, natural)
         if errs:
             errors.extend(errs)
             continue
-        if u.get("msgstr") != mp[i]:
+        if is_plural_unit(u):
+            if u.get("msgstr_plural") != list(mp[i]):
+                u["msgstr_plural"] = list(mp[i])
+                u["status"] = "translated"
+        elif u.get("msgstr") != mp[i]:
             u["msgstr"] = mp[i]
             u["status"] = "translated"
         applied.append(i)
@@ -839,12 +975,20 @@ def cmd_apply(args):
                 raise SystemExit(f"{f.name}: msgid mismatch at {i}:\n  batch: {src[:80]!r}\n  unit:  {u['msgid'][:80]!r}")
             if u.get("layer") != "player":
                 raise SystemExit(f"{f.name}: refusing to translate non-player unit {i} ({u.get('layer')}): {src[:70]!r}")
-            if not str(tr).strip():
-                raise SystemExit(f"{f.name}: empty translation at {i}: {src[:70]!r}")
-            if u.get("msgstr") != tr:
-                u["msgstr"] = tr
-                u["status"] = "translated"
-                changed += 1
+            if is_plural_unit(u):
+                if not isinstance(tr, list) or not all(isinstance(x, str) and x.strip() for x in tr):
+                    raise SystemExit(f"{f.name}: expected non-empty plural form list at {i}: {src[:70]!r}")
+                if u.get("msgstr_plural") != tr:
+                    u["msgstr_plural"] = list(tr)
+                    u["status"] = "translated"
+                    changed += 1
+            else:
+                if not isinstance(tr, str) or not tr.strip():
+                    raise SystemExit(f"{f.name}: empty translation at {i}: {src[:70]!r}")
+                if u.get("msgstr") != tr:
+                    u["msgstr"] = tr
+                    u["status"] = "translated"
+                    changed += 1
             total += 1
         print(f"{f.name}: {len(entries)} entries, {changed} changed")
     ws.save_units(units)
@@ -855,6 +999,7 @@ def cmd_export(args):
     sys.stdout.reconfigure(encoding="utf-8")
     ws = WS(find_root(args.root))
     polib = polib_mod()
+    nplurals = plural_forms(ws.config)[0]
     units = {u["msgid"]: u for u in ws.units}
     pot = polib.pofile(str(ws.pot_path()), wrapwidth=0)
     for e in pot:
@@ -863,17 +1008,26 @@ def cmd_export(args):
         u = units.get(e.msgid)
         if u is None:
             raise SystemExit(f"unit missing from work file: {e.msgid[:80]!r}")
-        e.msgstr = u.get("msgstr", "") if u.get("layer") == "player" else ""
+        if e.msgid_plural or is_plural_unit(u):
+            n = int(u.get("plural_forms") or nplurals)
+            forms = list(u.get("msgstr_plural") or []) if u.get("layer") == "player" else []
+            forms = (forms + [""] * n)[:n]
+            e.msgstr = ""
+            e.msgstr_plural = {k: forms[k] for k in range(n)}
+        else:
+            e.msgstr = u.get("msgstr", "") if u.get("layer") == "player" else ""
     pot.metadata["Language"] = ws.po_language
+    pot.metadata["Plural-Forms"] = plural_header(ws.config)
     pot.metadata["X-Generator"] = "ndiv-localisation (ndiv_loc.py)"
-    wanted = ("Project-Id-Version", "Language", "MIME-Version", "Content-Type", "Content-Transfer-Encoding", "X-Generator")
+    wanted = ("Project-Id-Version", "Language", "MIME-Version", "Content-Type", "Content-Transfer-Encoding",
+              "Plural-Forms", "X-Generator")
     pot.metadata = {k: pot.metadata[k] for k in wanted if k in pot.metadata}
     out = ws.out_po()
     out.parent.mkdir(parents=True, exist_ok=True)
     pot.wrapwidth = 0
     pot.save(str(out))
     player = [u for u in units.values() if u.get("layer") == "player"]
-    done = sum(1 for u in player if u.get("msgstr", "").strip())
+    done = sum(1 for u in player if unit_done(u))
     print(f"wrote {out} ({out.stat().st_size} bytes); {done}/{len(player)} player entries translated; "
           f"{len(units) - len(player)} left English by design")
 
@@ -895,39 +1049,45 @@ def cmd_validate(args):
     if len(by_src) != len(units):
         errors.append("duplicate msgid in work/units.json")
     for u in units:
-        src, tgt, layer, i = u["msgid"], u.get("msgstr", ""), u.get("layer", "player"), u["i"]
+        src, layer, i = u["msgid"], u.get("layer", "player"), u["i"]
+        plural = is_plural_unit(u)
         if layer != "player":
-            if tgt.strip():
+            translated = (any(isinstance(x, str) and x.strip() for x in (u.get("msgstr_plural") or []))
+                          if plural else bool(u.get("msgstr", "").strip()))
+            if translated:
                 errors.append(f"[{i}] non-player entry has a translation ({layer}): {src[:70]!r}")
             continue
-        if not tgt.strip():
-            continue
-        if tgt == src:
-            warnings.append(f"identical to English: {src[:70]!r}")
-        if PLACEHOLDER_RE.findall(src) != PLACEHOLDER_RE.findall(tgt):
-            dropped = dropped_grammar_placeholders(src, tgt)
-            if dropped:
-                warnings.append(f"English grammar placeholder dropped {dropped}: {src[:60]!r}")
-            else:
-                errors.append(f"[{i}] placeholder mismatch: {PLACEHOLDER_RE.findall(src)} vs {PLACEHOLDER_RE.findall(tgt)} :: {src[:60]!r}")
-        m = LEADING_FACE_RE.match(src)
-        if m and not tgt.startswith(m.group(1)):
-            errors.append(f"[{i}] leading face tag {m.group(1)} missing: {src[:60]!r}")
-        if src.count("\n") != tgt.count("\n"):
-            errors.append(f"[{i}] newline count {src.count(chr(10))} -> {tgt.count(chr(10))}: {src[:60]!r}")
-        if prof.get("forbid_ascii_question") and tgt != src and "?" in PLACEHOLDER_RE.sub("", tgt):
-            errors.append(f"[{i}] ASCII '?' used outside a placeholder; this language uses {prof.get('question_mark', '?')!r}: {src[:60]!r}")
-        letters = [c for c in src if c.isalpha()]
-        if acc_chars and letters and not any(c.islower() for c in letters if c.isascii()):
-            acc = [w for w in WORD_RE.findall(tgt) if w.isupper() and any(c in acc_chars for c in w)]
-            if acc:
-                errors.append(f"[{i}] accented capitals in ALL-CAPS string {acc}: {tgt[:60]!r}")
-        if target_script and not target_script.search(tgt) and tgt != src:
-            warnings.append(f"no {prof.get('target_script_name', 'target-script')} characters: {src[:60]!r}")
-        if JAPANESE_RE.search(src) and not JAPANESE_RE.search(tgt):
-            warnings.append(f"Japanese script in source was dropped: {src[:50]!r}")
-        if u["main"] == "interface" and "\n" not in src and len(src) >= 8 and len(tgt) > 1.6 * len(src) + 6:
-            warnings.append(f"long UI text ({len(src)}->{len(tgt)}): {tgt[:70]!r}")
+        pairs = unit_pairs(u) if plural else [(u["msgid"], u.get("msgstr", ""), "")]
+        for src_i, tgt, suffix in pairs:
+            if not tgt.strip():
+                continue
+            loc = f"[{i}]{suffix}"
+            if tgt == src_i:
+                warnings.append(f"{loc} identical to English: {src_i[:70]!r}")
+            if PLACEHOLDER_RE.findall(src_i) != PLACEHOLDER_RE.findall(tgt):
+                dropped = dropped_grammar_placeholders(src_i, tgt)
+                if dropped:
+                    warnings.append(f"{loc} English grammar placeholder dropped {dropped}: {src_i[:60]!r}")
+                else:
+                    errors.append(f"{loc} placeholder mismatch: {PLACEHOLDER_RE.findall(src_i)} vs {PLACEHOLDER_RE.findall(tgt)} :: {src_i[:60]!r}")
+            m = LEADING_FACE_RE.match(src_i)
+            if m and not tgt.startswith(m.group(1)):
+                errors.append(f"{loc} leading face tag {m.group(1)} missing: {src_i[:60]!r}")
+            if src_i.count("\n") != tgt.count("\n"):
+                errors.append(f"{loc} newline count {src_i.count(chr(10))} -> {tgt.count(chr(10))}: {src_i[:60]!r}")
+            if prof.get("forbid_ascii_question") and tgt != src_i and "?" in PLACEHOLDER_RE.sub("", tgt):
+                errors.append(f"{loc} ASCII '?' used outside a placeholder; this language uses {prof.get('question_mark', '?')!r}: {src_i[:60]!r}")
+            letters = [c for c in src_i if c.isalpha()]
+            if acc_chars and letters and not any(c.islower() for c in letters if c.isascii()):
+                acc = [w for w in WORD_RE.findall(tgt) if w.isupper() and any(c in acc_chars for c in w)]
+                if acc:
+                    errors.append(f"{loc} accented capitals in ALL-CAPS string {acc}: {tgt[:60]!r}")
+            if target_script and not target_script.search(tgt) and tgt != src_i:
+                warnings.append(f"{loc} no {prof.get('target_script_name', 'target-script')} characters: {src_i[:60]!r}")
+            if JAPANESE_RE.search(src_i) and not JAPANESE_RE.search(tgt):
+                warnings.append(f"{loc} Japanese script in source was dropped: {src_i[:50]!r}")
+            if u["main"] == "interface" and "\n" not in src_i and len(src_i) >= 8 and len(tgt) > 1.6 * len(src_i) + 6:
+                warnings.append(f"{loc} long UI text ({len(src_i)}->{len(tgt)}): {tgt[:70]!r}")
     out = ws.out_po()
     if not out.exists():
         errors.append(f"output PO not found: {out} (run export)")
@@ -940,12 +1100,27 @@ def cmd_validate(args):
             errors.append("output PO is not declared UTF-8")
         if po.metadata.get("Language") != ws.po_language:
             errors.append(f"output PO header Language is not {ws.po_language!r}")
+        if po.metadata.get("Plural-Forms") != plural_header(ws.config):
+            errors.append(f"output PO header Plural-Forms is not {plural_header(ws.config)!r}")
         for e in po:
-            if e.msgid and e.msgstr != (by_src[e.msgid].get("msgstr", "") if by_src[e.msgid].get("layer") == "player" else ""):
-                errors.append(f"PO/work mismatch: {e.msgid[:60]!r}")
-                break
+            if not e.msgid:
+                continue
+            u = by_src[e.msgid]
+            if e.msgid_plural or is_plural_unit(u):
+                n = int(u.get("plural_forms") or plural_forms(ws.config)[0])
+                expected = list(u.get("msgstr_plural") or []) if u.get("layer") == "player" else []
+                expected = (expected + [""] * n)[:n]
+                actual = [e.msgstr_plural.get(k, "") for k in range(n)]
+                if actual != expected:
+                    errors.append(f"PO/work mismatch: {e.msgid[:60]!r}")
+                    break
+            else:
+                expected = u.get("msgstr", "") if u.get("layer") == "player" else ""
+                if e.msgstr != expected:
+                    errors.append(f"PO/work mismatch: {e.msgid[:60]!r}")
+                    break
     player = [u for u in units if u.get("layer") == "player"]
-    done = [u for u in player if u.get("msgstr", "").strip()]
+    done = [u for u in player if unit_done(u)]
     report = [f"player-facing: {len(done)} / {len(player)} translated; left English by design: {len(units) - len(player)}",
               f"errors: {len(errors)}   warnings: {len(warnings)}"]
     report += ["ERROR " + e for e in errors] + ["warn  " + w for w in warnings]
@@ -972,7 +1147,7 @@ def cmd_consistency(args):
     ws = WS(find_root(args.root))
     units = ws.units
     prof, cfg = ws.profile, ws.config
-    done = [u for u in units if u.get("layer") == "player" and u.get("msgstr", "").strip()]
+    done = [u for u in units if u.get("layer") == "player" and unit_done(u)]
     names = cfg.get("names", [])
     terms = [(t["label"], safe_re(t["source"]), safe_re(t["target"])) for t in cfg.get("terms", [])]
     keep = [(k["label"], safe_re(k["source"]), safe_re(k["target"])) for k in cfg.get("keep_latin", [])]
@@ -985,28 +1160,29 @@ def cmd_consistency(args):
         rows.append((kind, i, detail))
 
     for u in done:
-        src, tgt, i = u["msgid"], u["msgstr"], u["i"]
-        tn = norm_text(tgt)
-        for name in names:
-            # ASCII lookarounds instead of \b: a Latin name followed directly by a
-            # CJK character (e.g. "Ogataが") is still the name, but \b does not fire
-            # between two Unicode word characters.
-            rx = rf"(?<![A-Za-z]){re.escape(name)}(?![A-Za-z])"
-            if re.search(rx, src, re.I) and not re.search(rx, tgt, re.I):
-                add("name-dropped", i, f"{name}: EN={src[:70]!r} TGT={tgt[:70]!r}")
-        for tr in traps:
-            if tr.lower() in tgt.lower():
-                add("name-transliterated", i, f"{tr}: TGT={tgt[:90]!r}")
-        for label, pat, need in terms:
-            if pat.search(src) and not need.search(tn):
-                add("term", i, f"{label}: EN={src[:80]!r} TGT={tgt[:90]!r}")
-        for label, pat, need in keep:
-            if pat.search(src) and not need.search(tgt):
-                add("latin-term-dropped", i, f"{label}: EN={src[:80]!r} TGT={tgt[:90]!r}")
-        if prof.get("forbid_ascii_question") and tgt != src and "?" in PLACEHOLDER_RE.sub("", tgt):
-            add("ascii-question-mark", i, tgt[:80])
-        if tgt == src:
-            add("identical", i, src[:70])
+        i = u["i"]
+        for src, tgt, suffix in unit_pairs(u):
+            tn = norm_text(tgt)
+            for name in names:
+                # ASCII lookarounds instead of \b: a Latin name followed directly by a
+                # CJK character (e.g. "Ogataが") is still the name, but \b does not fire
+                # between two Unicode word characters.
+                rx = rf"(?<![A-Za-z]){re.escape(name)}(?![A-Za-z])"
+                if re.search(rx, src, re.I) and not re.search(rx, tgt, re.I):
+                    add("name-dropped", i, f"{name}: EN={src[:70]!r} TGT={tgt[:70]!r}{suffix}")
+            for tr in traps:
+                if tr.lower() in tgt.lower():
+                    add("name-transliterated", i, f"{tr}: TGT={tgt[:90]!r}{suffix}")
+            for label, pat, need in terms:
+                if pat.search(src) and not need.search(tn):
+                    add("term", i, f"{label}: EN={src[:80]!r} TGT={tgt[:90]!r}{suffix}")
+            for label, pat, need in keep:
+                if pat.search(src) and not need.search(tgt):
+                    add("latin-term-dropped", i, f"{label}: EN={src[:80]!r} TGT={tgt[:90]!r}{suffix}")
+            if prof.get("forbid_ascii_question") and tgt != src and "?" in PLACEHOLDER_RE.sub("", tgt):
+                add("ascii-question-mark", i, tgt[:80])
+            if tgt == src:
+                add("identical", i, src[:70])
     rows.sort(key=lambda r: (r[0], r[1]))
     out = ws.root / "out" / "consistency_report.txt"
     out.write_text("\n".join(f"{k}\t{i}\t{d}" for k, i, d in rows) + "\n", encoding="utf-8")
@@ -1026,7 +1202,7 @@ def cmd_status(args):
     ws = WS(find_root(args.root))
     units = ws.units
     player = [u for u in units if u.get("layer") == "player"]
-    done = [u for u in player if u.get("msgstr", "").strip()]
+    done = [u for u in player if unit_done(u)]
     print(f"{ws.lang} ({ws.config.get('language_name', '')}): {len(done)}/{len(player)} player entries translated; "
           f"{len(units) - len(player)} left English by design")
     manifest = ws.work / "chunks" / "manifest.tsv"
@@ -1069,10 +1245,12 @@ def cmd_review(args):
             if not u:
                 continue
             tr = e.get("el", e.get("translation", ""))
+            if isinstance(tr, list):
+                tr = " / ".join(str(x) for x in tr)
             srcfile = u["refs"][0]["file"].split(":")[0].split("/")[-1] if u.get("refs") else ""
             lines.append(f"### [{e['i']}] `{srcfile}`\n")
             lines.append("**EN:** " + e["msgid"].replace("\n", "\\n") + "\n")
-            lines.append("**TARGET:** " + tr.replace("\n", "\\n") + "\n")
+            lines.append("**TARGET:** " + str(tr).replace("\n", "\\n") + "\n")
             count += 1
     out = Path(args.out) if args.out else ws.root / "out" / "review.md"
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")

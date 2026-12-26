@@ -22,7 +22,7 @@ class TranslationRequest:
 
 @dataclass
 class TranslationResponse:
-    translations: dict[int, str] = field(default_factory=dict)
+    translations: dict[int, str | list[str]] = field(default_factory=dict)
     input_tokens: int = 0
     output_tokens: int = 0
     cached_tokens: int = 0       # part of input_tokens
@@ -40,11 +40,12 @@ class Provider(Protocol):
 _FENCE_RE = re.compile(r"^```(?:json)?\s*(.*?)\s*```$", re.DOTALL)
 
 
-def parse_translation_json(text: str, expected_ids: list[int]) -> dict[int, str]:
+def parse_translation_json(text: str, expected_ids: list[int]) -> dict[int, str | list[str]]:
     """Parse the model's JSON reply into {index: translation}.
 
-    Missing ids are not an error here: the chunk loop asks for them again. Bad JSON,
-    a missing "translations" object or non-string values are ProviderError.
+    A translation is a string for a normal entry or a list of strings for a plural
+    entry. Missing ids are not an error here: the chunk loop asks for them again.
+    Bad JSON, a missing "translations" object or other values are ProviderError.
     """
     if not isinstance(text, str) or not text.strip():
         raise ProviderError("empty model response")
@@ -72,7 +73,7 @@ def parse_translation_json(text: str, expected_ids: list[int]) -> dict[int, str]
     if not isinstance(table, dict):
         raise ProviderError(f"model reply has no 'translations' object: {body[:200]!r}")
     expected = set(expected_ids)
-    out: dict[int, str] = {}
+    out: dict[int, str | list[str]] = {}
     for key, value in table.items():
         try:
             idx = int(key)
@@ -80,7 +81,10 @@ def parse_translation_json(text: str, expected_ids: list[int]) -> dict[int, str]
             continue
         if idx not in expected:
             continue
-        if not isinstance(value, str):
-            raise ProviderError(f"translation for [{idx}] is not a string")
-        out[idx] = value
+        if isinstance(value, str):
+            out[idx] = value
+        elif isinstance(value, list) and value and all(isinstance(x, str) for x in value):
+            out[idx] = value
+        else:
+            raise ProviderError(f"translation for [{idx}] is not a string or a list of strings")
     return out

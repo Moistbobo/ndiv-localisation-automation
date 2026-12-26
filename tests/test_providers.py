@@ -191,3 +191,11 @@ def test_openai_accepts_full_chat_completions_url_and_reports_endpoint_on_error(
     assert not exc.value.retryable
     assert seen["url"] == "https://llm.example/v1/chat/completions"
     assert "POST https://llm.example/v1/chat/completions -> HTTP 404" in str(exc.value)
+
+
+def test_parse_translation_json_accepts_plural_form_list():
+    assert parse_translation_json('{"translations": {"1": ["one", "many"]}}', [1]) == {1: ["one", "many"]}
+    with pytest.raises(ProviderError):
+        parse_translation_json('{"translations": {"1": [1, 2]}}', [1])
+    with pytest.raises(ProviderError):
+        parse_translation_json('{"translations": {"1": []}}', [1])
