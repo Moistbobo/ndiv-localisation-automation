@@ -70,15 +70,26 @@ class FakeProvider:
         self.calls.append([e["i"] for e in request.entries])
         if self.garbage_on_first and self._calls == 1:
             raise ProviderError("model reply is not valid JSON (fake)", retryable=False)
-        out: dict[int, str] = {}
+        out: dict[int, str | list[str]] = {}
         for entry in request.entries:
             idx = entry["i"]
-            text = fake_translate(entry["msgid"], self.question_mark)
+            if entry.get("msgid_plural"):
+                n = int(entry.get("plural_forms") or 2)
+                sources = [entry["msgid"]] + [entry["msgid_plural"]] * max(0, n - 1)
+                value: str | list[str] = [fake_translate(s, self.question_mark) for s in sources[:n]]
+            else:
+                value = fake_translate(entry["msgid"], self.question_mark)
             fault = self.faults.get(idx)
             if fault and idx not in self._faulted:
                 self._faulted.add(idx)
-                text = _apply_fault(text, fault)
+                value = self._fault_value(value, fault)
             if idx in self.always_faults:
-                text = _apply_fault(text, self.always_faults[idx])
-            out[idx] = text
+                value = self._fault_value(value, self.always_faults[idx])
+            out[idx] = value
         return TranslationResponse(translations=out, input_tokens=100, output_tokens=50, model=self.model)
+
+    @staticmethod
+    def _fault_value(value: str | list[str], fault: str) -> str | list[str]:
+        if isinstance(value, list):
+            return [_apply_fault(x, fault) for x in value]
+        return _apply_fault(value, fault)

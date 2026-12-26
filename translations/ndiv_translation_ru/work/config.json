@@ -142,9 +142,24 @@
    "label": "jump unit→Прыжковый двигатель",
    "source": "(?i)\\bjump units?\\b",
    "target": "прыжков\\w+ двигател|пржк\\. двг|двигател"
+  },
+  {
+   "label": "hardsuit→Укреплённый костюм",
+   "source": "(?i)\\b(?:hard ?suits?|fortified suits?)\\b",
+   "target": "укрепл[её]нн\\w+ костюм"
+  },
+  {
+   "label": "ADVANCED→ПРОДВИНУТЫЙ",
+   "source": "\\bADVANCED\\b",
+   "target": "продвинут"
   }
  ],
  "keep_latin": [
+  {
+   "label": "SAFE (weapon state)",
+   "source": "^SAFE$|\\. SAFE$|: SAFE\\b|PINTLES +SAFE|SAFE / ARMED|SAFE until",
+   "target": "\\bSAFE\\b"
+  },
   {
    "label": "BETA",
    "source": "\\bBETA\\b",
@@ -230,6 +245,6 @@
  "skip_name_ids": [],
  "ndiv_076_rules": true,
  "chunk_targets": {},
- "translation_version": "5",
+ "translation_version": "7",
  "enabled": true
 }

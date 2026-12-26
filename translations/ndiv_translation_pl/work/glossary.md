@@ -121,13 +121,15 @@ lowercase text with accents removed.
 | jump mode | Tryb skoku |  |
 | chaff / propellant / heat | Dipole / Paliwo / Ciepło | chaff is not a flare (`flara`) |
 | safety / arms | Bezpiecznik / Uzbrojenie | weapon safety |
+| SAFE (weapon state on a display) | SAFE | unchanged, `UZBROJENIE: SAFE`; `BEZPIECZNIK` names the switch and is long for the HUD. `ARMED` is `UZBROJONY`. Speech stays Polish |
 | terrain assist / formation lock / aim assist | Asysta terenu / Blokada formacji / Wspomaganie celowania |  |
 | soft lock / dash | Miękkie namierzanie / Zryw |  |
 | assault cannon / 120 mm cannon | Działko szturmowe / Działo 120 mm |  |
 | shoulder pintles | Zaczepy naramienne | short HUD form `ZACZEPY` |
 | supply pod / resupply | Zasobnik z zaopatrzeniem / Uzupełnienie zapasów |  |
 | forward base / firebase / evacuation / convoy | Wysunięta baza / Baza ogniowa / Ewakuacja / Konwój |  |
-| hardsuit / cockpit / sensor | Kombinezon pancerny / Kokpit / Czujnik |  |
+| hardsuit / fortified suit | Kombinezon pancerny | the same suit, always this name |
+| cockpit / sensor | Kokpit / Czujnik |  |
 | Eight Minutes of Death / GIDS | Osiem minut śmierci / GIDS | keep `GIDS` |
 | AI | SI | never `AI` |
 | NOE / HAF / RTB / FARP / CP / HUD / FPS | unchanged | keep the acronyms |

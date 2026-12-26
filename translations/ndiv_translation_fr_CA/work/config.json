@@ -112,6 +112,16 @@
    "label": "Eight Minutes of Death",
    "source": "(?i)\\beight minutes of death\\b",
    "target": "huit minutes de la mort"
+  },
+  {
+   "label": "SAFE→SÉCURITÉ (weapon state)",
+   "source": "^SAFE$|\\. SAFE$|: SAFE\\b|PINTLES +SAFE|SAFE / ARMED|SAFE until",
+   "target": "securite"
+  },
+  {
+   "label": "no -class on BETA names",
+   "source": "(?i)\\b(?:soldier|warrior|tank|grappler|destroyer|laser|fort)-class\\b",
+   "target": "\\A(?![\\s\\S]*-class\\b)"
   }
  ],
  "keep_latin": [
@@ -260,6 +270,6 @@
  "skip_name_ids": [],
  "ndiv_076_rules": true,
  "chunk_targets": {},
- "translation_version": "3",
+ "translation_version": "5",
  "enabled": true
 }
