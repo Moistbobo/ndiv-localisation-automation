@@ -20,6 +20,7 @@ from .models import (
     Reworded,
     ValidationReport,
 )
+from .plurals import english_forms
 from .pot import bump_version, version_to_int
 from .prompt import build_static_prompt, build_user_prompt
 from .providers.base import Provider, ProviderError, TranslationRequest, TranslationResponse
@@ -72,6 +73,21 @@ def _request(provider: Provider, entries: list[dict], system: str, sleep=time.sl
             sleep(min(2 ** attempt, 8))
     assert last is not None
     raise last
+
+
+def _valid_value(value) -> bool:
+    """A model translation is a non-empty string or a non-empty list of strings (plural forms)."""
+    if isinstance(value, str):
+        return bool(value.strip())
+    if isinstance(value, list):
+        return bool(value) and all(isinstance(x, str) and x.strip() for x in value)
+    return False
+
+
+def _display(value) -> str:
+    if isinstance(value, list):
+        return " / ".join(str(x) for x in value)
+    return str(value or "")
 
 
 def _count(target: ChunkOutcome | LanguageRun, response: TranslationResponse) -> None:
@@ -252,25 +268,26 @@ def _repair_validation_errors(
         entries = []
         for idx in targets:
             u = by_i[idx]
+            previous = u.get("msgstr_plural") if u.get("msgid_plural") else u.get("msgstr", "")
             entry = {
                 "i": idx,
                 "msgid": u["msgid"],
-                "previous_translation": u.get("msgstr", ""),
+                "previous_translation": previous,
                 "problem": "; ".join(entry_errors[idx]),
             }
-            for key in ("main", "comment"):
+            for key in ("msgid_plural", "plural_forms", "main", "comment"):
                 if u.get(key):
                     entry[key] = u[key]
             entries.append(entry)
 
-        results: dict[int, str] = {}
+        results: dict[int, str | list[str]] = {}
         try:
             for batch in make_batches(entries, opts.max_batch_entries, opts.max_batch_chars):
                 response = _request(provider, batch, system, sleep=sleep)
                 _count(run, response)
                 for entry in batch:
                     text = response.translations.get(entry["i"])
-                    if isinstance(text, str) and text.strip():
+                    if _valid_value(text):
                         results[entry["i"]] = text
         except ProviderError as exc:
             run.error = f"provider error during validation repair: {exc}"
@@ -317,7 +334,7 @@ def _repair_validation_errors(
     fallback_applied: set[int] = set()
     if fallback_errors:
         map_path = ws.work / "maps" / "validation_repair.json"
-        write_json(map_path, {str(i): by_i[i]["msgid"] for i in sorted(fallback_errors)})
+        write_json(map_path, {str(i): english_forms(by_i[i]) for i in sorted(fallback_errors)})
         res = ws.cli("repair-map", str(map_path), check=False)
         rejected = set(parse_import_errors(res.stdout))
         if res.returncode == 0 or rejected:
@@ -409,12 +426,13 @@ def _apply_fix_requests(
             continue
 
         u = matches[0]
-        idx, old = u["i"], u.get("msgstr", "")
+        old_value = u.get("msgstr_plural") if u.get("msgid_plural") else u.get("msgstr", "")
+        idx, old = u["i"], _display(old_value)
         explicit = req.get("translation")
-        text: str | None = None
+        text: str | list[str] | None = None
         error: str | None = None
         source = "explicit"
-        if isinstance(explicit, str) and explicit.strip():
+        if _valid_value(explicit):
             applied, errors = _apply_repair_map(ws, {idx: explicit})
             if idx in applied:
                 text = explicit
@@ -425,13 +443,13 @@ def _apply_fix_requests(
             problem = str(req.get("problem") or "").strip() or (
                 "flagged as incorrect by a reviewer; provide a corrected translation"
             )
-            previous = old
+            previous = old_value
             last_error: str | None = None
             for _attempt in range(max(1, opts.validation_repair_rounds)):
                 entry = {"i": idx, "msgid": msgid, "problem": problem}
                 if previous:
                     entry["previous_translation"] = previous
-                for key in ("main", "comment"):
+                for key in ("msgid_plural", "plural_forms", "main", "comment"):
                     if u.get(key):
                         entry[key] = u[key]
                 try:
@@ -442,7 +460,7 @@ def _apply_fix_requests(
                     break
                 _count(run, response)
                 candidate = response.translations.get(idx)
-                if not isinstance(candidate, str) or not candidate.strip():
+                if not _valid_value(candidate):
                     last_error = "model returned no translation"
                     break
                 applied, errors = _apply_repair_map(ws, {idx: candidate})
@@ -457,7 +475,7 @@ def _apply_fix_requests(
 
         if text is not None:
             run.fixes_applied.append(FixApplied(
-                id=req_id, msgid=msgid, i=idx, old=old, new=text, source=source, origin=origin,
+                id=req_id, msgid=msgid, i=idx, old=old, new=_display(text), source=source, origin=origin,
             ))
             logger(f"[{ws.lang}] fix {req_id}: {source} translation applied to [{idx}] {msgid[:60]!r}")
             if origin == "file" and ridx is not None:
@@ -516,8 +534,8 @@ def _translate_chunk(
     entries = chunk["entries"]
     by_i = {e["i"]: e for e in entries}
     outcome = ChunkOutcome(name=name, entries=len(entries))
-    results: dict[int, str] = {}
-    previous: dict[int, str] = {}
+    results: dict[int, str | list[str]] = {}
+    previous: dict[int, str | list[str]] = {}
     pending_repairs: dict[int, str] = {}
     failed_once: set[int] = set()
     map_path = ws.work / "maps" / f"{name}.json"
@@ -538,7 +556,7 @@ def _translate_chunk(
             for entry in batch:
                 idx = entry["i"]
                 text = response.translations.get(idx)
-                if isinstance(text, str) and text != "":
+                if _valid_value(text):
                     results[idx] = text
                 else:
                     pending_repairs.setdefault(idx, "not returned by the model")
@@ -604,7 +622,7 @@ def _translate_chunk(
             if not targets:
                 break
             for idx, msg in targets.items():
-                results[idx] = by_i[idx]["msgid"]
+                results[idx] = english_forms(by_i[idx], int(by_i[idx].get("plural_forms") or 0) or None)
                 outcome.fallbacks.append(Fallback(i=idx, msgid=by_i[idx]["msgid"], error=msg))
             pending_repairs.clear()
             result = try_import()

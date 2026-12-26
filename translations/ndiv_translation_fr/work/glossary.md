@@ -119,6 +119,7 @@ lowercase text with accents removed.
 | jump mode | Mode saut |  |
 | chaff / propellant / heat | Paillettes / Propergol / Chaleur | chaff is not a flare (`leurre thermique`) |
 | safety / arms | Sécurité / Armement | weapon safety |
+| SAFE / ARMED (weapon state on a display) | SÉCURITÉ / ARMÉ | also when another text quotes the HUD |
 | terrain assist / formation lock / aim assist | Assistance terrain / Verrouillage de formation / Aide à la visée |  |
 | soft lock / dash | Verrouillage souple / Ruée |  |
 | assault cannon / 120 mm cannon | Canon d’assaut / Canon de 120 mm |  |
