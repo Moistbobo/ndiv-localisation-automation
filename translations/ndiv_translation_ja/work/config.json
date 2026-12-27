@@ -6,42 +6,7 @@
  "output": "out/ja.po",
  "install_dir": "E:\\Other\\never_die_in_vain\\0.7.6\\user-dropbox",
  "install_filename": "日本語_{version}.po",
- "names": [
-  "Yuma",
-  "Kirishima",
-  "Kagari",
-  "Tsukikage",
-  "Hayabusa",
-  "Kurenai",
-  "Shirasagi",
-  "Kogarashi",
-  "Ibuki",
-  "Shigure",
-  "Yashiro",
-  "Tachibana",
-  "Morishita",
-  "Ogata",
-  "Kurosawa",
-  "Iwasaki",
-  "Fujimura",
-  "Asakura",
-  "Kuze",
-  "Oba",
-  "Arima",
-  "Kitayama",
-  "Kashgar",
-  "Kamiyama",
-  "Minamida",
-  "Ayane",
-  "Kaede",
-  "Shun",
-  "Rin",
-  "Haruto",
-  "Daichi",
-  "Hinata",
-  "Seiichiro",
-  "Hagane"
- ],
+ "names": [],
  "terms": [
   {
    "label": "sortie→出撃",
@@ -49,29 +14,9 @@
    "target": "出撃|sortie"
   },
   {
-   "label": "Laser-class→光線級",
-   "source": "\\bLaser-class\\b",
-   "target": "光線級|レーザー|レーザ|laser"
-  },
-  {
-   "label": "Heavy Laser-class→重光線級",
-   "source": "\\bHeavy Laser-class\\b",
-   "target": "重光線級|heavy laser"
-  },
-  {
-   "label": "Destroyer-class→要撃級",
-   "source": "\\bDestroyer-class\\b",
-   "target": "要撃級|駆逐級|destroyer"
-  },
-  {
    "label": "Tank-class→戦車級",
    "source": "\\bTank-class\\b",
    "target": "戦車級|タンク級|tank"
-  },
-  {
-   "label": "Grappler-class→突撃級",
-   "source": "\\bGrappler-class\\b",
-   "target": "突撃級|格闘級|grappler"
   },
   {
    "label": "Fort-class→要塞級",
@@ -82,16 +27,6 @@
    "label": "Soldier-class→兵士級",
    "source": "\\bSoldier-class\\b",
    "target": "兵士級|soldier"
-  },
-  {
-   "label": "Warrior-class→戦士級",
-   "source": "\\bWarrior-class\\b",
-   "target": "戦士級|warrior"
-  },
-  {
-   "label": "Hive→巣",
-   "source": "\\bHives?\\b",
-   "target": "巣|ハイブ|hive"
   },
   {
    "label": "jump mode→跳躍モード",
@@ -112,6 +47,301 @@
    "label": "aim assist→エイムアシスト",
    "source": "\\baim assist\\b",
    "target": "エイムアシスト|aim assist"
+  },
+  {
+   "label": "Laser-class→光線級",
+   "source": "\\bLaser-class\\b",
+   "target": "光線級|レーザー|レーザ|laser"
+  },
+  {
+   "label": "Heavy Laser-class→重光線級",
+   "source": "\\bHeavy Laser-class\\b",
+   "target": "重光線級|重レーザー|heavy laser"
+  },
+  {
+   "label": "Destroyer-class→突撃級",
+   "source": "\\bDestroyer-class\\b",
+   "target": "突撃級|destroyer"
+  },
+  {
+   "label": "Grappler-class→要撃級",
+   "source": "\\bGrappler-class\\b",
+   "target": "要撃級|grappler"
+  },
+  {
+   "label": "Warrior-class→闘士級",
+   "source": "\\bWarrior-class\\b",
+   "target": "闘士級|warrior"
+  },
+  {
+   "label": "Hive→ハイヴ",
+   "source": "\\bHives?\\b",
+   "target": "ハイヴ|hive"
+  },
+  {
+   "label": "TSF→戦術機",
+   "source": "\\bTSFs?\\b(?! OS)",
+   "target": "戦術機|TSF"
+  },
+  {
+   "label": "Yuma→悠真",
+   "source": "(?<![A-Za-z])Yuma(?![A-Za-z])",
+   "target": "悠真|ゆうま|YUMA"
+  },
+  {
+   "label": "Kirishima→霧島",
+   "source": "(?<![A-Za-z])Kirishima(?![A-Za-z])",
+   "target": "霧島|KIRISHIMA"
+  },
+  {
+   "label": "Takeru→タケル",
+   "source": "(?<![A-Za-z])Takeru(?![A-Za-z])",
+   "target": "タケル|兄|TAKERU"
+  },
+  {
+   "label": "Kagari→篝",
+   "source": "(?<![A-Za-z])Kagari(?![A-Za-z])",
+   "target": "篝|カガリ|かがり|KAGARI"
+  },
+  {
+   "label": "Tsukikage→月影",
+   "source": "(?<![A-Za-z])Tsukikage(?![A-Za-z])",
+   "target": "月影|ツキカゲ|TSUKIKAGE"
+  },
+  {
+   "label": "Hayabusa→隼",
+   "source": "(?<![A-Za-z])Hayabusa(?![A-Za-z])",
+   "target": "隼|ハヤブサ|はやぶさ|HAYABUSA"
+  },
+  {
+   "label": "Kurenai→紅",
+   "source": "(?<![A-Za-z])Kurenai(?![A-Za-z])",
+   "target": "紅|クレナイ|KURENAI"
+  },
+  {
+   "label": "Shirasagi→白鷺",
+   "source": "(?<![A-Za-z])Shirasagi(?![A-Za-z])",
+   "target": "白鷺|SHIRASAGI"
+  },
+  {
+   "label": "Kogarashi→小枯",
+   "source": "(?<![A-Za-z])Kogarashi(?![A-Za-z])",
+   "target": "小枯|こがらし|KOGARASHI"
+  },
+  {
+   "label": "Ibuki→伊吹",
+   "source": "(?<![A-Za-z])Ibuki(?![A-Za-z])",
+   "target": "伊吹|いぶき|IBUKI"
+  },
+  {
+   "label": "Shigure→時雨",
+   "source": "(?<![A-Za-z])Shigure(?![A-Za-z])",
+   "target": "時雨|シグレ|SHIGURE"
+  },
+  {
+   "label": "Yashiro→屋代",
+   "source": "(?<![A-Za-z])Yashiro(?![A-Za-z])",
+   "target": "屋代|YASHIRO"
+  },
+  {
+   "label": "Tachibana→立花",
+   "source": "(?<![A-Za-z])Tachibana(?![A-Za-z])",
+   "target": "立花|TACHIBANA"
+  },
+  {
+   "label": "Ayane→綾音",
+   "source": "(?<![A-Za-z])Ayane(?![A-Za-z])",
+   "target": "綾音|AYANE"
+  },
+  {
+   "label": "Morishita→森下",
+   "source": "(?<![A-Za-z])Morishita(?![A-Za-z])",
+   "target": "森下|MORISHITA"
+  },
+  {
+   "label": "Kaede→楓",
+   "source": "(?<![A-Za-z])Kaede(?![A-Za-z])",
+   "target": "楓|KAEDE"
+  },
+  {
+   "label": "Ogata→緒方",
+   "source": "(?<![A-Za-z])Ogata(?![A-Za-z])",
+   "target": "緒方|OGATA"
+  },
+  {
+   "label": "Shun→シュン",
+   "source": "(?<![A-Za-z])Shun(?![A-Za-z])",
+   "target": "シュン|駿|SHUN"
+  },
+  {
+   "label": "Kurosawa→黒沢",
+   "source": "(?<![A-Za-z])Kurosawa(?![A-Za-z])",
+   "target": "黒沢|KUROSAWA"
+  },
+  {
+   "label": "Rin→凛",
+   "source": "(?<![A-Za-z])Rin(?![A-Za-z])",
+   "target": "凛|RIN"
+  },
+  {
+   "label": "Iwasaki→岩崎",
+   "source": "(?<![A-Za-z])Iwasaki(?![A-Za-z])",
+   "target": "岩崎|IWASAKI"
+  },
+  {
+   "label": "Haruto→陽翔",
+   "source": "(?<![A-Za-z])Haruto(?![A-Za-z])",
+   "target": "陽翔|HARUTO"
+  },
+  {
+   "label": "Fujimura→藤村",
+   "source": "(?<![A-Za-z])Fujimura(?![A-Za-z])",
+   "target": "藤村|FUJIMURA"
+  },
+  {
+   "label": "Daichi→大地",
+   "source": "(?<![A-Za-z])Daichi(?![A-Za-z])",
+   "target": "大地|DAICHI"
+  },
+  {
+   "label": "Asakura→朝倉",
+   "source": "(?<![A-Za-z])Asakura(?![A-Za-z])",
+   "target": "朝倉|ASAKURA"
+  },
+  {
+   "label": "Hinata→ひなた",
+   "source": "(?<![A-Za-z])Hinata(?![A-Za-z])",
+   "target": "ひなた|ヒナタ|HINATA"
+  },
+  {
+   "label": "Kuze→久世",
+   "source": "(?<![A-Za-z])Kuze(?![A-Za-z])",
+   "target": "久世|KUZE"
+  },
+  {
+   "label": "Oba→大庭",
+   "source": "(?<![A-Za-z])Oba(?![A-Za-z])",
+   "target": "大庭|OBA"
+  },
+  {
+   "label": "Arima→有馬",
+   "source": "(?<![A-Za-z])Arima(?![A-Za-z])",
+   "target": "有馬|ARIMA"
+  },
+  {
+   "label": "Kitayama→北山",
+   "source": "(?<![A-Za-z])Kitayama(?![A-Za-z])",
+   "target": "北山|KITAYAMA"
+  },
+  {
+   "label": "Kashgar→カシュガル",
+   "source": "(?<![A-Za-z])Kashgar(?![A-Za-z])",
+   "target": "カシュガル|KASHGAR"
+  },
+  {
+   "label": "Kamiyama→上山",
+   "source": "(?<![A-Za-z])Kamiyama(?![A-Za-z])",
+   "target": "上山|KAMIYAMA"
+  },
+  {
+   "label": "Minamida→南田",
+   "source": "(?<![A-Za-z])Minamida(?![A-Za-z])",
+   "target": "南田|MINAMIDA"
+  },
+  {
+   "label": "Hagane→鋼",
+   "source": "(?<![A-Za-z])Hagane(?![A-Za-z])",
+   "target": "鋼|HAGANE"
+  },
+  {
+   "label": "Kunihara→国原",
+   "source": "(?<![A-Za-z])Kunihara(?![A-Za-z])",
+   "target": "国原|KUNIHARA"
+  },
+  {
+   "label": "Okumura→奥村",
+   "source": "(?<![A-Za-z])Okumura(?![A-Za-z])",
+   "target": "奥村|OKUMURA"
+  },
+  {
+   "label": "Minose→箕瀬",
+   "source": "(?<![A-Za-z])Minose(?![A-Za-z])",
+   "target": "箕瀬|MINOSE"
+  },
+  {
+   "label": "Sakaigawa→境川",
+   "source": "(?<![A-Za-z])Sakaigawa(?![A-Za-z])",
+   "target": "境川|SAKAIGAWA"
+  },
+  {
+   "label": "Kyushu→九州",
+   "source": "(?<![A-Za-z])Kyushu(?![A-Za-z])",
+   "target": "九州|KYUSHU"
+  },
+  {
+   "label": "Kumamoto→熊本",
+   "source": "(?<![A-Za-z])Kumamoto(?![A-Za-z])",
+   "target": "熊本|KUMAMOTO"
+  },
+  {
+   "label": "Akita→秋田",
+   "source": "(?<![A-Za-z])Akita(?![A-Za-z])",
+   "target": "秋田|AKITA"
+  },
+  {
+   "label": "Sendai→仙台",
+   "source": "(?<![A-Za-z])Sendai(?![A-Za-z])",
+   "target": "仙台|SENDAI"
+  },
+  {
+   "label": "Kyoto→京都",
+   "source": "(?<![A-Za-z])Kyoto(?![A-Za-z])",
+   "target": "京都|KYOTO"
+  },
+  {
+   "label": "Taka→タカ",
+   "source": "(?<![A-Za-z])Taka(?![A-Za-z])",
+   "target": "タカ|TAKA"
+  },
+  {
+   "label": "Hotaru→ホタル",
+   "source": "(?<![A-Za-z])Hotaru(?![A-Za-z])",
+   "target": "ホタル|蛍|HOTARU"
+  },
+  {
+   "label": "Shiden→シデン",
+   "source": "(?<![A-Za-z])Shiden(?![A-Za-z])",
+   "target": "シデン|SHIDEN"
+  },
+  {
+   "label": "Thunderbolts→サンダーボルト",
+   "source": "(?<![A-Za-z])Thunderbolts(?![A-Za-z])",
+   "target": "サンダーボルト|THUNDERBOLTS"
+  },
+  {
+   "label": "FIREFLIES→蛍",
+   "source": "(?<![A-Za-z])FIREFLIES(?![A-Za-z])",
+   "target": "蛍|FIREFLIES"
+  },
+  {
+   "label": "Shiranui→シラヌイ",
+   "source": "(?<![A-Za-z])Shiranui(?![A-Za-z])",
+   "target": "シラヌイ|SHIRANUI"
+  },
+  {
+   "label": "LASERJAGD→レーザーヤークト",
+   "source": "(?<![A-Za-z])LASERJAGD(?![A-Za-z])",
+   "target": "レーザーヤークト|LASERJAGD"
+  },
+  {
+   "label": "COFEFE→コフェフェ",
+   "source": "(?<![A-Za-z])COFEFE(?![A-Za-z])",
+   "target": "コフェフェ|COFEFE"
+  },
+  {
+   "label": "Croaka-Cola→クローカ・コーラ",
+   "source": "(?<![A-Za-z])Croaka-Cola(?![A-Za-z])",
+   "target": "クローカ・コーラ|CROAKA-COLA"
   }
  ],
  "keep_latin": [
@@ -119,11 +349,6 @@
    "label": "BETA",
    "source": "\\bBETA\\b",
    "target": "BETA"
-  },
-  {
-   "label": "TSF",
-   "source": "\\bTSF\\b",
-   "target": "TSF"
   },
   {
    "label": "NOE",
@@ -134,16 +359,6 @@
    "label": "HAF",
    "source": "\\bHAF\\b",
    "target": "HAF"
-  },
-  {
-   "label": "RTB",
-   "source": "\\bRTB\\b",
-   "target": "RTB"
-  },
-  {
-   "label": "FARP",
-   "source": "\\bFARP\\b",
-   "target": "FARP"
   },
   {
    "label": "GIDS",
@@ -159,16 +374,6 @@
    "label": "PEEPMASTER",
    "source": "\\bPEEPMASTER\\b",
    "target": "PEEPMASTER"
-  },
-  {
-   "label": "COFEFE",
-   "source": "\\bCOFEFE\\b",
-   "target": "COFEFE"
-  },
-  {
-   "label": "Croaka-Cola",
-   "source": "\\bCroaka-Cola\\b",
-   "target": "Croaka-Cola"
   },
   {
    "label": "BETA-BASH",

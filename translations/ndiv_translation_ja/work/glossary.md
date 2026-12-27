@@ -1,4 +1,4 @@
-# Japanese (ja) glossary and style guide — Never Die in Vain 0.7.6
+# Japanese (ja) glossary and style guide — Never Die in Vain
 
 Status: working glossary for this workspace. Treat it as binding for every chunk; flag any proposed change to the
 coordinator instead of varying it from chunk to chunk. The matching mechanical rules are in `work/profile.json`
@@ -14,15 +14,15 @@ and the regex checks are in `work/config.json`.
   superiors to subordinates can use plain or gentle `です・ます`; subordinates to superiors normally use
   `です・ます`; peers and cadets speak casually. Kurenai can be blunt and dry; Shirasagi is formal and politely
   merciless. Do not sanitise swearing; use a natural Japanese equivalent or a sharp retort.
+- **UI address:** do not translate "your" as `あなたの`; drop it or use `自分の`. Use `：` and `！` after Japanese text.
 - **UI voice:** short labels are nominal (`設定`, `任務板`, `装備構成`); instructions and settings descriptions
   are short imperatives or noun phrases (`選択`, `1 を押す`, `出撃を中止`). Use `～する` / `～してください` only
   when the English is explicitly polite or instructional; do not stuff UI text with `お願いします`.
-- **Address:** use rank + Latin name, with the rank after the name: `Kurenai 大尉`, `Yashiro 中尉`,
-  `Arima 少将`, `Kuze 大佐`. Cadets are addressed by surname or callsign (`Kirishima`, `Hotaru-4`). Do not add
+- **Address:** put the rank after the name, with no space: `紅大尉`, `屋代中尉`,
+  `有馬少将`, `久世大佐`. Cadets are addressed by surname or callsign (`霧島`, `ホタル4`). Do not add
   `さん`/`ちゃん`/`君` unless the English or the established character voice demands it. `Captain Kurenai's wing`
-  → `Kurenai 大尉の編隊`.
-- **Gender:** Japanese usually omits the subject, so use omission first. Yuma is female in the story; do not give
-  her a masculine first-person pronoun (`俺`/`僕`). Do not force feminine sentence-final particles (`わ`,
+  → `紅大尉の編隊`.
+- **Gender:** Japanese usually omits the subject, so use omission first. Yuma is male in the story and speaks of himself as `俺`. Do not force feminine sentence-final particles (`わ`,
   `かしら`) on every female speaker; let each character's voice decide. In playtesting and multiplayer the
   player's pilot has no fixed gender: omit the subject or use neutral wording (`パイロット`, `自分`), and avoid
   `俺`/`僕`/`あたし` and gendered descriptions of the player. Named characters' genders are in section 2.
@@ -48,71 +48,101 @@ and the regex checks are in `work/config.json`.
   carries information the Japanese lacks. For bilingual story lines (`Japanese\nEnglish`), keep the Japanese
   line unchanged and translate the English line; preserve the newline count.
 
-## 2. Proper names and callsigns
+## 2. The game's own Japanese, names and callsigns
 
-**Default rule: all proper names, callsigns, places, units, operations, model designations and brands stay in
-Latin exactly as in the English source.** Ranks, titles and descriptive words around them are translated.
-Countries take normal Japanese names. Do not convert names into kanji or katakana: no `霧島`, `夕麻`, `カガリ`,
-`紅`, etc. for characters, places or units.
+**Many entries carry `Japanese in the game: …` in their `comment`. That is the line the Japanese game itself shows or
+speaks. It is authoritative: use it, including its wording, names and terms.** Only adapt what a subtitle needs:
+keep the source's face tag, placeholders, newlines and leading/trailing spaces, and write key names and clock times
+as text (`Y キー`, `13:50`), not as spoken (`ワイキー`, `一三五〇`).
 
-| English | In translation | Gender | Notes |
+**Names are written in Japanese**, as the game writes them. Do not leave character, unit or place names in Latin.
+
+| English | Japanese | Gender | Notes |
 |---|---|---|---|
-| Yuma Kirishima | Yuma Kirishima | female | story protagonist, cadet, HOTARU-4 |
-| Kagari | Kagari | female | flight lead |
-| Tsukikage | Tsukikage | female | quiet, fatalistic |
-| Hayabusa | Hayabusa | female | loud, nervy |
-| Kurenai | Kurenai | female | captain, wing commander |
-| Shirasagi | Shirasagi | female | formal, politely merciless |
-| Kogarashi | Kogarashi | female | loud, cheerful about machines |
-| Ibuki | Ibuki | female | warm, always hungry |
-| Shigure | Shigure | female | shy, brilliant, apologetic |
-| Yashiro | Yashiro | female | 1st Lt., instructor |
-| Ayane Tachibana | Ayane Tachibana | female | 1st Lt., HOTARU-1 |
-| Kaede Morishita | Kaede Morishita | female | HOTARU-2 |
-| Shun Ogata | Shun Ogata | male | HOTARU-3 |
-| Rin Kurosawa | Rin Kurosawa | female | HOTARU-5 |
-| Haruto Iwasaki | Haruto Iwasaki | male | HOTARU-6 |
-| Daichi Fujimura | Daichi Fujimura | male | HOTARU-7 |
-| Hinata Asakura | Hinata Asakura | female | HOTARU-8 |
-| Seiichiro Kuze | Seiichiro Kuze | male | Colonel |
-| Oba | Oba | male | Major |
-| Arima | Arima | male | Major General |
-| Kitayama, Kashgar, Kamiyama, Minamida, Hagane | unchanged | — | places, bases and firebase names |
-| Kyushu, Kumamoto, Akita, Sendai, Osaka, Shimane, Kyoto, Sakaigawa | unchanged | — | place names |
-| TAKA, HOTARU, SHIDEN, Thunderbolts, FIREFLIES | unchanged | — | units and nicknames |
-| Hall of Heroes | Hall of Heroes | — | named place; keep Latin |
-| LASERJAGD, THE SEAWALL, REFUGEE EXTRACTION, SEARCH AND DESTROY, BEACHHEAD, THREE GROUPS, THE MINAMIDA LINE | unchanged | — | operation names |
-| Type-77 Gekishin, Type-94 Shiranui, Type-89 Kagerou, F-4J, F-15J, A-10, Type-79, Type-87, Type-92 | unchanged | — | model and weapon designations |
-| PEEPMASTER, COFEFE, Croaka-Cola, BETA-BASH | unchanged | — | brands and game titles |
+| Yuma | 悠真 | male | story protagonist, cadet, HOTARU-4 |
+| Kirishima | 霧島 | male | protagonist's surname |
+| Takeru | タケル | male | older brother; Yuma calls him 兄貴/兄さん |
+| Kagari | 篝 | female | flight lead |
+| Tsukikage | 月影 | female |  |
+| Hayabusa | 隼 | female |  |
+| Kurenai | 紅 | female | captain |
+| Shirasagi | 白鷺 | female |  |
+| Kogarashi | 小枯 | female |  |
+| Ibuki | 伊吹 | female |  |
+| Shigure | 時雨 | female |  |
+| Yashiro | 屋代 | female | instructor |
+| Tachibana | 立花 | female | 1st Lt. |
+| Ayane | 綾音 | female |  |
+| Morishita | 森下 | female |  |
+| Kaede | 楓 | female |  |
+| Ogata | 緒方 | male |  |
+| Shun | シュン | male | full name 緒方駿 |
+| Kurosawa | 黒沢 | female |  |
+| Rin | 凛 | female |  |
+| Iwasaki | 岩崎 | male |  |
+| Haruto | 陽翔 | male |  |
+| Fujimura | 藤村 | male |  |
+| Daichi | 大地 | male |  |
+| Asakura | 朝倉 | female |  |
+| Hinata | ひなた | female |  |
+| Kuze | 久世 | male | Colonel |
+| Oba | 大庭 | male | Major |
+| Arima | 有馬 | male | Major General |
 
-Examples of the name rule in running text:
+Places:
 
-- `Captain Kurenai's wing` → `Kurenai 大尉の編隊`
-- `Lt. Yashiro's morning class` → `Yashiro 中尉の朝の授業`
-- `Taka Flight` → `Taka 小隊`; `Hotaru Flight` → `Hotaru 小隊`; `Shiden Flight` → `Shiden 小隊`
-- `Kitayama Forward Base` → `Kitayama 前線基地`
-- `Firebase Hagane` → `Hagane 火力基地`
-- `Operation LASERJAGD` → `作戦：LASERJAGD` (or `LASERJAGD 作戦`)
-- `Japan / Japanese` → `日本` / `日本の`; `Germany` → `ドイツ`; `United States` → `アメリカ`
-- `the Hive` is a common BETA term (`巣`), not a proper name, unless it is clearly part of an untranslated
-  operation label.
+| English | Japanese |
+|---|---|
+| Kitayama | 北山 |
+| Kashgar | カシュガル |
+| Kamiyama | 上山 |
+| Minamida | 南田 |
+| Hagane | 鋼 |
+| Kunihara | 国原 |
+| Okumura | 奥村 |
+| Minose | 箕瀬 |
+| Sakaigawa | 境川 |
+| Kyushu | 九州 |
+| Kumamoto | 熊本 |
+| Akita | 秋田 |
+| Sendai | 仙台 |
+| Kyoto | 京都 |
+
+Units, operations and brands the game writes in Japanese:
+
+| English | Japanese |
+|---|---|
+| Taka | タカ |
+| Hotaru | ホタル / 蛍 |
+| Shiden | シデン |
+| Thunderbolts | サンダーボルト |
+| FIREFLIES | 蛍 |
+| Shiranui | シラヌイ |
+| LASERJAGD | レーザーヤークト |
+| COFEFE | コフェフェ |
+| Croaka-Cola | クローカ・コーラ |
+
+Stays in Latin: model codes (`F-4J`, `F-15J`, `A-10`, `Type-79`), `BETA`, `CP`, `NOE`, `HAF`, `HUD`, `FPS`, `OK`, `AI`,
+`TSF OS`, `PEEPMASTER`, `BETA-BASH` and the title `Never Die in Vain`.
+
+Callsign numbers follow the game: `Two` → `二番`, `Three` → `三番`, `Flight two` → `第二小隊`, `Hotaru-4` → `ホタル4`.
 
 ## 3. Ranks and forms of address
 
 | English | Japanese | Abbreviation / address |
 |---|---|---|
-| Cadet | 候補生 | address by surname/callsign, e.g. `Kirishima` |
-| 2nd Lt. / Second Lieutenant | 少尉 | `X 少尉` |
-| 1st Lt. / First Lieutenant | 中尉 | `Yashiro 中尉` |
-| Capt. / Captain | 大尉 | `Kurenai 大尉` |
-| Maj. / Major | 少佐 | `Oba 少佐` |
-| Lt. Col. / Lieutenant Colonel | 中佐 | `X 中佐` |
-| Col. / Colonel | 大佐 | `Kuze 大佐` |
-| Maj. Gen. / Major General | 少将 | `Arima 少将` |
-| Corporal | 伍長 | `X 伍長` |
+| Cadet | 候補生 | address by surname/callsign, e.g. `霧島` |
+| 2nd Lt. / Second Lieutenant | 少尉 | `X少尉` |
+| 1st Lt. / First Lieutenant | 中尉 | `屋代中尉` |
+| Capt. / Captain | 大尉 | `紅大尉` |
+| Maj. / Major | 少佐 | `大庭少佐` |
+| Lt. Col. / Lieutenant Colonel | 中佐 | `X中佐` |
+| Col. / Colonel | 大佐 | `久世大佐` |
+| Maj. Gen. / Major General | 少将 | `有馬少将` |
+| Corporal | 伍長 | `X伍長` |
 
 `Lieutenant` in dialogue is `中尉` for 1st Lt. Yashiro/Tachibana and `少尉` for a second lieutenant; use the
-character's actual rank. Keep the Latin surname untouched. Japanese honorifics (`さん`, `ちゃん`, `君`) are not
+character's actual rank.  Japanese honorifics (`さん`, `ちゃん`, `君`) are not
 added by default; rank+surname is the military default.
 
 ## 4. Core terminology
@@ -145,8 +175,8 @@ additional alternatives, the glossary form is the preferred one.
 | lobby | ロビー | |
 | hangar | ハンガー | |
 | loadout | 装備構成 | |
-| TSF model | TSF 型式 | |
-| pilot / cadet | パイロット / 候補生 | |
+| TSF model | 戦術機の型式 | |
+| pilot / cadet | 衛士 / 候補生 | `衛士` for a TSF pilot; `パイロット` only for other aircraft |
 | simulator | シミュレーター | |
 | mission complete | 任務完了 | |
 | signal lost | 通信途絶 | HUD short form |
@@ -159,22 +189,22 @@ additional alternatives, the glossary form is the preferred one.
 
 | English | Japanese | Notes |
 |---|---|---|
-| Tactical Surface Fighter (TSF) | 戦術機（TSF） | usually keep `TSF` |
+| Tactical Surface Fighter (TSF) | 戦術機 | `TSF` → `戦術機` everywhere except `TSF OS`; `What does TSF stand for?` may keep `TSF` |
 | BETA | BETA | keep Latin; no plural suffix; count with `体` etc. where needed |
 | Soldier-class | 兵士級 | HUD short: `兵士級` |
-| Warrior-class | 戦士級 | |
+| Warrior-class | 闘士級 | |
 | Tank-class | 戦車級 | |
-| Grappler-class | 突撃級 | |
-| Destroyer-class | 要撃級 | |
-| Laser-class | 光線級 | HUD short: `光線級` |
+| Grappler-class | 要撃級 | the big forearms |
+| Destroyer-class | 突撃級 | the armoured charger |
+| Laser-class | 光線級 | UI and HUD; spoken lines follow the game (often `レーザー級`) |
 | Heavy Laser-class | 重光線級 | |
 | Fort-class | 要塞級 | |
 | caste | 種類 | BETA kind/caste |
 | herd / horde / swarm / wave | 群れ / 大群 / スウォーム / 波状攻撃 | `WAVE %d` label can be `第%d波`; wave also has non-BETA senses |
-| Hive | 巣 | BETA hive |
+| Hive | ハイヴ | BETA hive |
 | jump unit | 跳躍ユニット | |
 | jump mode | 跳躍モード | |
-| NOE / HAF / RTB / FARP | NOE / HAF / RTB / FARP | keep acronyms |
+| NOE / HAF / RTB / FARP | NOE / HAF / 帰投 / 前進補給点 | |
 | chaff | チャフ | countermeasure; not a flare |
 | propellant | 推進剤 | |
 | heat | 熱量 | HUD may shorten to `熱` |
@@ -199,31 +229,12 @@ additional alternatives, the glossary form is the preferred one.
 | Eight Minutes of Death | 死の八分間 | setting/term |
 | GIDS | GIDS | keep acronym; full term `G元素誘発解離症候群` |
 
-### Places, units and operations
-
-Keep operation names, unit names, callsigns, place names and model names in Latin; translate only the
-surrounding descriptive words (`前線基地`, `小隊`, `作戦`, `火力基地`).
-
-| English | Japanese |
-|---|---|
-| Japan / Japanese | 日本 / 日本の |
-| Imperial Japanese Army / Imperial forces | 帝国陸軍 / 帝国軍 |
-| United Nations (UN) | 国連（UN） |
-| Kitayama Forward Base | Kitayama 前線基地 |
-| Kitayama valley | Kitayama 渓谷 |
-| Kamiyama depot | Kamiyama 補給所 |
-| Taka Flight / Hotaru Flight / Shiden Flight | Taka 小隊 / Hotaru 小隊 / Shiden 小隊 |
-| Thunderbolts / FIREFLIES | unchanged |
-| LASERJAGD / REFUGEE EXTRACTION / SEARCH AND DESTROY / THE SEAWALL / BEACHHEAD / THREE GROUPS / THE MINAMIDA LINE | unchanged |
-| Type-77 Gekishin / Type-94 Shiranui / Type-89 Kagerou / F-4J / F-15J / A-10 | unchanged |
-| Hall of Heroes | Hall of Heroes |
-
 ## 5. Special cases
 
 - **Internal keys, debug and machine text:** if an entry is plainly a lookup key, code identifier, debug overlay,
   bug/crash report, protocol string or shader source, keep the English source unchanged and flag it in the
   report. Do not invent a Japanese translation for code that must match.
-- **Acronym-only strings:** `NOE`, `HAF`, `RTB`, `FARP`, `BETA`, `TSF`, `HUD`, `FPS`, `OK`, `AI`, `TSF OS` stay
+- **Acronym-only strings:** `NOE`, `HAF`, `BETA`, `HUD`, `FPS`, `OK`, `AI`, `TSF OS` stay
   as in the source.
 - **AI chat system prompts:** left English by design (the pipeline marks them `ai_prompt` and exports them empty).
   Do not translate them in a chunk.

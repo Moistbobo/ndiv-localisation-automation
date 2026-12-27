@@ -22,8 +22,8 @@ varying terminology from chunk to chunk. The regex checks below match `work/conf
 - **Gender and pronouns:** Vietnamese has no grammatical gender agreement, but pronouns carry gender/age/status.
   - UI/playtesting/multiplayer: `bạn` for the player, `tôi`/omitted subject for the speaker; never assign a
     gender or family role to the player's pilot.
-  - Story: Yuma Kirishima is female (cadet, Hotaru-4). She narrates first-person as `tôi` or drops the subject.
-    Superiors address her as `học viên Kirishima`, `Kirishima`, `cô`, or `em` according to voice; she addresses
+  - Story: Yuma Kirishima is male (cadet, Hotaru-4). He narrates first-person as `tôi` or drops the subject.
+    Superiors address him as `học viên Kirishima`, `Kirishima`, `cậu`, or `em` according to voice; he addresses
     superiors by rank (`Đại úy`, `Trung úy`, `Thiếu tá`, ...), with `tôi` or politely omitted subject. Male
     characters are referred to as `anh`/`ông`/rank; female characters as `cô`/`chị`/rank. Peers/cadets use
     `cậu`–`tớ` or `mình`–`bạn`; do not make every conversation stiff.
@@ -51,7 +51,7 @@ Sino-Vietnamese-ise them.**
 
 | English | In translation | Notes |
 |---|---|---|
-| Yuma Kirishima | Yuma Kirishima | protagonist, female, cadet, HOTARU-4 |
+| Yuma Kirishima | Yuma Kirishima | protagonist, male, cadet, HOTARU-4 |
 | Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi, Kogarashi, Ibuki, Shigure, Yashiro | unchanged | characters |
 | Tachibana, Morishita, Ogata, Kurosawa, Iwasaki, Fujimura, Asakura, Kuze, Oba, Arima | unchanged | characters |
 | Kitayama, Kashgar, Kamiyama, Minamida, Hagane, Osaka, Kyoto, Kyushu, ... | unchanged | places/bases; translate descriptive words around them |

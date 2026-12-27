@@ -234,7 +234,7 @@ KNOWN_SPEAKERS = {
     "C7": "Ibuki (female, warm, a little anxious)", "C8": "Shigure (female, shy and apologetic)",
     "YA": "1st Lt. Yashiro (female)", "yashiro": "1st Lt. Yashiro (female)", "HQ": "Col. Kuze (male)",
     "GN": "Maj. Gen. Arima (male)", "OB": "Maj. Oba (male)", "S1": "1st Lt. Tachibana (female)",
-    "S2": "Morishita (female)", "S3": "Ogata (male)", "S4": "Kirishima / the player (female in the story)",
+    "S2": "Morishita (female)", "S3": "Ogata (male)", "S4": "Kirishima / the player (male in the story)",
     "S5": "Kurosawa (female)", "S6": "Iwasaki (male)", "S7": "Fujimura (male)", "S8": "Asakura (female)",
     "kagari": "Kagari (female)", "tsukikage": "Tsukikage (female)", "hayabusa": "Hayabusa (female)",
     "kurenai": "Captain Kurenai (female)", "shirasagi": "Shirasagi (female)", "kogarashi": "Kogarashi (female)",

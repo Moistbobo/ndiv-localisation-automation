@@ -11,7 +11,7 @@ matching regex rules in `work/config.json` in sync; `consistency` checks the rul
   Kurenai uses `du` with her cadets. Swearing keeps the intensity of the English and must sound like natural German.
 - **UI voice:** short labels are nominal (`Einstellungen`, `Hangar`); instructions address the player as `du` with concise
   imperatives (`Wähle ...`, `Drücke R`, `Halte ...`). German runs long: prefer short compounds in HUD labels.
-- **Gender:** named characters follow `work/speaker_map.md`; Yuma is female in the story. In playtesting and multiplayer the
+- **Gender:** named characters follow `work/speaker_map.md`; Yuma is male in the story. In playtesting and multiplayer the
   player's pilot has no fixed gender: rephrase (`Bereit?`, `Maschine verloren`, `Besatzung`) instead of guessing. Do not use
   gender stars, colons or slashes (`Pilot*in`, `Pilot:in`).
 - **Capitals and punctuation:** capitalise nouns. ALL-CAPS labels stay ALL-CAPS with umlauts (`ÜBUNG`); write `ß` as `SS` in
@@ -29,7 +29,7 @@ matching regex rules in `work/config.json` in sync; `consistency` checks the rul
 
 | English | In translation | Notes |
 |---|---|---|
-| Yuma Kirishima | Yuma Kirishima | story protagonist, female, HOTARU-4 |
+| Yuma Kirishima | Yuma Kirishima | story protagonist, male, HOTARU-4 |
 | Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi, Kogarashi, Ibuki, Shigure, Yashiro | unchanged | characters |
 | Tachibana, Morishita, Ogata, Kurosawa, Iwasaki, Fujimura, Asakura, Kuze, Oba, Arima | unchanged | characters |
 | Kitayama, Kashgar, Kamiyama, Osaka, Kyoto, ... | unchanged | places and bases; translate descriptive words around them, e.g. `Vorgeschobene Basis Kitayama` |

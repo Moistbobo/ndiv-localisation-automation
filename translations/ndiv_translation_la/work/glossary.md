@@ -15,7 +15,7 @@ rules against the catalogue.
   instructions are concise imperatives (`Selige...`, `Aperi...`). Keep labels short enough for the
   HUD and menus. Address the player as `tu` (singular) or `vos` (plural flight/group).
 - **Gender:** Latin marks gender on adjectives, participles and pronouns, so use `work/speaker_map.md`
-  for named characters (Yuma and her cadet peers are female; Kuze, Arima, Oba, Ogata, Iwasaki and
+  for named characters (Yuma is male; the other women in the speaker map are female; Kuze, Arima, Oba, Ogata, Iwasaki and
   Fujimura are male; generic radio voices are neutral). Address the player in the second person
   (`tu`/`vos`, where verb endings do not mark gender) and avoid participles/adjectives that must agree
   with the player's unknown gender. When gender is unknown or neutral, use neuter or impersonal
@@ -40,7 +40,7 @@ the English source and are not declined.**
 
 | English | In translation | Notes |
 |---|---|---|
-| Yuma Kirishima | Yuma Kirishima | protagonist, female, HOTARU-4 |
+| Yuma Kirishima | Yuma Kirishima | protagonist, male, HOTARU-4 |
 | Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi, Kogarashi, Ibuki, Shigure, Yashiro | unchanged | characters |
 | Tachibana, Morishita, Ogata, Kurosawa, Iwasaki, Fujimura, Asakura, Kuze, Oba, Arima | unchanged | characters |
 | Kitayama, Kashgar, Kamiyama, Osaka, Kyoto, ... | unchanged | places and bases; translate descriptive words around them, e.g. `Basis anterior Kitayama` |

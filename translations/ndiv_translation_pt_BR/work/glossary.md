@@ -17,11 +17,11 @@ rules against the catalogue.
   imperatives built with `você`/third-person verb forms (`Selecione...`, `Pressione R`, `Aperte...`). Address the
   player as `você` (never `tu`; avoid `a gente` in UI). Keep labels short enough for menus and the HUD.
 - **Gender:** Brazilian Portuguese marks gender on adjectives, participles and some nouns. Use
-  `work/speaker_map.md` for named characters (Yuma, Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi, Kogarashi,
-  Ibuki, Shigure, Yashiro, Tachibana, Morishita, Kurosawa, Asakura are female; Kuze, Arima, Oba, Ogata,
+  `work/speaker_map.md` for named characters (Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi, Kogarashi,
+  Ibuki, Shigure, Yashiro, Tachibana, Morishita, Kurosawa, Asakura are female; Yuma, Kuze, Arima, Oba, Ogata,
   Iwasaki, Fujimura are male; generic radio voices are neutral). Female officers take feminine titles where
-  the language has one (`Capitã Kurenai`, `Tenente Yashiro`). In story text the player is Yuma (female), so
-  feminine agreement about her is correct. In playtesting and multiplayer the player's pilot has no fixed
+  the language has one (`Capitã Kurenai`, `Tenente Yashiro`). In story text the player is Yuma (male), so
+  masculine agreement about him is correct. In playtesting and multiplayer the player's pilot has no fixed
   gender: rewrite around adjectives/participles that would agree with the player (e.g. `Aeronave destruída`,
   `Você caiu?`, `Unidade perdida`, `Piloto a bordo?`) and use impersonal or noun-subject constructions rather
   than guessing `o`/`a`. Never write `você está pronto` or similar for the unnamed player.
@@ -48,7 +48,7 @@ source (Latin script, no Portuguese accents added) and are not inflected or tran
 
 | English | In translation | Notes |
 |---|---|---|
-| Yuma Kirishima | Yuma Kirishima | protagonist, female, HOTARU-4 |
+| Yuma Kirishima | Yuma Kirishima | protagonist, male, HOTARU-4 |
 | Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi, Kogarashi, Ibuki, Shigure, Yashiro | unchanged | characters |
 | Tachibana, Morishita, Ogata, Kurosawa, Iwasaki, Fujimura, Asakura, Kuze, Oba, Arima | unchanged | characters |
 | Kitayama, Kashgar, Kamiyama, Osaka, Kyoto, ... | unchanged | places and bases; translate descriptive words around them, e.g. `Base Avançada Kitayama` |
