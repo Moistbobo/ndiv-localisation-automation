@@ -5,7 +5,7 @@
 # Keep %s, %d, {name} and [happy] exactly as they are. Line breaks matter: most texts have a fixed space on screen.
 msgid ""
 msgstr ""
-"Project-Id-Version: Never Die in Vain 0.7.12-alpha\n"
+"Project-Id-Version: Never Die in Vain 0.7.13-alpha\n"
 "Language: Polski\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -44047,8 +44047,19 @@ msgstr "A  pomiń zrzut    B  wyjdź"
 
 #. interface
 #: scripts/vr_front.gd
-msgid "TRIGGER or A  click    R STICK  scroll    B  back    BOTH STICKS CLICKED  recentre"
-msgstr "TRIGGER lub A  kliknij    R STICK  przewiń    B  wstecz    OBA DRĄŻKI WCIŚNIĘTE  wyśrodkuj"
+msgid "A  choose    TRIGGER  click    "
+msgstr "A  wybierz    TRIGGER  kliknij    "
+
+#. interface
+#: scripts/vr_front.gd
+msgid "TRIGGER or A  click    "
+msgstr "TRIGGER lub A  kliknij    "
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/vr_front.gd
+msgid "L STICK  move    R STICK  scroll    B  back    BOTH STICKS CLICKED  recentre"
+msgstr "L STICK  poruszaj    R STICK  przewiń    B  wstecz    BOTH STICKS CLICKED  wyśrodkuj"
 
 #. interface
 #: scripts/vr_front.gd
