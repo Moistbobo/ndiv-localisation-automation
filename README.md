@@ -122,8 +122,8 @@ What the run does:
 
 ### User issue intake
 
-`.github/ISSUE_TEMPLATE/localisation-fix.yml` is the public issue form: language dropdown, required
-screenshot of the in-game text, optional "What should it be?", and optional context. Issues are an **intake
+`.github/ISSUE_TEMPLATE/localisation-fix.yml` is the public issue form: screenshots of the in-game
+text and a list of what looks wrong, both required. The reporter doesn't pick a language or locate the string. Issues are an **intake
 queue only** — a human reviews every request, then asks an agent to process it using
 `.opencode/skills/ndiv-fix-issue/` (which locates the string from the screenshot/text and submits it via one of
 the two capture methods above). Issues are never passed to the translation workflow automatically.
@@ -273,7 +273,7 @@ translations/
   ndiv_translation_pl/    Polish workspace
   ndiv_translation_uk/    Ukrainian workspace
 .github/ISSUE_TEMPLATE/
-  localisation-fix.yml    user fix-request issue form (screenshot + optional correction; human-reviewed intake)
+  localisation-fix.yml    user fix-request issue form (screenshots + list of problems; human-reviewed intake)
 .github/release_notes/
   <lang>.md               translated release notice + installation steps per language ({game_version} placeholder)
 .opencode/skills/
