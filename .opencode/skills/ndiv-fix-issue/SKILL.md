@@ -1,6 +1,6 @@
 ---
 name: NDIV process a fix-request issue
-description: Use when the user asks to process or triage a GitHub issue created from the "Localisation fix request" issue form in ndiv-localisation-automation (a screenshot of in-game text plus optional correction). Turns a human-reviewed issue into a fix request via the ndiv-fix-string workflow. Issues are an intake queue — only process one after a human has reviewed and approved the request.
+description: Use when the user asks to process or triage a GitHub issue created from the "Localisation fix request" issue form in ndiv-localisation-automation (screenshots of in-game text plus a list of what looks wrong). Turns a human-reviewed issue into a fix request via the ndiv-fix-string workflow. Issues are an intake queue — only process one after a human has reviewed and approved the request.
 ---
 
 # Process a localisation fix-request issue
@@ -14,15 +14,13 @@ maintainer) has reviewed it and asked you to proceed.
 Fetch the issue body and comments (via the GitHub API or `gh issue view <number>`; use the
 configured credentials without printing tokens). Extract:
 
-- **Language** from the dropdown (`Japanese (ja)`, `Traditional Chinese (zh_TW)`,
-  `Latin (la)`, or `Not sure / other`).
-- **Screenshot(s)** — inline image links in the `Screenshot of the text` section. View or
+- **Screenshots**: inline image links in the `Screenshots` section. View or
   download the images to read the in-game text. If the text is unreadable or the image is
   missing, ask the user rather than guessing.
-- **What should it be?** — optional replacement wording.
-- **Where in the game?** / **Anything else?** — context.
+- **What looks wrong?**: a list of problems. Treat each item as its own string to locate
+  and fix. Any suggested wording is in here too.
 
-If the language is "Not sure / other", identify it from the screenshot or ask.
+The form does not ask for the language. Identify it from the screenshots, and ask if unsure.
 
 ## 2. Locate the string
 

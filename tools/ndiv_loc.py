@@ -234,7 +234,7 @@ KNOWN_SPEAKERS = {
     "C7": "Ibuki (female, warm, a little anxious)", "C8": "Shigure (female, shy and apologetic)",
     "YA": "1st Lt. Yashiro (female)", "yashiro": "1st Lt. Yashiro (female)", "HQ": "Col. Kuze (male)",
     "GN": "Maj. Gen. Arima (male)", "OB": "Maj. Oba (male)", "S1": "1st Lt. Tachibana (female)",
-    "S2": "Morishita (female)", "S3": "Ogata (male)", "S4": "Kirishima / the player (female in the story)",
+    "S2": "Morishita (female)", "S3": "Ogata (male)", "S4": "Kirishima / the player (male in the story)",
     "S5": "Kurosawa (female)", "S6": "Iwasaki (male)", "S7": "Fujimura (male)", "S8": "Asakura (female)",
     "kagari": "Kagari (female)", "tsukikage": "Tsukikage (female)", "hayabusa": "Hayabusa (female)",
     "kurenai": "Captain Kurenai (female)", "shirasagi": "Shirasagi (female)", "kogarashi": "Kogarashi (female)",
@@ -444,7 +444,8 @@ def layer_of(u, cfg):
     rules_076 = cfg.get("ndiv_076_rules", True)
     if i in cfg.get("dev_ids", []) or msgid in DEV_MSGS_079 or msgid in DEV_MSGS_0710 or (rules_076 and msgid in DEV_MSGS_076):
         return "dev"
-    if i in cfg.get("skip_name_ids", []) or (rules_076 and msgid in NAME_MSGS_076):
+    shared_name = rules_076 and msgid in NAME_MSGS_076 and msgid not in cfg.get("translate_names", [])
+    if i in cfg.get("skip_name_ids", []) or shared_name:
         return "name"
     if msgid in AI_PROMPT_IDS or msgid in AI_PROMPT_IDS_079 or msgid in AI_PROMPT_IDS_0710 or stripped.startswith(AI_PROMPT_PREFIXES):
         return "ai_prompt"
@@ -899,6 +900,21 @@ def cmd_repair_map(args):
         map_path = ws.work / "maps" / map_path
     mp = _load_map(map_path)
     units = ws.units
+    errors, applied = apply_translations(ws, units, mp)
+    if applied:
+        ws.save_units(units)
+    if errors:
+        print(f"ERRORS: {len(errors)} ({len(applied)} entries applied, {len(mp) - len(applied)} rejected)")
+        for e in errors[:40]:
+            print("  " + e)
+        if len(errors) > 40:
+            print(f"  ... and {len(errors) - 40} more")
+        raise SystemExit(1)
+    print(f"OK: repair-map: {len(applied)} entries applied")
+
+
+def apply_translations(ws: WS, units, mp):
+    """Validate {index: translation} and store the valid ones in `units`; returns (errors, applied)."""
     by_i = {u["i"]: u for u in units}
     prof = ws.profile
     target_script = safe_re(prof["target_script_regex"]) if prof.get("target_script_regex") else None
@@ -935,16 +951,87 @@ def cmd_repair_map(args):
             u["msgstr"] = mp[i]
             u["status"] = "translated"
         applied.append(i)
+    return errors, applied
+
+
+# ---------------------------------------------------------------------------
+# game-ja: take the Japanese the game itself ships (POT comments)
+# ---------------------------------------------------------------------------
+
+GAME_JA_RE = re.compile(r"^Japanese in the game: (.*)$", re.M)
+VOICE_DIRECTION_RE = re.compile(r"\s*\[[a-z ,'-]+\]\s*")
+# The game spells some keys as they are spoken; a subtitle shows the key cap.
+SPOKEN_KEYS = (("Ctrl", "コントロール"), ("Space", "スペース"), ("Shift", "シフト"), ("Y", "ワイ(?=キー)"))
+SPOKEN_NUMBERS = ("ワン", "ツー", "スリー", "フォー", "ファイブ", "シックス", "セブン", "エイト")
+CALLSIGN_RE = re.compile(r"(?<![A-Za-z])[A-Z][A-Za-z]+-([1-8])(?!\d)")
+NUMERAL_RE = re.compile(r"[0-9０-９〇一二三四五六七八九十百千]|" + "|".join(SPOKEN_NUMBERS))
+
+
+def lost_number(source: str, game: str) -> bool:
+    """The English carries a number that the game line does not say in any form."""
+    plain = PLACEHOLDER_RE.sub("", source)
+    return bool(re.search(r"\d", plain)) and not NUMERAL_RE.search(game)
+
+
+def _same_line_key(text: str) -> str:
+    return re.sub(r"[\s…、。！？!?—―]", "", VOICE_DIRECTION_RE.sub("", text))
+
+
+def subtitle_from_game(source: str, game: str) -> str:
+    """The game's Japanese line, written as a subtitle for `source`."""
+    text = VOICE_DIRECTION_RE.sub("", game).strip()
+    for key, spoken in SPOKEN_KEYS:
+        if re.search(rf"(?<![A-Za-z]){key}(?![A-Za-z])", source):
+            text = re.sub(spoken, key, text)
+    text = re.sub(r"(?<![〇一二三四五六七八九])一三五〇(?![〇一二三四五六七八九])", "13:50", text)
+    for number in CALLSIGN_RE.findall(source):
+        spoken = SPOKEN_NUMBERS[int(number) - 1]
+        text = re.sub(rf"(?<=[ァ-ヶー])・?{spoken}(?![ァ-ヶー])", number, text)
+    text = text.replace("?", "？").replace("!", "！")
+    text = re.sub(r"(?<=[！？。、…]) (?=[^\x00-\x7f])", "", text)
+    face = LEADING_FACE_RE.match(source)
+    body = source[face.end():] if face else source
+    lead = body[: len(body) - len(body.lstrip())]
+    trail = source[len(source.rstrip()):]
+    prefix = source[: face.end()] if face else lead
+    return prefix + text + trail
+
+
+def cmd_game_ja(args):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ws = WS(find_root(args.root))
+    if not ws.config.get("game_japanese"):
+        raise SystemExit("game-ja: set \"game_japanese\": true in work/config.json (Japanese workspaces only)")
+    units = ws.units
+    fixes = ws.work / "fix_requests.json"
+    hand_fixed = set()
+    if fixes.exists():
+        data = read_json(fixes)
+        requests = data.get("requests", []) if isinstance(data, dict) else data
+        hand_fixed = {r.get("msgid") for r in requests if r.get("status") == "applied"}
+    mp, report = {}, []
+    for u in units:
+        if u.get("layer") != "player" or is_plural_unit(u) or u["msgid"] in hand_fixed:
+            continue
+        lines = GAME_JA_RE.findall(u.get("comment", ""))
+        if not lines:
+            continue
+        if len({_same_line_key(x) for x in lines}) > 1:
+            report.append(f"[{u['i']}] several game lines, kept: {u['msgid']!r}: {' | '.join(lines)}")
+            continue
+        if lost_number(u["msgid"], lines[0]):
+            report.append(f"[{u['i']}] the game line drops a number, kept: {u['msgid']!r}: {lines[0]}")
+            continue
+        text = subtitle_from_game(u["msgid"], lines[0])
+        if text != u.get("msgstr"):
+            mp[u["i"]] = text
+    errors, applied = apply_translations(ws, units, mp)
     if applied:
         ws.save_units(units)
-    if errors:
-        print(f"ERRORS: {len(errors)} ({len(applied)} entries applied, {len(mp) - len(applied)} rejected)")
-        for e in errors[:40]:
-            print("  " + e)
-        if len(errors) > 40:
-            print(f"  ... and {len(errors) - 40} more")
-        raise SystemExit(1)
-    print(f"OK: repair-map: {len(applied)} entries applied")
+    report += errors
+    (ws.root / "out").mkdir(exist_ok=True)
+    (ws.root / "out" / "game_ja_report.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
+    print(f"game-ja: {len(applied)} updated; {len(report)} left for review (out/game_ja_report.txt)")
 
 
 def iter_batches(ws: WS, files=None):
@@ -1346,6 +1433,9 @@ def main():
     p = sub.add_parser("repair-map", help="validate a {index: translation} map for any player entries and save the valid ones")
     p.add_argument("map", help="map JSON path (or a file name under work/maps/)")
     p.set_defaults(func=cmd_repair_map)
+
+    p = sub.add_parser("game-ja", help="use the Japanese the game ships (POT comments) where there is one")
+    p.set_defaults(func=cmd_game_ja)
 
     p = sub.add_parser("review", help="render batches as an English / translation markdown review")
     p.add_argument("batch", nargs="+", help="batch names or JSON paths")

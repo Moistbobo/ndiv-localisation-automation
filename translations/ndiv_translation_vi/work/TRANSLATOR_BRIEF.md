@@ -85,7 +85,7 @@ or `install`; a coordinator does that after all chunks are in.
 
 - Use `speaker_name` and `work/speaker_map.md` for who is speaking. Character gender matters wherever the
   target language marks gender on verbs, adjectives, participles or pronouns. The player character in the
-  **story** is Yuma (female, cadet, callsign `Hotaru-4`). In playtesting and multiplayer, do not assign a
+  **story** is Yuma (male, cadet, callsign `Hotaru-4`). In playtesting and multiplayer, do not assign a
   gender to the player's pilot: rewrite to avoid gendered agreement about the player. For uncertain speakers
   (generic radio voice, `ME`, crowds), use gender-neutral constructions.
 - Voices: Kagari calm and decisive; Tsukikage quiet, a little fatalistic; Hayabusa mouthy, nervy, loud;
@@ -125,7 +125,7 @@ or `install`; a coordinator does that after all chunks are in.
   `wing` → `phi đoàn`, `flight` → `phi đội`, `sortie` → `xuất kích`, `mission` → `nhiệm vụ`,
   `operation` → `chiến dịch`, and all proper names in Latin (never transliterate names/callsigns/places).
 - UI/playtesting/multiplayer: address the player as `bạn`, neutral, no gendered words for the player's pilot.
-  Story Yuma Kirishima is female and narrates as `tôi`/omitted subject; use natural Vietnamese pronouns
+  Story Yuma Kirishima is male and narrates as `tôi`/omitted subject; use natural Vietnamese pronouns
   (`cô`, `em`, `anh`, `chị`, rank + name) according to speaker/status. See `work/glossary.md` section 1.
 - English grammar placeholders (`{her}`, `{them}`, `{their}`, `{THEM}`, `{THEY}`, `{HAS}`, `{s}`, `{theyre}`)
   must be rewritten out in natural Vietnamese and are already in `placeholder_exceptions`. English plural/verb

@@ -81,11 +81,16 @@ or `install`; a coordinator does that after all chunks are in.
   `HAF`, `RTB`, `FARP`, `CP`, `OK`, `FPS`, `HUD`, `AI`, `TSF OS`, `PEEPMASTER`, `COFEFE`, `Croaka-Cola`,
   `BETA-BASH` unless the glossary says so.
 
+## The game's own Japanese
+
+An entry's `comment` may carry `Japanese in the game: …`. Use it only to understand the meaning, tone and who is
+speaking. Translate into Traditional Chinese and follow this workspace's glossary for names and terms.
+
 ## Voice and grammar
 
 - Use `speaker_name` and `work/speaker_map.md` for who is speaking. Character gender matters wherever the
   target language marks gender on verbs, adjectives, participles or pronouns. The player character in the
-  **story** is Yuma (female, cadet, callsign `Hotaru-4`). In playtesting and multiplayer, do not assign a
+  **story** is Yuma (male, cadet, callsign `Hotaru-4`). In playtesting and multiplayer, do not assign a
   gender to the player's pilot: rewrite to avoid gendered agreement about the player. For uncertain speakers
   (generic radio voice, `ME`, crowds), use gender-neutral constructions.
 - Voices: Kagari calm and decisive; Tsukikage quiet, a little fatalistic; Hayabusa mouthy, nervy, loud;
