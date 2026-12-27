@@ -1,0 +1,311 @@
+{
+ "lang": "vi",
+ "language_name": "Vietnamese",
+ "pot": "data/source.pot",
+ "output": "out/vi.po",
+ "install_dir": "",
+ "install_filename": "Tiếng Việt_{version}.po",
+ "names": [
+  "Yuma",
+  "Kirishima",
+  "Kagari",
+  "Tsukikage",
+  "Hayabusa",
+  "Kurenai",
+  "Shirasagi",
+  "Kogarashi",
+  "Ibuki",
+  "Shigure",
+  "Yashiro",
+  "Tachibana",
+  "Morishita",
+  "Ogata",
+  "Kurosawa",
+  "Iwasaki",
+  "Fujimura",
+  "Asakura",
+  "Kuze",
+  "Oba",
+  "Arima",
+  "Kitayama",
+  "Kashgar",
+  "Kamiyama",
+  "Minamida",
+  "Ayane",
+  "Kaede",
+  "Shun",
+  "Rin",
+  "Haruto",
+  "Daichi",
+  "Hinata",
+  "Seiichiro",
+  "Hagane"
+ ],
+ "terms": [
+  {
+   "label": "sortie→xuất kích",
+   "source": "\\bsorties?\\b",
+   "target": "xuat kich|sortie"
+  },
+  {
+   "label": "mission→nhiệm vụ",
+   "source": "\\bmissions?\\b",
+   "target": "nhiem vu|mission"
+  },
+  {
+   "label": "operation→chiến dịch",
+   "source": "\\boperations?\\b",
+   "target": "chien dich|operation"
+  },
+  {
+   "label": "wing→phi đoàn",
+   "source": "\\bwings?\\b",
+   "target": "phi đoan|wing"
+  },
+  {
+   "label": "flight→phi đội",
+   "source": "\\bflights?\\b",
+   "target": "phi đoi|flight"
+  },
+  {
+   "label": "Laser-class→lớp Laser",
+   "source": "\\bLaser-class\\b",
+   "target": "lop laser|laser"
+  },
+  {
+   "label": "Heavy Laser-class→lớp Heavy Laser",
+   "source": "\\bHeavy Laser-class\\b",
+   "target": "lop heavy laser|heavy laser"
+  },
+  {
+   "label": "Destroyer-class→lớp Destroyer",
+   "source": "\\bDestroyer-class\\b",
+   "target": "lop destroyer|destroyer"
+  },
+  {
+   "label": "Tank-class→lớp Tank",
+   "source": "\\bTank-class\\b",
+   "target": "lop tank|tank"
+  },
+  {
+   "label": "Grappler-class→lớp Grappler",
+   "source": "\\bGrappler-class\\b",
+   "target": "lop grappler|grappler"
+  },
+  {
+   "label": "Fort-class→lớp Fort",
+   "source": "\\bFort-class\\b",
+   "target": "lop fort|fort"
+  },
+  {
+   "label": "Soldier-class→lớp Soldier",
+   "source": "\\bSoldier-class\\b",
+   "target": "lop soldier|soldier"
+  },
+  {
+   "label": "Warrior-class→lớp Warrior",
+   "source": "\\bWarrior-class\\b",
+   "target": "lop warrior|warrior"
+  },
+  {
+   "label": "Hive→Tổ",
+   "source": "\\bHives?\\b",
+   "target": "(?<![a-z])to(?![a-z])|hive"
+  },
+  {
+   "label": "jump mode→chế độ nhảy",
+   "source": "\\bjump mode\\b",
+   "target": "che đo nhay|jump mode"
+  },
+  {
+   "label": "terrain assist→hỗ trợ địa hình",
+   "source": "\\bterrain assist\\b",
+   "target": "ho tro đia hinh|terrain assist"
+  },
+  {
+   "label": "formation lock→khóa đội hình",
+   "source": "\\bformation lock\\b",
+   "target": "khoa đoi hinh|formation lock"
+  },
+  {
+   "label": "aim assist→hỗ trợ ngắm",
+   "source": "\\baim assist\\b",
+   "target": "ho tro ngam|aim assist"
+  }
+ ],
+ "keep_latin": [
+  {
+   "label": "BETA",
+   "source": "\\bBETA\\b",
+   "target": "BETA"
+  },
+  {
+   "label": "TSF",
+   "source": "\\bTSF\\b",
+   "target": "TSF"
+  },
+  {
+   "label": "NOE",
+   "source": "\\bNOE\\b",
+   "target": "NOE"
+  },
+  {
+   "label": "HAF",
+   "source": "\\bHAF\\b",
+   "target": "HAF"
+  },
+  {
+   "label": "RTB",
+   "source": "\\bRTB\\b",
+   "target": "RTB"
+  },
+  {
+   "label": "FARP",
+   "source": "\\bFARP\\b",
+   "target": "FARP"
+  },
+  {
+   "label": "GIDS",
+   "source": "\\bGIDS\\b",
+   "target": "GIDS"
+  },
+  {
+   "label": "TSF OS",
+   "source": "\\bTSF\\ OS\\b",
+   "target": "TSF OS"
+  },
+  {
+   "label": "HUD",
+   "source": "\\bHUD\\b",
+   "target": "HUD"
+  },
+  {
+   "label": "PEEPMASTER",
+   "source": "\\bPEEPMASTER\\b",
+   "target": "PEEPMASTER"
+  },
+  {
+   "label": "COFEFE",
+   "source": "\\bCOFEFE\\b",
+   "target": "COFEFE"
+  },
+  {
+   "label": "Croaka-Cola",
+   "source": "\\bCroaka\\-Cola\\b",
+   "target": "Croaka-Cola"
+  },
+  {
+   "label": "BETA-BASH",
+   "source": "\\bBETA\\-BASH\\b",
+   "target": "BETA-BASH"
+  }
+ ],
+ "dev_ids": [],
+ "skip_name_ids": [],
+ "placeholder_exceptions": [
+  70,
+  80,
+  128,
+  129,
+  134,
+  140,
+  141,
+  143,
+  165,
+  196,
+  371,
+  374,
+  423,
+  440,
+  473,
+  737,
+  813,
+  1001,
+  1022,
+  1425,
+  1845,
+  1853,
+  1856,
+  1867,
+  1870,
+  1994,
+  2134,
+  2145,
+  2294,
+  2313,
+  2566,
+  2735,
+  2814,
+  2886,
+  2887,
+  2888,
+  2948,
+  3221,
+  3266,
+  3281,
+  3433,
+  3517,
+  3520,
+  3521,
+  3805,
+  3885,
+  3994,
+  4027,
+  4145,
+  4631,
+  4664,
+  4764,
+  5405,
+  5455,
+  5459,
+  5472,
+  5660,
+  5689,
+  5720,
+  5731,
+  5773,
+  5878,
+  5922,
+  5923,
+  6156,
+  6334,
+  6520,
+  6527,
+  6557,
+  6558,
+  6754,
+  6985,
+  7046,
+  7269,
+  7312,
+  7372,
+  7378,
+  7477,
+  7501,
+  7852,
+  7862,
+  8187,
+  8209,
+  8211,
+  8279,
+  13920,
+  14098,
+  14099,
+  14104,
+  14107,
+  14188,
+  14193,
+  14195,
+  14197,
+  14198
+ ],
+ "ndiv_076_rules": true,
+ "chunk_targets": {},
+ "translation_version": "1",
+ "po_language": "Tiếng Việt",
+ "plural_forms": {
+  "nplurals": 1,
+  "plural": "0"
+ },
+ "enabled": true
+}
