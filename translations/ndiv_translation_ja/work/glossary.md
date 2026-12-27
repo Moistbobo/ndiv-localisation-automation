@@ -117,7 +117,12 @@ Units, operations and brands the game writes in Japanese:
 | Shiden | シデン |
 | Thunderbolts | サンダーボルト |
 | FIREFLIES | 蛍 |
-| Shiranui | シラヌイ |
+| Shiranui | 不知火 |
+| Gekishin | 撃震 |
+| Zuikaku | 瑞鶴 |
+| Kagerou | 陽炎 |
+| Fubuki | 吹雪 |
+| Takemikazuchi | 武御雷 |
 | LASERJAGD | レーザーヤークト |
 | COFEFE | コフェフェ |
 | Croaka-Cola | クローカ・コーラ |
@@ -228,6 +233,93 @@ additional alternatives, the glossary form is the preferred one.
 | TSF OS / PEEPMASTER / COFEFE / Croaka-Cola / BETA-BASH | unchanged | brands and titles |
 | Eight Minutes of Death | 死の八分間 | setting/term |
 | GIDS | GIDS | keep acronym; full term `G元素誘発解離症候群` |
+
+## 4a. TSF and BETA reference
+
+Source of each form: **G** = the game's own Japanese; **S** = Muv-Luv series usage found in fan references (not
+checked against official material); **P** = proposed here (translator knowledge), change if the game or an official
+source says otherwise. **G** wins over **S**, and **S** over **P**.
+
+### TSF models
+
+Keep type codes and US/Soviet model codes in Latin (`TYPE-94 不知火`, `F-15J 陽炎`). Use the kanji name in
+running text and labels; never romaji or katakana for Japanese machines.
+
+| English | Japanese | Source | Notes |
+|---|---|---|---|
+| Type-77 Gekishin / F-4J | 撃震 | S | Japanese F-4 |
+| Type-82 Zuikaku | 瑞鶴 | S | Royal Guard machine developed from 撃震 |
+| Type-89 Kagerou / F-15J | 陽炎 | S | Japanese F-15 |
+| Type-94 Shiranui | 不知火 | S | Type-2 variant: 不知火・弐型 |
+| Type-97 Fubuki | 吹雪 | S | advanced trainer |
+| Type-00 Takemikazuchi | 武御雷 | S | Royal Guard |
+| A-6J Wadatsumi | 海神 | G | amphibious; the US base model stays `A-6` |
+| F-4 Phantom | F-4 ファントム | S | |
+| F-15 Eagle | F-15 イーグル | S | |
+| F-16 Fighting Falcon | F-16 ファイティング・ファルコン | P | |
+| F-22A Raptor | F-22A ラプター | S | |
+| A-10 Thunderbolt II | A-10 サンダーボルトII | P | |
+| A-12 Avenger | A-12 アベンジャー | P | |
+| Tactical Surface Fighter | 戦術歩行戦闘機 (short: 戦術機) | S | long form only where the English spells it out |
+| Mitsuhishi / Fugaku / Kawazaki | 光菱 / 富嶽 / 河崎 | P | makers |
+
+Bare labels the pipeline treats as names (`SHIRANUI`, `TYPE-94 SHIRANUI`, `TYPE-77 / F-4J GEKISHIN`,
+`TYPE-89 / F-15J KAGEROU`) stay untranslated: the validator rejects a translation for them.
+
+**Exception to the game's Japanese:** the game writes Shiranui as `シラヌイ`; this translation writes `不知火`. A line taken from the game has to be recorded in `work/fix_requests.json`, or the next run puts `シラヌイ` back.
+
+### Weapons, equipment and positions
+
+| English | Japanese | Source | Notes |
+|---|---|---|---|
+| Type 87 (assault cannon) | 87式突撃砲 | G / S | speech: `87式` |
+| Type 87 Support | 87式支援突撃砲 | S | |
+| Type-79 sword | 79式長刀 | G | a TSF `sword` is 長刀 in labels and lore; the game's own dialogue also says 剣, so keep its wording in **G** lines. 剣聖 and 剣士 stay |
+| Type-65 knife | 65式短刀 | S | `knife` in speech: ナイフ (G) |
+| Type-92 shield | 92式の盾 / 92式多目的追加装甲 | G / S | HUD short: 盾 or シールド |
+| pylon | パイロン | G | |
+| jump unit | 跳躍ユニット | G | |
+| propellant | 推進剤 | G | |
+| GUN SWEEPER | ガン・スイーパー | G | |
+| STORM VANGUARD | ストーム・バンガード | G | |
+| HEAVY SWEEPER | ヘヴィ・スイーパー | G | |
+
+The game writes some type numbers with kanji numerals in speech (`九二式`, `七九式`, `八七式`). In a line with
+**G** Japanese, follow the line; elsewhere use Arabic numerals.
+
+### BETA classes
+
+| English | Japanese | Source | What it is |
+|---|---|---|---|
+| Soldier-class | 兵士級 | S | small, hunts people |
+| Warrior-class | 闘士級 | P | small |
+| Tank-class | 戦車級 | G / S | small, swarms and bites through armour |
+| Grappler-class | 要撃級 | G / S | heavy forearms |
+| Destroyer-class | 突撃級 | G / S | charger with frontal armour shell |
+| Laser-class | 光線級 (speech: レーザー級) | G / S | |
+| Heavy Laser-class | 重光線級 | G / S | |
+| Fort-class / Fortress-class | 要塞級 | G / S | largest common kind |
+| Carrier-class | 母艦級 | P | |
+| Brain-class (superior) | 頭脳級 / 重頭脳級 | S | 重頭脳級 is the one in the Original Hive |
+| Reactor-class | 反応炉級 | P | the game's wording; the series calls the core 反応炉 |
+
+Class names take no `BETA` suffix or plural; count with `体`.
+
+### Hives and related terms
+
+| English | Japanese | Source |
+|---|---|---|
+| Hive | ハイヴ | G / S |
+| Original Hive | オリジナルハイヴ | S |
+| Monument | モニュメント | S |
+| gate / drift mouth | 門 | G |
+| drift (horizontal tunnel) | 横坑 | S |
+| shaft / main shaft | 縦坑 / 主縦坑 | S |
+| hall / main hall | 広間 / 大広間 | S |
+| reactor | 反応炉 | S |
+| G-Element | G元素 | S |
+| G-Bomb | G弾 | P |
+| laser ceiling | 照射限界 | G |
 
 ## 5. Special cases
 
