@@ -1333,7 +1333,7 @@ msgstr "%d 体の光線級"
 #: scripts/awards.gd
 #, c-format
 msgid "%d Destroyer-class"
-msgstr "%d 体の要撃級"
+msgstr "%d 体の突撃級"
 
 #. interface
 #: scripts/awards.gd
@@ -2014,12 +2014,12 @@ msgstr "兵士級"
 #. interface
 #: scripts/beta_classes.gd scripts/bug_note.gd
 msgid "Grappler-class"
-msgstr "突撃級"
+msgstr "要撃級"
 
 #. interface
 #: scripts/beta_classes.gd scripts/bug_note.gd
 msgid "Destroyer-class"
-msgstr "要撃級"
+msgstr "突撃級"
 
 #. interface
 #: scripts/beta_classes.gd scripts/bug_note.gd
@@ -4139,7 +4139,7 @@ msgstr "%d 体の BETA が戦線を突破、戦線の %.0f m 後方"
 #: scripts/captain_element.gd
 #, c-format
 msgid "%d Grappler-class, the nearest %.0f m off the post"
-msgstr "%d 体の突撃級、最寄りは配置地点から %.0f m"
+msgstr "%d 体の要撃級、最寄りは配置地点から %.0f m"
 
 #. interface
 #: scripts/captain_element.gd
@@ -6085,12 +6085,12 @@ msgstr "海辺号"
 #. interface, mission, archive
 #: scripts/collision_warn.gd scripts/custom_missions/operations_page.gd scripts/hud.gd scripts/main_combat.gd scripts/pilot_mech.gd scripts/pintle_cam.gd
 msgid "GRAPPLER-CLASS"
-msgstr "突撃級"
+msgstr "要撃級"
 
 #. interface, archive
 #: scripts/collision_warn.gd scripts/custom_missions/operations_page.gd scripts/lore_graphic.gd scripts/main_combat.gd scripts/main_debrief.gd scripts/pilot_mech.gd
 msgid "DESTROYER-CLASS"
-msgstr "要撃級"
+msgstr "突撃級"
 
 #. interface, mission, archive
 #: scripts/collision_warn.gd scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/fort_class.gd data/sorties/hive_landing/push_counter.json:beats.11.marker_label
@@ -8265,7 +8265,7 @@ msgstr "要塞級がそちらへ向かっている。距離を取れ。"
 #. interface
 #: scripts/custom_missions/command_post.gd
 msgid "Destroyer-class coming straight at you!"
-msgstr "要撃級が真っ直ぐそちらへ向かっている！"
+msgstr "突撃級が真っ直ぐそちらへ向かっている！"
 
 #. interface
 #: scripts/custom_missions/command_post.gd
@@ -9219,7 +9219,7 @@ msgstr "初期戦力と予備   %d"
 #: scripts/custom_missions/mission_tools.gd
 #, c-format
 msgid "The live limit counts every BETA on the field. Of those, at most %d think one by one at once across the battle (Destroyer-class may go %d over, and each Laser- or Fort-class you add takes a place). %d of those places are kept for BETA within %d m of a pilot. The rest move as one mass until places free up, and a crowded herd may wait for a later refill."
-msgstr "実在数上限はフィールド上のすべての BETA を数える。そのうち同時に個別に思考できるのは戦闘全体で最大 %d 体（要撃級は %d 体まで超過可、追加した光線級・要塞級はそれぞれ 1 枠を消費）。そのうち %d 枠はパイロットから %d m 以内の BETA 用に確保される。残りは枠が空くまで一つの塊として動き、密集した群れは後続の補充を待つことがある。"
+msgstr "実在数上限はフィールド上のすべての BETA を数える。そのうち同時に個別に思考できるのは戦闘全体で最大 %d 体（突撃級は %d 体まで超過可、追加した光線級・要塞級はそれぞれ 1 枠を消費）。そのうち %d 枠はパイロットから %d m 以内の BETA 用に確保される。残りは枠が空くまで一つの塊として動き、密集した群れは後続の補充を待つことがある。"
 
 #. interface
 #: scripts/custom_missions/mission_tools.gd
@@ -10579,17 +10579,17 @@ msgstr "撃破されてからこの時間が経つと、同じ地点に新しい
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "GRAPPLERS"
-msgstr "突撃級"
+msgstr "要撃級"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "WARRIORS"
-msgstr "戦士級"
+msgstr "闘士級"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
 msgid "DESTROYERS"
-msgstr "要撃級"
+msgstr "突撃級"
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd
@@ -13643,7 +13643,7 @@ msgid ""
 "YOUR BRIEFING is what the pilots get before they fly: up to 8 lines, each said on its own. YOUR NAME is shown with the mission."
 msgstr ""
 "「任務」では任務とその飛行場所を選ぶ。リスト末尾の空のマップには BETA も目標もない：そこにあるものはすべて自分で設定する。\n"
-"「ルール」では任務で何を許可するかを設定する（変更したルールは琥珀色になる）：グレード、スクリプト突破、保持（時間、または終了なし）、避難（全員退避までを選ぶと町が空になるまで保持を続ける）、ウェーブ（標準または無限）、ウェーブの規模、散開、間隔、戦車級・突撃級・戦士級・要撃級の比率（標準は任務本来の構成を維持）、光線級、重光線級、要塞級、天候、時間帯、開始、リスポーン、乗り換え、モード、撃破目標、ROLL（FRESH なら出撃ごとに新しい抽選、FIXED なら毎回同じもの）。\n"
+"「ルール」では任務で何を許可するかを設定する（変更したルールは琥珀色になる）：グレード、スクリプト突破、保持（時間、または終了なし）、避難（全員退避までを選ぶと町が空になるまで保持を続ける）、ウェーブ（標準または無限）、ウェーブの規模、散開、間隔、戦車級・要撃級・闘士級・突撃級の比率（標準は任務本来の構成を維持）、光線級、重光線級、要塞級、天候、時間帯、開始、リスポーン、乗り換え、モード、撃破目標、ROLL（FRESH なら出撃ごとに新しい抽選、FIXED なら毎回同じもの）。\n"
 "時間帯：夜明け、昼、夕暮れ、夜から選び、天候は任意。作戦説明どおりなら任務本来の設定を維持する。変わるのはマップの見た目だけで、BETA の戦い方は変わらない。夜は 8 で TSF のライトを点灯する。\n"
 "開始：標準、または軌道降下：小隊は発進パッド、ハンガー、空母の代わりに前線付近の軌道から降下する。UNITS で START POINT を置いていればそこに降下する。ENTER で降下をスキップできる。編隊を組んでいる場合は全員が同時に降下し、スキップできるのはホストだけで、全員に適用される。CO-OP 専用。\n"
 "リスポーン（OFF、3、5、10、または UNLIMITED、プレイヤーごと）：TSF を失うと、数秒後に予備パイロットが新しい機体で出撃する。出現場所は、RESPAWN POINT か COMMAND POST を置いていれば最も近いもの、なければ小隊の開始地点。\n"
@@ -13691,7 +13691,7 @@ msgstr ""
 "BETA GENERATOR は BETA が次々と出てくる穴。KEEPS は周囲に維持する数、RATE は倒されるたびに 1 分あたり何体出てくるか。比率を設定しない限りすべて戦車級。RUNS OUT はあとその数だけ出たら停止する。STARTS：ON AN EVENT なら、イベントの SWITCH WAVES で有効にするまで空のまま。破壊不可能。HOLE：HIDDEN はすでに開口部がある場所向け。\n"
 "CONVOY は ROUTE に沿って走る。置いたら、走行先ごとにマップをクリックし、終わったら右クリックする。戦闘で止まることはないので護衛が必要。SETS OFF：AT ONCE、または ORDER A UNIT を行うイベントで出発。WHEN IT ARRIVES と IF LOST で任務の勝敗を決められ、MUST ARRIVE は何台が到着する必要があるか。\n"
 "ENEMY TSF は自分の小隊と TSF FLIGHT と戦い、戦車やトラックには手を出さない。ORDERS：HOLD、ROUTE の PATROL、ROUTE の FLY A ROUTE（終点で消える）、または ATTACK YOU。SKILL は ROOKIE から KENSEI まで。RUN FOR IT：半数またはリーダーが倒れると残りは逃げ、3.5 km 離れた機体は脱出成功となる。IF ONE ESCAPES と NONE LEFT で任務の勝敗を決められる。最大 12 機。\n"
-"BETA HERD には SIZE（300 から 2000）、MIX、必要なら戦車級・突撃級・戦士級・要撃級の比率（NONE ならその種類を除外）、付随する光線級、TIGHT から SCATTERED までの SPREAD がある。MOD 独自の BETA 種類には、ここでも WAVES でも一行ずつ表示される。\n"
+"BETA HERD には SIZE（300 から 2000）、MIX、必要なら戦車級・要撃級・闘士級・突撃級の比率（NONE ならその種類を除外）、付随する光線級、TIGHT から SCATTERED までの SPREAD がある。MOD 独自の BETA 種類には、ここでも WAVES でも一行ずつ表示される。\n"
 "自分の BETA HERD には ORDERS を設定できる：ATTACK（パイロットが近づくか指定時刻まで眠っている）、HOLD（起きてその場を守る）、または ROUTE に沿って ADVANCE。ROUTE をクリックし、歩行先ごとにマップをクリックする。終わったら右クリック。\n"
 "GROWS は生存数が UP TO を下回っている間、パイロットの視界外で時々 BETA を追加する。REPEATS は数分ごとにその地点から新しい個体群を送り出す。\n"
 "COMES IN：ON THE GROUND、または高さ（20 から 2000 m）から地点へ FALLS FROM。光線級グループも同様。空中では攻撃されず、落下でダメージも受けない。\n"
@@ -14209,7 +14209,7 @@ msgstr "戦車級"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "WARRIOR-CLASS"
-msgstr "戦士級"
+msgstr "闘士級"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -16188,7 +16188,7 @@ msgstr "混成群れ"
 #. interface
 #: scripts/custom_missions/waves.gd
 msgid "Warriors and Tanks"
-msgstr "戦士級と戦車級"
+msgstr "闘士級と戦車級"
 
 #. interface
 #: scripts/custom_missions/waves.gd
@@ -16679,12 +16679,12 @@ msgstr "高度低下"
 #. interface
 #: scripts/death_cam.gd
 msgid "GRAPPLER-CLASS CONTACT"
-msgstr "突撃級と接触"
+msgstr "要撃級と接触"
 
 #. interface
 #: scripts/death_cam.gd
 msgid "DESTROYER-CLASS CONTACT"
-msgstr "要撃級と接触"
+msgstr "突撃級と接触"
 
 #. interface
 #: scripts/death_cam.gd
@@ -16694,12 +16694,12 @@ msgstr "機体危機"
 #. interface
 #: scripts/death_cause.gd
 msgid "CRUSHED: GRAPPLER-CLASS"
-msgstr "圧壊：突撃級"
+msgstr "圧壊：要撃級"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "CRUSHED: DESTROYER-CLASS"
-msgstr "圧壊：要撃級"
+msgstr "圧壊：突撃級"
 
 #. interface
 #: scripts/death_cause.gd
@@ -16764,12 +16764,12 @@ msgstr "撃墜: 大型 BETA"
 #. interface
 #: scripts/death_cause.gd
 msgid "Crushed by a Grappler-class"
-msgstr "突撃級に圧壊された"
+msgstr "要撃級に圧壊された"
 
 #. interface
 #: scripts/death_cause.gd
 msgid "Crushed by a Destroyer-class"
-msgstr "要撃級に圧壊された"
+msgstr "突撃級に圧壊された"
 
 #. interface
 #: scripts/death_cause.gd
@@ -16834,12 +16834,12 @@ msgstr "大型 BETA に撃墜された"
 #. interface
 #: scripts/death_log.gd scripts/main_combat.gd
 msgid "GRAPPLER SLAM"
-msgstr "突撃級の叩きつけ"
+msgstr "要撃級の叩きつけ"
 
 #. interface
 #: scripts/death_log.gd scripts/main_combat.gd
 msgid "GRAPPLER SWIPE"
-msgstr "突撃級の薙ぎ払い"
+msgstr "要撃級の薙ぎ払い"
 
 #. interface
 #: scripts/death_log.gd
@@ -16855,7 +16855,7 @@ msgstr ""
 #. Part of a longer text: joined to other words in the game.
 #: scripts/death_log.gd scripts/pilot_mech.gd
 msgid "DESTROYER "
-msgstr "要撃級 "
+msgstr "突撃級 "
 
 #. interface
 #: scripts/death_log.gd
@@ -17904,7 +17904,7 @@ msgstr "%s が突破中"
 #. interface
 #: scripts/evac.gd
 msgid "DESTROYER-CLASS CHARGE - THE ROAD"
-msgstr "要撃級突撃 - 道路"
+msgstr "突撃級突撃 - 道路"
 
 #. interface
 #: scripts/evac.gd
@@ -18045,7 +18045,7 @@ msgstr "天井が下りてきた"
 #. interface
 #: scripts/evac_pressure.gd
 msgid "DESTROYER-CLASS PACK - CHARGING THE TOWN"
-msgstr "要撃級の群れ - 市街へ突進中"
+msgstr "突撃級の群れ - 市街へ突進中"
 
 #. interface
 #: scripts/evac_pressure.gd
@@ -18066,23 +18066,23 @@ msgstr "艦 %d 命中 - 艦内で火災"
 #. interface
 #: scripts/evac_pressure.gd
 msgid "DESTROYER-CLASS PACK DESTROYED"
-msgstr "要撃級の群れを撃滅"
+msgstr "突撃級の群れを撃滅"
 
 #. interface
 #: scripts/evac_pressure.gd
 #, c-format
 msgid "DESTROYER-CLASS PACK DESTROYED - %d HOUSES LOST"
-msgstr "要撃級の群れを撃滅 - 家屋 %d 棟喪失"
+msgstr "突撃級の群れを撃滅 - 家屋 %d 棟喪失"
 
 #. interface
 #: scripts/evac_pressure.gd
 msgid "DESTROYER-CLASS IN THE TOWN - THE HOUSES ARE COMING DOWN"
-msgstr "要撃級が市街に侵入 - 家屋が倒壊中"
+msgstr "突撃級が市街に侵入 - 家屋が倒壊中"
 
 #. interface
 #: scripts/evac_pressure.gd
 msgid "DESTROYER-CLASS IN THE STREETS"
-msgstr "要撃級が街路に侵入"
+msgstr "突撃級が街路に侵入"
 
 #. interface
 #: scripts/evac_pressure.gd
@@ -19654,7 +19654,7 @@ msgstr "空/天候エフェクトが「中」または「高」のとき有効�
 #. interface
 #: scripts/game.gd
 msgid "Helps the BETA stand out from the ground and the air: darker living BETA, a soft contact shadow under the big ones (Grappler, Destroyer, Fort-class), under a grey sky a low sun direction behind the cloud (a lit and a shaded side) and a thinner ground haze, big cloud shadows drifting over the land (SKY / WEATHER FX MEDIUM or HIGH), darker smoother wet sand by the sea. No shadow maps; next to no cost. OFF: as before."
-msgstr "BETA を地面や空気から際立たせる：生きた BETA をより暗く、大型種（突撃級、要撃級、要塞級）の下に柔らかな接地影を落とす。曇天時は雲の背後から低い方向の太陽光（明部と陰部を作る）と薄い地表のもや、大地を流れる大きな雲影（空/天候エフェクトが「中」以上）、海沿いの濡れた砂をより暗く滑らかにする。シャドウマップなし、コストはほとんどない。オフ：従来どおり。"
+msgstr "BETA を地面や空気から際立たせる：生きた BETA をより暗く、大型種（要撃級、突撃級、要塞級）の下に柔らかな接地影を落とす。曇天時は雲の背後から低い方向の太陽光（明部と陰部を作る）と薄い地表のもや、大地を流れる大きな雲影（空/天候エフェクトが「中」以上）、海沿いの濡れた砂をより暗く滑らかにする。シャドウマップなし、コストはほとんどない。オフ：従来どおり。"
 
 #. interface
 #: scripts/game.gd
@@ -20584,7 +20584,7 @@ msgstr "THUNDERBOLT-CHRYSANTHEMUM"
 #. interface
 #: scripts/hall_wall.gd
 msgid "Grappler-class, holding the bridge at Kitakami until the refugee column was clear"
-msgstr "突撃級。避難民の列が抜けるまで Kitakami の橋を死守"
+msgstr "要撃級。避難民の列が抜けるまで Kitakami の橋を死守"
 
 #. interface
 #: scripts/hall_wall.gd
@@ -21528,7 +21528,7 @@ msgstr "渡渉 - 水深 %d m"
 #. interface
 #: scripts/hud.gd
 msgid "DESTROYER CHARGE 0123456789.s"
-msgstr "要撃級突撃 0123456789.s"
+msgstr "突撃級突撃 0123456789.s"
 
 #. interface
 #: scripts/hud.gd
@@ -21538,7 +21538,7 @@ msgstr "突撃級接近 前方 後方 左 右 時方向 m 突進準備 x"
 #. interface
 #: scripts/hud.gd
 msgid "DESTROYER CHARGE 0123456789. s"
-msgstr "要撃級突撃 0123456789. s"
+msgstr "突撃級突撃 0123456789. s"
 
 #. interface
 #: scripts/hud.gd
@@ -21574,12 +21574,12 @@ msgstr "突撃  "
 #. interface
 #: scripts/hud.gd
 msgid "DESTROYER CHARGE"
-msgstr "要撃級突撃"
+msgstr "突撃級突撃"
 
 #. interface
 #: scripts/hud.gd
 msgid "⚠ DESTROYER CHARGE"
-msgstr "⚠ 要撃級突撃"
+msgstr "⚠ 突撃級突撃"
 
 #. interface
 #: scripts/hud.gd
@@ -25442,7 +25442,7 @@ msgstr "57mm パイロン機関砲は徹甲弾を撃つ。戦車級の大群の�
 #. interface
 #: scripts/loading_screen.gd
 msgid "G switches the Type-87 to its 120 mm barrel: one slug kills anything it hits, even a Destroyer-class head on. Six a gun; only resupply refills them."
-msgstr "G で Type-87 を 120mm 砲身に切り替える。一発当たれば何でも仕留める、要撃級の正面ですら。一挺に六発、補給でしか補充できない。"
+msgstr "G で Type-87 を 120mm 砲身に切り替える。一発当たれば何でも仕留める、突撃級の正面ですら。一挺に六発、補給でしか補充できない。"
 
 #. interface
 #: scripts/loading_screen.gd
@@ -26154,7 +26154,7 @@ msgstr "PEEPMASTER の COFEFE は不味い。それでも飲め。"
 #. interface
 #: scripts/lobby_consts.gd
 msgid "A Destroyer only goes in straight lines. Don't be on the line."
-msgstr "要撃級は直線しか進まない。その線上に立つな。"
+msgstr "突撃級は直線しか進まない。その線上に立つな。"
 
 #. interface
 #: scripts/lobby_consts.gd
@@ -26463,7 +26463,7 @@ msgstr ""
 #. interface
 #: scripts/lore_graphic.gd scripts/os_config.gd scripts/tsf_os.gd
 msgid "GRAPPLER"
-msgstr "突撃級"
+msgstr "要撃級"
 
 #. interface
 #: scripts/lore_graphic.gd
@@ -27754,7 +27754,7 @@ msgstr "RIN KUROSAWA"
 #. interface
 #: scripts/lounge_cast.gd
 msgid "Destroyer-class, at the Nishi-sawa farmhouse"
-msgstr "要撃級、Nishi-sawa の農家にて"
+msgstr "突撃級、Nishi-sawa の農家にて"
 
 #. interface, mission, radio
 #: scripts/lounge_cast.gd data/missions/prologue_01.json:story.flight.4.name data/missions/story_01.json:story.flight.4.name data/missions/tutorial_02.json:story.flight.4.name data/radio_lines.json:speakers.S6.name
@@ -27859,7 +27859,7 @@ msgstr "HINATA ASAKURA"
 #. interface
 #: scripts/lounge_cast.gd
 msgid "Grappler-class, covering Fujimura at the Kamiyama depot"
-msgstr "突撃級、Kamiyama 補給所にて Fujimura を援護中"
+msgstr "要撃級、Kamiyama 補給所にて Fujimura を援護中"
 
 #. interface
 #: scripts/lounge_cast.gd
@@ -29099,17 +29099,17 @@ msgstr "%d 体が休眠（未シミュレート）、人間から %.0f m、ス�
 #. interface
 #: scripts/main_combat.gd
 msgid "GRAPPLER-CLASS POUNCE"
-msgstr "突撃級の跳びかかり"
+msgstr "要撃級の跳びかかり"
 
 #. interface
 #: scripts/main_combat.gd
 msgid "GRAPPLER-CLASS ON YOU: SWORD, SHIELD OR DASH"
-msgstr "突撃級が襲いかかり中：長刀、シールド、またはダッシュ"
+msgstr "要撃級が襲いかかり中：長刀、シールド、またはダッシュ"
 
 #. interface
 #: scripts/main_combat.gd
 msgid "DRAGGED DOWN BY A GRAPPLER-CLASS"
-msgstr "突撃級に引きずり下ろされた"
+msgstr "要撃級に引きずり下ろされた"
 
 #. interface
 #: scripts/main_combat.gd
@@ -29147,7 +29147,7 @@ msgstr "爆発に巻き込まれた"
 #. interface
 #: scripts/main_combat.gd
 msgid "CRUSHED BY A DESTROYER-CLASS"
-msgstr "要撃級に圧し潰された"
+msgstr "突撃級に圧し潰された"
 
 #. interface
 #: scripts/main_combat.gd
@@ -29162,22 +29162,22 @@ msgstr "叩きつけ（ダウン）"
 #. interface
 #: scripts/main_combat.gd
 msgid "CLIPPED BY A DESTROYER-CLASS"
-msgstr "要撃級にかすられた"
+msgstr "突撃級にかすられた"
 
 #. interface
 #: scripts/main_combat.gd
 msgid "TRAMPLED BY A DESTROYER-CLASS"
-msgstr "要撃級に踏みにじられた"
+msgstr "突撃級に踏みにじられた"
 
 #. interface
 #: scripts/main_combat.gd
 msgid "GRAPPLER-CLASS SLAM"
-msgstr "突撃級の叩きつけ"
+msgstr "要撃級の叩きつけ"
 
 #. interface
 #: scripts/main_combat.gd
 msgid "GRAPPLER-CLASS SWIPE"
-msgstr "突撃級の一薙ぎ"
+msgstr "要撃級の一薙ぎ"
 
 #. interface
 #: scripts/main_combat.gd scripts/wingman_damage.gd
@@ -29193,7 +29193,7 @@ msgstr "一薙ぎ %s"
 #. interface, mission
 #: scripts/main_combat.gd scripts/tac_map.gd data/sorties/laserjagd_v2/sortie.json:hardship.reasons.2.en
 msgid "DESTROYER-CLASS CHARGE"
-msgstr "要撃級の突進"
+msgstr "突撃級の突進"
 
 #. interface
 #: scripts/main_combat.gd
@@ -38402,7 +38402,7 @@ msgstr "警報音量"
 #. interface
 #: scripts/settings_rows.gd
 msgid "Just your TSF's warnings, under the master volume: the laser alarm, Destroyer-class charges, missile locks, the self-destruct and the system beeps."
-msgstr "自機 TSF の警告音のみ（マスター音量に連動）：レーザー警報、要撃級の突進、ミサイルロック、自爆、システムのビープ音。"
+msgstr "自機 TSF の警告音のみ（マスター音量に連動）：レーザー警報、突撃級の突進、ミサイルロック、自爆、システムのビープ音。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -39481,7 +39481,7 @@ msgstr "火力基地"
 #. interface
 #: scripts/sortie_gen.gd
 msgid "DESTROYER-CLASS WALL"
-msgstr "要撃級の壁"
+msgstr "突撃級の壁"
 
 #. interface
 #: scripts/sortie_gen.gd
@@ -41151,7 +41151,7 @@ msgstr "シミュレーション - 兵士級"
 #. interface
 #: scripts/target_id.gd
 msgid "SIM - GRAPPLER-CLASS"
-msgstr "シミュレーション - 突撃級"
+msgstr "シミュレーション - 要撃級"
 
 #. interface
 #: scripts/target_id.gd
@@ -42929,7 +42929,7 @@ msgstr "パイロン 3 射撃モード：バースト"
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR PRIORITY LASERS GRAPPLERS"
-msgstr "パイロン LR 優先：光線級・突撃級"
+msgstr "パイロン LR 優先：光線級・要撃級"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -43034,7 +43034,7 @@ msgstr "初期パイロン：自動"
 #. interface
 #: scripts/tsf_os.gd
 msgid "MISSILES PRIORITY LASERS GRAPPLERS"
-msgstr "ミサイル優先：光線級・突撃級"
+msgstr "ミサイル優先：光線級・要撃級"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -43137,7 +43137,7 @@ msgstr "距離は？メートルで数値指定。"
 #. interface
 #: scripts/tsf_os.gd
 msgid "AUTOFIRE ONLY ENGAGES TANK, GRAPPLER, DESTROYER AND LASER-CLASS."
-msgstr "自動射撃は戦車級、突撃級、要撃級、光線級のみ対象。"
+msgstr "自動射撃は戦車級、要撃級、突撃級、光線級のみ対象。"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -43157,7 +43157,7 @@ msgstr "それでは撃つ対象がなくなる。"
 #. interface
 #: scripts/tsf_os.gd
 msgid "WHICH? TANKS, GRAPPLERS, DESTROYERS, LASERS OR ALL."
-msgstr "どれだ？ 戦車級、突撃級、要撃級、光線級、または全部。"
+msgstr "どれだ？ 戦車級、要撃級、突撃級、光線級、または全部。"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -45592,7 +45592,7 @@ msgstr "背後を突け - 動き続けろ"
 #. mission
 #: data/missions/intro_exercise.json:story.beats.13.cues.10.2
 msgid "DESTROYER-CLASS: STEP ASIDE - HIT ITS BACK"
-msgstr "要撃級：かわして背面を撃て"
+msgstr "突撃級：かわして背面を撃て"
 
 #. mission
 #: data/missions/intro_exercise.json:story.beats.14.objective
@@ -46803,7 +46803,7 @@ msgstr ""
 #. mission
 #: data/missions/story_01.json:briefing.10.do.1.text
 msgid "GRAPPLER-CLASS: KEEP YOUR DISTANCE"
-msgstr "突撃級：距離を取れ"
+msgstr "要撃級：距離を取れ"
 
 #. mission
 #: data/missions/story_01.json:briefing.11.line
@@ -46977,7 +46977,7 @@ msgstr "貯蔵タンクを囲む円陣を組め - 食い止めろ"
 #. mission
 #: data/missions/story_01.json:story.beats.8.cues.26.2
 msgid "GRAPPLERS - JUMP MODE"
-msgstr "突撃級——跳躍モード"
+msgstr "要撃級——跳躍モード"
 
 #. mission
 #: data/missions/story_01.json:story.beats.8.cues.26.3
@@ -47238,7 +47238,7 @@ msgstr "北へ - 止まるな"
 #. mission
 #: data/missions/story_alarm.json:story.beats.8.key
 msgid "HIT THEM ON THE MOVE - WATCH THE DESTROYER-CLASS"
-msgstr "走りながら叩け - 要撃級に注意"
+msgstr "走りながら叩け - 突撃級に注意"
 
 #. mission
 #: data/missions/story_alarm.json:story.beats.9.objective
@@ -49254,7 +49254,7 @@ msgstr "市街で迎え撃て。あの街は道が広い、動く余裕は十分
 #. mission
 #: data/sorties/incursion/city_north_east.json:params.0.1 data/sorties/incursion/city_north_west.json:params.0.1 data/sorties/incursion/city_three.json:params.0.1
 msgid "Tank-class mostly, some Grappler-class and Destroyer-class. No Laser-class: the standing 100 m ceiling only"
-msgstr "大半が戦車級、一部に突撃級と要撃級。光線級はいない：通常の 100 m 高度制限のみ"
+msgstr "大半が戦車級、一部に要撃級と突撃級。光線級はいない：通常の 100 m 高度制限のみ"
 
 #. mission
 #: data/sorties/incursion/city_north_east.json:beats.0.objective data/sorties/incursion/city_north_east.json:beats.1.objective data/sorties/incursion/city_north_east.json:beats.2.objective data/sorties/incursion/city_north_west.json:beats.0.objective data/sorties/incursion/city_north_west.json:beats.1.objective data/sorties/incursion/city_north_west.json:beats.2.objective
@@ -50760,7 +50760,7 @@ msgstr "発着場かFARP、火砲。渓谷を埋め尽くす巨大なBETAの壁�
 #. mission
 #: data/sorties/laserjagd_horde/sortie.json:grades.A.desc data/sorties/laserjagd_line/sortie.json:grades.A.desc
 msgid "Dangerous: the long run in, the guns, a bigger wall, four Laser-class clusters and lone ones through it, a Destroyer-class charge at the line. Expect to hold for the bombers, and one surprise."
-msgstr "危険：長距離進出、火砲、さらに大きな壁、光線級の集団4つと散らばる単独個体、防衛線への要撃級の突撃。爆撃隊までの持久と、不意打ち1つを覚悟せよ。"
+msgstr "危険：長距離進出、火砲、さらに大きな壁、光線級の集団4つと散らばる単独個体、防衛線への突撃級の突撃。爆撃隊までの持久と、不意打ち1つを覚悟せよ。"
 
 #. mission
 #: data/sorties/laserjagd_horde/sortie.json:grades.A.director.setpiece.line data/sorties/laserjagd_horde/sortie.json:grades.S.director.setpiece.line data/sorties/laserjagd_line/sortie.json:grades.A.director.setpiece.line data/sorties/laserjagd_line/sortie.json:grades.S.director.setpiece.line data/sorties/laserjagd_v2/sortie.json:grades.A.director.setpiece.line data/sorties/laserjagd_v2/sortie.json:grades.S.director.setpiece.line
@@ -51177,12 +51177,12 @@ msgstr "発着場かFARP、光線級の小集団4つと10〜15体の主力、火
 #. mission
 #: data/sorties/laserjagd_v2/sortie.json:grades.A.desc
 msgid "Dangerous: the long run most times, four Laser-class packs and a big main wave, the guns, bigger waves and one Destroyer-class charge at the line. Expect to hold for the bombers, and expect one surprise. Death likely."
-msgstr "危険：多くは長距離進出、光線級の小集団4つと大規模な主力、火砲、さらに大きな波状攻撃と防衛線への要撃級の突撃1回。爆撃隊までの持久と不意打ち1つを覚悟せよ。生還は困難。"
+msgstr "危険：多くは長距離進出、光線級の小集団4つと大規模な主力、火砲、さらに大きな波状攻撃と防衛線への突撃級の突撃1回。爆撃隊までの持久と不意打ち1つを覚悟せよ。生還は困難。"
 
 #. mission
 #: data/sorties/laserjagd_v2/sortie.json:grades.S.desc
 msgid "Aces only: the long run, four Laser-class packs and a big main wave, all recharging fast, the biggest waves, a Destroyer-class charge at the line, and a thin relief flight only if the line's down to four machines. One surprise."
-msgstr "エース専用：長距離進出、光線級の小集団4つと大規模な主力、すべて高速充填、最大規模の波状攻撃、防衛線への要撃級の突撃、防衛線が4機まで減った場合のみ薄い交代飛行隊が来る。不意打ち1つ。"
+msgstr "エース専用：長距離進出、光線級の小集団4つと大規模な主力、すべて高速充填、最大規模の波状攻撃、防衛線への突撃級の突撃、防衛線が4機まで減った場合のみ薄い交代飛行隊が来る。不意打ち1つ。"
 
 #. mission
 #: data/sorties/laserjagd_v2/sortie.json:intel.steps.light.line data/sorties/line_cull/sortie.json:intel.steps.light.line
@@ -51368,12 +51368,12 @@ msgstr "橋が落ちる"
 #. Japanese in the game: 突撃級、橋梁へ突進
 #: data/sorties/refugee/comp_bridge.json:facts.0.en
 msgid "DESTROYER-CLASS CHARGE ON THE BRIDGE"
-msgstr "要撃級、橋へ突進"
+msgstr "突撃級、橋へ突進"
 
 #. mission
 #: data/sorties/refugee/comp_bridge.json:beats.0.objective
 msgid "DESTROYER-CLASS ON THE BRIDGE - COVER THE CONVOYS"
-msgstr "要撃級が橋に——輸送隊を援護せよ"
+msgstr "突撃級が橋に——輸送隊を援護せよ"
 
 #. mission
 #: data/sorties/refugee/comp_bridge.json:beats.0.key
@@ -51388,18 +51388,18 @@ msgstr "迂回"
 #. mission
 #: data/sorties/refugee/comp_grapplers.json:name
 msgid "A GRAPPLER PACK IN THE STREETS"
-msgstr "市街地に突撃級の群れ"
+msgstr "市街地に要撃級の群れ"
 
 #. mission
 #. Japanese in the game: 要撃級、市街地に侵入
 #: data/sorties/refugee/comp_grapplers.json:facts.0.en
 msgid "GRAPPLER-CLASS IN THE STREETS"
-msgstr "突撃級、市街地に侵入"
+msgstr "要撃級、市街地に侵入"
 
 #. mission
 #: data/sorties/refugee/comp_grapplers.json:beats.0.objective
 msgid "GRAPPLER-CLASS IN THE STREETS - STOP THEM"
-msgstr "突撃級が市街地に——阻止せよ"
+msgstr "要撃級が市街地に——阻止せよ"
 
 #. mission
 #: data/sorties/refugee/comp_grapplers.json:beats.0.key
@@ -51629,7 +51629,7 @@ msgstr "何が起きてもおかしくない：攻撃軸二つか海からの上
 #. mission
 #: data/sorties/refugee/sortie.json:grades.A.desc
 msgid "The bad roll: the big towns, two axes or the sea, little or no help, Laser-class or Grappler-class in it. Bigger herds."
-msgstr "最悪の展開：大きな町、攻撃軸二つか海から、支援はわずかか皆無、光線級か突撃級が混じる。群れは大きめ。"
+msgstr "最悪の展開：大きな町、攻撃軸二つか海から、支援はわずかか皆無、光線級か要撃級が混じる。群れは大きめ。"
 
 #. mission
 #: data/sorties/refugee/sortie.json:grades.S.desc
@@ -51890,7 +51890,7 @@ msgstr "脅威——{axis_main}"
 #. mission
 #: data/sorties/refugee/threat_one.json:params.0.1 data/sorties/refugee/threat_sea.json:params.0.1
 msgid "Waves of ~300 down one axis, then a tide that won't stop; Destroyer-class charges go for the road"
-msgstr "一軸から約300体の波状攻撃、その後は止まらない大群。要撃級の突進は道路を狙う"
+msgstr "一軸から約300体の波状攻撃、その後は止まらない大群。突撃級の突進は道路を狙う"
 
 #. mission
 #: data/sorties/refugee/threat_one.json:beats.1.marker_label data/sorties/refugee/threat_sea.json:beats.1.marker_label data/sorties/refugee/threat_two.json:beats.1.marker_label
@@ -51932,7 +51932,7 @@ msgstr "脅威——攻撃軸二つ"
 #. mission
 #: data/sorties/refugee/threat_two.json:params.0.1
 msgid "Two axes: waves of ~250 from each, then the tide from both; Destroyer-class charges go for the road"
-msgstr "二軸：各軸から約250体の波状攻撃、その後は両軸から大群。要撃級の突進は道路を狙う"
+msgstr "二軸：各軸から約250体の波状攻撃、その後は両軸から大群。突撃級の突進は道路を狙う"
 
 #. mission
 #: data/sorties/refugee/town_large.json:name data/sorties/seawall/town_large.json:name
@@ -52404,7 +52404,7 @@ msgstr "防潮壁を死守"
 #. mission
 #: data/sorties/seawall/town_large.json:beats.1.key
 msgid "GET BEHIND THE DESTROYER-CLASS"
-msgstr "要撃級の背後に回れ"
+msgstr "突撃級の背後に回れ"
 
 #. mission
 #: data/sorties/seawall/town_large.json:beats.2.key
@@ -53508,7 +53508,7 @@ msgstr "ハイウェイ沿いにNOEで北上。低く飛びなさい。空は、
 #. Japanese in the game: 前衛の突撃級は飛び越えること。正面装甲には弾が通らないわ。
 #: data/briefing_lines.json:lines.3.en
 msgid "Jump the Destroyer line. Your rounds won't get through their frontal armour."
-msgstr "要撃級の列は飛び越えること。正面装甲には弾が通らないわ。"
+msgstr "突撃級の列は飛び越えること。正面装甲には弾が通らないわ。"
 
 #. briefing
 #. Japanese in the game: 主力群に着いたら跳躍モードで突入。レーザー級を見つけて、叩き潰しなさい。
@@ -53646,7 +53646,7 @@ msgstr "次に、敵の話。この区域に、光線級の報告はない。で
 #. Japanese in the game: それと、戦車級。小さいけど、数で来るわ。取り付かれたら、とにかく振り落として。要撃級は……見かけたら、距離を取りなさい。
 #: data/briefing_lines.json:lines.26.en
 msgid "As for Tank-class: they're small, but they come in numbers. If they latch on, shake them off, whatever it takes. Grappler-class... if you see one, keep your distance."
-msgstr "それと、戦車級。小さいけど、数で来るわ。取り付かれたら、とにかく振り落として。突撃級は……見かけたら、距離を取りなさい。"
+msgstr "それと、戦車級。小さいけど、数で来るわ。取り付かれたら、とにかく振り落として。要撃級は……見かけたら、距離を取りなさい。"
 
 #. briefing. Speaker: S1
 #. Japanese in the game: 最後に、一つだけ。怖いのは当たり前よ。私も最初はそうだった。……手が震えても、操縦桿だけは離さないこと。
@@ -54532,13 +54532,13 @@ msgstr "今回は港町で、二千四百人が残っている。道路は使え
 #. Japanese in the game: BETAは一方向から来る。初めは波状に押し寄せ、その後は途切れなくなる。突撃級は、道路を狙ってくるぞ。
 #: data/briefing_lines.json:lines.173.en
 msgid "The BETA come from one direction, in waves at first and then without stopping, and the Destroyer-class will go for the road."
-msgstr "BETA は一方向から来る。初めは波状に押し寄せ、その後は途切れなくなる。要撃級は、道路を狙ってくるぞ。"
+msgstr "BETA は一方向から来る。初めは波状に押し寄せ、その後は途切れなくなる。突撃級は、道路を狙ってくるぞ。"
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 奴らは一方向から来る。初めは何波かに分かれ、やがて途切れなく押し寄せる。突撃級は、道路を目指してくる。
 #: data/briefing_lines.json:lines.174.en
 msgid "They'll come at you from one direction: a few waves to begin with, then a steady stream that doesn't stop, with the Destroyer-class making for the road."
-msgstr "奴らは一方向から来る。初めは何波かに分かれ、やがて途切れなく押し寄せる。要撃級は、道路を目指してくる。"
+msgstr "奴らは一方向から来る。初めは何波かに分かれ、やがて途切れなく押し寄せる。突撃級は、道路を目指してくる。"
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 奴らは二方向から来る。お前たちは四機しかいないから、全部は守れん。どこを守るかは、自分で決めろ。
@@ -54742,13 +54742,13 @@ msgstr "要請が来る頃には、もう巡回で飛んでいるから、推進
 #. Japanese in the game: 震動計によると、突撃級が突撃に向けて集結していて、この区画を狙ってくるわ。塹壕には絶対に届かせない。いいわね？
 #: data/briefing_lines.json:lines.208.en
 msgid "The seismic readings show a Destroyer-class charge forming up against this sector, and we are not letting it reach the trench. Understood?"
-msgstr "震動計によると、要撃級がこの区画へ向けて突撃の態勢を整えているわ。塹壕には絶対に届かせない。いいわね？"
+msgstr "震動計によると、突撃級がこの区画へ向けて突撃の態勢を整えているわ。塹壕には絶対に届かせない。いいわね？"
 
 #. briefing
 #. Japanese in the game: この区画の正面に、突撃級が集まっているの。震動計が、朝からずっと拾っているわ。私たちの仕事は、それを塹壕に届かせないこと。
 #: data/briefing_lines.json:lines.209.en
 msgid "There's a Destroyer-class charge massing in front of this sector; the seismic sensors have been picking it up all morning. Our job is to make sure it never reaches the trench."
-msgstr "この区画の正面で、要撃級が突撃の態勢を整えているの。震動センサーが、朝からずっと捉えているわ。私たちの仕事は、それを塹壕に届かせないこと。"
+msgstr "この区画の正面で、突撃級が突撃の態勢を整えているの。震動センサーが、朝からずっと捉えているわ。私たちの仕事は、それを塹壕に届かせないこと。"
 
 #. briefing
 #. Japanese in the game: 威力偵察が防衛線を叩いている。陸軍は持ちこたえるはずだけど、押し返す支援を許可されたわ。彼らの頭の上じゃなく、隣で戦う。
@@ -54886,13 +54886,13 @@ msgstr "今回は大きな群れではなく、小さな群れが三つか四つ
 #. Japanese in the game: 浸透したのは二群で、うち一つは大きく、要撃級を含んでいる。侮るな。
 #: data/briefing_lines.json:lines.232.en
 msgid "Two groups got through, and one of them is big, with Grappler-class in it, so don't underestimate it."
-msgstr "浸透したのは二群で、うち一つは大きく、突撃級を含んでいる。侮るな。"
+msgstr "浸透したのは二群で、うち一つは大きく、要撃級を含んでいる。侮るな。"
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 群れは二つだが、一つは大きく、要撃級を連れている。そいつは、甘く見るな。
 #: data/briefing_lines.json:lines.233.en
 msgid "There are two groups, but one of them is large and has Grappler-class with it. Don't take that one lightly."
-msgstr "群れは二つだが、一つは大きく、突撃級を連れている。そいつは、甘く見るな。"
+msgstr "群れは二つだが、一つは大きく、要撃級を連れている。そいつは、甘く見るな。"
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 発進は基地からだ。現場までは遠く、その間も奴らは歩き続ける。
@@ -55168,13 +55168,13 @@ msgstr "群れは小さいが、数が多く、盆地中に散らばっている
 #. Japanese in the game: 群れの数は少ないが、どれも大きい。要撃級も混じっている。一つ一つが長い戦いになる。
 #: data/briefing_lines.json:lines.279.en
 msgid "There aren't many packs, but they're all big, with Grappler-class among them. Every one will be a long fight."
-msgstr "群れの数は少ないが、どれも大きい。突撃級も混じっている。一つ一つが長い戦いになる。"
+msgstr "群れの数は少ないが、どれも大きい。要撃級も混じっている。一つ一つが長い戦いになる。"
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 群れの種類は様々だ。戦車級の大群、要撃級、移動中の混成の群れ、高台のレーザー級。それぞれ戦い方が違う。
 #: data/briefing_lines.json:lines.280.en
 msgid "The herds are all different. Tank-class stampedes, Grappler-class, mixed herds on the move, Laser-class on the high ground. Each one needs fighting its own way."
-msgstr "群れの種類は様々だ。戦車級の大群、突撃級、移動中の混成の群れ、高台の光線級。それぞれ戦い方が違う。"
+msgstr "群れの種類は様々だ。戦車級の大群、要撃級、移動中の混成の群れ、高台の光線級。それぞれ戦い方が違う。"
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: レーザー級は高台のあちこちにいる。偵察で見つけた分は地図に載せた。射程の天井も表示される。要塞級も確認されている。中にレーザー級を抱えている可能性がある。近づくときは低く。
@@ -55282,7 +55282,7 @@ msgstr "やり方は単純だ。群れを一つ選び、真ん中に降りて、
 #. Japanese in the game: ほとんどが戦車級と要撃級の大群だ。単純だが、足が速い。止まれば呑まれる。
 #: data/briefing_lines.json:lines.298.en
 msgid "Most of them are Tank-class and Grappler-class herds. They're simple, but they're fast. If you stop moving, they'll swallow you."
-msgstr "ほとんどが戦車級と突撃級の大群だ。単純だが、足が速い。止まれば呑まれる。"
+msgstr "ほとんどが戦車級と要撃級の大群だ。単純だが、足が速い。止まれば呑まれる。"
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 盆地全体が奴らで埋まっている。レーザー級の群れも、移動中の群れも多い。長く、厳しい一日になる。
@@ -55830,7 +55830,7 @@ msgstr "来るぞ！速度を落とすな！"
 #. Japanese in the game: 前方に突撃級！飛び越えて！地面に触れないで！
 #: data/radio_lines.json:lines.destroyers.en
 msgid "Destroyer line ahead! Jump them! Don't touch the ground!"
-msgstr "前方に要撃級の列！飛び越えろ！地面に触れるな！"
+msgstr "前方に突撃級の列！飛び越えろ！地面に触れるな！"
 
 #. radio. Speaker: 03
 #. Japanese in the game: 突っ込んだ！止まらないで、止まらないで！
@@ -55902,7 +55902,7 @@ msgstr "Four が地面に突っ込んだ！"
 #. Japanese in the game: フォーが突撃級に潰された！
 #: data/radio_lines.json:lines.dc.en
 msgid "Four got run down by a Destroyer!"
-msgstr "Four が要撃級に潰された！"
+msgstr "Four が突撃級に潰された！"
 
 #. radio. Speaker: 02
 #. Japanese in the game: フォーが…群れに飲まれた…！
@@ -56088,7 +56088,7 @@ msgstr "臆するな！撃ち続けろ！ここで止めるんだ！"
 #. Japanese in the game: 突撃級、撃破！
 #: data/radio_lines.json:lines.me_destroyer.en
 msgid "Destroyer down!"
-msgstr "要撃級、撃破！"
+msgstr "突撃級、撃破！"
 
 #. radio. Speaker: ME
 #. Japanese in the game: くっ…被弾した！まだやれる！
@@ -56185,7 +56185,7 @@ msgstr "くそっ……！仇は取る！"
 #. Japanese in the game: 要撃級！離れろ！
 #: data/radio_lines.json:lines.me_grappler.en
 msgid "Grappler! Get off me!"
-msgstr "突撃級！離れろ！"
+msgstr "要撃級！離れろ！"
 
 #. radio. Speaker: ME
 #. Japanese in the game: 上昇する！
@@ -56305,7 +56305,7 @@ msgstr "左右クリックで三十六ミリ砲を撃つ。全部片付けなさ
 #. Japanese in the game: 次は要撃級。Tで肩の百二十ミリに切り替えて。
 #: data/radio_lines.json:lines.ku_cannon.en
 msgid "Next, Grappler-class. T switches to the hundred-and-twenty millimetre shoulder cannons."
-msgstr "次は突撃級。T で百二十ミリの肩部砲に切り替え。"
+msgstr "次は要撃級。T で百二十ミリの肩部砲に切り替え。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: でかい相手には、でかい弾。叩き込みなさい。
@@ -56641,7 +56641,7 @@ msgstr "肩部砲よ。T を押しなさい。"
 #. Japanese in the game: 要撃級を撃ちなさい。でかい弾を叩き込むの。
 #: data/radio_lines.json:lines.ku_r_cannon_1_1.en
 msgid "Shoot the Grapplers. Put the big rounds into them."
-msgstr "突撃級を撃ちなさい。でかい弾を叩き込むの。"
+msgstr "要撃級を撃ちなさい。でかい弾を叩き込むの。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 的は大きいわよ。外しようがないでしょう? 撃って。
@@ -57667,7 +57667,7 @@ msgstr "BETA群を殲滅。損害なし。"
 #. Japanese in the game: 第二の震動反応。中村は突破された。大規模な群れが西へ、奥川を遡って上山デポに向かっている。要撃級を含む。最寄りは貴隊だけだ。第三大隊の到着まで、デポを守れ。
 #: data/radio_lines.json:lines.st_cp_contact2.en
 msgid "Second seismic contact. Nakamura is overrun: a large group heading west, up the Oku-gawa for the Kamiyama depot, Grappler-class among them. You're the only unit near. Hold the depot until 3rd Battalion arrives."
-msgstr "第二の震動反応。Nakamura は突破された。大規模な群れが西へ、Oku-gawa を遡って Kamiyama 補給所へ向かっている。突撃級も混じっている。近くにいるのは貴隊だけだ。第三大隊が到着するまで補給所を守れ。"
+msgstr "第二の震動反応。Nakamura は突破された。大規模な群れが西へ、Oku-gawa を遡って Kamiyama 補給所へ向かっている。要撃級も混じっている。近くにいるのは貴隊だけだ。第三大隊が到着するまで補給所を守れ。"
 
 #. radio. Speaker: S1
 #. Japanese in the game: …了解。デポへ向かう。
@@ -57739,19 +57739,19 @@ msgstr "当てた当てた！かっこよかったよ、Iwasaki！"
 #. Japanese in the game: 要撃級だろうが何だろうが、まとめて点数にしてやるよ！
 #: data/radio_lines.json:lines.st_bt_b_08.en
 msgid "Grapplers, whatever: they're all points to me!"
-msgstr "突撃級だろうが何だろうが、俺にはみんな点数だ！"
+msgstr "要撃級だろうが何だろうが、俺にはみんな点数だ！"
 
 #. radio. Speaker: S5
 #. Japanese in the game: 要撃級は戦車級とは違う。前腕に気をつけて。
 #: data/radio_lines.json:lines.st_bt_b_09.en
 msgid "Grapplers aren't Tank-class. Watch the forearms."
-msgstr "突撃級は戦車級とは違う。前腕に気をつけて。"
+msgstr "要撃級は戦車級とは違う。前腕に気をつけて。"
 
 #. radio. Speaker: S6
 #. Japanese in the game: 要撃級なんて、教本の写真でしか見たことないですよ！
 #: data/radio_lines.json:lines.st_bt_b_10.en
 msgid "Grapplers? I've only ever seen them in textbook photos!"
-msgstr "突撃級なんて、教本の写真でしか見たことないですよ！"
+msgstr "要撃級なんて、教本の写真でしか見たことないですよ！"
 
 #. radio. Speaker: S1
 #. Japanese in the game: さっきはよくやったわ、全員。…でも、おしゃべりはここまで。デポが見えた。
@@ -57769,7 +57769,7 @@ msgstr "あれは何だ……でかい……でかすぎる！"
 #. Japanese in the game: …うそ。全部、要撃級…こんな数、どうしろって…
 #: data/radio_lines.json:lines.st_s1_grappler.en
 msgid "...Oh, no. They're all Grapplers... What are we supposed to do against that many..."
-msgstr "……うそ。全部突撃級……こんな数、どうしろって……"
+msgstr "……うそ。全部要撃級……こんな数、どうしろって……"
 
 #. radio. Speaker: S1
 #. Japanese in the game: 円陣を組め！全周警戒、外を向け！持ち場を離れるな！
@@ -57919,7 +57919,7 @@ msgstr "兵器使用自由。大物には砲を使え。あの腕の届く距離
 #. Japanese in the game: 要撃級、二十体以上を確認。新兵の小隊では対処できない。撤退の許可を求む。
 #: data/radio_lines.json:lines.st_s1_req1.en
 msgid "Twenty-plus Grappler-class confirmed. A rookie flight can't handle this. Request permission to withdraw."
-msgstr "突撃級、二十体以上を確認。新兵の小隊では対処できない。撤退の許可を求む。"
+msgstr "要撃級、二十体以上を確認。新兵の小隊では対処できない。撤退の許可を求む。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: …待て。HQに上げる。
@@ -57931,7 +57931,7 @@ msgstr "……待機。HQ に上げる。"
 #. Japanese in the game: よっしゃ、一匹！要撃級は緒方がいただき！
 #: data/radio_lines.json:lines.st_s3_kill1.en
 msgid "Yes! One down! That Grappler's Ogata's!"
-msgstr "よっしゃ、一匹！その突撃級は Ogata のものだ！"
+msgstr "よっしゃ、一匹！その要撃級は Ogata のものだ！"
 
 #. radio. Speaker: HQ
 #. Japanese in the game: 久世だ。撤退は認めん。デポを守れ。
@@ -58429,7 +58429,7 @@ msgstr "KAEDE！！！いや——いやぁぁぁっ！！この、化け物ど�
 #. Japanese in the game: 後ろ！突撃級——避けて！
 #: data/radio_lines.json:lines.st_s5_destroyer.en
 msgid "Behind you! Destroyer— move!"
-msgstr "後ろ！要撃級——避けて！"
+msgstr "後ろ！突撃級——避けて！"
 
 #. radio. Speaker: S5
 #. Japanese in the game: …フォー…あなたは、生きて…
@@ -58489,7 +58489,7 @@ msgstr "しっかりして！…ハッチは無事。間に合った…"
 #. Japanese in the game: 見なさい。あれが要撃級よ。全機の光学センサー、拡大する。
 #: data/radio_lines.json:lines.st_s1_zoom.en
 msgid "Look. That's a Grappler-class. Zooming your optics."
-msgstr "見なさい。あれが突撃級よ。光学センサーを拡大する。"
+msgstr "見なさい。あれが要撃級よ。光学センサーを拡大する。"
 
 #. radio. Speaker: S6
 #. Japanese in the game: う、腕が…あんな腕で、戦術機を…!?
@@ -58645,7 +58645,7 @@ msgstr "短連射！輪に近づけないで！"
 #. Japanese in the game: 要撃級、接近！砲で叩いて！
 #: data/radio_lines.json:lines.st_s5_grappler.en
 msgid "Grappler-class closing! Cannons on it!"
-msgstr "突撃級、接近！砲で叩いて！"
+msgstr "要撃級、接近！砲で叩いて！"
 
 #. radio. Speaker: S2
 #. Japanese in the game: うっ…痛っ…大丈夫、大丈夫…まだ撃てる！
@@ -58813,7 +58813,7 @@ msgstr "取り付かれてる！振り落として！"
 #. Japanese in the game: 要撃級よ！離れて！
 #: data/radio_lines.json:lines.st_g_grappler_S1.en data/radio_lines.json:lines.st_g_grappler_S5.en
 msgid "Grappler! Get clear of it!"
-msgstr "突撃級よ！離れて！"
+msgstr "要撃級よ！離れて！"
 
 #. radio. Speaker: S5
 #. Japanese in the game: 被弾してる！損傷を確認して！
@@ -59305,7 +59305,7 @@ msgstr "Hotaru 各機、高度600まで上昇！今すぐ！600からHAFで、�
 #. Japanese in the game: 要撃級！全機、ジャンプモード！地面から離れて、そのまま浮いていなさい！戦車級に取り付かれるわよ！
 #: data/radio_lines.json:lines.st_s1_jumpmode.en
 msgid "Grappler-class! Everyone, jump mode! Get off the ground and stay off it! Don't let the Tank-class get on you!"
-msgstr "突撃級！全機、跳躍モード！地面から離れて、そのまま浮いていなさい！戦車級に取り付かれるわよ！"
+msgstr "要撃級！全機、跳躍モード！地面から離れて、そのまま浮いていなさい！戦車級に取り付かれるわよ！"
 
 #. radio. Speaker: S1
 #. Japanese in the game: …緒方。…タンクファームが燃えてる。もう、守るデポなんて残ってない。
@@ -60543,7 +60543,7 @@ msgstr "戦車級だ、群れで来るぞ！数が多すぎる、多すぎるっ
 #. Japanese in the game: 要撃級だ！小銃じゃ効かない、無反動砲を持ってこい！
 #: data/radio_lines_armynet.json:lines.an_m_grappler.en
 msgid "Grappler! Rifles won't touch it, bring up the recoilless!"
-msgstr "突撃級だ！小銃じゃ効かない、無反動砲を持ってこい！"
+msgstr "要撃級だ！小銃じゃ効かない、無反動砲を持ってこい！"
 
 #. radio. Speaker: N3
 #. Japanese in the game: 砲撃はまだか！あと一分遅れたら、ここには誰も残ってないぞ！
@@ -60603,7 +60603,7 @@ msgstr "第二波に伝えろ、浜は地獄だ！それでも来い、来なけ
 #. Japanese in the game: 突撃級が浜を走ってくる！対戦車砲、前へ！前へ出せ！
 #: data/radio_lines_armynet.json:lines.an_beach_m_destroyer.en
 msgid "A Destroyer's charging down the beach! AT guns, forward! Get them up front!"
-msgstr "要撃級が浜を走ってくる！対戦車砲、前へ！前へ出せ！"
+msgstr "突撃級が浜を走ってくる！対戦車砲、前へ！前へ出せ！"
 
 #. radio. Speaker: N2
 #. Japanese in the game: 砂に足を取られて動けない！戦車級が、すぐそこに…！
@@ -61461,13 +61461,13 @@ msgstr "各機、区画の後ろで待機。防衛線の様子を見る。"
 #. Japanese in the game: 震動警報！突撃級の群れが突撃を開始！防衛線へ一直線です！塹壕に届く前に迎撃してください！
 #: data/radio_lines_captain.json:lines.st_cw_cp_charge.en
 msgid "Seismic alert! A Destroyer-class charge! Straight for the line! Intercept it before it reaches the trench!"
-msgstr "震動警報！要撃級の群れが突撃を開始！防衛線へ一直線です！塹壕に届く前に迎撃してください！"
+msgstr "震動警報！突撃級の群れが突撃を開始！防衛線へ一直線です！塹壕に届く前に迎撃してください！"
 
 #. radio. Speaker: LN
 #. Japanese in the game: 突撃級がこっちへ一直線だ！そこにいるなら今だ！今しかない！
 #: data/radio_lines_captain.json:lines.st_cw_ln_charge.en
 msgid "Destroyer-class coming straight at us! If you're out there, it's now! Now or never!"
-msgstr "要撃級がこっちへ一直線だ！そこにいるなら今だ！今しかない！"
+msgstr "突撃級がこっちへ一直線だ！そこにいるなら今だ！今しかない！"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 来たわね！各機、側面に回り込む、NOE！後ろから叩く、正面には絶対に立たないこと！
@@ -61479,7 +61479,7 @@ msgstr "来たわね！各機、側面に回り込む、NOE！後ろから叩く
 #. Japanese in the game: 突撃級！進路に入らないで、横から行くわよ！
 #: data/radio_lines_captain.json:lines.st_cw_01_charge.en
 msgid "Destroyer-class! Stay out of their path, we go in from the side!"
-msgstr "要撃級！進路に入らないで、横から行くわよ！"
+msgstr "突撃級！進路に入らないで、横から行くわよ！"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 抜けた！このまま低く、奴らの背中へ！
@@ -61701,13 +61701,13 @@ msgstr "生きてる…生きてるぞ！この借りは必ず返す！"
 #. Japanese in the game: 威力偵察の先頭に要撃級！塹壕を食い破られます！
 #: data/radio_lines_captain.json:lines.st_cw_cp_grapplers.en
 msgid "Grappler-class leading the probe! They'll tear the trench apart!"
-msgstr "威力偵察の先頭に突撃級！塹壕を食い破られます！"
+msgstr "威力偵察の先頭に要撃級！塹壕を食い破られます！"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 要撃級よ！距離を取って、あの腕に捕まらないこと！脚を撃ちなさい！
 #: data/radio_lines_captain.json:lines.st_cw_ku_grapplers.en
 msgid "Grappler-class! Keep your distance, don't let those arms get you! Shoot the legs!"
-msgstr "突撃級よ！距離を取って、あの腕に捕まらないこと！脚を撃ちなさい！"
+msgstr "要撃級よ！距離を取って、あの腕に捕まらないこと！脚を撃ちなさい！"
 
 #. radio. Speaker: 03
 #. Japanese in the game: でかい！でかすぎるって！
@@ -61756,7 +61756,7 @@ msgstr "…助かった！砲兵陣地は無事だ！射撃任務、再開する
 #. Japanese in the game: また震動！突撃級の小集団、防衛線へ向かっています！
 #: data/radio_lines_captain.json:lines.st_cw_cp_charge2.en
 msgid "Seismic again! A small Destroyer-class pack, heading for the line!"
-msgstr "また震動！要撃級の小集団、防衛線へ向かっています！"
+msgstr "また震動！突撃級の小集団、防衛線へ向かっています！"
 
 #. radio. Speaker: KU
 #. Japanese in the game: もう一曲踊るわよ！さっきと同じ、側面から！
@@ -61780,7 +61780,7 @@ msgstr "二番、三番、群れの側面へ！正面は私たちが持つ、横
 #. Japanese in the game: 二番、三番、要撃級が塹壕へ！前に出て崩しなさい、脚を狙って！
 #: data/radio_lines_captain.json:lines.st_cw_ku_el_grapplers.en
 msgid "Two, Three! Grappler-class going for the trench! Get out there and break them up, go for the legs!"
-msgstr "二番、三番、突撃級が塹壕へ！前に出て崩しなさい、脚を狙って！"
+msgstr "二番、三番、要撃級が塹壕へ！前に出て崩しなさい、脚を狙って！"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 二番、三番、隣の区画が押されてる！行って、助けてあげて！
@@ -61810,7 +61810,7 @@ msgstr "一番、二番、群れの側面へ！正面は私たちが持つ、横
 #. Japanese in the game: 一番、二番、要撃級が塹壕へ！前に出て崩しなさい、脚を狙って！
 #: data/radio_lines_captain.json:lines.st_cw_ku_el_grapplers_12.en
 msgid "One, Two! Grappler-class going for the trench! Get out there and break them up, go for the legs!"
-msgstr "一番、二番、突撃級が塹壕へ！前に出て崩しなさい、脚を狙って！"
+msgstr "一番、二番、要撃級が塹壕へ！前に出て崩しなさい、脚を狙って！"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 一番、二番、隣の区画が押されてる！行って、助けてあげて！
@@ -62086,7 +62086,7 @@ msgstr "数が減ってきた！手を緩めるな、撃ちまくれ！"
 #. Japanese in the game: 要撃級が鉄条網に！対戦車班、こっちだ、こっちだ！
 #: data/radio_lines_captain.json:lines.st_cw_amb_gu_grappler.en
 msgid "Grappler-class at the wire! Anti-tank team, over here, HERE!"
-msgstr "突撃級が鉄条網に！対戦車班、こっちだ、こっちだ！"
+msgstr "要撃級が鉄条網に！対戦車班、こっちだ、こっちだ！"
 
 #. radio. Speaker: GU
 #. Japanese in the game: 交通壕に入られた！手榴弾！ありったけ投げろ！
@@ -62680,7 +62680,7 @@ msgstr "確認した、その群れだ。片付けろ。"
 #. Japanese in the game: 大きいぞ。要撃級が混じっている。囲まれるな。
 #: data/radio_lines_cull.json:lines.st_cl_cp_found_big.en
 msgid "That's a big one, with Grappler-class in it. Don't let them surround you."
-msgstr "大きい群れだ、突撃級が混じっている。囲まれるな。"
+msgstr "大きい群れだ、要撃級が混じっている。囲まれるな。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 群れの殲滅を確認。次へ移れ。
@@ -62746,31 +62746,31 @@ msgstr "戦車級の大群だ。数が多い、足が速い。止まるな、囲
 #. Japanese in the game: 要撃級の群れだ。接近戦になるぞ。あの腕の間合いに入るな。
 #: data/radio_lines_cull.json:lines.st_cl_cp_found_crusher.en
 msgid "That's a Grappler-class herd. It'll be close work. Keep your distance from those claws."
-msgstr "突撃級の群れだ。接近戦になる。間合いを取れ。"
+msgstr "要撃級の群れだ。接近戦になる。間合いを取れ。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: その群れは移動している。混成だ。要撃級に、レーザー級も何体か混じっている。慎重にやれ。
 #: data/radio_lines_cull.json:lines.st_cl_cp_found_migration.en
 msgid "That herd's on the move. It's mixed, Grappler-class and a Laser-class or two in it. Take it carefully."
-msgstr "その群れは移動している。混成だ、突撃級も光線級もいる。慎重にやれ。"
+msgstr "その群れは移動している。混成だ、要撃級も光線級もいる。慎重にやれ。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 全機、突撃級の壁が鋼火力基地へ向かっている！砲に届く前に止めろ！
 #: data/radio_lines_cull.json:lines.st_cl_cp_wall.en
 msgid "All units, a Destroyer-class wall is advancing on Firebase Hagane! Stop it before it reaches the guns!"
-msgstr "全機、要撃級の壁が Hagane 火力基地へ向かっている！砲に届く前に止めろ！"
+msgstr "全機、突撃級の壁が Hagane 火力基地へ向かっている！砲に届く前に止めろ！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 突撃級の壁が崩れた！火力基地は無事だ。よくやった！
 #: data/radio_lines_cull.json:lines.st_cl_cp_wall_down.en
 msgid "The wall's broken! The firebase is safe. Well done!"
-msgstr "要撃級の壁、崩れた！火力基地は無事だ。よくやった！"
+msgstr "突撃級の壁、崩れた！火力基地は無事だ。よくやった！"
 
 #. radio. Speaker: FB
 #. Japanese in the game: CP、こちら鋼火力基地！突撃級が陣地に突入した！砲が、砲がやられる！
 #: data/radio_lines_cull.json:lines.st_cl_fb_hit.en
 msgid "CP, this is Firebase Hagane! Destroyer-class have broken into the position! We're losing the guns!"
-msgstr "CP、こちら Hagane 火力基地！要撃級が陣地に突入した！砲が、砲がやられる！"
+msgstr "CP、こちら Hagane 火力基地！突撃級が陣地に突入した！砲が、砲がやられる！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 火力基地が蹂躙された。砲兵の支援はもうない。ここからはお前たちだけでやるしかない。
@@ -62788,7 +62788,7 @@ msgstr "震動センサー、別の群れが動き出した。戦闘の音に引
 #. Japanese in the game: 要撃級の一団が群れを離れて、まっすぐお前たちに向かっている！来るぞ！
 #: data/radio_lines_cull.json:lines.st_cl_cp_rampage.en
 msgid "A pack of Grappler-class has broken off and it's coming straight for you! Here they come!"
-msgstr "突撃級の一団が群れを離れて、まっすぐお前たちに向かっている！来るぞ！"
+msgstr "要撃級の一団が群れを離れて、まっすぐお前たちに向かっている！来るぞ！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 最後の群れが移動を始めた。山地へ逃げる気だ。逃がすな。
@@ -63736,7 +63736,7 @@ msgstr "全 TSF 部隊、緊急発進。訓練小隊は Kurenai 大尉の指揮�
 #. Japanese in the game: 戦車級と要撃級、小さな群れ。まず東から。私が言うまで射撃は待て。
 #: data/radio_lines_intro.json:lines.st_px_ku_packs.en
 msgid "Tanks and warriors, small packs. We take the east one first. Weapons hold until I say."
-msgstr "戦車級と戦士級、小さな群れよ。まず東から片づける。私が言うまで射撃は待ちなさい。"
+msgstr "戦車級と闘士級、小さな群れよ。まず東から片づける。私が言うまで射撃は待ちなさい。"
 
 #. radio. Speaker: 02
 #. Japanese in the game: 手が震えてる。これって普通？
@@ -63766,7 +63766,7 @@ msgstr "多すぎ！これで小規模なの？"
 #. Japanese in the game: 突撃級！　八体、こっちに突っ込んでくる！　やることは分かってるわね。正面に立つな！
 #: data/radio_lines_intro.json:lines.st_px_ku_destroyer.en
 msgid "Destroyer-class! Eight of them, charging straight at us! You know what to do. Don't stand in front of them!"
-msgstr "要撃級！八体、こっちに真っ直ぐ突っ込んでくる！やることは分かってるわね。正面に立つな！"
+msgstr "突撃級！八体、こっちに真っ直ぐ突っ込んでくる！やることは分かってるわね。正面に立つな！"
 
 #. radio. Speaker: C8
 #. Japanese in the game: 闘牛士みたいに横に避けて……通り過ぎる背中を撃つ。横に……今！
@@ -64912,7 +64912,7 @@ msgstr "まだ来る……地面から次々に湧いてきやがる！"
 #. Japanese in the game: 突撃級の横隊！砂煙の中から橋頭堡に突っ込んでくる！上陸艇が狙われるぞ！
 #: data/radio_lines_landing.json:lines.st_hl_cp_dd.en
 msgid "A line of Destroyer-class coming out of the dust, straight at the beachhead! They're going for the landing craft!"
-msgstr "要撃級の横隊が砂煙の中から現れ、橋頭堡にまっすぐ突っ込んでくる！上陸艇が狙われるぞ！"
+msgstr "突撃級の横隊が砂煙の中から現れ、橋頭堡にまっすぐ突っ込んでくる！上陸艇が狙われるぞ！"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 正面から受けるな！横に回って、脚と背中を撃ちなさい！ボートに届かせないで！
@@ -65020,7 +65020,7 @@ msgstr "門の周りを片付けろ！工兵が来るまで、ここを空けて
 #. Japanese in the game: 門の周りに要撃級が固まっている。正面は守りが厚いぞ。
 #: data/radio_lines_landing.json:lines.st_hl_cp_gate_front.en
 msgid "Grappler-class packed round the gate. It's thick from the front."
-msgstr "門の周りに突撃級がひしめいている。正面は守りが厚いぞ。"
+msgstr "門の周りに要撃級がひしめいている。正面は守りが厚いぞ。"
 
 #. radio. Speaker: CF
 #. Japanese in the game: 工兵はまだ戦車の後ろを移動中だ。到着するまで門を空けておけ！
@@ -65434,7 +65434,7 @@ msgstr "この空域で光線級が活動中だ。低空を維持し、射線に
 #. Japanese in the game: 偵察によれば、この群れに要塞級はいない。最大でも突撃級だ。
 #: data/radio_lines_operations.json:lines.cp_op_no_forts.en
 msgid "Reconnaissance hasn't found any Fort-class with this group, so the heaviest you'll see is Destroyer-class."
-msgstr "偵察によれば、この群れに要塞級はいない。最大でも要撃級だ。"
+msgstr "偵察によれば、この群れに要塞級はいない。最大でも突撃級だ。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: この区域で要塞級を確認した。距離を取り、砲兵に任せろ。
@@ -66370,7 +66370,7 @@ msgstr "4番、R。弾倉を替えなさい。"
 #. Japanese in the game: 大物には、Tでパイロンの57ミリ。要撃級のベニヤ、ど真ん中に！
 #: data/radio_lines_prologue.json:lines.p1_s1_pintles.en
 msgid "For the big ones, T: the 57 on your pylon. The Grappler-class plywood, dead centre!"
-msgstr "大物には T。パイロンの57ミリよ。突撃級のベニヤを、ど真ん中に！"
+msgstr "大物には T。パイロンの57ミリよ。要撃級のベニヤを、ど真ん中に！"
 
 #. radio. Speaker: S6
 #. Japanese in the game: う、うわっ、反動すごい！
@@ -67188,7 +67188,7 @@ msgstr "取り残された人たちがいる！あの通りを片付けるわよ
 #. Japanese in the game: 要撃級が町の中に！近接戦闘、腕に気をつけて！
 #: data/radio_lines_refugee.json:lines.st_rf_01_grapplers.en
 msgid "Grappler-class in the town! Close quarters: watch the claws!"
-msgstr "突撃級が町の中に！近接戦闘よ、腕に気をつけて！"
+msgstr "要撃級が町の中に！近接戦闘よ、腕に気をつけて！"
 
 #. radio. Speaker: 01
 #. Japanese in the game: これが最後よ！全員乗るまで、ここを動かない！
@@ -67284,13 +67284,13 @@ msgstr "西から来る！"
 #. Japanese in the game: 突撃級だ！道路に向かってる！車列が危ない！
 #: data/radio_lines_refugee.json:lines.st_rf_02_charge.en
 msgid "Destroyer-class! They're going for the road! The convoy!"
-msgstr "要撃級だ！道路に向かってる！輸送隊が危ない！"
+msgstr "突撃級だ！道路に向かってる！輸送隊が危ない！"
 
 #. radio. Speaker: 02
 #. Japanese in the game: 突撃級が橋に向かってる！止められない！
 #: data/radio_lines_refugee.json:lines.st_rf_02_bridge.en
 msgid "Destroyers heading for the bridge! I can't stop them!"
-msgstr "要撃級が橋に向かってる！止められない！"
+msgstr "突撃級が橋に向かってる！止められない！"
 
 #. radio. Speaker: 02
 #. Japanese in the game: バスが…！中に人が乗ってたのに…！
@@ -67968,13 +67968,13 @@ msgstr "光線級の群れ、移動を始めた…照射は止んだ。"
 #. Japanese in the game: 突撃級の小集団、町へ突進中！止めなければ町が潰されるぞ！
 #: data/radio_lines_refugee.json:lines.st_rf_cp_dd.en
 msgid "A Destroyer-class pack, charging the town! Stop them or they'll flatten it!"
-msgstr "要撃級の小集団、町へ突進中！止めなければ町が潰されるぞ！"
+msgstr "突撃級の小集団、町へ突進中！止めなければ町が潰されるぞ！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 突撃級、全滅を確認。よくやった、町は無事だ。
 #: data/radio_lines_refugee.json:lines.st_rf_cp_dd_dead.en
 msgid "Destroyer-class pack destroyed. Good work: the town's still standing."
-msgstr "要撃級、全滅を確認。よくやった、町は無事だ。"
+msgstr "突撃級、全滅を確認。よくやった、町は無事だ。"
 
 #. radio. Speaker: CP
 #. Japanese in the game: CPより全機！機甲部隊を一個回せた！避難路を上ってそちらへ向かっている！
@@ -68046,7 +68046,7 @@ msgstr "止まった…今のうちよ！弾倉を替えて、人を通して！
 #. Japanese in the game: 突撃級が町へ！二番、三番、私と止めるわよ！
 #: data/radio_lines_refugee.json:lines.st_rf_01_dd.en
 msgid "Destroyers going for the town! Two, Three, we stop them, with me!"
-msgstr "要撃級が町へ！二番、三番、私と止めるわよ！"
+msgstr "突撃級が町へ！二番、三番、私と止めるわよ！"
 
 #. radio. Speaker: 02
 #. Japanese in the game: 戦車だ！味方が来てくれた！
@@ -68304,7 +68304,7 @@ msgstr "Taka 小隊、カタパルトへ前進。足をプレートに載せろ�
 #. Japanese in the game: CPより全機。突撃級が上陸中、浜に着いた瞬間から撃て！
 #: data/radio_lines_seawall.json:lines.st_sw_cp_landfall.en
 msgid "CP to all units. Destroyer-class are coming ashore, so open fire the moment they reach the beach!"
-msgstr "CP より全機。要撃級が上陸中、浜に着いた瞬間から撃て！"
+msgstr "CP より全機。突撃級が上陸中、浜に着いた瞬間から撃て！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 避難はまだ続いている。壁が一分持つごとに、バスが一台出られる。
@@ -68328,7 +68328,7 @@ msgstr "浜に要塞級だ。壁に着けば溶かされる、着く前に仕留
 #. Japanese in the game: 防潮堤が破られた！ 要撃級が町に入る前に食い止めろ！
 #: data/radio_lines_seawall.json:lines.st_sw_cp_breach.en
 msgid "The wall is breached! Stop the Grapplers before they get into the town!"
-msgstr "防潮堤が破られた！突撃級が町に入る前に食い止めろ！"
+msgstr "防潮堤が破られた！要撃級が町に入る前に食い止めろ！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 要塞級がレーザー級を降ろした。天井が下がる、低く飛べ。
@@ -68454,13 +68454,13 @@ msgstr "Shiden 小隊、発進する！Taka、壁で会おう！"
 #. Japanese in the game: シデンよりタカへ！ 突撃級の側面に回り込んだ。奴らが壁に食いついてるうちに、背後から叩く！
 #: data/radio_lines_seawall.json:lines.st_sw_sd_flank.en
 msgid "Shiden to Taka! We've worked around their flank. We'll hit the Destroyer-class from behind while they're chewing on the wall!"
-msgstr "Shiden より Taka へ！要撃級の側面に回り込んだ。奴らが壁に食いついてるうちに、背後から叩く！"
+msgstr "Shiden より Taka へ！突撃級の側面に回り込んだ。奴らが壁に食いついてるうちに、背後から叩く！"
 
 #. radio. Speaker: SD
 #. Japanese in the game: シデン、突撃級を一体仕留めた！ でも、次がもう壁に取りついてる！
 #: data/radio_lines_seawall.json:lines.st_sw_sd_kill.en
 msgid "Shiden here, one Destroyer-class down! But the next one's already on the wall!"
-msgstr "Shiden、要撃級を1体仕留めた！でも、次がもう壁に取りついてる！"
+msgstr "Shiden、突撃級を1体仕留めた！でも、次がもう壁に取りついてる！"
 
 #. radio. Speaker: SD
 #. Japanese in the game: こちらシデン、通路が戦車級だらけだ！ 砲台を守りながら、一体ずつ潰してる！
@@ -68490,7 +68490,7 @@ msgstr "Shiden、浜の光線級に向かう！上にいると焼かれるぞ、
 #. Japanese in the game: シデン、市街地に入った！ 突撃級が大通り沿いの建物をなぎ倒してる。止めに行く！
 #: data/radio_lines_seawall.json:lines.st_sw_sd_city.en
 msgid "Shiden's in the city! The Destroyer-class are tearing through the buildings along the main avenue. We're going in to stop them!"
-msgstr "Shiden、市街地に入った！要撃級が大通り沿いの建物をなぎ倒してる。止めに行く！"
+msgstr "Shiden、市街地に入った！突撃級が大通り沿いの建物をなぎ倒してる。止めに行く！"
 
 #. radio. Speaker: SD
 #. Japanese in the game: シデン、弾が少ない！ 一機ずつ壁の後ろのトラックへ下がる、うちの区画を頼む！
@@ -71190,7 +71190,7 @@ msgstr "推進剤がもうない！下がって降りるから、置いていか
 #. Japanese in the game: 震動反応！突撃級が群れから飛び出した、そちらの編隊に向かっている！進路を空けろ！
 #: data/radio_lines_sortie.json:lines.st_sj_cp_kp_charge.en
 msgid "Seismic contact! Destroyer-class have broken from the herd and they're heading for your formation, so get out of their path!"
-msgstr "震動反応！要撃級が群れから飛び出した、そちらの編隊に向かっている！進路を空けろ！"
+msgstr "震動反応！突撃級が群れから飛び出した、そちらの編隊に向かっている！進路を空けろ！"
 
 #. radio. Speaker: CP
 #. Japanese in the game: 照射反応が急増している。レーザー級がそちらを捕捉しつつあるから、高度に注意しろ！
@@ -71412,7 +71412,7 @@ msgstr "それで大体はうまくいく。"
 #. Japanese in the game: 第三区画の北一キロに震動反応！大隊規模、戦車級と兵士級、要撃級が混じっている！
 #: data/radio_lines_story02.json:lines.st_ml_cp_probe.en
 msgid "Seismic contact, one kilometre north of Sector Three! Battalion strength, Tank and Soldier-class, Grapplers among them!"
-msgstr "第3区画の北1キロに震動反応！大隊規模、戦車級と兵士級、突撃級が混じっている！"
+msgstr "第3区画の北1キロに震動反応！大隊規模、戦車級と兵士級、要撃級が混じっている！"
 
 #. radio. Speaker: OB
 #. Japanese in the game: 石垣全隊、配置につけ！配置につけ！鉄条網班は戻れ、今すぐだ！
@@ -71544,7 +71544,7 @@ msgstr "そう。今日の仕事はそれ。"
 #. Japanese in the game: 要撃級が塹壕に入った！塹壕の中だ！下がれ、下がれえっ！
 #: data/radio_lines_story02.json:lines.st_ml_as_grappler.en
 msgid "Grappler in the trench! It's IN the trench! Get back, get BACK!"
-msgstr "突撃級が塹壕に！塹壕の中にいる！下がれ、下がれえっ！"
+msgstr "要撃級が塹壕に！塹壕の中にいる！下がれ、下がれえっ！"
 
 #. radio. Speaker: OB
 #. Japanese in the game: 第三区画、押し返せ！奴らを叩き出せええっ！
@@ -71580,19 +71580,19 @@ msgstr "覚えておきなさい、Three。その数を。"
 #. Japanese in the game: 全機、緊急！北八キロに大規模な震動反応！突撃級の波形！推定……師団規模！事前予測をはるかに超えている！
 #: data/radio_lines_story02.json:lines.st_ml_cp_wave.en
 msgid "All units, emergency! Massive seismic contact, eight kilometres north! Destroyer-class signature! Estimated... division strength! Far beyond the forecast!"
-msgstr "全機、緊急！北8キロに大規模な震動反応！要撃級の波形！推定……師団規模！事前の予測をはるかに超えている！"
+msgstr "全機、緊急！北8キロに大規模な震動反応！突撃級の波形！推定……師団規模！事前の予測をはるかに超えている！"
 
 #. radio. Speaker: 02
 #. Japanese in the game: 震動センサーは足音を数える。突撃級は体重を散らして歩く。見積もりは、最初から少なすぎたのよ。
 #: data/radio_lines_story02.json:lines.st_ml_02_seismic.en
 msgid "Seismic counts footfalls. Destroyers spread their weight. The estimate was always going to be low."
-msgstr "震動センサーは足音を数える。要撃級は体重を散らして歩く。見積もりは、最初から少なすぎたのよ。"
+msgstr "震動センサーは足音を数える。突撃級は体重を散らして歩く。見積もりは、最初から少なすぎたのよ。"
 
 #. radio. Speaker: HQ
 #. Japanese in the game: 久世だ。先ほどの群れは陽動だった。本隊は突撃級の楔だ。正面から受ければ、防衛線は突き破られる。貴隊の待機を解除する。前に出て背後に回り込み、楔を叩き折れ。そのために温存していたのだ。
 #: data/radio_lines_story02.json:lines.st_ml_hq_release.en
 msgid "Kuze. That probe was the feint. The main body is a Destroyer-class spearhead. Taken head-on, it goes straight through the line. Your wing is released. Get forward, get behind it and break it. That is what you were held back for."
-msgstr "Kuze だ。あの偵察の群れは陽動だった。本隊は要撃級の楔だ。正面から受ければ、防衛線は突き破られる。貴隊の待機を解除する。前に出て背後に回り込み、楔を叩き折れ。そのために温存していたのだ。"
+msgstr "Kuze だ。あの偵察の群れは陽動だった。本隊は突撃級の楔だ。正面から受ければ、防衛線は突き破られる。貴隊の待機を解除する。前に出て背後に回り込み、楔を叩き折れ。そのために温存していたのだ。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 聞いたわね。そのために待っていたのよ。全速、NOE。西側から回り込んで、奴らの背後を取る。行くわよ！
@@ -71640,7 +71640,7 @@ msgstr "跳躍モード！反転！背中に叩き込め！"
 #. Japanese in the game: 突撃級は前が装甲、背中は丸裸。背後から叩けば、奴らは向きを変えるしかない。向きを変えている突撃級は、ただの的よ。
 #: data/radio_lines_story02.json:lines.st_ml_ku_backs.en
 msgid "Destroyers are all armour in front and nothing behind. Hit them from behind and they have to turn. A Destroyer that's turning is a dead Destroyer."
-msgstr "要撃級は前が装甲、背中は丸裸。背後から叩けば、奴らは向きを変えるしかない。向きを変えている要撃級は、死んだも同然よ。"
+msgstr "突撃級は前が装甲、背中は丸裸。背後から叩けば、奴らは向きを変えるしかない。向きを変えている突撃級は、死んだも同然よ。"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 正面には絶対に立たないで。脚と背中を狙って。
@@ -71664,7 +71664,7 @@ msgstr "なにあの大きさ！"
 #. Japanese in the game: 九時方向、突撃級二体が反転！
 #: data/radio_lines_story02.json:lines.st_ml_02_turning.en
 msgid "Two Destroyers turning, nine o'clock!"
-msgstr "9時方向、要撃級2体が反転！"
+msgstr "9時方向、突撃級2体が反転！"
 
 #. radio. Speaker: 02
 #. Japanese in the game: ここの照射限界、七十！奴らの上は低く浮いて、高く跳ばないで！
@@ -71688,7 +71688,7 @@ msgstr "Kurenai！まだ来るぞ、5キロ！減らせ、ちくしょう、も�
 #. Japanese in the game: 突撃級群、防衛線まで四キロ！
 #: data/radio_lines_story02.json:lines.st_ml_cp_4km.en
 msgid "Destroyer wave, four kilometres from the line!"
-msgstr "要撃級の群れ、防衛線まで4キロ！"
+msgstr "突撃級の群れ、防衛線まで4キロ！"
 
 #. radio. Speaker: 01
 #. Japanese in the game: 削り続けて！一体でも多く！
@@ -71730,7 +71730,7 @@ msgstr "来たぞ……撃てえっ！全部だ、ありったけ撃ち込め！
 #. Japanese in the game: 突撃級、防衛線に到達！第三区画、接触！
 #: data/radio_lines_story02.json:lines.st_ml_cp_breach.en
 msgid "Destroyers at the line! Contact, Sector Three!"
-msgstr "要撃級、防衛線に到達！第3区画、接触！"
+msgstr "突撃級、防衛線に到達！第3区画、接触！"
 
 #. radio. Speaker: OB
 #. Japanese in the game: 突破された！第三区画が抜かれた！予備を回せ、早く！
@@ -71820,7 +71820,7 @@ msgstr "偵察の時に41人。全部で100人以上。あたしたちは、座�
 #. Japanese in the game: あの時に出てたら、突撃級が来た時には推進剤が空だった。そうなったら、線ごと消えてた。
 #: data/radio_lines_story02.json:lines.st_ml_01_math.en
 msgid "If we'd gone in on the probe, we'd have been dry when the Destroyers came. And the whole line would be gone."
-msgstr "あの時に出てたら、要撃級が来た時には推進剤が空だった。そうなったら、防衛線ごと消えてた。"
+msgstr "あの時に出てたら、突撃級が来た時には推進剤が空だった。そうなったら、防衛線ごと消えてた。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: それが算数よ。四機、四人。一人育てるのに三年。私たちは剣じゃない。最後の予備よ。他に止められるものがない時にだけ出る。
@@ -71838,7 +71838,7 @@ msgstr "予測は連隊規模。実際は師団。"
 #. Japanese in the game: 震動だと、突撃級はいつも少なく出る。司令部も知ってる。それでも報告書には『想定外』と書くでしょうね。
 #: data/radio_lines_story02.json:lines.st_ml_ku_intel.en
 msgid "Seismic always undercounts Destroyers. Regional knows it. They'll still write 'unforeseen' in the report."
-msgstr "震動だと、要撃級はいつも少なく出る。方面司令部も知ってる。それでも報告書には『想定外』と書くでしょうね。"
+msgstr "震動だと、突撃級はいつも少なく出る。方面司令部も知ってる。それでも報告書には『想定外』と書くでしょうね。"
 
 #. radio. Speaker: KU
 #. Japanese in the game: 稜線！前を見なさい！
@@ -72204,7 +72204,7 @@ msgstr "承知しました。皆さん、私に続いて！"
 #. Japanese in the game: デストロイヤー級、左前方。正面に立たないで。
 #: data/radio_lines_story02.json:lines.st_al_02_p2.en
 msgid "Destroyer-class, front left. Do not stand in front of it."
-msgstr "要撃級、左前方。正面に立たないで。"
+msgstr "突撃級、左前方。正面に立たないで。"
 
 #. radio. Speaker: 03
 #. Japanese in the game: 分かってるって！ あれの後ろだけは、シミュレーターと同じ！
@@ -73386,13 +73386,13 @@ msgstr "ありがとう……今のは本当に危なかった。"
 #. Japanese in the game: 突撃級、突進してくる！跳んで！
 #: data/radio_lines_variants.json:lines.destroyers__b.en
 msgid "Destroyers charging! Get in the air!"
-msgstr "要撃級、突進してくる！跳んで！"
+msgstr "突撃級、突進してくる！跳んで！"
 
 #. radio. Speaker: 02
 #. Japanese in the game: 正面から突撃級！地面にいたら潰される！
 #: data/radio_lines_variants.json:lines.destroyers__c.en
 msgid "Destroyer-class head-on! Stay on the ground and you're crushed!"
-msgstr "正面から要撃級！地面にいたら潰される！"
+msgstr "正面から突撃級！地面にいたら潰される！"
 
 #. radio. Speaker: 02
 #. Japanese in the game: 抜けた…！全機、応答して！
@@ -74861,7 +74861,7 @@ msgstr "（すごく小さな声で）……山は、葬式になる。"
 #. Japanese in the game: 突撃級が正面から突っ込んできます。どこを撃つ？
 #: data/intro/class_quiz.json:questions.3.ask.0.en
 msgid "A Destroyer-class is charging you head on. Where do you shoot it?"
-msgstr "要撃級が正面から突っ込んできます。どこを撃つ？"
+msgstr "突撃級が正面から突っ込んできます。どこを撃つ？"
 
 #. intro
 #. Japanese in the game: 届く前に、正面の装甲に撃ち込む。
@@ -74891,7 +74891,7 @@ msgstr "その通り。正面は壁です。闘牛士みたいに横に避けて
 #. Japanese in the game: 違います。突撃級の正面は、あなたが持てるほとんどの弾を止めます。横に避けて、通り過ぎる背中を撃つの。
 #: data/intro/class_quiz.json:questions.3.wrong.0.en
 msgid "No. The front of a Destroyer-class will stop almost anything you can carry. You step aside, and you shoot its back as it goes by."
-msgstr "違います。要撃級の正面は、あなたが持てるほとんどの弾を止めます。横に避けて、通り過ぎる背中を撃つの。"
+msgstr "違います。突撃級の正面は、あなたが持てるほとんどの弾を止めます。横に避けて、通り過ぎる背中を撃つの。"
 
 #. intro. Speaker: kogarashi
 #. Japanese in the game: （小声で）目！　はは！
@@ -75923,7 +75923,7 @@ msgstr "私たちが高く飛ばないのは、どの級のせい？"
 #. Japanese in the game: 突撃級。
 #: data/intro/i2_quiz.json:questions.3.options.0.en
 msgid "Destroyer-class."
-msgstr "要撃級。"
+msgstr "突撃級。"
 
 #. intro
 #. Japanese in the game: 要塞級。
@@ -77084,12 +77084,12 @@ msgstr "光線級が町一帯を射程に収めていた"
 #. chat
 #: data/pilot_moods.json:pick_events.comp_grapplers
 msgid "Grappler-class hit the column"
-msgstr "突撃級が縦隊を襲った"
+msgstr "要撃級が縦隊を襲った"
 
 #. chat
 #: data/pilot_moods.json:pick_events.comp_charge
 msgid "a Destroyer-class charge hit the line"
-msgstr "要撃級の突撃が戦線に食い込んだ"
+msgstr "突撃級の突撃が戦線に食い込んだ"
 
 #. chat
 #: data/pilot_moods.json:pick_events.town_large
@@ -77119,7 +77119,7 @@ msgstr "光線級が大挙して現れた"
 #. chat
 #: data/pilot_moods.json:pick_events.main_grapplers
 msgid "the Grappler-class came in force"
-msgstr "突撃級が大挙して押し寄せた"
+msgstr "要撃級が大挙して押し寄せた"
 
 #. chat
 #: data/pilot_moods.json:pick_events.end_recall
@@ -80206,7 +80206,7 @@ msgstr "どうした、もっと来いよぉっ！全部まとめて相手して
 #. Japanese in the game: 突撃級、撃破！
 #: data/pilot_pool.json:lines.destroyer.a.en
 msgid "Destroyer-class down!"
-msgstr "要撃級、撃破！"
+msgstr "突撃級、撃破！"
 
 #. character
 #. Japanese in the game: 抜けた！全機、無事か！
@@ -80224,14 +80224,14 @@ msgstr "囲まれてる！止まるな、止まるなッ！"
 #. Japanese in the game: 突撃級の列だ！跳べ！地面に触れるな！
 #: data/pilot_pool.json:lines.destroyers.a.en
 msgid "Destroyer line ahead! Jump! Don't touch the ground!"
-msgstr "要撃級の列だ！跳べ！地面に触れるな！"
+msgstr "突撃級の列だ！跳べ！地面に触れるな！"
 
 #. character, radio. Speaker: 03
 #. Japanese in the game: 要撃級接近！手足に気をつけろ！
 #. Japanese in the game: 要撃級、接近！腕に気をつけて！
 #: data/pilot_pool.json:lines.grappler.a.en data/radio_lines.json:lines.grappler.en
 msgid "Grappler-class closing! Watch your limbs!"
-msgstr "突撃級接近！手足に気をつけろ！"
+msgstr "要撃級接近！手足に気をつけろ！"
 
 #. character, radio. Speaker: 03
 #. Japanese in the game: 前方、橋だ！
@@ -83298,13 +83298,13 @@ msgstr "高度！地面に張りつけ、今すぐ！"
 #. Japanese in the game: 突撃級、突進してくる！跳べ！
 #: data/pilot_pool.json:lines.destroyers.b.en
 msgid "Destroyers charging! Get airborne!"
-msgstr "要撃級、突進してくる！跳べ！"
+msgstr "突撃級、突進してくる！跳べ！"
 
 #. character
 #. Japanese in the game: 突撃級の突進だ！飛び越えろ！
 #: data/pilot_pool.json:lines.destroyers.c.en
 msgid "Destroyer charge! Jump it, jump it!"
-msgstr "要撃級の突進だ！飛び越えろ！"
+msgstr "突撃級の突進だ！飛び越えろ！"
 
 #. character
 #. Japanese in the game: 突っ込んでくる——でかいのが——跳んで！跳んでッ！
@@ -83316,7 +83316,7 @@ msgstr "突っ込んでくる——でかいのが——跳んで！跳んでッ
 #. Japanese in the game: 突撃級、正面！地面から離れろ、今すぐ！
 #: data/pilot_pool.json:lines.destroyers.e.en
 msgid "Destroyer-class, dead ahead! Off the ground, now!"
-msgstr "要撃級、正面！地面から離れろ、今すぐ！"
+msgstr "突撃級、正面！地面から離れろ、今すぐ！"
 
 #. character
 #. Japanese in the game: 群れの中だ！速度を落とすな、止まるな！
@@ -83436,13 +83436,13 @@ msgstr "危なかった……ありがとう！"
 #. Japanese in the game: 要撃級！距離を取れ、引き裂かれるぞ！
 #: data/pilot_pool.json:lines.grappler.b.en
 msgid "Grapplers! Keep your distance, they'll tear you apart!"
-msgstr "突撃級！距離を取れ、引き裂かれるぞ！"
+msgstr "要撃級！距離を取れ、引き裂かれるぞ！"
 
 #. character
 #. Japanese in the game: 要撃級——腕に——腕に近づかないで！
 #: data/pilot_pool.json:lines.grappler.c.en
 msgid "Grappler-class— the arms— stay away from the arms!"
-msgstr "突撃級——腕に——腕に近づかないで！"
+msgstr "要撃級——腕に——腕に近づかないで！"
 
 #. character
 #. Japanese in the game: 跳躍ユニット被弾！推力が落ちてる！
@@ -83862,7 +83862,7 @@ msgstr "Taka One、発進。Taka 小隊、私に続いて。このまま壁へ�
 #. Japanese in the game: 海から突撃級の群れが上がってくる！ 全機、撃ち方始め！ 浜で叩いて！
 #: data/pilot_pool.json:lines.sw_01_landfall.a.en data/radio_lines_seawall.json:lines.st_sw_01_landfall.en
 msgid "Destroyer-class coming up out of the sea! All Taka, weapons free, hit them on the beach!"
-msgstr "海から要撃級が上がってくる！Taka 全機、武器使用自由、浜で叩け！"
+msgstr "海から突撃級が上がってくる！Taka 全機、武器使用自由、浜で叩け！"
 
 #. character, radio. Speaker: 01
 #. Japanese in the game: タカ・ワン、通路に降りた。足もとの壁が揺れてる、みんな踏ん張って！
@@ -84078,7 +84078,7 @@ msgstr "今の衝撃、感じた？シートまで響いたぞ！"
 #. Japanese in the game: 壁が破られた、要撃級が街に入ってる！ タカ・スリー、追って降りる！
 #: data/pilot_pool.json:lines.sw_03_breach.a.en data/radio_lines_seawall.json:lines.st_sw_03_breach.en
 msgid "The wall's breached, Grapplers are in the streets! Taka Three, going down after them!"
-msgstr "壁が破られた、突撃級が街に入ってる！Taka Three、追って降りる！"
+msgstr "壁が破られた、要撃級が街に入ってる！Taka Three、追って降りる！"
 
 #. character, radio. Speaker: 01
 #. Japanese in the game: タカ小隊、群れの中に降りる！互いに援護して、撃ち続けろ！
@@ -86448,34 +86448,34 @@ msgstr "通算で光線級を200体撃破した。"
 #. Japanese in the game: 突撃級撃破章
 #: data/awards.json:awards.destroyer_breaker_1.name
 msgid "Destroyer Breaker Badge"
-msgstr "要撃級撃破章"
+msgstr "突撃級撃破章"
 
 #. award
 #: data/awards.json:awards.destroyer_breaker_1.desc
 msgid "Five Destroyer-class killed over your career."
-msgstr "通算で要撃級を5体撃破した。"
+msgstr "通算で突撃級を5体撃破した。"
 
 #. award
 #. Japanese in the game: 突撃級撃破章（銀）
 #: data/awards.json:awards.destroyer_breaker_2.name
 msgid "Destroyer Breaker Badge, Silver"
-msgstr "要撃級撃破章（銀）"
+msgstr "突撃級撃破章（銀）"
 
 #. award
 #: data/awards.json:awards.destroyer_breaker_2.desc
 msgid "Twenty-five Destroyer-class killed over your career."
-msgstr "通算で要撃級を25体撃破した。"
+msgstr "通算で突撃級を25体撃破した。"
 
 #. award
 #. Japanese in the game: 突撃級撃破章（金）
 #: data/awards.json:awards.destroyer_breaker_3.name
 msgid "Destroyer Breaker Badge, Gold"
-msgstr "要撃級撃破章（金）"
+msgstr "突撃級撃破章（金）"
 
 #. award
 #: data/awards.json:awards.destroyer_breaker_3.desc
 msgid "A hundred Destroyer-class killed over your career."
-msgstr "通算で要撃級を100体撃破した。"
+msgstr "通算で突撃級を100体撃破した。"
 
 #. award
 #. Japanese in the game: 近接戦闘章
@@ -86596,7 +86596,7 @@ msgstr "盾割記章"
 #. award
 #: data/awards.json:awards.destroyers_3.desc
 msgid "Three Destroyer-class killed in a single sortie."
-msgstr "一度の出撃で要撃級を3体撃破した。"
+msgstr "一度の出撃で突撃級を3体撃破した。"
 
 #. award
 #. Japanese in the game: 盾割記章（八）
@@ -86607,7 +86607,7 @@ msgstr "盾割記章（8）"
 #. award
 #: data/awards.json:awards.destroyers_8.desc
 msgid "Eight Destroyer-class killed in a single sortie."
-msgstr "一度の出撃で要撃級を8体撃破した。"
+msgstr "一度の出撃で突撃級を8体撃破した。"
 
 #. award
 #. Japanese in the game: 白刃記章
@@ -87583,7 +87583,7 @@ msgstr "大バサミ"
 #. card game
 #: data/beta_bash.json:cards.20.attacks.1.2
 msgid "Grappler-class. It's in the name."
-msgstr "突撃級。名前がすべてを物語る。"
+msgstr "要撃級。名前がすべてを物語る。"
 
 #. card game
 #: data/beta_bash.json:cards.20.flavour
@@ -88648,7 +88648,7 @@ msgstr "AC Type 87 x2（両手）  +  57 ミリ機関砲 x2（パイロン）"
 #. loadout
 #: data/loadouts.json:heavy_sweeper.about
 msgid "Two machine guns in the hands, a 57 mm autocannon on each pylon: armour-piercing slugs that go through Grappler-class and the BETA behind them. The flight's answer to the big ones."
-msgstr "両手に機関銃 2 丁、各パイロンに 57 ミリ機関砲。突撃級を撃ち抜き、その後ろにいる BETA まで貫く徹甲弾。編隊が大型の相手に贈る答えだ。"
+msgstr "両手に機関銃 2 丁、各パイロンに 57 ミリ機関砲。要撃級を撃ち抜き、その後ろにいる BETA まで貫く徹甲弾。編隊が大型の相手に贈る答えだ。"
 
 #. loadout
 #. Japanese in the game: ストーム・バンガード
@@ -88796,10 +88796,10 @@ msgid ""
 "DESTROYER (20 m): an armoured battering ram. Its whole front is one curved shield that shrugs off fire, and it charges in straight lines. Its weak points are its pale legs, splayed out low at either side under the shield's edge: aim low and wide and they bleed even head-on. Better still, jump the charge and shoot its soft back.\n"
 "LASER (5.5 m) and HEAVY LASER (21 m): anti-air. They see anything that flies and burn it down. Kill these first, always."
 msgstr ""
-"兵士級と戦士級（約3メートル）：人間より少し背が高く、単体では弱いが、群れでは致命的。動きを止めたものには何にでも群がる。\n"
+"兵士級と闘士級（約3メートル）：人間より少し背が高く、単体では弱いが、群れでは致命的。動きを止めたものには何にでも群がる。\n"
 "戦車級（約4メートル）：小さく、赤く、速い。TSF に飛びついて関節を噛みちぎる。振り払うか、僚機に撃ち落としてもらえ。\n"
-"突撃級（16メートル）：巨大な鉤爪で四肢をもぎ取る。正面に立ってはならない。\n"
-"要撃級（20メートル）：装甲された破城槌。前面全体が一つの湾曲した盾になっており、砲火をものともせず、直線的に突進してくる。弱点は盾の縁の下で左右に低く幅広く開いた淡色の脚だ。低く幅広く狙えば、正面からでも血を流す。さらに良いのは、突進を跳び越えて柔らかい背中を撃つことだ。\n"
+"要撃級（16メートル）：巨大な鉤爪で四肢をもぎ取る。正面に立ってはならない。\n"
+"突撃級（20メートル）：装甲された破城槌。前面全体が一つの湾曲した盾になっており、砲火をものともせず、直線的に突進してくる。弱点は盾の縁の下で左右に低く幅広く開いた淡色の脚だ。低く幅広く狙えば、正面からでも血を流す。さらに良いのは、突進を跳び越えて柔らかい背中を撃つことだ。\n"
 "光線級（5.5メートル）と重光線級（21メートル）：対空用。飛ぶものは何でも見つけて焼き落とす。常にこれらを最優先で殺せ。"
 
 #. archive
@@ -88891,7 +88891,7 @@ msgid ""
 msgstr ""
 "LASERJAGD では、他のどんな場所なら命を救うはずの本能が、あなたを殺す。尾根を越えて登り、残骸を跳び越え、脚にしがみついた戦車級から跳んで逃れれば、ほんの一、二秒だけ群れの上に出る。射程内のすべての光線級に狙いが通る、その一、二秒があれば奴らには十分だ。\n"
 "\n"
-"深く進むほど天井は下がる。光線級から数百メートルの距離では、安全な高度は要撃級の背中のすぐ上しかない。だから噛みつかれるほど近く、群れの中を這って進む。群れだけが奴らに撃ち抜かせない遮蔽だからだ。最初の狩りを生き延びたパイロットたちは、最も難しいのは BETA ではないと言う。跳躍ユニットに手を伸ばさないことこそが難しいのだと。"
+"深く進むほど天井は下がる。光線級から数百メートルの距離では、安全な高度は突撃級の背中のすぐ上しかない。だから噛みつかれるほど近く、群れの中を這って進む。群れだけが奴らに撃ち抜かせない遮蔽だからだ。最初の狩りを生き延びたパイロットたちは、最も難しいのは BETA ではないと言う。跳躍ユニットに手を伸ばさないことこそが難しいのだと。"
 
 #. archive
 #: data/lore.json:categories.0.pages.8.title
@@ -88971,7 +88971,7 @@ msgid ""
 msgstr ""
 "TSF 一機の値は大隊分の火砲を上回り、一時間で使う推進剤はトラックが一週間で使う量より多い。パイロットの育成には三年かかる。どちらも常に足りない。\n"
 "\n"
-"だから TSF 部隊は温存される。威力偵察は陸軍が戦う。編隊は燃料と武装を満たしたまま待機し、防衛線だけでは止められない攻撃、つまり突破、要撃級の先鋒、光線級の波を待つ。早く投入しすぎれば、肝心なときに編隊は空になる。冷徹な計算であり、パイロットが見ている前で、その代償を兵士たちが払う。"
+"だから TSF 部隊は温存される。威力偵察は陸軍が戦う。編隊は燃料と武装を満たしたまま待機し、防衛線だけでは止められない攻撃、つまり突破、突撃級の先鋒、光線級の波を待つ。早く投入しすぎれば、肝心なときに編隊は空になる。冷徹な計算であり、パイロットが見ている前で、その代償を兵士たちが払う。"
 
 #. archive
 #: data/lore.json:categories.0.pages.13.title
@@ -88987,7 +88987,7 @@ msgid ""
 msgstr ""
 "BETA の領域の上空は誰も飛べないため、攻撃が近づいているのを見る者はいない。前線は代わりに耳を澄ます。あらゆる陣地の前方に埋められた地震波センサーの列が、移動する群れの足音を拾い、分析官がその波形を数に変える。\n"
 "\n"
-"その数は推測にすぎない。密集した小型の種類は互いに紛れ、要撃級は突撃するまで体重を分散させている。要撃級が先導する波は、実際より小さく読み取られるのが常だ。"
+"その数は推測にすぎない。密集した小型の種類は互いに紛れ、突撃級は突撃するまで体重を分散させている。突撃級が先導する波は、実際より小さく読み取られるのが常だ。"
 
 #. archive
 #: data/lore.json:categories.1.pages.0.title
@@ -89041,7 +89041,7 @@ msgid ""
 "\n"
 "It is a long, quiet threat: no warning tone until you climb into it. Artillery shells and rockets arc above it too, and a few are burned out of the sky on every salvo."
 msgstr ""
-"視界に光線級がいなくても、20キロメートル先の光線級の集団は、今なお前線の上空を支配している。彼らは地球の向こう側は見通せない。地平線より下にあるものは安全であり、その距離では地球の曲率が約25メートルを隠してくれる。谷底では天井はおよそ100メートル残り、奴らへ押し進むほど低くなり、尾根の陰では高くなる。要撃級の上にホバリングする余裕はあっても、登る余裕はない。\n"
+"視界に光線級がいなくても、20キロメートル先の光線級の集団は、今なお前線の上空を支配している。彼らは地球の向こう側は見通せない。地平線より下にあるものは安全であり、その距離では地球の曲率が約25メートルを隠してくれる。谷底では天井はおよそ100メートル残り、奴らへ押し進むほど低くなり、尾根の陰では高くなる。突撃級の上にホバリングする余裕はあっても、登る余裕はない。\n"
 "\n"
 "長く静かな脅威だ。その高さまで登るまで警告音は鳴らない。砲弾やロケット弾もその上を弧を描いて飛び、斉射のたびにいくつかが空中で焼き落とされる。"
 
@@ -89089,7 +89089,7 @@ msgstr ""
 "短押し、長押し：跳躍モードのまま上昇する。C で下降。\n"
 "\n"
 "LEFT ALT は回避だ。ハードダッシュ：Left Alt と W、A、S、D のいずれか（どちらを先に押してもよい）を、歩行中、跳躍モード、NOE のいずれでも。一度しゃがんでからユニットを全開にし、機体は低空をその方向へ長く（約150メートル）滑り、最後に強く踏ん張り、一拍だけ体勢を整えてから次に動ける。パイロットには自動車事故のような衝撃が走るが、消費は小さい。タンクの約0.5パーセントと、ユニット熱量の四分の一ほどだ。腕のいいパイロットはこれを繋ぐ。四回連続でユニットはオーバーヒートする。歩行中の Alt + Space は大ジャンプだ。深くしゃがんでから約120メートル上方へ打ち上げられ、そのまま真下へ、300メートル前方の地面へ脚で着地する。刀を抜いているときは、そちらの方向の二度押しになる。Alt + S のあと LMB は S S + LMB と同じ攻撃で、ダッシュで間合いを詰めながら斬る。Shift は前進ブースト。\n"
-"ホップ：地上で Q / E は脚による素早い横飛び、空中で Q / E はジェットによる急転換だ。要撃級の進路から外れるために使え。"
+"ホップ：地上で Q / E は脚による素早い横飛び、空中で Q / E はジェットによる急転換だ。突撃級の進路から外れるために使え。"
 
 #. archive
 #: data/lore.json:categories.1.pages.5.title
@@ -89394,7 +89394,7 @@ msgstr ""
 #. archive
 #: data/terminal_lore.json:entries.1.title
 msgid "SOLDIER- AND WARRIOR-CLASS"
-msgstr "兵士級と戦士級"
+msgstr "兵士級と闘士級"
 
 #. archive
 #: data/terminal_lore.json:entries.1.caption
@@ -89410,9 +89410,9 @@ msgid ""
 "\n"
 "Don't waste assault cannon rounds on them unless they are among our own people or in your way. If you have had to eject, get on the radio and head for the nearest defended position straight away. The suit will slow them down for a little while."
 msgstr ""
-"これが遭遇する最も小型の BETA だ。兵士級は高さ約 2.8 メートル、戦士級もほぼ同じ大きさである。コックピットから見れば取るに足らないように思えるが、歩兵や徒歩のパイロットにとってはまったく別物だ。\n"
+"これが遭遇する最も小型の BETA だ。兵士級は高さ約 2.8 メートル、闘士級もほぼ同じ大きさである。コックピットから見れば取るに足らないように思えるが、歩兵や徒歩のパイロットにとってはまったく別物だ。\n"
 "\n"
-"ライフル一発で一体は殺せる。問題は何百体も来ることで、塹壕、避難壕、建物、損傷した車両のハッチなど、どこにでも入り込む。弾倉を交換している間に分隊ごと蹂躙された例もある。近接戦では戦士級の方が厄介だ。\n"
+"ライフル一発で一体は殺せる。問題は何百体も来ることで、塹壕、避難壕、建物、損傷した車両のハッチなど、どこにでも入り込む。弾倉を交換している間に分隊ごと蹂躙された例もある。近接戦では闘士級の方が厄介だ。\n"
 "\n"
 "味方のそばにいるか進路を塞いでいる場合を除き、突撃砲の弾を彼らに無駄にするな。やむを得ず脱出したなら、すぐに無線を入れて最寄りの防御陣地へ向かえ。ハードスーツが少しの間だけ時間を稼いでくれる。"
 
@@ -89439,7 +89439,7 @@ msgstr ""
 #. archive
 #: data/terminal_lore.json:entries.3.caption
 msgid "FIG. 4  Grappler-class, 15.9 m, beside a man and a Type-77."
-msgstr "図 4  突撃級、15.9 m、人間と Type-77 の隣に。"
+msgstr "図 4  要撃級、15.9 m、人間と Type-77 の隣に。"
 
 #. archive
 #: data/terminal_lore.json:entries.3.body
@@ -89450,16 +89450,16 @@ msgid ""
 "\n"
 "Look for them behind the Destroyer-class. Most people who get caught were still watching the shields."
 msgstr ""
-"突撃級は TSF とほぼ同じ高さで、重い鉤爪のついた二本の前肢で殺す。一撃まともに入れば腕を吹き飛ばすか、胸を貫く。捕まえられれば、戦車級が来るまで動けなくされることもある。\n"
+"要撃級は TSF とほぼ同じ高さで、重い鉤爪のついた二本の前肢で殺す。一撃まともに入れば腕を吹き飛ばすか、胸を貫く。捕まえられれば、戦車級が来るまで動けなくされることもある。\n"
 "\n"
 "その間合いはシミュレーターで予想するよりずっと広く、時速 100 キロを少し超える速度で距離を詰めてくる。正面に立つな。進路を横切るように動き、側面に回り込んで体の柔らかい部分に 36mm を撃ち込め。剣を使うなら、すれ違いざまに斬って、そのまま抜けろ。\n"
 "\n"
-"要撃級の後ろにいるのを見つけろ。やられた者の多くは、盾を見ている間に捕まっている。"
+"突撃級の後ろにいるのを見つけろ。やられた者の多くは、盾を見ている間に捕まっている。"
 
 #. archive
 #: data/terminal_lore.json:entries.4.caption
 msgid "FIG. 5  Destroyer-class, 20 m, beside a man and a Type-77."
-msgstr "図 5  要撃級、20 m、人間と Type-77 の隣に。"
+msgstr "図 5  突撃級、20 m、人間と Type-77 の隣に。"
 
 #. archive
 #: data/terminal_lore.json:entries.4.body
@@ -89470,7 +89470,7 @@ msgid ""
 "\n"
 "They can't turn well at speed, so call the direction of every charge and the rest of the wing can get clear. Infantry in the path of one should leave the trench."
 msgstr ""
-"要撃級が攻撃の先頭に立つ。最大時速 200 キロで直線的に突進し、進路上のものはすべて押しつぶす。トーチカも、車両も、動かなかった TSF も同じだ。\n"
+"突撃級が攻撃の先頭に立つ。最大時速 200 キロで直線的に突進し、進路上のものはすべて押しつぶす。トーチカも、車両も、動かなかった TSF も同じだ。\n"
 "\n"
 "身体の前面全体が一つの湾曲した盾で、銃弾はまず通らない。低く撃て。縁の下から淡い色の脚が覗いていて、正面から向かってきていてもそこは流血する。突進を跳び越えて、柔らかい背中を撃つこともできるが、光線級がいるなら跳躍は短くしろ。\n"
 "\n"
