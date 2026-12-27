@@ -80,3 +80,9 @@ def test_0710_prompt_log_and_key_strings_stay_out_of_the_player_catalogue(loc):
     assert loc.layer_of(_unit(0, "%s %.0f us (max %d)%s", ("scripts/collision_warn.gd",)), cfg) == "dev"
     assert loc.layer_of(_unit(0, "AWARDS:$.RECORD", ("scripts/tsf_net.gd",)), cfg) == "internal"
     assert loc.layer_of(_unit(0, "SERVICE AWARDS", ("scripts/tsf_net.gd",)), cfg) == "player"
+
+
+def test_a_workspace_can_translate_names_the_shared_rules_skip(loc):
+    cfg = {"ndiv_076_rules": True, "translate_names": ["SHIRANUI"]}
+    assert loc.layer_of(_unit(340, "SHIRANUI"), cfg) == "player"
+    assert loc.layer_of(_unit(341, "SHIDEN"), cfg) == "name"

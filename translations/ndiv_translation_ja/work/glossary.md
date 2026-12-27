@@ -263,8 +263,8 @@ running text and labels; never romaji or katakana for Japanese machines.
 | Tactical Surface Fighter | 戦術歩行戦闘機 (short: 戦術機) | S | long form only where the English spells it out |
 | Mitsuhishi / Fugaku / Kawazaki | 光菱 / 富嶽 / 河崎 | P | makers |
 
-Bare labels the pipeline treats as names (`SHIRANUI`, `TYPE-94 SHIRANUI`, `TYPE-77 / F-4J GEKISHIN`,
-`TYPE-89 / F-15J KAGEROU`) stay untranslated: the validator rejects a translation for them.
+Text on screen always uses the kanji name, including the bare labels (`translate_names` in `work/config.json` lets them be
+translated). Voice-line hints may stay in katakana.
 
 **Exception to the game's Japanese:** the game writes Shiranui as `シラヌイ`; this translation writes `不知火`. A line taken from the game has to be recorded in `work/fix_requests.json`, or the next run puts `シラヌイ` back.
 

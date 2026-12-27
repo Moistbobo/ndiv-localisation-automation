@@ -444,7 +444,8 @@ def layer_of(u, cfg):
     rules_076 = cfg.get("ndiv_076_rules", True)
     if i in cfg.get("dev_ids", []) or msgid in DEV_MSGS_079 or msgid in DEV_MSGS_0710 or (rules_076 and msgid in DEV_MSGS_076):
         return "dev"
-    if i in cfg.get("skip_name_ids", []) or (rules_076 and msgid in NAME_MSGS_076):
+    shared_name = rules_076 and msgid in NAME_MSGS_076 and msgid not in cfg.get("translate_names", [])
+    if i in cfg.get("skip_name_ids", []) or shared_name:
         return "name"
     if msgid in AI_PROMPT_IDS or msgid in AI_PROMPT_IDS_079 or msgid in AI_PROMPT_IDS_0710 or stripped.startswith(AI_PROMPT_PREFIXES):
         return "ai_prompt"
