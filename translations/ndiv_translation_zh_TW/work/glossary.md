@@ -52,7 +52,7 @@ Countries take normal Traditional Chinese names. Do not transliterate names into
 
 | English | In translation | Gender | Notes |
 |---|---|---|---|
-| Yuma Kirishima | Yuma Kirishima | female | story protagonist, cadet, HOTARU-4 |
+| Yuma Kirishima | Yuma Kirishima | male | story protagonist, cadet, HOTARU-4 |
 | Kagari | Kagari | female | flight lead |
 | Tsukikage | Tsukikage | female | quiet, fatalistic |
 | Hayabusa | Hayabusa | female | loud, nervy |
@@ -157,10 +157,10 @@ additional alternatives, the glossary form is the preferred one.
 | Tactical Surface Fighter (TSF) | 戰術機（TSF） | usually keep `TSF` |
 | BETA | BETA | keep Latin; no plural suffix |
 | Soldier-class | 士兵級 | HUD short: `士兵級` |
-| Warrior-class | 戰士級 | |
+| Warrior-class | 鬥士級 | |
 | Tank-class | 戰車級 | |
-| Grappler-class | 突擊級 | |
-| Destroyer-class | 要擊級 | |
+| Grappler-class | 要擊級 | the big forearms |
+| Destroyer-class | 突擊級 | the armoured charger |
 | Laser-class | 光線級 | HUD short: `光線級` |
 | Heavy Laser-class | 重光線級 | |
 | Fort-class | 要塞級 | |

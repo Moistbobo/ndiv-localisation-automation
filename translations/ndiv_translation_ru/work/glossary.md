@@ -16,11 +16,11 @@ rules against the catalogue.
   instructions are concise imperatives (`Выберите...`, `Откройте...`). Address the player as `вы` in
   system/UI text and in formal radio traffic. Keep labels short enough for the HUD and menus.
 - **Gender:** Russian marks gender on past-tense verbs, participles, adjectives and some pronouns, so
-  use `work/speaker_map.md` for named characters (Yuma and her cadet peers are female; Kuze, Arima,
+  use `work/speaker_map.md` for named characters (Yuma is male; the other women in the speaker map are female; Kuze, Arima,
   Oba, Ogata, Iwasaki and Fujimura are male; generic radio voices are neutral). For the player's
   pilot in playtesting/multiplayer, the pilot has no fixed gender: rewrite to avoid gendered past
   tense, participles and adjectives about the player (use present tense, imperatives, infinitives or
-  neutral constructions). In the story Yuma is female. For unknown speakers use neutral wording.
+  neutral constructions). In the story Yuma is male. For unknown speakers use neutral wording.
 - **Capitals and punctuation:** questions use ASCII `?`. Use Russian «ёлочки» quotation marks, em dash
   `—` in prose, and `…` or `...` for ellipsis. Avoid smart quotes and decorative dashes in short UI
   labels. ALL-CAPS source labels become ALL-CAPS Cyrillic labels; mixed-case sentences use normal
@@ -41,7 +41,7 @@ the English source and are not declined.**
 
 | English | In translation | Notes |
 |---|---|---|
-| Yuma Kirishima | Yuma Kirishima | protagonist, female, HOTARU-4 |
+| Yuma Kirishima | Yuma Kirishima | protagonist, male, HOTARU-4 |
 | Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi, Kogarashi, Ibuki, Shigure, Yashiro | unchanged | characters |
 | Tachibana, Morishita, Ogata, Kurosawa, Iwasaki, Fujimura, Asakura, Kuze, Oba, Arima | unchanged | characters |
 | Kitayama, Kashgar, Kamiyama, Osaka, Kyoto, ... | unchanged | places and bases; translate descriptive words around them, e.g. `Передовая база Kitayama` |

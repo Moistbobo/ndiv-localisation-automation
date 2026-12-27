@@ -13,7 +13,7 @@ matching regex rules in `work/config.json` in sync; `consistency` checks the rul
 - **UI voice:** short labels are nominal (`Налаштування`, `Ангар`); instructions address the player as `ви` with concise
   imperatives (`Виберіть...`, `Натисніть R`, `Утримуйте...`).
 - **Gender:** Ukrainian marks gender in past tense, adjectives and participles. Named characters follow `work/speaker_map.md`; Yuma
-  is female in the story. In playtesting and multiplayer the player's pilot has no fixed gender: use present tense, imperatives,
+  is male in the story. In playtesting and multiplayer the player's pilot has no fixed gender: use present tense, imperatives,
   plural `ви` forms or `-но`/`-то` forms (`Машину втрачено`, `Місію виконано`). Keep unknown speakers neutral in the same way.
 - **Capitals and punctuation:** sentence case in labels and titles unless the source is ALL-CAPS. Quotation marks are «...», inner
   ones „...“. Use the spaced em dash ` — ` in prose. ASCII `?` and `!`. The apostrophe is `’` (`зв’язок`, `об’єкт`).
@@ -32,7 +32,7 @@ matching regex rules in `work/config.json` in sync; `consistency` checks the rul
 
 | English | In translation | Notes |
 |---|---|---|
-| Yuma Kirishima | Yuma Kirishima | story protagonist, female, HOTARU-4 |
+| Yuma Kirishima | Yuma Kirishima | story protagonist, male, HOTARU-4 |
 | Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi, Kogarashi, Ibuki, Shigure, Yashiro | unchanged | characters |
 | Tachibana, Morishita, Ogata, Kurosawa, Iwasaki, Fujimura, Asakura, Kuze, Oba, Arima | unchanged | characters |
 | Kitayama, Kashgar, Kamiyama, Osaka, Kyoto, ... | unchanged | places and bases; translate descriptive words around them, e.g. `Передова база Kitayama` |

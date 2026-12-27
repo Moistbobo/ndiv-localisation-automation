@@ -87,6 +87,7 @@ class LanguageRun:
     previous_version: str = ""
     kept: int = 0
     resumed: int = 0
+    game_synced: int = 0
     pending_before: int = 0
     pending_after: int = 0
     player_total: int = 0

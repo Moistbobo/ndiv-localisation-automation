@@ -77,6 +77,14 @@ Actions → **Localise** → Run workflow:
 
 First real test: `provider: fake`, `dry_run: true` (no API calls, no changes), then a real run.
 
+## The game's own Japanese
+
+The POT carries `Japanese in the game: …` comments. Workspaces with `"game_japanese": true` (`ja`) take that line over
+the model's translation on every run (`ndiv_loc.py game-ja`). The command keeps the source's face tag and whitespace,
+drops voice directions, and writes spoken key names and callsign numbers as text. Entries with several game lines, a
+lost number or a validator error keep their translation and are listed in `out/game_ja_report.txt`. An entry corrected
+through a fix request is never overwritten.
+
 ## Fixing an existing string
 
 Ad-hoc review notes ("this string looks wrong", optionally with the wording it should have) go through
@@ -114,8 +122,8 @@ What the run does:
 
 ### User issue intake
 
-`.github/ISSUE_TEMPLATE/localisation-fix.yml` is the public issue form: language dropdown, required
-screenshot of the in-game text, optional "What should it be?", and optional context. Issues are an **intake
+`.github/ISSUE_TEMPLATE/localisation-fix.yml` is the public issue form: screenshots of the in-game
+text and a list of what looks wrong, both required. The reporter doesn't pick a language or locate the string. Issues are an **intake
 queue only** — a human reviews every request, then asks an agent to process it using
 `.opencode/skills/ndiv-fix-issue/` (which locates the string from the screenshot/text and submits it via one of
 the two capture methods above). Issues are never passed to the translation workflow automatically.
@@ -265,7 +273,7 @@ translations/
   ndiv_translation_pl/    Polish workspace
   ndiv_translation_uk/    Ukrainian workspace
 .github/ISSUE_TEMPLATE/
-  localisation-fix.yml    user fix-request issue form (screenshot + optional correction; human-reviewed intake)
+  localisation-fix.yml    user fix-request issue form (screenshots + list of problems; human-reviewed intake)
 .github/release_notes/
   <lang>.md               translated release notice + installation steps per language ({game_version} placeholder)
 .opencode/skills/

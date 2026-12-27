@@ -40,6 +40,7 @@ INDEXED_ERROR_RE = re.compile(r"^\[(\d+)\]\s+(.+)$")
 VERSION_SUFFIX_RE = re.compile(r"_v?(\d+(?:\.\d+){0,2})\.po$")
 KEPT_RE = re.compile(r"kept (\d+) translations")
 RESUMED_RE = re.compile(r"resumed from overlay: (\d+)")
+GAME_JA_SYNCED_RE = re.compile(r"game-ja: (\d+) updated")
 VALIDATION_FIRST_RE = re.compile(r"player-facing: (\d+) / (\d+) translated; left English by design: (\d+)")
 VALIDATION_SECOND_RE = re.compile(r"errors: (\d+)\s+warnings: (\d+)")
 
@@ -755,6 +756,11 @@ def run_language(
     else:
         logger(f"[{lang}] nothing to translate ({run.player_total} player entries already translated); checking validation")
 
+    if cfg.get("game_japanese"):
+        synced = GAME_JA_SYNCED_RE.search(ws.cli("game-ja").stdout)
+        run.game_synced = int(synced.group(1))
+        logger(f"[{lang}] took the game's own Japanese for {run.game_synced} entry(ies)")
+
     _apply_fix_requests(ws, run, provider, system, options, logger=logger, sleep=sleep)
 
     ws.cli("export")
@@ -767,7 +773,8 @@ def run_language(
         content_repaired = _repair_validation_errors(ws, run, provider, system, options, logger=logger, sleep=sleep)
         run.pending_after = len(pending_units(ws.units))
 
-    if (run.pending_before == 0 and not run.resumed and not content_repaired and run.validation.errors == 0 and not run.error
+    if (run.pending_before == 0 and not run.resumed and not content_repaired and not run.game_synced
+            and run.validation.errors == 0 and not run.error
             and not run.fixes_applied and not run.fixes_unresolved):
         run.status = "up_to_date"
         logger(f"[{lang}] up to date ({run.player_total} player entries already translated, 0 validation errors)")
@@ -783,7 +790,7 @@ def run_language(
     else:
         run.status = "updated"
 
-    if run.pending_before > run.pending_after or run.resumed or content_repaired or run.fixes_applied:
+    if run.pending_before > run.pending_after or run.resumed or content_repaired or run.fixes_applied or run.game_synced:
         version = requested_version or next_translation_version(ws, previous_version)
         run.translation_version = version
         cfg["translation_version"] = version

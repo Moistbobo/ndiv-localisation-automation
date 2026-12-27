@@ -64,28 +64,18 @@ or `install`; a coordinator does that after all chunks are in.
 
 ## Names and terminology
 
-- **Default names rule (change only if `work/glossary.md` says otherwise):** all proper names stay in Latin
-  exactly as in the English source — people (`Yuma Kirishima`, `Kagari`, `Tsukikage`, `Hayabusa`, `Kurenai`,
-  `Shirasagi`, `Kogarashi`, `Ibuki`, `Shigure`, `Yashiro`, `Tachibana`, `Morishita`, `Ogata`, `Kurosawa`,
-  `Iwasaki`, `Fujimura`, `Asakura`, `Kuze`, `Oba`, `Arima`), places (`Kitayama`, `Kashgar`, `Kamiyama`,
-  `Osaka`, `Kyoto`, ...), units (`TAKA`, `HOTARU`, `SHIDEN`, `Thunderbolts`, `FIREFLIES`), operations
-  (`LASERJAGD`, `THE SEAWALL`, `REFUGEE EXTRACTION`, `SEARCH AND DESTROY`, `BEACHHEAD`, `THREE GROUPS`,
-  `THE MINAMIDA LINE`), bases (`Hall of Heroes`), models (`Type-77 Gekishin`, `Type-94 Shiranui`, `F-4J`,
-  `F-15J`, `A-10`, `Type-79`, `Type-87`, `Type-92`) and brands (`PEEPMASTER`, `COFEFE`, `Croaka-Cola`,
-  `BETA-BASH`). Ranks, titles and descriptive words are translated: e.g. English `Captain Kurenai's wing`
-  becomes `<rank> Kurenai's wing` with the rank and "wing" in the target language.
+- **Names, units and places are written in Japanese** as listed in `work/glossary.md` section 2. Model codes and the
+  acronyms listed there stay in Latin.
 - Country names use the normal target-language form (e.g. Greek `Ιαπωνία`, `Γερμανία`).
 - Fixed terms from `work/glossary.md`: follow it for sortie/mission/operation/wing/flight/wingman, BETA,
   TSF, BETA class names, NOE/HAF/RTB/FARP, ranks, units, UI labels and recurring verbs.
-- Do not translate acronyms, callsigns, model designations, operation names, brands, `BETA`, `TSF`, `NOE`,
-  `HAF`, `RTB`, `FARP`, `CP`, `OK`, `FPS`, `HUD`, `AI`, `TSF OS`, `PEEPMASTER`, `COFEFE`, `Croaka-Cola`,
-  `BETA-BASH` unless the glossary says so.
+- Keep model codes and the acronyms the glossary lists as Latin.
 
 ## Voice and grammar
 
 - Use `speaker_name` and `work/speaker_map.md` for who is speaking. Character gender matters wherever the
   target language marks gender on verbs, adjectives, participles or pronouns. The player character in the
-  **story** is Yuma (female, cadet, callsign `Hotaru-4`). In playtesting and multiplayer, do not assign a
+  **story** is Yuma (male, cadet, callsign `Hotaru-4`). In playtesting and multiplayer, do not assign a
   gender to the player's pilot: rewrite to avoid gendered agreement about the player. For uncertain speakers
   (generic radio voice, `ME`, crowds), use gender-neutral constructions.
 - Voices: Kagari calm and decisive; Tsukikage quiet, a little fatalistic; Hayabusa mouthy, nervy, loud;
@@ -107,9 +97,10 @@ or `install`; a coordinator does that after all chunks are in.
 
 ## Common pitfalls
 
+- Ignoring `Japanese in the game: …` in an entry's `comment`. It is the game's own line and is authoritative.
 - A missing, duplicated or reordered placeholder; a `%s` moved just to fix word order.
 - A dropped/added newline, leading/trailing space or Japanese character.
-- Translating a name, callsign, unit, operation or model that the glossary says stays Latin.
+- Leaving a name, unit or place in Latin when the glossary gives its Japanese form.
 - Translating an internal lookup key or debug string instead of leaving the English unchanged and flagging it.
 - ASCII `?` in a Japanese question where `？` is required, wrong quotation marks, or treating the source's
   existing Japanese as decorative text to replace.
@@ -120,14 +111,13 @@ or `install`; a coordinator does that after all chunks are in.
 ## Japanese (ja) notes
 
 - Use Modern Standard Japanese, kanji and kana. No spaces between Japanese characters; an optional single space
-  between Japanese and a Latin name or number is fine (`Kurenai 大尉`), but preserve the source's leading/trailing
+  between Japanese and a Latin name or number is fine (`F-4J 2機`), but preserve the source's leading/trailing
   spaces and multi-space runs exactly.
 - Japanese has no letter case: English ALL-CAPS labels become short, natural Japanese labels; keep Latin acronyms
   and Latin names in their source capitalisation.
 - Use full-width punctuation `、。！？` and `「」` / `『』`; write questions with `？`, never ASCII `?`.
-- All proper names, callsigns, places, units, operations, models and brands stay in Latin exactly: `Yuma
-  Kirishima`, `Kurenai 大尉`, `Taka 小隊`, `Kitayama 前線基地`, `作戦：LASERJAGD`. Never convert them to kanji or
-  katakana. Countries use normal Japanese names.
+- Names, units and places follow the glossary's Japanese forms: `霧島悠真`, `紅大尉`, `タカ小隊`, `北山前線基地`.
+  Countries use normal Japanese names.
 - The source already contains some Japanese (`FLIGHT 2  /  第2小隊`, `TACTICAL BRIEFING  作戦説明`, `光線級`,
   bilingual subtitles). Keep it. For a fixed bilingual UI label whose Japanese half is already the correct term,
   the Japanese half alone is acceptable (`FLIGHT 2  /  第2小隊` → `第2小隊`); for bilingual story lines
@@ -136,5 +126,5 @@ or `install`; a coordinator does that after all chunks are in.
   English plural/verb suffix `%s`. Rewrite those lines naturally without the English grammar element, keep all
   real placeholders in the same order, and report the index so the coordinator can add it to
   `placeholder_exceptions` in `work/config.json`.
-- Use omission rather than forcing gendered pronouns. Yuma is female in the story; the player in playtesting and
+- Use omission rather than forcing gendered pronouns. Yuma is male in the story; the player in playtesting and
   multiplayer must stay gender-neutral. Named characters' genders are in `work/speaker_map.md` and the glossary.
