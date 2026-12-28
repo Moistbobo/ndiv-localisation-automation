@@ -76,11 +76,13 @@ does that after all chunks are in.
 - Fixed terms from `work/glossary.md`: follow it for sortie/mission/operation/wing/flight/wingman, BETA,
   TSF, BETA class names, NOE/HAF/RTB/FARP, ranks, units, UI labels and recurring verbs.
 - **Universe terms use Korean Muv-Luv terminology:** BETA class names are 병사급, 투사급, 전차급, 요격급,
-  돌격급, 광선급, 중광선급, 요새급, 리액터급 (short HUD forms 병사, 투사, 전차, 요격, 돌격, 광선,
-  중광선, 요새, 리액터); `Hive` is 하이브; `jump unit` is 점프 유닛; `Tactical Surface Fighter` / `TSF` is
-  전술기 (`TSF` acronym may remain in UI/model strings). `BETA` stays `BETA`. Proper names and callsigns stay
-  in Latin, including pilots and ships called by number (`Three`), and Korean particles attach directly to
-  them (`Kurenai가`, `BETA를`). See `work/glossary.md` section 4.
+  돌격급, 광선급, 중광선급, 요새급, 반응로급 (short HUD forms 병사, 투사, 전차, 요격, 돌격, 광선,
+  중광선, 요새, 반응로; never English-derived 레이저급/리액터급 for the BETA classes); `Hive` is 하이브;
+  `jump unit` is 점프 유닛; `Tactical Surface Fighter` / `TSF` is 전술기 (`TSF` acronym may remain in
+  UI/model strings). Both `wing` and `flight` render as 편대 (never 비행단); `pintle` is 핀틀 (pylon = 파일런).
+  `BETA` stays `BETA`. Proper names and callsigns stay in Latin, including pilots and ships called by number
+  (`Three`), and Korean particles attach directly to them (`Kurenai가`, `BETA를`). See `work/glossary.md`
+  section 4.
 - Do not translate acronyms, callsigns, model designations, operation names, brands, `BETA`, `NOE`, `HAF`,
   `RTB`, `FARP`, `CP`, `OK`, `FPS`, `HUD`, `AI`, `TSF OS`, `PEEPMASTER`, `COFEFE`, `Croaka-Cola`,
   `BETA-BASH` unless the glossary says so.
@@ -137,3 +139,6 @@ does that after all chunks are in.
   as it is.
 - Korean nouns do not inflect for plural or attach suffixes: where the source uses the English plural `%s`
   hack (`%d sortie%s`), keep the Korean noun plus `%s` (`%d 출격%s`) and flag it.
+- Treat `wing` and `flight` as 편대 (`Kurenai 대위의 편대`, `Hotaru 편대`, `2번 편대`); keep `pintle` (핀틀) and
+  `pylon` (파일런) distinct; BETA-class names follow the established Korean forms above (광선급, 요격급,
+  돌격급, 반응로급), not 레이저급/리액터급.

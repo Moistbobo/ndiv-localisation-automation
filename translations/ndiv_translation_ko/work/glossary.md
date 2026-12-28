@@ -109,11 +109,11 @@ forms are matched directly.
 | operation | 작전 | |
 | mission board | 임무 게시판 | |
 | briefing / debrief | 브리핑 / 디브리핑 | UI labels |
-| wing | 비행단 | formation/group, e.g. `Kurenai 대위의 비행단` |
-| flight | 편대 | e.g. `Hotaru 편대`; name stays Latin |
+| wing | 편대 | the game's own `WING / 編隊` label and `A WING = 4 TSFs` make a wing one 편대: e.g. `Kurenai 대위의 편대` |
+| flight | 편대 | e.g. `Hotaru 편대`; `FLIGHT 2` → `2번 편대`; name stays Latin |
 | wingman / wingmate | 윙맨 / 편대원 | |
 | flight lead | 편대장 | HUD `편대장` |
-| lobby / hangar / loadout | 로비 / 격납고 / 무장 | |
+| lobby / hangar / loadout | 로비 / 격납고 / 무장 구성 | short HUD form `무장` |
 | TSF model | 전술기 모델 | |
 | pilot / cadet | 조종사 / 생도 | |
 | simulator | 시뮬레이터 | |
@@ -129,16 +129,16 @@ forms are matched directly.
 |---|---|---|
 | Tactical Surface Fighter (TSF) | 전술기 (TSF) | translate the full term as `전술기`; `TSF` acronym may remain, especially in UI/model strings |
 | BETA | BETA | unchanged; attach Korean particles (`BETA가`, `BETA를`); no plural suffix |
-| Soldier-class | 병사급 | HUD `병사`; `솔저급` accepted |
-| Warrior-class | 투사급 | HUD `투사`; `워리어급` accepted |
-| Tank-class | 전차급 | HUD `전차`; `탱크급` accepted; ordinary tanks are `탱크` |
-| Grappler-class | 요격급 | HUD `요격`; `그래플러급` accepted |
-| Destroyer-class | 돌격급 | HUD `돌격`; `디스트로이어급` accepted |
-| Laser-class | 광선급 | HUD `광선`; `레이저급` accepted; laser beams/warnings are ordinary `레이저` |
-| Heavy Laser-class | 중광선급 | HUD `중광선`; `헤비 레이저급` accepted |
-| Fort-class | 요새급 | HUD `요새`; `포트급` accepted |
-| Reactor-class | 리액터급 | HUD `리액터`; `반응로급` accepted |
-| caste / herd / horde / swarm / wave | 계급 / 무리 / 대군 / 떼 / 웨이브 | BETA `무리`, `웨이브`; swarm of BETA `무리`/`떼` |
+| Soldier-class | 병사급 | HUD `병사` |
+| Warrior-class | 투사급 | HUD `투사` |
+| Tank-class | 전차급 | HUD `전차`; ordinary tanks are `탱크` |
+| Grappler-class | 요격급 | HUD `요격` |
+| Destroyer-class | 돌격급 | HUD `돌격` |
+| Laser-class | 광선급 | HUD `광선`; laser beams/warnings are ordinary `레이저` |
+| Heavy Laser-class | 중광선급 | HUD `중광선` |
+| Fort-class | 요새급 | HUD `요새` |
+| Reactor-class | 반응로급 | HUD `반응로` |
+| caste / herd / horde / swarm / wave | 종류 / 무리 / 대군 / 군집 / 웨이브 | BETA `종류`, `무리`, `군집`, `웨이브` |
 | Hive | 하이브 | |
 | jump unit | 점프 유닛 | |
 | jump mode | 점프 모드 | |
@@ -148,7 +148,8 @@ forms are matched directly.
 | terrain assist / formation lock / aim assist | 지형 보조 / 편대 고정 / 조준 보조 | |
 | soft lock / dash | 소프트 록 / 대시 | |
 | assault cannon / 120 mm cannon | 돌격포 / 120mm 포 | |
-| shoulder pintles | 어깨 파일런 | short HUD form `어깨` |
+| shoulder pintles | 어깨 핀틀 | short HUD form `핀틀`; pintle (gun mount) = `핀틀`, distinct from pylon = `파일런` |
+| pylon | 파일런 | weapon hardpoint; distinct from pintle = `핀틀` |
 | supply pod / resupply | 보급 포드 / 재보급 | |
 | forward base / firebase / evacuation / convoy | 전방 기지 / 화력 기지 / 대피 / 수송대 (road), 선단 (naval) | choose convoy wording by context |
 | hardsuit / cockpit / sensor | 강화복 / 조종석 / 센서 | |
@@ -161,15 +162,19 @@ forms are matched directly.
 **Decision (user, December 2026): use established Korean Muv-Luv terminology for BETA classes and TSF
 terms; character, place, unit and operation names stay in Latin as in the English source.**
 
-- **BETA class names** take the Korean Muv-Luv forms with `-급`: `병사급` (Soldier), `투사급` (Warrior),
-  `전차급` (Tank), `요격급` (Grappler), `돌격급` (Destroyer), `광선급` (Laser), `중광선급` (Heavy Laser),
-  `요새급` (Fort), `리액터급` (Reactor). In short HUD labels use the stem (`병사`, `광선`, `요새`, ...).
-  English-derived variants (`솔저급`, `레이저급`, ...) are accepted fallbacks but prefer the Korean forms.
+- **BETA class names** take the established Korean Muv-Luv forms with `-급`: `병사급` (Soldier), `투사급`
+  (Warrior), `전차급` (Tank), `요격급` (Grappler), `돌격급` (Destroyer), `광선급` (Laser), `중광선급`
+  (Heavy Laser), `요새급` (Fort), `반응로급` (Reactor). In short HUD labels use the stem (`병사`, `광선`,
+  `요새`, ...). Do not use English-derived forms such as `솔저급`, `탱크급`, `그래플러급`, `레이저급` or
+  `리액터급` for the BETA classes; ordinary tanks and laser beams are still `탱크` and `레이저`.
 - This includes a bare name that means the BETA (`a Destroyer` → `돌격급`, `Grapplers` → `요격급`).
   Ordinary tanks, fuel tanks, human soldiers, laser beams, laser warnings and the laser ceiling are
   translated normally (`탱크`, `병사`, `레이저`).
 - **TSF terms:** `Tactical Surface Fighter` / `TSF` → `전술기`; `Hive` → `하이브`; `jump unit` →
   `점프 유닛`. `BETA` itself stays `BETA`, uninflected except for Korean particles.
+- **Wing/flight:** both `wing` and `flight` render as `편대` in Korean (`Kurenai 대위의 편대`, `Hotaru 편대`),
+  because the game's own Japanese labels `WING` as 編隊 and a wing is one 4-TSF 편대. Do not use `비행단`
+  (a much larger air-force wing) for the game's wing.
 - **Callsigns and numbered units:** callsigns, including pilots or ships called by number (`Three`),
   stay in English as in the source. Counts (`two minutes`) and numbered places, boats and units
   (`Hangar Four`, `Battery Two`) are translated (`4번 격납고`, `2번 포대`).
@@ -178,7 +183,7 @@ terms; character, place, unit and operation names stay in Latin as in the Englis
 ### Places, units, operations
 
 Keep the names unchanged; translate only the generic words around them, e.g. `Kitayama 전방 기지`,
-`Hotaru 편대`, `Kurenai 대위의 비행단`, `편대장 Kagari`. Operation names stay exactly as in the source.
+`Hotaru 편대`, `Kurenai 대위의 편대`, `편대장 Kagari`. Operation names stay exactly as in the source.
 
 ## 5. Special cases
 
@@ -198,9 +203,11 @@ Keep the names unchanged; translate only the generic words around them, e.g. `Ki
 - **Puns in card names:** follow section 2 for proper names; adapt card-name puns creatively in Korean
   where the glossary allows it.
 - **Language-specific pitfalls:** do not transliterate Latin names into Hangul; do not add gendered
-  pronouns; keep `AI` as `AI`; use Korean Muv-Luv class names (`광선급`, `요격급`, `돌격급`, ...) rather
-  than English class names; attach particles directly to Latin names; use appropriate Korean speech
-  levels for rank relationships; ALL-CAPS labels become natural Korean noun phrases.
+  pronouns; keep `AI` as `AI`; use the established Korean Muv-Luv class names (`광선급`, `요격급`, `돌격급`,
+  `반응로급`, ...) rather than English-derived forms (`레이저급`, `리액터급`); translate `wing`/`flight` as
+  `편대` (not `비행단`); keep `pintle` = `핀틀` distinct from `pylon` = `파일런`; attach particles directly
+  to Latin names; use appropriate Korean speech levels for rank relationships; ALL-CAPS labels become
+  natural Korean noun phrases.
 - **Versioned files:** the active game file follows `<install_filename>` in `work/config.json`
   (`한국어_<version>.po`). Never rename an existing `.po`; optional archive copies go to
   `releases/<lang>_<version>.po` only.

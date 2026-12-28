@@ -51,47 +51,47 @@
   {
    "label": "Soldier-class→병사급",
    "source": "(?i)\\bsoldier[- ]class(?:es)?\\b",
-   "target": "병사급|솔저급|soldier"
+   "target": "병사급|soldier"
   },
   {
    "label": "Warrior-class→투사급",
    "source": "(?i)\\bwarrior[- ]class(?:es)?\\b",
-   "target": "투사급|워리어급|warrior"
+   "target": "투사급|warrior"
   },
   {
    "label": "Tank-class→전차급",
    "source": "(?i)\\btank[- ]class(?:es)?\\b",
-   "target": "전차급|탱크급|tank"
+   "target": "전차급|tank"
   },
   {
    "label": "Grappler-class→요격급",
    "source": "(?i)\\bgrappler[- ]class(?:es)?\\b",
-   "target": "요격급|그래플러급|grappler"
+   "target": "요격급|grappler"
   },
   {
    "label": "Destroyer-class→돌격급",
    "source": "(?i)\\bdestroyer[- ]class(?:es)?\\b",
-   "target": "돌격급|디스트로이어급|destroyer"
+   "target": "돌격급|destroyer"
   },
   {
    "label": "Laser-class→광선급",
    "source": "(?i)\\blaser[- ]class(?:es)?\\b",
-   "target": "광선급|레이저급|laser"
+   "target": "광선급|laser"
   },
   {
    "label": "Heavy Laser-class→중광선급",
    "source": "(?i)\\bheavy laser[- ]class(?:es)?\\b",
-   "target": "중광선급|헤비 레이저급|heavy laser"
+   "target": "중광선급|heavy laser"
   },
   {
    "label": "Fort-class→요새급",
    "source": "(?i)\\bfort[- ]class(?:es)?\\b",
-   "target": "요새급|포트급|fort"
+   "target": "요새급|fort"
   },
   {
-   "label": "Reactor-class→리액터급",
+   "label": "Reactor-class→반응로급",
    "source": "(?i)\\breactor[- ]class(?:es)?\\b",
-   "target": "리액터급|반응로급|reactor"
+   "target": "반응로급|반응로|reactor"
   },
   {
    "label": "Hive→하이브",
@@ -142,6 +142,11 @@
    "label": "chaff→채프",
    "source": "(?i)\\bchaff\\b",
    "target": "채프|chaff"
+  },
+  {
+   "label": "pintle→핀틀",
+   "source": "(?i)\\bpintles?\\b",
+   "target": "핀틀|pintle"
   },
   {
    "label": "assault cannon→돌격포",
