@@ -768,3 +768,23 @@ def test_plural_entries_round_trip_and_keep_translations(tmp_path):
     run2 = _full(repo, pot, provider)
     assert run2.status == "up_to_date" and provider.calls == []
     assert _units_by_msgid(repo)["%d message left"]["msgstr_plural"] == units["%d message left"]["msgstr_plural"]
+
+
+def test_japanese_run_takes_the_game_line_over_the_model(tmp_path):
+    repo = make_repo(tmp_path, lang="ja")
+    ws = load_workspace(repo, "ja")
+    cfg = ws.config
+    cfg.update(lang="ja", output="out/ja.po", game_japanese=True)
+    ws.save_config(cfg)
+    pot = tmp_path / "game_ja.pot"
+    pot.write_text(
+        'msgid ""\nmsgstr ""\n"Content-Type: text/plain; charset=UTF-8\\n"\n\n'
+        '#. radio. Speaker: S2\n#. Japanese in the game: 下がれ。\nmsgid "Fall back."\nmsgstr ""\n',
+        encoding="utf-8",
+    )
+
+    run = run_language(repo, "ja", pot, "1.0", FakeProvider(), None, logger=QUIET)
+
+    assert run.status == "updated"
+    assert run.game_synced == 1
+    assert polib.pofile(str(ws.out_po)).find("Fall back.").msgstr == "下がれ。"

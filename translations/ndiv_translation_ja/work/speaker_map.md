@@ -21,7 +21,7 @@ radio shorthand. When a speaker's gender is not certain, use neutral target-lang
 | `S1` | 1st Lt. Tachibana | female, instructor |
 | `S2` | Morishita | female, class representative, kind "big sister" |
 | `S3` | Ogata | male, cocky, competitive |
-| `S4` | Kirishima / the player (Hotaru-4) | female in the story |
+| `S4` | Kirishima / the player (Hotaru-4) | male in the story; speaks of himself as 俺 |
 | `S5` | Kurosawa | female, cold, precise, blunt |
 | `S6` | Iwasaki | male, youngest, nervous |
 | `S7` | Fujimura | male, quiet farm boy |
@@ -30,5 +30,4 @@ radio shorthand. When a speaker's gender is not certain, use neutral target-lang
 | `sib`, `mum`, `dad` | Yuma's sibling, mother, father | family; warm, informal |
 | other callsigns (`OD`, `BD`, `AR1`, `LN`, `PT`, `FP`, `FD`, `GU`, `V1`, `K1`, `K2`, `SH1`–`SH3`, `W1`, `SC`, `MD`, `PV`, `PO`, `AW`, `DE`, `KD`, `MO`, `FS`, `RP`, `FB`, `CV1`–`CV4`, `BL`, `DR`, `DP`, `AS`, `AT`, `SG`, `FL1`, `N1`–`N4`, `NV1`–`NV6`, `EV`, `SWE`, `HX`, `SWA`, `WB`, `WA`, `TA`, `TB`, `AO`, `SD`, `RC`) | see `speaker_name`; mostly unnamed military/civilian voices | keep neutral unless the entry makes gender clear |
 
-All character names, callsigns, unit names, place names, operation names and model names stay in Latin as in
-the English source (decision confirmed by the user). Ranks/titles and descriptive words are translated.
+Names, units and places are written in Japanese: see `glossary.md` section 2.

@@ -12,7 +12,7 @@ matching regex rules in `work/config.json` in sync; `consistency` checks the rul
   the intensity of the English with ordinary French swear words (`merde`, `putain`), never Quebec `sacres`.
 - **UI voice:** short labels are nominal (`Paramètres`, `Hangar`); instructions address the player as `vous` with concise
   imperatives (`Sélectionnez...`, `Appuyez sur R`, `Maintenez...`).
-- **Gender:** named characters follow `work/speaker_map.md`; Yuma is female in the story. In playtesting and multiplayer the
+- **Gender:** named characters follow `work/speaker_map.md`; Yuma is male in the story. In playtesting and multiplayer the
   player's pilot has no fixed gender: rephrase around agreeing adjectives and participles (`Machine perdue`, `À vous de jouer`).
   Do not use inclusive midpoints (`prêt·e`).
 - **Capitals and punctuation:** put a no-break space (U+00A0) before `:`, `;`, `?` and `!` and inside « ... ». Do not add one
@@ -30,7 +30,7 @@ matching regex rules in `work/config.json` in sync; `consistency` checks the rul
 
 | English | In translation | Notes |
 |---|---|---|
-| Yuma Kirishima | Yuma Kirishima | story protagonist, female, HOTARU-4 |
+| Yuma Kirishima | Yuma Kirishima | story protagonist, male, HOTARU-4 |
 | Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi, Kogarashi, Ibuki, Shigure, Yashiro | unchanged | characters |
 | Tachibana, Morishita, Ogata, Kurosawa, Iwasaki, Fujimura, Asakura, Kuze, Oba, Arima | unchanged | characters |
 | Kitayama, Kashgar, Kamiyama, Osaka, Kyoto, ... | unchanged | places and bases; translate descriptive words around them, e.g. `Base avancée Kitayama` |

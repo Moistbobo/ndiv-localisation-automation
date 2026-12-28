@@ -19,12 +19,12 @@ rules against the catalogue.
   `tú` imperatives (`Selecciona...`, `Pulsa R`, `Mantén...`). Keep labels short enough for menus and the
   HUD, and use the same person everywhere in UI hints and settings descriptions.
 - **Gender:** Spanish marks gender on articles, nouns, adjectives, participles and pronouns. Use
-  `work/speaker_map.md` for named characters (Yuma, Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi,
-  Kogarashi, Ibuki, Shigure, Yashiro, Tachibana, Morishita, Kurosawa, Asakura are female; Kuze, Arima,
+  `work/speaker_map.md` for named characters (Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi,
+  Kogarashi, Ibuki, Shigure, Yashiro, Tachibana, Morishita, Kurosawa, Asakura are female; Yuma, Kuze, Arima,
   Oba, Ogata, Iwasaki, Fujimura are male; generic radio voices are neutral). Female officers take
   feminine forms where they exist (`Capitana Kurenai`; `Teniente Yashiro`, `Mayor Oba`, `Coronel`,
-  `General` and `Cadete` are common gender). In story text the player is Yuma (female), so feminine
-  agreement about her is correct. In playtesting and multiplayer the player's pilot has no fixed
+  `General` and `Cadete` are common gender). In story text the player is Yuma (male), so masculine
+  agreement about him is correct. In playtesting and multiplayer the player's pilot has no fixed
   gender: rewrite around adjectives, participles and articles that would agree with the player (e.g.
   `Aeronave derribada`, `¿Te eyectaste?`, `Unidad perdida`, `¿Piloto a bordo?`) and use impersonal or
   noun-subject constructions rather than guessing `o`/`a`. Never write `estás listo` or similar for the
@@ -52,7 +52,7 @@ English source (Latin script, no Spanish accents added) and are not translated.*
 
 | English | In translation | Notes |
 |---|---|---|
-| Yuma Kirishima | Yuma Kirishima | protagonist, female, HOTARU-4 |
+| Yuma Kirishima | Yuma Kirishima | protagonist, male, HOTARU-4 |
 | Kagari, Tsukikage, Hayabusa, Kurenai, Shirasagi, Kogarashi, Ibuki, Shigure, Yashiro | unchanged | characters |
 | Tachibana, Morishita, Ogata, Kurosawa, Iwasaki, Fujimura, Asakura, Kuze, Oba, Arima | unchanged | characters |
 | Kitayama, Kashgar, Kamiyama, Osaka, Kyoto, ... | unchanged | places and bases; translate descriptive words around them, e.g. `Base Avanzada Kitayama` |
