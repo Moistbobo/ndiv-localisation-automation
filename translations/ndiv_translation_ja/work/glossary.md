@@ -127,7 +127,7 @@ Units, operations and brands the game writes in Japanese:
 | COFEFE | コフェフェ |
 | Croaka-Cola | クローカ・コーラ |
 
-Stays in Latin: model codes (`F-4J`, `F-15J`, `A-10`, `Type-79`), `BETA`, `CP`, `NOE`, `HAF`, `HUD`, `FPS`, `OK`, `AI`,
+Stays in Latin: US model codes (`F-4J`, `F-15J`, `A-10`), `BETA`, `CP`, `NOE`, `HAF`, `HUD`, `FPS`, `OK`, `AI`,
 `TSF OS`, `PEEPMASTER`, `BETA-BASH` and the title `Never Die in Vain`.
 
 Callsign numbers follow the game: `Two` → `二番`, `Three` → `三番`, `Flight two` → `第二小隊`, `Hotaru-4` → `ホタル4`.
@@ -242,17 +242,18 @@ source says otherwise. **G** wins over **S**, and **S** over **P**.
 
 ### TSF models
 
-Keep type codes and US/Soviet model codes in Latin (`TYPE-94 不知火`, `F-15J 陽炎`). Use the kanji name in
-running text and labels; never romaji or katakana for Japanese machines.
+Write Japanese TSF type designations with `式` and Arabic numerals (`94式不知火`, `77式撃震`, bare `94式`), never
+`TYPE-94` or `Type-77`. US/Soviet model codes stay in Latin (`F-4J`, `F-15J`). Use the kanji name in running text
+and labels; never romaji or katakana for Japanese machines. Preserve extra internal spaces in aligned HUD labels.
 
 | English | Japanese | Source | Notes |
 |---|---|---|---|
-| Type-77 Gekishin / F-4J | 撃震 | S | Japanese F-4 |
-| Type-82 Zuikaku | 瑞鶴 | S | Royal Guard machine developed from 撃震 |
-| Type-89 Kagerou / F-15J | 陽炎 | S | Japanese F-15 |
-| Type-94 Shiranui | 不知火 | S | Type-2 variant: 不知火・弐型 |
-| Type-97 Fubuki | 吹雪 | S | advanced trainer |
-| Type-00 Takemikazuchi | 武御雷 | S | Royal Guard |
+| Type-77 Gekishin / F-4J | 77式撃震 | S | Japanese F-4 |
+| Type-82 Zuikaku | 82式瑞鶴 | S | Royal Guard machine developed from 77式撃震 |
+| Type-89 Kagerou / F-15J | 89式陽炎 | S | Japanese F-15 |
+| Type-94 Shiranui | 94式不知火 | S | Type-2 variant: 94式不知火・弐型 |
+| Type-97 Fubuki | 97式吹雪 | S | advanced trainer |
+| Type-00 Takemikazuchi | 00式武御雷 | S | Royal Guard |
 | A-6J Wadatsumi | 海神 | G | amphibious; the US base model stays `A-6` |
 | F-4 Phantom | F-4 ファントム | S | |
 | F-15 Eagle | F-15 イーグル | S | |
