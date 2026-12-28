@@ -1,0 +1,11 @@
+{
+ "name": "ko",
+ "language": "Korean",
+ "question_mark": "?",
+ "forbid_ascii_question": false,
+ "accented_uppercase_chars": "",
+ "target_script_regex": "[\\uAC00-\\uD7A3\\u1100-\\u11FF\\u3130-\\u318F]",
+ "target_script_name": "Hangul",
+ "transliteration_traps": [],
+ "notes": "Modern standard Korean (South Korea, 표준어), Hangul. ASCII '?' and '!' are used normally. Korean has no letter case or grammatical gender: render ALL-CAPS English labels as natural Korean noun phrases, keep Latin acronyms uppercase, and never add gendered pronouns. Keep proper names, callsigns, units, operations, places, models and brands exactly as in the English source in Latin script (no Hangul transliteration); attach Korean particles directly to Latin names (Kurenai가, Yuma의) and place translated titles after the name (Kurenai 대위). Translate ranks and descriptive words. Use established Korean Muv-Luv terminology for BETA classes with -급 (병사급, 투사급, 전차급, 요격급, 돌격급, 광선급, 중광선급, 요새급, 반응로급; do not use 레이저급, 리액터급 and other English-derived forms for the BETA classes), Hive = 하이브, jump unit = 점프 유닛, TSF/Tactical Surface Fighter = 전술기 (TSF acronym allowed). Both wing and flight render as 편대 (not 비행단); pintle = 핀틀, pylon = 파일런. BETA stays BETA, uninflected except for Korean particles. Keep AI as AI. Use work/speaker_map.md and Korean speech levels for hierarchy: subordinates to superiors polite (하십시오체, 대위님/중위님), superiors to cadets 하게체/해라체, peers 반말. Never gender the playtesting/multiplayer player. Preserve placeholders, face tags, newlines and decorative Japanese unchanged."
+}
