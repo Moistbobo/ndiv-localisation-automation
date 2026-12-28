@@ -329,6 +329,36 @@
    "target": "不知火|SHIRANUI"
   },
   {
+   "label": "Type-77→77式",
+   "source": "(?i)\\btype[-\\s]?77(?![0-9])",
+   "target": "77式|七七式|七十七式"
+  },
+  {
+   "label": "Type-82→82式",
+   "source": "(?i)\\btype[-\\s]?82(?![0-9])",
+   "target": "82式|八二式|八十二式"
+  },
+  {
+   "label": "Type-89→89式",
+   "source": "(?i)\\btype[-\\s]?89(?![0-9])",
+   "target": "89式|八九式|八十九式"
+  },
+  {
+   "label": "Type-94→94式",
+   "source": "(?i)\\btype[-\\s]?94(?![0-9])",
+   "target": "94式|九四式|九十四式"
+  },
+  {
+   "label": "Type-97→97式",
+   "source": "(?i)\\btype[-\\s]?97(?![0-9])",
+   "target": "97式|九七式|九十七式"
+  },
+  {
+   "label": "Type-00→00式",
+   "source": "(?i)\\btype[-\\s]?00(?![0-9])",
+   "target": "00式"
+  },
+  {
    "label": "LASERJAGD→レーザーヤークト",
    "source": "(?<![A-Za-z])LASERJAGD(?![A-Za-z])",
    "target": "レーザーヤークト|LASERJAGD"
