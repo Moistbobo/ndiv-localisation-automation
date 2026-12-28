@@ -1,0 +1,235 @@
+{
+ "lang": "ko",
+ "language_name": "Korean",
+ "po_language": "한국어",
+ "pot": "data/source.pot",
+ "output": "out/ko.po",
+ "install_dir": "",
+ "install_filename": "한국어_{version}.po",
+ "names": [
+  "Yuma",
+  "Kirishima",
+  "Kagari",
+  "Tsukikage",
+  "Hayabusa",
+  "Kurenai",
+  "Shirasagi",
+  "Kogarashi",
+  "Ibuki",
+  "Shigure",
+  "Yashiro",
+  "Tachibana",
+  "Morishita",
+  "Ogata",
+  "Kurosawa",
+  "Iwasaki",
+  "Fujimura",
+  "Asakura",
+  "Kuze",
+  "Oba",
+  "Arima",
+  "Kitayama",
+  "Kashgar",
+  "Kamiyama",
+  "Minamida",
+  "Ayane",
+  "Kaede",
+  "Shun",
+  "Rin",
+  "Haruto",
+  "Daichi",
+  "Hinata",
+  "Seiichiro",
+  "Hagane"
+ ],
+ "terms": [
+  {
+   "label": "sortie→출격",
+   "source": "(?i)\\bsorties?\\b",
+   "target": "출격|sortie"
+  },
+  {
+   "label": "Soldier-class→병사급",
+   "source": "(?i)\\bsoldier[- ]class(?:es)?\\b",
+   "target": "병사급|soldier"
+  },
+  {
+   "label": "Warrior-class→투사급",
+   "source": "(?i)\\bwarrior[- ]class(?:es)?\\b",
+   "target": "투사급|warrior"
+  },
+  {
+   "label": "Tank-class→전차급",
+   "source": "(?i)\\btank[- ]class(?:es)?\\b",
+   "target": "전차급|tank"
+  },
+  {
+   "label": "Grappler-class→요격급",
+   "source": "(?i)\\bgrappler[- ]class(?:es)?\\b",
+   "target": "요격급|grappler"
+  },
+  {
+   "label": "Destroyer-class→돌격급",
+   "source": "(?i)\\bdestroyer[- ]class(?:es)?\\b",
+   "target": "돌격급|destroyer"
+  },
+  {
+   "label": "Laser-class→광선급",
+   "source": "(?i)\\blaser[- ]class(?:es)?\\b",
+   "target": "광선급|laser"
+  },
+  {
+   "label": "Heavy Laser-class→중광선급",
+   "source": "(?i)\\bheavy laser[- ]class(?:es)?\\b",
+   "target": "중광선급|heavy laser"
+  },
+  {
+   "label": "Fort-class→요새급",
+   "source": "(?i)\\bfort[- ]class(?:es)?\\b",
+   "target": "요새급|fort"
+  },
+  {
+   "label": "Reactor-class→반응로급",
+   "source": "(?i)\\breactor[- ]class(?:es)?\\b",
+   "target": "반응로급|반응로|reactor"
+  },
+  {
+   "label": "Hive→하이브",
+   "source": "(?i)\\bhives?\\b",
+   "target": "하이브|hive"
+  },
+  {
+   "label": "jump unit→점프 유닛",
+   "source": "(?i)\\bjump units?\\b",
+   "target": "점프 유닛|jump unit"
+  },
+  {
+   "label": "TSF→전술기",
+   "source": "(?i)\\btsfs?\\b(?! os\\b)",
+   "target": "전술기|tsf"
+  },
+  {
+   "label": "Tactical Surface Fighter→전술기",
+   "source": "(?i)\\btactical surface fighters?\\b",
+   "target": "전술기|tactical surface fighter|tsf"
+  },
+  {
+   "label": "jump mode→점프 모드",
+   "source": "(?i)\\bjump mode\\b",
+   "target": "점프 모드|jump mode"
+  },
+  {
+   "label": "terrain assist→지형 보조",
+   "source": "(?i)\\bterrain assist\\b",
+   "target": "지형 보조|terrain assist"
+  },
+  {
+   "label": "formation lock→편대 고정",
+   "source": "(?i)\\bformation lock\\b",
+   "target": "편대 고정|formation lock"
+  },
+  {
+   "label": "aim assist→조준 보조",
+   "source": "(?i)\\baim assist\\b",
+   "target": "조준 보조|aim assist"
+  },
+  {
+   "label": "hardsuit→강화복",
+   "source": "(?i)\\bhardsuits?\\b",
+   "target": "강화복|hardsuit"
+  },
+  {
+   "label": "chaff→채프",
+   "source": "(?i)\\bchaff\\b",
+   "target": "채프|chaff"
+  },
+  {
+   "label": "pintle→핀틀",
+   "source": "(?i)\\bpintles?\\b",
+   "target": "핀틀|pintle"
+  },
+  {
+   "label": "assault cannon→돌격포",
+   "source": "(?i)\\bassault cannons?\\b",
+   "target": "돌격포|assault cannon"
+  },
+  {
+   "label": "Eight Minutes of Death→죽음의 8분",
+   "source": "(?i)\\beight minutes of death\\b",
+   "target": "죽음의 8분|8분의 죽음|eight minutes of death"
+  },
+  {
+   "label": "firefly→반딧불이",
+   "source": "(?i)\\bfirefl(?:y|ies)\\b",
+   "target": "반딧불이?|firefl(?:y|ies)"
+  }
+ ],
+ "keep_latin": [
+  {
+   "label": "BETA",
+   "source": "\\bBETA\\b",
+   "target": "BETA"
+  },
+  {
+   "label": "NOE",
+   "source": "\\bNOE\\b",
+   "target": "NOE"
+  },
+  {
+   "label": "HAF",
+   "source": "\\bHAF\\b",
+   "target": "HAF"
+  },
+  {
+   "label": "RTB",
+   "source": "\\bRTB\\b",
+   "target": "RTB"
+  },
+  {
+   "label": "FARP",
+   "source": "\\bFARP\\b",
+   "target": "FARP"
+  },
+  {
+   "label": "GIDS",
+   "source": "\\bGIDS\\b",
+   "target": "GIDS"
+  },
+  {
+   "label": "TSF OS",
+   "source": "\\bTSF OS\\b",
+   "target": "TSF OS"
+  },
+  {
+   "label": "PEEPMASTER",
+   "source": "\\bPEEPMASTER\\b",
+   "target": "PEEPMASTER"
+  },
+  {
+   "label": "COFEFE",
+   "source": "\\bCOFEFE\\b",
+   "target": "COFEFE"
+  },
+  {
+   "label": "Croaka-Cola",
+   "source": "\\bCroaka-Cola\\b",
+   "target": "Croaka-Cola"
+  },
+  {
+   "label": "BETA-BASH",
+   "source": "\\bBETA-BASH\\b",
+   "target": "BETA-BASH"
+  },
+  {
+   "label": "AI",
+   "source": "\\bAI\\b",
+   "target": "AI"
+  }
+ ],
+ "dev_ids": [],
+ "skip_name_ids": [],
+ "ndiv_076_rules": true,
+ "chunk_targets": {},
+ "translation_version": "0",
+ "enabled": true
+}
