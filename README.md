@@ -135,6 +135,16 @@ opens or updates a PR into `release` that lists every language and its version. 
 `main` → `release` PR by hand: earlier release PRs were squashed, so git reports conflicts. The prepared PR branch
 (`prepare-release`) holds exactly the files of `main` and cannot conflict.
 
+**Release notes:** before merging, edit the PR description and type them in English between the
+`<!-- notes:start -->` and `<!-- notes:end -->` markers. Running Prepare release again keeps them. On merge they are
+translated with the `LLM_*` secrets, added to the GitHub release and posted to Discord. The translations are not
+reviewed first. Empty markers give a release without notes.
+
+**Discord:** the repository secret `DISCORD_WEBHOOK_URL` is the webhook. To post into a thread, end it with
+`?thread_id=<thread id>`. The message lists version changes since the last release, the notes in every language and
+the release link. If only the `notify` job fails, use **Re-run failed jobs**; it posts again without making a second
+release. If some of a multi-part message was already posted, those parts are posted twice.
+
 Merging to the `release` branch runs the **Release**
 workflow (`.github/workflows/release.yml`). It publishes one GitHub release containing every
 available language — an enabled workspace with a translated catalogue:
@@ -296,6 +306,7 @@ runner/
   publish.py          git branch/commit/push per language, draft PR on non-updated status
   collect.py          one PR for all clean languages of a game version
   release_pr.py       opens the PR into the release branch
+  announce.py         release notes from that PR, their translation, and the Discord announcement
   release.py          release branch helper: per-language .po zips, timestamp tag/title, multilingual notes
 .github/workflows/    localise.yml (push POT -> plan -> translate -> collect -> PR), prepare-release.yml (manual: open the PR into release), release.yml (push to release -> GitHub release), ci.yml (tests)
 tests/                pytest suite: fixture POTs, fixture workspace, fake provider, real tools/ndiv_loc.py

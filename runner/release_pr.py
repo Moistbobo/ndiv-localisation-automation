@@ -7,6 +7,7 @@ import tempfile
 import time
 from pathlib import Path
 
+from .announce import notes_box, read_notes
 from .publish import PublishError, _run, body_file, open_pr, remote_tip
 from .release import available_languages, prepare_release
 
@@ -24,8 +25,9 @@ def _released_versions(repo: Path, commit: str, runner) -> dict[str, str]:
             runner(["git", "worktree", "remove", "--force", str(tree)], repo)
 
 
-def render_body(manifest: dict, released: dict[str, str]) -> str:
+def render_body(manifest: dict, released: dict[str, str], notes: str = "") -> str:
     lines = [f"Merging this PR publishes a GitHub release for NDIV {manifest['game_version']}.", "",
+             notes_box(notes), "",
              "| Language | Last release | This release |", "|---|---|---|"]
     for item in manifest["languages"]:
         old, new = released.get(item["lang"]), item["translation_version"]
@@ -64,15 +66,16 @@ def prepare_release_pr(repo: Path, *, source: str = "main", target: str = "relea
     with tempfile.TemporaryDirectory(prefix="loc-release-") as tmp:
         manifest = prepare_release(repo, tag=str(int(time.time())), out_dir=Path(tmp))
     title = f"release: NDIV {manifest['game_version']} translations"
-    body = render_body(manifest, _released_versions(repo, released, runner))
+    versions = _released_versions(repo, released, runner)
 
     commit = runner(["git", "commit-tree", f"{head}^{{tree}}", "-p", released, "-p", head, "-m", title],
                     repo).stdout.strip()
     old = remote_tip(repo, PR_BRANCH, remote, runner) or ""
     runner(["git", "push", f"--force-with-lease=refs/heads/{PR_BRANCH}:{old}", remote,
             f"{commit}:refs/heads/{PR_BRANCH}"], repo)
-    with body_file(body) as path:
-        pr = open_pr(repo, PR_BRANCH, runner)
+    pr = open_pr(repo, PR_BRANCH, runner)
+    notes = (read_notes(pr.get("body")) or "") if pr else ""    # keep what was typed
+    with body_file(render_body(manifest, versions, notes)) as path:
         if pr:
             runner(["gh", "pr", "edit", str(pr["number"]), "--title", title, "--body-file", path], repo)
             return pr["url"]

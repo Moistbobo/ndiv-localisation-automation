@@ -9,6 +9,7 @@ import time
 import zipfile
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Callable
 
 from .pot import derive_pot_version
 from .workspace import discover_languages, load_workspace
@@ -77,14 +78,27 @@ def _release_notes(repo: Path, lang: str, values: dict[str, str]) -> str:
     return text
 
 
+def _with_notes(section: str, notes: str) -> str:
+    """Put the notes between a notice and its installation steps."""
+    if not notes:
+        return section
+    intro, heading, steps = section.partition("\n### ")
+    return f"{intro.rstrip()}\n\n{notes}\n" + (heading + steps if heading else "")
+
+
 def prepare_release(
     repo: Path,
     *,
     tag: str,
     out_dir: Path,
     game_version: str | None = None,
+    notes: str = "",
+    translator: Callable[[str, dict[str, str]], dict[str, str]] | None = None,
 ) -> dict:
-    """Write notes, title and one .po zip per available language into out_dir."""
+    """Write notes, title and one .po zip per available language into out_dir.
+
+    `notes` are this release's notes in English; `translator` turns them into {lang: text}.
+    """
     repo = Path(repo)
     out_dir = Path(out_dir)
     tag = str(tag).strip()
@@ -119,23 +133,28 @@ def prepare_release(
     if not languages:
         raise ValueError("no available languages: enable a workspace with a translated out/<lang>.po first")
 
-    sections = [ENGLISH_NOTICE.format(game_version=game_version)]
+    translations: dict[str, str] = {}
+    if notes:
+        if translator is None:
+            raise ValueError("release notes need a translator")
+        translations = translator(notes, {item.lang: item.po_language for item in languages})
+
+    sections = [_with_notes(ENGLISH_NOTICE.format(game_version=game_version), notes)]
     asset_urls = {
         item.lang: RELEASE_DOWNLOAD_URL.format(tag=tag, asset=item.asset_name)
         for item in languages
     }
     for item in languages:
-        sections.append(
-            _release_notes(
-                repo,
-                item.lang,
-                {
-                    "game_version": game_version,
-                    "asset_name": item.asset_name,
-                    "asset_url": asset_urls[item.lang],
-                },
-            )
+        section = _release_notes(
+            repo,
+            item.lang,
+            {
+                "game_version": game_version,
+                "asset_name": item.asset_name,
+                "asset_url": asset_urls[item.lang],
+            },
         )
+        sections.append(_with_notes(section, translations.get(item.lang, "")))
     files = "\n".join(
         f"- [{item.asset_name}]({asset_urls[item.lang]}) — contains `{item.po_name}` "
         f"({item.language_name} / {item.po_language})"
@@ -156,6 +175,8 @@ def prepare_release(
         "title": title,
         "game_version": game_version,
         "notes": str(notes_path),
+        "release_notes": notes,
+        "translations": translations,
         "languages": [
             {
                 "lang": item.lang,
