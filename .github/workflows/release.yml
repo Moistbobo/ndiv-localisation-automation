@@ -5,6 +5,9 @@ name: Release
 # The tag and title use the current unix timestamp (language translation
 # versions differ, so there is no shared release number). Each language ships
 # as `<lang>_<translation_version>.zip` holding its in-game `.po` file.
+#
+# Notes typed into the release PR are translated and added to the release. The `notify` job then posts the
+# announcement to Discord. If only that job fails, "Re-run failed jobs" posts again without a second release.
 
 on:
   push:
@@ -13,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: read
 
 concurrency:
   group: release
@@ -36,10 +40,17 @@ jobs:
       - name: Prepare release assets and notes
         id: prepare
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PYTHONUTF8: "1"
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
         run: |
           set -euo pipefail
           tag="$(date +%s)"
-          python -m runner.release prepare --repo . --tag "$tag" --out-dir .release
+          python -m runner.announce build --repo . --tag "$tag" --out-dir .release \
+            --repository "$GITHUB_REPOSITORY" --commit "$GITHUB_SHA"
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
 
       - name: Create GitHub release
@@ -54,3 +65,36 @@ jobs:
             --title "$(cat .release/title.txt)" \
             --notes-file .release/notes.md \
             --target "$GITHUB_SHA"
+
+      - name: Keep the Discord message for the notify job
+        uses: actions/upload-artifact@v4
+        with:
+          name: discord-message
+          path: .release/discord.json
+          include-hidden-files: true
+          if-no-files-found: error
+
+  notify:
+    needs: release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install runner
+        run: python -m pip install --quiet .
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: discord-message
+          path: ${{ runner.temp }}/discord
+
+      - name: Post to Discord
+        shell: bash
+        env:
+          PYTHONUTF8: "1"
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python -m runner.announce post "$RUNNER_TEMP/discord/discord.json"

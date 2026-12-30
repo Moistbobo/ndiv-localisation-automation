@@ -7,6 +7,7 @@ from pathlib import Path
 
 import pytest
 
+from runner.announce import read_notes
 from runner.publish import PublishError
 from runner.publish import _run as run_command
 from runner.release_pr import PR_BRANCH, prepare_release_pr
@@ -139,3 +140,14 @@ def test_stops_when_the_release_cannot_be_built(world):
     with pytest.raises(ValueError, match="es.md"):
         world.prepare()
     assert not world.prs
+
+
+def test_second_run_keeps_the_typed_notes(world):
+    world.language("ja", "2")
+    world.commit("main")
+    world.prepare()
+    world.prs[0]["body"] = world.prs[0]["body"].replace("notes:start -->\n", "notes:start -->\nFixed a typo.")
+    world.language("ja", "3")
+    world.commit("main")
+    world.prepare()
+    assert read_notes(world.prs[0]["body"]) == "Fixed a typo." and "| 1 | 3 |" in world.prs[0]["body"]
