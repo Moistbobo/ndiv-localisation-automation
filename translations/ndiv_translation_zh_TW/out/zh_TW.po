@@ -384,7 +384,7 @@ msgstr "這項服務需要金鑰。"
 #: scripts/ai_service.gd
 #, c-format
 msgid "Not found: check the model's name%s.  (%s)"
-msgstr "找不到：檢查模型名稱。  （%s）"
+msgstr "找不到：檢查模型名稱%s。  （%s）"
 
 #. interface
 #: scripts/ai_service.gd
@@ -4535,7 +4535,7 @@ msgstr "你願意把自己託付給我嗎？"
 #. interface
 #: scripts/char_chat.gd
 msgid "End it with {her}?"
-msgstr "要跟她分手嗎？"
+msgstr "要跟{her}分手嗎？"
 
 #. interface, chat
 #: scripts/char_chat.gd data/romance.json:breakup_yes
@@ -22102,7 +22102,7 @@ msgstr "牆後安全"
 #: scripts/hud.gd
 #, c-format
 msgid "CONVOYS THROUGH %d%s, LOST %d%s"
-msgstr "車隊通過 %d，損失 %d"
+msgstr "車隊通過 %d%s，損失 %d%s"
 
 #. interface
 #: scripts/hud.gd
@@ -30895,7 +30895,7 @@ msgstr "最後警告後仍朝友軍開火：強制鎖定"
 #: scripts/misconduct.gd
 #, c-format
 msgid "friendly fire (%s) warning %d%s (score %.1f): %s"
-msgstr "友軍誤擊（%s）第 %d 次警告（分數 %.1f）：%s"
+msgstr "友軍誤擊（%s）第 %d 次警告%s（分數 %.1f）：%s"
 
 #. interface
 #: scripts/misconduct.gd
@@ -34837,7 +34837,7 @@ msgstr ""
 #: scripts/pilot_gen.gd
 #, c-format
 msgid "NEW PILOT%s  新任紹介"
-msgstr "新飛行員  新任紹介"
+msgstr "新飛行員%s  新任紹介"
 
 #. interface
 #: scripts/pilot_mech.gd
@@ -35858,7 +35858,7 @@ msgstr "回到球桌。"
 #: scripts/pool_game.gd
 #, c-format
 msgid "%s to shoot%s..."
-msgstr "%s 出桿……"
+msgstr "%s 出桿%s……"
 
 #. interface
 #: scripts/pool_game.gd
@@ -35898,7 +35898,7 @@ msgstr "開球時 8 號球落袋：重新擺回。"
 #: scripts/pool_game.gd
 #, c-format
 msgid "%s WIN%s!"
-msgstr "%s 獲勝！"
+msgstr "%s 獲勝%s！"
 
 #. interface
 #: scripts/pool_game.gd
@@ -36059,13 +36059,13 @@ msgstr "空桌"
 #: scripts/pool_table.gd
 #, c-format
 msgid "%s WIN%s  (%s)    Esc / LEAVE TABLE"
-msgstr "%s 獲勝  （%s）    Esc / 離開球桌"
+msgstr "%s 獲勝%s  （%s）    Esc / 離開球桌"
 
 #. interface
 #: scripts/pool_table.gd
 #, c-format
 msgid "BALL IN HAND%s: move the cue ball, click to place it"
-msgstr "自由球：移動母球，點擊放置"
+msgstr "自由球%s：移動母球，點擊放置"
 
 #. interface
 #: scripts/pool_table.gd
@@ -40212,7 +40212,7 @@ msgstr "區域 %s"
 #: scripts/sortie_gen.gd
 #, c-format
 msgid "PACK %d%s"
-msgstr "獸群 %d"
+msgstr "獸群 %d%s"
 
 #. interface
 #: scripts/sortie_gen.gd
@@ -40540,7 +40540,7 @@ msgstr "已守住"
 #: scripts/sortie_hunt.gd
 #, c-format
 msgid "HERDS CULLED: %d OF %d - BETA KILLED: %d%s"
-msgstr "已殲滅獸群：%d／%d - 擊殺 BETA：%d"
+msgstr "已殲滅獸群：%d／%d - 擊殺 BETA：%d%s"
 
 #. interface
 #: scripts/sortie_hunt.gd
@@ -78257,7 +78257,7 @@ msgstr "[happy] 這句話永遠不嫌舊，對吧？Ace 會以你為榮。我以
 #. chat
 #: data/pilot_moods.json:no_ask.grieving.button
 msgid "Not now: {theyre} grieving (lost {who})"
-msgstr "現在不行：正在哀悼（失去了 {who}）"
+msgstr "現在不行：{theyre}哀悼（失去了 {who}）"
 
 #. chat
 #. The [word] at the start picks the face: leave it in English.
@@ -79280,12 +79280,12 @@ msgstr "……然後呢？"
 #. chat
 #: data/romance.json:you_pending
 msgid "You're still waiting on {her}'s answer. One thing at a time."
-msgstr "你還在等她的答覆。一次一件事。"
+msgstr "你還在等{her}的答覆。一次一件事。"
 
 #. chat
 #: data/romance.json:you_dating
 msgid "You're with {her}. You're not that kind of pilot."
-msgstr "你已經有交往對象了。你不是那種飛行員。"
+msgstr "你已經在和{her}交往了。你不是那種飛行員。"
 
 #. chat
 #: data/romance.json:choice_keepsake
@@ -79310,7 +79310,7 @@ msgstr "她說還不行：等下次一起出擊之後"
 #. chat
 #: data/romance.json:breakup_confirm
 msgid "End it with {her}? You'll still fly together. You can't ask anyone out for a sortie, or {her} again for three."
-msgstr "要跟她分手？你們還是得一起飛。一次出擊內不能約任何人，三次出擊內不能再約她。"
+msgstr "要跟{her}分手？你們還是得一起飛。一次出擊內不能約任何人，三次出擊內不能再約{her}。"
 
 #. chat
 #: data/romance.json:breakup_say
@@ -79325,7 +79325,7 @@ msgstr "你才剛和對方分手，先出擊一趟再說。"
 #. chat
 #: data/romance.json:ex_cooldown
 msgid "You ended it with {her}. It's too soon to ask her again."
-msgstr "你已經和她分手了，現在回頭找她還太早。"
+msgstr "你已經和{her}分手了，現在回頭找她還太早。"
 
 #. chat
 #: data/romance.json:characters.kagari.consider.1.1
@@ -79730,7 +79730,7 @@ msgstr "嘿，你啊。……你是我的人。快坐下，免得我說出什麼
 #. chat
 #: data/romance_gen.json:choice_ask
 msgid "Ask {them} out"
-msgstr "約對方出去"
+msgstr "約{them}出去"
 
 #. chat
 #: data/romance_gen.json:narr.status_word
@@ -79755,7 +79755,7 @@ msgstr "{name} 不在了。"
 #. chat
 #: data/romance_gen.json:narr.cooldown
 msgid "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together, both of you home."
-msgstr "{name} 已經給你答覆了。先和對方一起飛：再一起出擊 {n} 次，兩人都要平安回來。"
+msgstr "{name} 已經給你{their}的答覆了。先和{them}一起飛：再一起出擊 {n} 次{s}，兩人都要平安回來。"
 
 #. chat
 #: data/romance_gen.json:narr.status_pending
@@ -79765,7 +79765,7 @@ msgstr "{NAME} 正在考慮（一起出擊一趟）"
 #. chat
 #: data/romance_gen.json:narr.status_pending_short
 msgid "THINKING IT OVER: FLY A SORTIE WITH {THEM} IN YOUR WING, BOTH COME HOME"
-msgstr "考慮中：讓對方加入你的編隊一起出擊，兩人都要平安回來"
+msgstr "考慮中：讓{THEM}加入你的編隊一起出擊，兩人都要平安回來"
 
 #. chat
 #: data/romance_gen.json:narr.status_answer
@@ -79775,12 +79775,12 @@ msgstr "{NAME} 有答覆了"
 #. chat
 #: data/romance_gen.json:narr.status_answer_short
 msgid "{THEY} {HAS} AN ANSWER"
-msgstr "對方有答覆了"
+msgstr "{THEY}{HAS}有答覆了"
 
 #. chat
 #: data/romance_gen.json:narr.kia
 msgid "{name} didn't come back. {Their} locker's been cleared. {Their} name is on the wall."
-msgstr "{name} 沒有回來。置物櫃已經清空，名字刻在牆上。"
+msgstr "{name} 沒有回來。{Their}的置物櫃已經清空，{Their}的名字刻在牆上。"
 
 #. chat
 #: data/romance_gen.json:traits.guarded.say
@@ -96749,3 +96749,63 @@ msgstr[0] "%d 輛卡車"
 msgid "%d JEEP"
 msgid_plural "%d JEEPS"
 msgstr[0] "%d 輛吉普車"
+
+msgid "she"
+msgstr "她"
+
+msgid "he"
+msgstr "他"
+
+msgid "they"
+msgstr "對方"
+
+msgid "her"
+msgstr "她"
+
+msgid "him"
+msgstr "他"
+
+msgid "them"
+msgstr "對方"
+
+msgid "his"
+msgstr "他"
+
+msgid "their"
+msgstr "對方"
+
+msgid "has"
+msgstr "已"
+
+msgid "have"
+msgstr "已"
+
+msgid "she's"
+msgstr "她正在"
+
+msgid "he's"
+msgstr "他正在"
+
+msgid "they're"
+msgstr "對方正在"
+
+msgid "s"
+msgstr "​"
+
+msgid "She"
+msgstr "她"
+
+msgid "He"
+msgstr "他"
+
+msgid "They"
+msgstr "對方"
+
+msgid "Her"
+msgstr "她"
+
+msgid "His"
+msgstr "他"
+
+msgid "Their"
+msgstr "對方"
