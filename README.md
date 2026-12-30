@@ -9,7 +9,7 @@ Everything lives here: the runner, the language workspaces (`translations/ndiv_t
 1. Drop the new template as `pot/ndiv-<game-version>.pot` (e.g. `pot/ndiv-0.7.8.pot`) on `main`.
 2. The **Localise** workflow runs:
    - **plan** — runs `build` in a scratch copy of every workspace, counts pending player entries per language; a language with 0 pending is validated in the scratch copy so old validator errors still schedule a repair run. A language with pending entries or validation errors is scheduled when it already has existing translations and is enabled. A **completely new language** (no translated player entries yet) is never scheduled automatically on a POT push — it requires a manual start (see [New languages require a manual start](#new-languages-require-a-manual-start)).
-   - **translate** — one job per scheduled language (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja`, `zh_TW`, `es`, `ru`, and `pt_BR`; `la` is disabled):
+   - **translate** — one job per scheduled language (matrix, `fail-fast: false`, concurrency group `loc-<lang>`, currently `ja`, `zh_TW`, `ru`, `es`, `de`, `fr`, and `ko`; `la`, `vi`, `uk`, `fr_CA`, `pt_BR`, and `pl` are disabled):
      1. install the new POT; if this version already has translations that are not merged yet, continue from them
      2. `build` → `chunks` (only new/changed msgids are pending; unchanged ones keep their translations)
      3. per chunk: LLM batches (sharing one pool of `LLM_CONCURRENCY` requests) → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds, with the rejected translation and error message)
@@ -175,14 +175,14 @@ A language exists if `translations/ndiv_translation_<lang>/work/config.json` exi
 | Traditional Chinese (`zh_TW`) | `translations/ndiv_translation_zh_TW/` | translated, enabled |
 | Latin (`la`) | `translations/ndiv_translation_la/` | translated, **disabled** (not translated or released) |
 | Russian (`ru`) | `translations/ndiv_translation_ru/` | translated, enabled |
-| Brazilian Portuguese (`pt_BR`) | `translations/ndiv_translation_pt_BR/` | translated, enabled |
+| Brazilian Portuguese (`pt_BR`) | `translations/ndiv_translation_pt_BR/` | translated, **disabled** (not translated or released) |
 | Spanish (`es`) | `translations/ndiv_translation_es/` | translated, enabled |
 | German (`de`) | `translations/ndiv_translation_de/` | ready, enabled; first manual run pending |
 | French (France) (`fr`) | `translations/ndiv_translation_fr/` | ready, enabled; first manual run pending |
-| Canadian French (`fr_CA`) | `translations/ndiv_translation_fr_CA/` | ready, enabled; first manual run pending |
-| Polish (`pl`) | `translations/ndiv_translation_pl/` | ready, enabled; first manual run pending |
-| Ukrainian (`uk`) | `translations/ndiv_translation_uk/` | ready, enabled; first manual run pending |
-| Vietnamese (`vi`) | `translations/ndiv_translation_vi/` | translated, enabled |
+| Canadian French (`fr_CA`) | `translations/ndiv_translation_fr_CA/` | translated, **disabled** (not translated or released) |
+| Polish (`pl`) | `translations/ndiv_translation_pl/` | translated, **disabled** (not translated or released) |
+| Ukrainian (`uk`) | `translations/ndiv_translation_uk/` | translated, **disabled** (not translated or released) |
+| Vietnamese (`vi`) | `translations/ndiv_translation_vi/` | translated, **disabled** (not translated or released) |
 
 Setting `"enabled": false` in a workspace's `work/config.json` stops its translation runs (including fix requests
 and manual dispatches) and leaves it out of releases. The files stay in the repository; set it back to `true` to resume.
@@ -276,13 +276,14 @@ translations/
   ndiv_translation_zh_TW/ Traditional Chinese workspace
   ndiv_translation_la/    Latin workspace (disabled)
   ndiv_translation_ru/    Russian workspace
-  ndiv_translation_pt_BR/ Brazilian Portuguese workspace
+  ndiv_translation_pt_BR/ Brazilian Portuguese workspace (disabled)
   ndiv_translation_es/    Spanish workspace
   ndiv_translation_de/    German workspace
   ndiv_translation_fr/    French (France) workspace
-  ndiv_translation_fr_CA/ Canadian French workspace
-  ndiv_translation_pl/    Polish workspace
-  ndiv_translation_uk/    Ukrainian workspace
+  ndiv_translation_fr_CA/ Canadian French workspace (disabled)
+  ndiv_translation_pl/    Polish workspace (disabled)
+  ndiv_translation_uk/    Ukrainian workspace (disabled)
+  ndiv_translation_vi/    Vietnamese workspace (disabled)
 .github/ISSUE_TEMPLATE/
   localisation-fix.yml    user fix-request issue form (screenshots + list of problems; human-reviewed intake)
 .github/release_notes/
