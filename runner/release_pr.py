@@ -7,7 +7,7 @@ import tempfile
 import time
 from pathlib import Path
 
-from .announce import notes_box, read_notes
+from .announce import TABLE_HEADER, notes_box, read_notes
 from .publish import PublishError, _run, body_file, open_pr, remote_tip
 from .release import available_languages, prepare_release
 
@@ -28,7 +28,7 @@ def _released_versions(repo: Path, commit: str, runner) -> dict[str, str]:
 def render_body(manifest: dict, released: dict[str, str], notes: str = "") -> str:
     lines = [f"Merging this PR publishes a GitHub release for NDIV {manifest['game_version']}.", "",
              notes_box(notes), "",
-             "| Language | Last release | This release |", "|---|---|---|"]
+             f"{TABLE_HEADER} Last release | This release |", "|---|---|---|"]
     for item in manifest["languages"]:
         old, new = released.get(item["lang"]), item["translation_version"]
         lines.append(f"| {item['language_name']} (`{item['lang']}`) | {old or 'new'} | "

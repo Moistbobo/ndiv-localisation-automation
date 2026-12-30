@@ -135,10 +135,11 @@ opens or updates a PR into `release` that lists every language and its version. 
 `main` → `release` PR by hand: earlier release PRs were squashed, so git reports conflicts. The prepared PR branch
 (`prepare-release`) holds exactly the files of `main` and cannot conflict.
 
-**Release notes:** before merging, edit the PR description and type them in English between the
-`<!-- notes:start -->` and `<!-- notes:end -->` markers. Running Prepare release again keeps them. On merge they are
-translated with the `LLM_*` secrets, added to the GitHub release and posted to Discord. The translations are not
-reviewed first. Empty markers give a release without notes.
+**Release notes:** before merging, edit the PR description and type them in English under the `## Release notes`
+heading, above the language table. Running Prepare release again keeps them. On merge they are translated with the
+`LLM_*` secrets, take the place of the "AI-generated translations" text in every language of the GitHub release (the
+installation steps stay) and are posted to Discord. The translations are not reviewed first. With nothing under the
+heading, the release has the usual text and no notes.
 
 **Discord:** the repository secret `DISCORD_WEBHOOK_URL` is the webhook. To post into a thread, end it with
 `?thread_id=<thread id>`. The message lists version changes since the last release, the notes in every language and
