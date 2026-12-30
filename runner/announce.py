@@ -20,8 +20,10 @@ from .providers import ProviderError, TranslationRequest
 from .publish import PublishError, _run
 from .release import prepare_release
 
-NOTES_START = "<!-- notes:start -->"
-NOTES_END = "<!-- notes:end -->"
+NOTES_HEADING = "## Release notes"
+NOTES_HELP = "_Edit this description and type the notes in English under this heading. " \
+    "Leave it empty for a release without notes. They are translated when you merge._"
+TABLE_HEADER = "| Language |"
 RELEASE_PAGE_URL = "https://github.com/{repository}/releases/tag/{tag}"
 MESSAGE_LIMIT = 2000
 SUPPRESS_EMBEDS = 4
@@ -33,22 +35,17 @@ Reply with JSON only: {"translations": {"<id>": "<translated notes>"}}"""
 
 
 def notes_box(notes: str) -> str:
-    return (
-        "## Release notes\n\n"
-        "_Edit this description and type the notes in English between the two hidden markers. "
-        "Leave them empty for a release without notes. They are translated when you merge._\n\n"
-        f"{NOTES_START}\n{notes}\n{NOTES_END}"
-    )
+    return f"{NOTES_HEADING}\n\n{NOTES_HELP}\n\n{notes}\n"
 
 
 def read_notes(body: str) -> str | None:
-    """The text between the markers, or None if the markers are not there."""
+    """Everything typed between the notes heading and the language table, or None if the heading is gone."""
     body = (body or "").replace("\r\n", "\n")
-    _, start, rest = body.partition(NOTES_START)
-    notes, end, _ = rest.partition(NOTES_END)
-    if not start or not end:
+    _, heading, rest = body.partition(NOTES_HEADING)
+    if not heading:
         return None
-    return re.sub(r"<!--.*?-->", "", notes, flags=re.DOTALL).strip()
+    notes = re.sub(r"<!--.*?-->", "", rest.partition(f"\n{TABLE_HEADER}")[0], flags=re.DOTALL)
+    return "\n".join(line for line in notes.split("\n") if not line.startswith(NOTES_HELP[:24])).strip()
 
 
 def translate_notes(provider, notes: str, languages: dict[str, str], *, attempts: int = 3) -> dict[str, str]:
@@ -84,8 +81,8 @@ def merged_release_notes(repo: Path, repository: str, commit: str, runner=_run) 
             notes = read_notes(pr.get("body"))
             if notes is None:
                 raise PublishError(
-                    f"the description of {pr['html_url']} has lost its notes markers. Add {NOTES_START} and "
-                    f"{NOTES_END} around the notes (nothing between them means no notes), then re-run this job")
+                    f"the description of {pr['html_url']} has lost its notes heading. Add a \"{NOTES_HEADING}\" line "
+                    f"above the notes (nothing under it means no notes), then re-run this job")
             return notes
     return ""
 

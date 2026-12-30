@@ -7,7 +7,7 @@ from pathlib import Path
 import httpx
 import pytest
 
-from runner.announce import (NOTES_END, NOTES_START, build, build_messages, change_lines, notes_box,
+from runner.announce import (build, build_messages, change_lines, notes_box,
                              post_messages, read_notes, translate_notes)
 from runner.providers import ProviderError, TranslationResponse
 from runner.publish import PublishError
@@ -29,11 +29,13 @@ def language(lang, version, native="日本語", name="Japanese"):
 
 
 def test_notes_survive_the_github_editor_and_may_be_empty():
-    body = "intro\n\n" + notes_box("- one\n- two") + "\n\n| table |"
+    body = "intro\n\n" + notes_box("- one\n- two") + "\n| Language | Last release |"
     assert read_notes(body.replace("\n", "\r\n")) == "- one\n- two"
     assert read_notes(notes_box("")) == ""
-    assert read_notes("no markers") is None
-    assert read_notes(f"{NOTES_START}\nunterminated") is None
+    assert read_notes("no heading") is None
+    # the hidden markers of an older PR body: notes typed outside them still count (PR #70)
+    old = "## Release notes\n\n- typed above\n\n<!-- notes:start -->\n\n<!-- notes:end -->\n\n| Language |"
+    assert read_notes(old) == "- typed above"
 
 
 def test_translation_is_complete_or_fails():
@@ -129,8 +131,9 @@ def test_build_puts_the_pr_notes_in_the_release_and_the_message(tmp_path):
     build(make_repo(tmp_path), tag="9", out_dir=out, repository="o/r", commit="abc", provider=Translator(),
           runner=fake_gh(notes_box("Fixed a typo.")))
     notes = (out / "notes.md").read_text(encoding="utf-8")
-    assert "0.7.7.\n\nFixed a typo.\n\n### Installing" in notes
-    assert "notice\n\ntranslated 0\n\n### 安裝" in notes
+    assert notes.startswith("Fixed a typo.\n\n### Installing")
+    assert "## 繁體中文\n\ntranslated 0\n\n### 安裝" in notes
+    assert "AI-generated" not in notes and "notice" not in notes
     [message] = json.loads((out / "discord.json").read_text(encoding="utf-8"))
     assert "v2 → v3" in message and "**繁體中文**\ntranslated 0" in message
     assert message.endswith("**Download:** https://github.com/o/r/releases/tag/9")
@@ -144,7 +147,7 @@ def test_build_without_notes_needs_no_model(tmp_path, monkeypatch):
 
 
 def test_build_stops_when_the_markers_were_deleted(tmp_path):
-    with pytest.raises(PublishError, match="lost its notes markers"):
+    with pytest.raises(PublishError, match="lost its notes heading"):
         build(make_repo(tmp_path), tag="9", out_dir=tmp_path / "out", repository="o/r", commit="abc",
-              runner=fake_gh(f"my notes without {NOTES_END}"))
+              runner=fake_gh("my notes without the heading"))
     assert not (tmp_path / "out").exists()
