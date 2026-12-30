@@ -79,11 +79,12 @@ def _release_notes(repo: Path, lang: str, values: dict[str, str]) -> str:
 
 
 def _with_notes(section: str, notes: str) -> str:
-    """Put the notes between a notice and its installation steps."""
+    """Put the notes in place of a notice's text, keeping its title and installation steps."""
     if not notes:
         return section
     intro, heading, steps = section.partition("\n### ")
-    return f"{intro.rstrip()}\n\n{notes}\n" + (heading + steps if heading else "")
+    title = [line for line in intro.split("\n") if line.startswith("## ")]
+    return "\n\n".join([*title, notes]) + ("\n" + heading + steps if heading else "")
 
 
 def prepare_release(
