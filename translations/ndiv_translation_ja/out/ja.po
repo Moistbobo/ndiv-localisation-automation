@@ -384,7 +384,7 @@ msgstr "このサービスにはキーが必要です。"
 #: scripts/ai_service.gd
 #, c-format
 msgid "Not found: check the model's name%s.  (%s)"
-msgstr "見つかりません：モデル名を確認してください。（%s）"
+msgstr "見つかりません：モデル名%sを確認してください。（%s）"
 
 #. interface
 #: scripts/ai_service.gd
@@ -4535,7 +4535,7 @@ msgstr "私に一生を誓ってくれる？"
 #. interface
 #: scripts/char_chat.gd
 msgid "End it with {her}?"
-msgstr "関係を終わらせる？"
+msgstr "{her}との関係を終わらせる？"
 
 #. interface, chat
 #: scripts/char_chat.gd data/romance.json:breakup_yes
@@ -22102,7 +22102,7 @@ msgstr "壁の陰は安全"
 #: scripts/hud.gd
 #, c-format
 msgid "CONVOYS THROUGH %d%s, LOST %d%s"
-msgstr "通過した輸送隊 %d、喪失 %d"
+msgstr "通過した輸送隊 %d%s、喪失 %d%s"
 
 #. interface
 #: scripts/hud.gd
@@ -30895,7 +30895,7 @@ msgstr "最終警告後に味方へ発砲：遠隔停止"
 #: scripts/misconduct.gd
 #, c-format
 msgid "friendly fire (%s) warning %d%s (score %.1f): %s"
-msgstr "同士討ち（%s）警告 %d（スコア %.1f）：%s"
+msgstr "同士討ち（%s）警告 %d%s（スコア %.1f）：%s"
 
 #. interface
 #: scripts/misconduct.gd
@@ -34837,7 +34837,7 @@ msgstr ""
 #: scripts/pilot_gen.gd
 #, c-format
 msgid "NEW PILOT%s  新任紹介"
-msgstr "新任衛士  新任紹介"
+msgstr "新任衛士%s  新任紹介"
 
 #. interface
 #: scripts/pilot_mech.gd
@@ -35858,7 +35858,7 @@ msgstr "テーブルに戻った。"
 #: scripts/pool_game.gd
 #, c-format
 msgid "%s to shoot%s..."
-msgstr "%s の番です……"
+msgstr "%s の番です%s……"
 
 #. interface
 #: scripts/pool_game.gd
@@ -35898,7 +35898,7 @@ msgstr "ブレイクで 8 番が落ちた：再配置。"
 #: scripts/pool_game.gd
 #, c-format
 msgid "%s WIN%s!"
-msgstr "%s の勝利！"
+msgstr "%s の勝利%s！"
 
 #. interface
 #: scripts/pool_game.gd
@@ -36059,13 +36059,13 @@ msgstr "空いている台"
 #: scripts/pool_table.gd
 #, c-format
 msgid "%s WIN%s  (%s)    Esc / LEAVE TABLE"
-msgstr "%s の勝利  (%s)    Esc / テーブルを離れる"
+msgstr "%s の勝利%s  (%s)    Esc / テーブルを離れる"
 
 #. interface
 #: scripts/pool_table.gd
 #, c-format
 msgid "BALL IN HAND%s: move the cue ball, click to place it"
-msgstr "ボールインハンド：手玉を動かし、クリックで配置"
+msgstr "ボールインハンド%s：手玉を動かし、クリックで配置"
 
 #. interface
 #: scripts/pool_table.gd
@@ -40212,7 +40212,7 @@ msgstr "セクター %s"
 #: scripts/sortie_gen.gd
 #, c-format
 msgid "PACK %d%s"
-msgstr "パック %d"
+msgstr "パック %d%s"
 
 #. interface
 #: scripts/sortie_gen.gd
@@ -40540,7 +40540,7 @@ msgstr "維持"
 #: scripts/sortie_hunt.gd
 #, c-format
 msgid "HERDS CULLED: %d OF %d - BETA KILLED: %d%s"
-msgstr "掃討した群れ：%d / %d - 撃破 BETA: %d"
+msgstr "掃討した群れ：%d / %d - 撃破 BETA: %d%s"
 
 #. interface
 #: scripts/sortie_hunt.gd
@@ -78257,7 +78257,7 @@ msgstr "[happy] あれは何度聞いても飽きないな。Ace も君を誇り
 #. chat
 #: data/pilot_moods.json:no_ask.grieving.button
 msgid "Not now: {theyre} grieving (lost {who})"
-msgstr "今は無理：喪に服している（{who}を亡くした）"
+msgstr "今は無理：{theyre}喪に服している（{who}を亡くした）"
 
 #. chat
 #. The [word] at the start picks the face: leave it in English.
@@ -79280,12 +79280,12 @@ msgstr "……それで？"
 #. chat
 #: data/romance.json:you_pending
 msgid "You're still waiting on {her}'s answer. One thing at a time."
-msgstr "まだ相手の返事を待っているところだ。一度に一つずつ。"
+msgstr "まだ{her}の返事を待っているところだ。一度に一つずつ。"
 
 #. chat
 #: data/romance.json:you_dating
 msgid "You're with {her}. You're not that kind of pilot."
-msgstr "今は付き合っている相手がいる。そんな衛士ではないはずだ。"
+msgstr "今は{her}と付き合っている。そんな衛士ではないはずだ。"
 
 #. chat
 #: data/romance.json:choice_keepsake
@@ -79310,7 +79310,7 @@ msgstr "彼女はまだだと言った：次の出撃を一緒に終えてから
 #. chat
 #: data/romance.json:breakup_confirm
 msgid "End it with {her}? You'll still fly together. You can't ask anyone out for a sortie, or {her} again for three."
-msgstr "別れるのか？それでも一緒に飛ぶことになる。出撃一回の間は誰も誘えないし、同じ相手は三回の間は誘えない。"
+msgstr "{her}と別れるのか？それでも一緒に飛ぶことになる。出撃一回の間は誰も誘えないし、{her}は三回の間は誘えない。"
 
 #. chat
 #: data/romance.json:breakup_say
@@ -79325,7 +79325,7 @@ msgstr "ついさっき誰かと別れたばかりだ。出撃を一回挟んで
 #. chat
 #: data/romance.json:ex_cooldown
 msgid "You ended it with {her}. It's too soon to ask her again."
-msgstr "自分から別れを告げたばかりだ。また声をかけるにはまだ早い。"
+msgstr "{her}には自分から別れを告げたばかりだ。また声をかけるにはまだ早い。"
 
 #. chat
 #: data/romance.json:characters.kagari.consider.1.1
@@ -79730,7 +79730,7 @@ msgstr "やあ、お前。……あたしのもの。甘いこと言っちゃう
 #. chat
 #: data/romance_gen.json:choice_ask
 msgid "Ask {them} out"
-msgstr "交際を申し込む"
+msgstr "{them}に交際を申し込む"
 
 #. chat
 #: data/romance_gen.json:narr.status_word
@@ -79755,7 +79755,7 @@ msgstr "{name} はもういない。"
 #. chat
 #: data/romance_gen.json:narr.cooldown
 msgid "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together, both of you home."
-msgstr "{name} からはすでに答えをもらった。まずは一緒に飛ぶことだ。あと {n} 回、二人で出撃し、二人とも帰還する。"
+msgstr "{name} からはすでに{their}の答えをもらった。まずは{them}と一緒に飛ぶことだ。あと {n} 回{s}、二人で出撃し、二人とも帰還する。"
 
 #. chat
 #: data/romance_gen.json:narr.status_pending
@@ -79765,7 +79765,7 @@ msgstr "{NAME} は検討中（一緒に出撃する）"
 #. chat
 #: data/romance_gen.json:narr.status_pending_short
 msgid "THINKING IT OVER: FLY A SORTIE WITH {THEM} IN YOUR WING, BOTH COME HOME"
-msgstr "検討中：同じ編隊で出撃し、二人とも帰還する"
+msgstr "検討中：{THEM}と同じ編隊で出撃し、二人とも帰還する"
 
 #. chat
 #: data/romance_gen.json:narr.status_answer
@@ -79775,12 +79775,12 @@ msgstr "{NAME} の返事が出た"
 #. chat
 #: data/romance_gen.json:narr.status_answer_short
 msgid "{THEY} {HAS} AN ANSWER"
-msgstr "返事が出た"
+msgstr "{THEY}の返事{HAS}"
 
 #. chat
 #: data/romance_gen.json:narr.kia
 msgid "{name} didn't come back. {Their} locker's been cleared. {Their} name is on the wall."
-msgstr "{name} は帰らなかった。ロッカーは片付けられ、名前は壁に刻まれた。"
+msgstr "{name} は帰らなかった。{Their}のロッカーは片付けられ、{Their}の名は壁に刻まれた。"
 
 #. chat
 #: data/romance_gen.json:traits.guarded.say
@@ -96749,3 +96749,63 @@ msgstr[0] "%d トラック"
 msgid "%d JEEP"
 msgid_plural "%d JEEPS"
 msgstr[0] "%d ジープ"
+
+msgid "she"
+msgstr "彼女"
+
+msgid "he"
+msgstr "彼"
+
+msgid "they"
+msgstr "あの人"
+
+msgid "her"
+msgstr "彼女"
+
+msgid "him"
+msgstr "彼"
+
+msgid "them"
+msgstr "あの人"
+
+msgid "his"
+msgstr "彼"
+
+msgid "their"
+msgstr "あの人"
+
+msgid "has"
+msgstr "あり"
+
+msgid "have"
+msgstr "あり"
+
+msgid "she's"
+msgstr "彼女は"
+
+msgid "he's"
+msgstr "彼は"
+
+msgid "they're"
+msgstr "あの人は"
+
+msgid "s"
+msgstr "​"
+
+msgid "She"
+msgstr "彼女"
+
+msgid "He"
+msgstr "彼"
+
+msgid "They"
+msgstr "あの人"
+
+msgid "Her"
+msgstr "彼女"
+
+msgid "His"
+msgstr "彼"
+
+msgid "Their"
+msgstr "あの人"

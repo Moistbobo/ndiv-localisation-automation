@@ -146,7 +146,7 @@ def test_second_run_keeps_the_typed_notes(world):
     world.language("ja", "2")
     world.commit("main")
     world.prepare()
-    world.prs[0]["body"] = world.prs[0]["body"].replace("notes:start -->\n", "notes:start -->\nFixed a typo.")
+    world.prs[0]["body"] = world.prs[0]["body"].replace("merge._\n", "merge._\nFixed a typo.")
     world.language("ja", "3")
     world.commit("main")
     world.prepare()

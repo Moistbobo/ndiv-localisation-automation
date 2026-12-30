@@ -384,7 +384,7 @@ msgstr "Dịch vụ này cần khóa."
 #: scripts/ai_service.gd
 #, c-format
 msgid "Not found: check the model's name%s.  (%s)"
-msgstr "Không tìm thấy: hãy kiểm tra tên mô hình.  (%s)"
+msgstr "Không tìm thấy: hãy kiểm tra tên mô hình%s.  (%s)"
 
 #. interface
 #: scripts/ai_service.gd
@@ -692,13 +692,13 @@ msgstr "Một bài kiểm tra trước đã gặp sự cố khi card đồ họa
 #: scripts/auto_config_logic.gd
 #, c-format
 msgid "Only %.1f GB of memory was free%s. Close browsers and other programs before you play."
-msgstr "Chỉ còn trống %.1f GB bộ nhớ. Hãy đóng trình duyệt và các chương trình khác trước khi chơi."
+msgstr "Chỉ còn trống %.1f GB bộ nhớ%s. Hãy đóng trình duyệt và các chương trình khác trước khi chơi."
 
 #. interface
 #: scripts/auto_config_logic.gd
 #, c-format
 msgid "Your graphics card has %.0f GB of its own memory and the biggest missions come close to filling it. Close browsers and other games first%s."
-msgstr "Card đồ họa của bạn có %.0f GB bộ nhớ riêng và những nhiệm vụ lớn nhất gần như lấp đầy nó. Hãy đóng trình duyệt và các game khác trước."
+msgstr "Card đồ họa của bạn có %.0f GB bộ nhớ riêng và những nhiệm vụ lớn nhất gần như lấp đầy nó. Hãy đóng trình duyệt và các game khác trước%s."
 
 #. interface
 #: scripts/auto_config_logic.gd
@@ -726,7 +726,7 @@ msgstr "Nếu tốc độ khung hình dao động thất thường, hãy đặt 
 #: scripts/auto_config_logic.gd
 #, c-format
 msgid "This PC's CPU could hold %d fps, but its GPU can't draw a clear picture that fast: the target is %d fps%s."
-msgstr "CPU của máy này có thể giữ %d fps, nhưng GPU không thể vẽ hình rõ nét nhanh đến thế: mục tiêu là %d fps."
+msgstr "CPU của máy này có thể giữ %d fps, nhưng GPU không thể vẽ hình rõ nét nhanh đến thế: mục tiêu là %d fps%s."
 
 #. interface
 #: scripts/auto_config_logic.gd
@@ -761,13 +761,13 @@ msgstr "Có thứ gì đó làm game bị khựng trong lúc kiểm tra: %.0f ms
 #: scripts/auto_config_logic.gd
 #, c-format
 msgid "Measured in a %dx%d window, predicted for %dx%d%s: the GPU's work grows with the pixels, the CPU's with the picture's height (more machines animated in full)."
-msgstr "Đo trong cửa sổ %dx%d, dự đoán cho %dx%d: công việc của GPU tăng theo số điểm ảnh, của CPU tăng theo chiều cao hình ảnh (nhiều máy bay được hoạt cảnh đầy đủ hơn)."
+msgstr "Đo trong cửa sổ %dx%d, dự đoán cho %dx%d%s: công việc của GPU tăng theo số điểm ảnh, của CPU tăng theo chiều cao hình ảnh (nhiều máy bay được hoạt cảnh đầy đủ hơn)."
 
 #. interface
 #: scripts/auto_config_logic.gd
 #, c-format
 msgid "Measured and predicted at %dx%d%s."
-msgstr "Đo và dự đoán ở %dx%d."
+msgstr "Đo và dự đoán ở %dx%d%s."
 
 #. interface
 #: scripts/auto_config_logic.gd
@@ -902,7 +902,7 @@ msgstr "LUỒNG KẾT XUẤT RIÊNG: nếu chỉ một luồng, phía CPU không
 #: scripts/auto_config_logic.gd
 #, c-format
 msgid "Left alone: LOOK and every style, VSYNC / FPS CAP / WINDOW / FOV%s."
-msgstr "Giữ nguyên: LOOK và mọi kiểu dáng, VSYNC / FPS CAP / WINDOW / FOV."
+msgstr "Giữ nguyên: LOOK và mọi kiểu dáng, VSYNC / FPS CAP / WINDOW / FOV%s."
 
 #. interface
 #: scripts/auto_config_logic.gd
@@ -4535,7 +4535,7 @@ msgstr "Bạn có hứa trọn đời bên tôi không?"
 #. interface
 #: scripts/char_chat.gd
 msgid "End it with {her}?"
-msgstr "Chấm dứt chuyện này?"
+msgstr "Chấm dứt với {her}?"
 
 #. interface, chat
 #: scripts/char_chat.gd data/romance.json:breakup_yes
@@ -7844,7 +7844,7 @@ msgstr "CẤP TRÊN TỬ TRẬN"
 #: scripts/custom_missions/builder_strip.gd
 #, c-format
 msgid "%d GATE%s OPEN"
-msgstr "%d CỔNG ĐÃ MỞ"
+msgstr "%d CỔNG%s ĐÃ MỞ"
 
 #. interface
 #: scripts/custom_missions/builder_strip.gd
@@ -10020,7 +10020,7 @@ msgstr "Nó có bay, nhưng TRÌNH DỰNG NHIỆM VỤ chỉ có thể hiển th
 #: scripts/custom_missions/op_audit.gd
 #, c-format
 msgid "Its sound%s %s, so the words show alone. Pick the file again"
-msgstr "Âm thanh của nó %s, nên chỉ có chữ hiện ra. Hãy chọn lại tệp"
+msgstr "Âm thanh%s của nó %s, nên chỉ có chữ hiện ra. Hãy chọn lại tệp"
 
 #. interface
 #: scripts/custom_missions/op_audit.gd
@@ -10066,7 +10066,7 @@ msgstr "Với 8 người chơi: "
 #: scripts/custom_missions/op_audit.gd
 #, c-format
 msgid "It says %s. If that's a number of BETA or kills, it's only right with %d player%s: those change with the players, words don't"
-msgstr "Nó ghi %s. Nếu đó là số lượng BETA hoặc số lượt tiêu diệt, con số đó chỉ đúng với %d người chơi: những thứ đó thay đổi theo số người chơi, còn chữ thì không"
+msgstr "Nó ghi %s. Nếu đó là số lượng BETA hoặc số lượt tiêu diệt, con số đó chỉ đúng với %d người chơi%s: những thứ đó thay đổi theo số người chơi, còn chữ thì không"
 
 #. interface
 #: scripts/custom_missions/op_audit.gd
@@ -10100,7 +10100,7 @@ msgstr "Không có sự kiện nào thêm nó, nên nó không bao giờ hiện:
 #: scripts/custom_missions/op_audit.gd
 #, c-format
 msgid "Nothing gets it done%s: add an event with [\"obj_done\", \"%s\"]"
-msgstr "Không có gì hoàn thành nó: hãy thêm sự kiện với [\"obj_done\", \"%s\"]"
+msgstr "Không có gì hoàn thành nó%s: hãy thêm sự kiện với [\"obj_done\", \"%s\"]"
 
 #. interface
 #: scripts/custom_missions/op_audit.gd
@@ -11635,7 +11635,7 @@ msgstr "Một phần đường đi nằm trên biển. Hãy dẫn nó đi vòng.
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "Your %s need%s it to be a convoy. Change %s first (EVENTS)."
-msgstr "%s của bạn cần nó trở thành đoàn xe. Hãy đổi %s trước (SỰ KIỆN)."
+msgstr "%s của bạn cần%s nó trở thành đoàn xe. Hãy đổi %s trước (SỰ KIỆN)."
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -11694,7 +11694,7 @@ msgstr "Cốt truyện cần cái này. Hãy di chuyển nó thay vì xóa."
 #: scripts/custom_missions/operation_editor.gd
 #, c-format
 msgid "Your %s need%s this unit. Change %s first (ITS EVENTS, on the right)."
-msgstr "%s của bạn cần đơn vị này. Hãy đổi %s trước (SỰ KIỆN CỦA NÓ, bên phải)."
+msgstr "%s của bạn cần%s đơn vị này. Hãy đổi %s trước (SỰ KIỆN CỦA NÓ, bên phải)."
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -12491,7 +12491,7 @@ msgstr "  (chèn ngang)"
 #: scripts/custom_missions/operation_events.gd
 #, c-format
 msgid "Your %s wait%s for this one (AFTER). Change %s first."
-msgstr "%s của bạn đang chờ sự kiện này (SAU). Hãy đổi %s trước."
+msgstr "%s của bạn đang chờ%s sự kiện này (SAU). Hãy đổi %s trước."
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -12605,7 +12605,7 @@ msgstr "Khi Superior đã chết"
 #: scripts/custom_missions/operation_events.gd
 #, c-format
 msgid "When %d gate%s open"
-msgstr "Khi mở %d cổng"
+msgstr "Khi mở %d cổng%s"
 
 #. interface
 #: scripts/custom_missions/operation_events.gd
@@ -14136,7 +14136,7 @@ msgstr "BAY NHƯ"
 #: scripts/custom_missions/operations_page.gd
 #, c-format
 msgid "%d PLAYER%s"
-msgstr "%d NGƯỜI CHƠI"
+msgstr "%d NGƯỜI CHƠI%s"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -15623,7 +15623,7 @@ msgstr "PSNUM %s"
 #: scripts/custom_missions/player_scale.gd
 #, c-format
 msgid "%d player%s: %s."
-msgstr "%d người chơi: %s."
+msgstr "%d người chơi%s: %s."
 
 #. interface
 #: scripts/custom_missions/player_scale.gd
@@ -16351,7 +16351,7 @@ msgstr "CP: %s."
 #: scripts/custom_missions/variant.gd
 #, c-format
 msgid "Built for %d player%s, scales to yours."
-msgstr "Xây cho %d người chơi, tự co giãn theo số người của bạn."
+msgstr "Xây cho %d người chơi%s, tự co giãn theo số người của bạn."
 
 #. interface
 #: scripts/custom_missions/variant.gd
@@ -21325,7 +21325,7 @@ msgid ""
 "Wing: %d pilots%s     Lead: %s"
 msgstr ""
 "\n"
-"Phi đoàn: %d phi công     Trưởng: %s"
+"Phi đoàn: %d phi công%s     Trưởng: %s"
 
 #. interface
 #: scripts/host_settings.gd
@@ -22102,7 +22102,7 @@ msgstr "AN TOÀN SAU TƯỜNG"
 #: scripts/hud.gd
 #, c-format
 msgid "CONVOYS THROUGH %d%s, LOST %d%s"
-msgstr "ĐOÀN XE QUA ĐƯỢC %d, MẤT %d"
+msgstr "ĐOÀN XE QUA ĐƯỢC %d%s, MẤT %d%s"
 
 #. interface
 #: scripts/hud.gd
@@ -31048,7 +31048,7 @@ msgstr "%s   %s   ÁT   ĐÁNH THUÊ: CHỈ XUẤT KÍCH NÀY"
 #: scripts/mission_board.gd
 #, c-format
 msgid "%s   %s   %s   %d SORTIES  %d KILLS%s"
-msgstr "%s   %s   %s   %d LẦN XUẤT KÍCH  %d TIÊU DIỆT"
+msgstr "%s   %s   %s   %d LẦN XUẤT KÍCH  %d TIÊU DIỆT%s"
 
 #. interface
 #: scripts/mission_board.gd
@@ -31293,7 +31293,7 @@ msgid ""
 "%s  %d SORTIES  %d KILLS%s%s"
 msgstr ""
 "%s%s  %s\n"
-"%s  %d LẦN XUẤT KÍCH  %d TIÊU DIỆT"
+"%s  %d LẦN XUẤT KÍCH  %d TIÊU DIỆT%s%s"
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -32282,7 +32282,7 @@ msgstr " Họ có bản sao khác của: %s."
 #: scripts/mods_diff.gd
 #, c-format
 msgid " They have %d mod%s you don't."
-msgstr " Họ có %d mod mà bạn không có."
+msgstr " Họ có %d mod%s mà bạn không có."
 
 #. interface
 #. Part of a longer text: joined to other words in the game.
@@ -32510,7 +32510,7 @@ msgstr "XUNG ĐỘT TỆP: %s và %s cùng thay đổi %s%s. Bản của %s đư
 #: scripts/mods_page.gd
 #, c-format
 msgid " and %d more file%s"
-msgstr " và thêm %d tệp nữa"
+msgstr " và thêm %d tệp%s nữa"
 
 #. interface
 #: scripts/mods_page.gd
@@ -34837,7 +34837,7 @@ msgstr ""
 #: scripts/pilot_gen.gd
 #, c-format
 msgid "NEW PILOT%s  新任紹介"
-msgstr "PHI CÔNG MỚI  新任紹介"
+msgstr "PHI CÔNG MỚI%s  新任紹介"
 
 #. interface
 #: scripts/pilot_mech.gd
@@ -35858,7 +35858,7 @@ msgstr "Quay lại bàn."
 #: scripts/pool_game.gd
 #, c-format
 msgid "%s to shoot%s..."
-msgstr "%s đánh..."
+msgstr "%s đánh%s..."
 
 #. interface
 #: scripts/pool_game.gd
@@ -35898,7 +35898,7 @@ msgstr "Bi 8 vào lỗ khi khai cuộc: đặt lại."
 #: scripts/pool_game.gd
 #, c-format
 msgid "%s WIN%s!"
-msgstr "%s THẮNG!"
+msgstr "%s THẮNG%s!"
 
 #. interface
 #: scripts/pool_game.gd
@@ -36059,7 +36059,7 @@ msgstr "bàn mở"
 #: scripts/pool_table.gd
 #, c-format
 msgid "%s WIN%s  (%s)    Esc / LEAVE TABLE"
-msgstr "%s THẮNG  (%s)    Esc / RỜI BÀN"
+msgstr "%s THẮNG%s  (%s)    Esc / RỜI BÀN"
 
 #. interface
 #: scripts/pool_table.gd
@@ -37141,7 +37141,7 @@ msgstr "%s lao khỏi dây"
 #: scripts/reaver.gd
 #, c-format
 msgid "%s HIT %s%s"
-msgstr "%s TRÚNG %s"
+msgstr "%s TRÚNG %s%s"
 
 #. interface
 #: scripts/reaver.gd
@@ -38674,7 +38674,7 @@ msgstr "Chủ phòng đó chạy phiên bản %s; bạn có %s. Hai bên cần c
 #: scripts/server_browser.gd
 #, c-format
 msgid "PASSWORD for %s%s"
-msgstr "MẬT KHẨU cho %s"
+msgstr "MẬT KHẨU cho %s%s"
 
 #. interface
 #: scripts/server_browser.gd
@@ -40212,7 +40212,7 @@ msgstr "KHU VỰC %s"
 #: scripts/sortie_gen.gd
 #, c-format
 msgid "PACK %d%s"
-msgstr "BẦY %d"
+msgstr "BẦY %d%s"
 
 #. interface
 #: scripts/sortie_gen.gd
@@ -43070,7 +43070,7 @@ msgstr "%d tam giác không gắn vào khớp nào game dùng: bỏ qua"
 #: scripts/tsf_custom.gd
 #, c-format
 msgid "%d piece%s inside out (faces pointing in), turned the right way out: %s"
-msgstr "%d mảnh bị lộn mặt (mặt hướng vào trong), đã lật ra đúng chiều: %s"
+msgstr "%d mảnh%s bị lộn mặt (mặt hướng vào trong), đã lật ra đúng chiều: %s"
 
 #. interface
 #: scripts/tsf_custom.gd
@@ -43122,7 +43122,7 @@ msgstr "      XEM NÓ: %s"
 #: scripts/tsf_dance.gd
 #, c-format
 msgid "DANCE: %s      MOVE TO STOP%s"
-msgstr "KHIÊU: %s      DI CHUYỂN ĐỂ DỪNG"
+msgstr "KHIÊU: %s      DI CHUYỂN ĐỂ DỪNG%s"
 
 #. interface
 #: scripts/tsf_dance.gd
@@ -78257,7 +78257,7 @@ msgstr "[happy] Câu đó chẳng bao giờ cũ nhỉ? Ace sẽ tự hào về c
 #. chat
 #: data/pilot_moods.json:no_ask.grieving.button
 msgid "Not now: {theyre} grieving (lost {who})"
-msgstr "Chưa phải lúc: đang đau buồn (vừa mất {who})"
+msgstr "Chưa phải lúc: {theyre} đau buồn (vừa mất {who})"
 
 #. chat
 #. The [word] at the start picks the face: leave it in English.
@@ -79280,12 +79280,12 @@ msgstr "...Rồi sao?"
 #. chat
 #: data/romance.json:you_pending
 msgid "You're still waiting on {her}'s answer. One thing at a time."
-msgstr "Cậu vẫn đang chờ câu trả lời của người ấy. Mỗi lúc một việc thôi."
+msgstr "Cậu vẫn đang chờ câu trả lời của {her}. Mỗi lúc một việc thôi."
 
 #. chat
 #: data/romance.json:you_dating
 msgid "You're with {her}. You're not that kind of pilot."
-msgstr "Cậu đang hẹn hò với người ấy. Cậu không phải kiểu phi công đó."
+msgstr "Cậu đang hẹn hò với {her}. Cậu không phải kiểu phi công đó."
 
 #. chat
 #: data/romance.json:choice_keepsake
@@ -79310,7 +79310,7 @@ msgstr "Cô ấy bảo chưa phải lúc: sau chuyến xuất kích tới cùng 
 #. chat
 #: data/romance.json:breakup_confirm
 msgid "End it with {her}? You'll still fly together. You can't ask anyone out for a sortie, or {her} again for three."
-msgstr "Dứt tình với người ấy à? Hai người vẫn sẽ bay cùng nhau. Cậu không thể rủ ai hẹn hò trong một chuyến xuất kích, hay rủ lại người ấy trong ba chuyến."
+msgstr "Dứt tình với {her} à? Hai người vẫn sẽ bay cùng nhau. Cậu không thể rủ ai hẹn hò trong một chuyến xuất kích, hay rủ lại {her} trong ba chuyến."
 
 #. chat
 #: data/romance.json:breakup_say
@@ -79325,7 +79325,7 @@ msgstr "Bạn vừa mới chia tay ai đó. Hãy đợi qua một lần xuất k
 #. chat
 #: data/romance.json:ex_cooldown
 msgid "You ended it with {her}. It's too soon to ask her again."
-msgstr "Cậu đã dứt tình với cô ấy. Còn quá sớm để hỏi lại."
+msgstr "Cậu đã dứt tình với {her}. Còn quá sớm để hỏi lại."
 
 #. chat
 #: data/romance.json:characters.kagari.consider.1.1
@@ -79730,7 +79730,7 @@ msgstr "Này cậu. ...Của tôi đấy. Ngồi xuống trước khi tôi nói 
 #. chat
 #: data/romance_gen.json:choice_ask
 msgid "Ask {them} out"
-msgstr "Mời đi hẹn hò"
+msgstr "Mời {them} đi hẹn hò"
 
 #. chat
 #: data/romance_gen.json:narr.status_word
@@ -79755,7 +79755,7 @@ msgstr "{name} không còn nữa."
 #. chat
 #: data/romance_gen.json:narr.cooldown
 msgid "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together, both of you home."
-msgstr "{name} đã cho bạn câu trả lời rồi. Hãy bay cùng người ấy trước: thêm {n} lần xuất kích nữa cùng nhau, cả hai đều trở về."
+msgstr "{name} đã cho bạn câu trả lời của {their} rồi. Hãy bay cùng {them} trước: thêm {n} lần xuất kích{s} nữa cùng nhau, cả hai đều trở về."
 
 #. chat
 #: data/romance_gen.json:narr.status_pending
@@ -79765,7 +79765,7 @@ msgstr "{NAME} ĐANG SUY NGHĨ (CÙNG XUẤT KÍCH)"
 #. chat
 #: data/romance_gen.json:narr.status_pending_short
 msgid "THINKING IT OVER: FLY A SORTIE WITH {THEM} IN YOUR WING, BOTH COME HOME"
-msgstr "ĐANG SUY NGHĨ: XUẤT KÍCH CÙNG NGƯỜI ẤY TRONG PHI ĐOÀN CỦA BẠN, CẢ HAI TRỞ VỀ"
+msgstr "ĐANG SUY NGHĨ: XUẤT KÍCH CÙNG {THEM} TRONG PHI ĐOÀN CỦA BẠN, CẢ HAI TRỞ VỀ"
 
 #. chat
 #: data/romance_gen.json:narr.status_answer
@@ -79775,12 +79775,12 @@ msgstr "{NAME} ĐÃ CÓ CÂU TRẢ LỜI"
 #. chat
 #: data/romance_gen.json:narr.status_answer_short
 msgid "{THEY} {HAS} AN ANSWER"
-msgstr "NGƯỜI ẤY ĐÃ CÓ CÂU TRẢ LỜI"
+msgstr "{THEY} {HAS} CÓ CÂU TRẢ LỜI"
 
 #. chat
 #: data/romance_gen.json:narr.kia
 msgid "{name} didn't come back. {Their} locker's been cleared. {Their} name is on the wall."
-msgstr "{name} đã không trở về. Tủ đồ của người ấy đã được dọn sạch. Tên người ấy đã ở trên bức tường."
+msgstr "{name} đã không trở về. Tủ đồ của {Their} đã được dọn sạch. Tên của {Their} đã ở trên bức tường."
 
 #. chat
 #: data/romance_gen.json:traits.guarded.say
@@ -96749,3 +96749,63 @@ msgstr[0] "%d XE TẢI"
 msgid "%d JEEP"
 msgid_plural "%d JEEPS"
 msgstr[0] "%d XE JEEP"
+
+msgid "she"
+msgstr "cô ấy"
+
+msgid "he"
+msgstr "anh ấy"
+
+msgid "they"
+msgstr "người ấy"
+
+msgid "her"
+msgstr "cô ấy"
+
+msgid "him"
+msgstr "anh ấy"
+
+msgid "them"
+msgstr "người ấy"
+
+msgid "his"
+msgstr "anh ấy"
+
+msgid "their"
+msgstr "người ấy"
+
+msgid "has"
+msgstr "đã"
+
+msgid "have"
+msgstr "đã"
+
+msgid "she's"
+msgstr "cô ấy đang"
+
+msgid "he's"
+msgstr "anh ấy đang"
+
+msgid "they're"
+msgstr "người ấy đang"
+
+msgid "s"
+msgstr "​"
+
+msgid "She"
+msgstr "cô ấy"
+
+msgid "He"
+msgstr "anh ấy"
+
+msgid "They"
+msgstr "người ấy"
+
+msgid "Her"
+msgstr "cô ấy"
+
+msgid "His"
+msgstr "anh ấy"
+
+msgid "Their"
+msgstr "người ấy"
