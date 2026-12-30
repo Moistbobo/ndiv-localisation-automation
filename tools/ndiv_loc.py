@@ -939,6 +939,7 @@ def apply_translations(ws: WS, units, mp):
             )
         else:
             natural = bool(dropped_grammar_placeholders(u["msgid"], u.get("msgstr", "")))
+        natural = natural and not ws.config.get("slot_words")
         errs, _warns = check_entry_translation(prof, u, mp[i], target_script, acc_chars, natural)
         if errs:
             errors.extend(errs)
@@ -1082,6 +1083,11 @@ def cmd_apply(args):
     print(f"applied {total} entries from {len(files)} batch(es)")
 
 
+def slot_words(config, pot_ids) -> dict:
+    """Words the game drops into {them}, {their}, {HAS} ...: not in the POT, but the game looks them up."""
+    return {k: v for k, v in config.get("slot_words", {}).items() if k not in pot_ids}
+
+
 def cmd_export(args):
     sys.stdout.reconfigure(encoding="utf-8")
     ws = WS(find_root(args.root))
@@ -1103,6 +1109,7 @@ def cmd_export(args):
             e.msgstr_plural = {k: forms[k] for k in range(n)}
         else:
             e.msgstr = u.get("msgstr", "") if u.get("layer") == "player" else ""
+    pot.extend(polib.POEntry(msgid=k, msgstr=v) for k, v in slot_words(ws.config, {e.msgid for e in pot}).items())
     pot.metadata["Language"] = ws.po_language
     pot.metadata["Plural-Forms"] = plural_header(ws.config)
     pot.metadata["X-Generator"] = "ndiv-localisation (ndiv_loc.py)"
@@ -1152,7 +1159,7 @@ def cmd_validate(args):
             if tgt == src_i:
                 warnings.append(f"{loc} identical to English: {src_i[:70]!r}")
             if PLACEHOLDER_RE.findall(src_i) != PLACEHOLDER_RE.findall(tgt):
-                dropped = dropped_grammar_placeholders(src_i, tgt)
+                dropped = None if ws.config.get("slot_words") else dropped_grammar_placeholders(src_i, tgt)
                 if dropped:
                     warnings.append(f"{loc} English grammar placeholder dropped {dropped}: {src_i[:60]!r}")
                 else:
@@ -1181,7 +1188,9 @@ def cmd_validate(args):
     else:
         po = polib.pofile(str(out))
         pot = polib.pofile(str(ws.pot_path()), wrapwidth=0)
-        if [e.msgid for e in pot if e.msgid] != [e.msgid for e in po if e.msgid]:
+        ids = [e.msgid for e in pot if e.msgid]
+        slots = slot_words(ws.config, set(ids))
+        if ids + list(slots) != [e.msgid for e in po if e.msgid]:
             errors.append("output PO msgid list/order differs from the source POT")
         if "charset=utf-8" not in (po.metadata.get("Content-Type", "").lower()):
             errors.append("output PO is not declared UTF-8")
@@ -1190,7 +1199,7 @@ def cmd_validate(args):
         if po.metadata.get("Plural-Forms") != plural_header(ws.config):
             errors.append(f"output PO header Plural-Forms is not {plural_header(ws.config)!r}")
         for e in po:
-            if not e.msgid:
+            if not e.msgid or e.msgid in slots:
                 continue
             u = by_src[e.msgid]
             if e.msgid_plural or is_plural_unit(u):

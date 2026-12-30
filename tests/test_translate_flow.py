@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import json
+
 import shutil
 import threading
 
@@ -265,19 +267,16 @@ class MappingProvider(FakeProvider):
 
 
 def test_grammar_only_placeholder_classification():
-    assert dropped_grammar_placeholders("PACK %d%s", "包 %d") == ["%s"]
-    assert dropped_grammar_placeholders("NOT THEIR TURN (after %d more sortie%s of yours)", "…%d…") == ["%s"]
-    assert dropped_grammar_placeholders("CONVOYS THROUGH %d%s, LOST %d%s", "…%d…%d…") == ["%s", "%s"]
-    assert dropped_grammar_placeholders("%s WIN%s!", "%s の勝利！") == ["%s"]
-    assert dropped_grammar_placeholders("%s WIN%s  (%s)    Esc / LEAVE TABLE", "%s 勝利 (%s) …") == ["%s"]
-    assert dropped_grammar_placeholders("End it with {her}?", "関係を終わらせる？") == ["{her}"]
     assert dropped_grammar_placeholders("Ask {them} out", "交際を申し込む") == ["{them}"]
     assert dropped_grammar_placeholders("{THEY} {HAS} AN ANSWER", "返事が出た") == ["{THEY}", "{HAS}"]
     assert dropped_grammar_placeholders(
         "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together.",
         "{name} からはすでに答えをもらった。まずは一緒に飛ぶことだ。あと {n} 回、二人で出撃し、二人とも帰還する。",
     ) == ["{their}", "{them}", "{s}"]
-    # data placeholders must never be waived
+    # data placeholders must never be waived, nor any %s: the game shows the English line without it
+    assert dropped_grammar_placeholders("PACK %d%s", "包 %d") is None
+    assert dropped_grammar_placeholders("%s WIN%s!", "%s の勝利！") is None
+    assert dropped_grammar_placeholders("End it with {her}?", "関係を終わらせる？") is None  # a pilot's name
     assert dropped_grammar_placeholders("Destroy %s targets", "目标摧毁") is None
     assert dropped_grammar_placeholders("Destroy %s targets", "Destroy  targets") is None
     assert dropped_grammar_placeholders("Not now: {theyre} grieving (lost {who})", "今は無理：喪に服している") is None
@@ -324,7 +323,6 @@ def test_validation_accepts_grammar_drops_and_falls_back_for_data(tmp_path, pot_
     repo = make_repo(tmp_path)
     ws = load_workspace(repo, "zh_CN")
     msgids = [
-        "PACK %d%s",
         "Ask {them} out",
         "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together.",
         "Destroy %s targets",
@@ -338,7 +336,6 @@ def test_validation_accepts_grammar_drops_and_falls_back_for_data(tmp_path, pot_
     idx = {u["msgid"]: u["i"] for u in ws.units}
 
     broken = {
-        "PACK %d%s": "包 %d",
         "Ask {them} out": "申请交往",
         "{name} already gave you {their} answer. Fly with {them} first: {n} more sortie{s} together.":
             "{name} 已经给了你答案。先和对方一起飞：再一起出击 {n} 次，两个人都要回来。",
@@ -357,11 +354,11 @@ def test_validation_accepts_grammar_drops_and_falls_back_for_data(tmp_path, pot_
     assert "placeholder mismatch" in run2.fallbacks[0].error
 
     units = _units_by_msgid(repo)
-    for msgid in list(broken)[:3]:
+    for msgid in list(broken)[:2]:
         assert units[msgid]["msgstr"] == broken[msgid]                    # natural translation kept
     assert units["Destroy %s targets"]["msgstr"] == "Destroy %s targets"  # English fallback
     report = (ws.root / "out" / "validate_report.txt").read_text(encoding="utf-8")
-    assert report.count("English grammar placeholder dropped") == 3
+    assert report.count("English grammar placeholder dropped") == 2
     assert "### Entries that fell back to English" in render_report(run2)
 
     # a new POT that shifts every index neither re-flags those strings nor exempts others
@@ -388,16 +385,34 @@ def test_new_string_must_keep_grammar_placeholders(tmp_path):
 def test_fix_request_may_keep_a_shipped_grammar_drop(tmp_path):
     repo = make_repo(tmp_path)
     pot = tmp_path / "fix.pot"
-    _write_pot(pot, ["PACK %d%s", "TANK%s"])
+    _write_pot(pot, ["Ask {them} out", "PACK %d%s"])
     _full(repo, pot)
-    _set_translations(repo, {"PACK %d%s": "包 %d"})
-    _add_fix_request(repo, {"id": "ok", "msgid": "PACK %d%s", "translation": "套装 %d"})
-    _add_fix_request(repo, {"id": "data", "msgid": "PACK %d%s", "translation": "套装"})
-    _add_fix_request(repo, {"id": "strict", "msgid": "TANK%s", "translation": "坦克"})
+    _set_translations(repo, {"Ask {them} out": "申请交往"})
+    _add_fix_request(repo, {"id": "ok", "msgid": "Ask {them} out", "translation": "约出来"})
+    _add_fix_request(repo, {"id": "strict", "msgid": "PACK %d%s", "translation": "套装 %d"})
     run = _full(repo, pot)
     assert [f.id for f in run.fixes_applied] == ["ok"]
-    assert [f.id for f in run.fixes_unresolved] == ["data", "strict"]
-    assert _units_by_msgid(repo)["PACK %d%s"]["msgstr"] == "套装 %d"
+    assert [f.id for f in run.fixes_unresolved] == ["strict"]
+    assert _units_by_msgid(repo)["Ask {them} out"]["msgstr"] == "约出来"
+
+
+def test_slot_words_are_exported_and_their_slots_are_required(tmp_path):
+    repo = make_repo(tmp_path)
+    ws = load_workspace(repo, "zh_CN")
+    pot = tmp_path / "slots.pot"
+    _write_pot(pot, ["Ask {them} out"])
+    _full(repo, pot)
+    config = ws.root / "work" / "config.json"
+    data = json.loads(config.read_text(encoding="utf-8"))
+    data["slot_words"] = {"her": "她"}
+    config.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+
+    _set_translations(repo, {"Ask {them} out": "申请交往"})
+    run = _full(repo, pot, MappingProvider({"Ask {them} out": "约{them}出来"}))
+
+    assert run.validation.errors == 0 and run.validation_repaired == 1
+    out = {e.msgid: e.msgstr for e in polib.pofile(str(ws.out_po))}
+    assert out == {"Ask {them} out": "约{them}出来", "her": "她"}
 
 
 def test_validation_repair_provider_error_fails_run(repo, pot_v1):
