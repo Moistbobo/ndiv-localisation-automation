@@ -15,7 +15,7 @@ Everything lives here: the runner, the language workspaces (`translations/ndiv_t
      3. per chunk: LLM batches (sharing one pool of `LLM_CONCURRENCY` requests) → `work/maps/<chunk>.json` → `import-map`; validator errors go back to the model (≤3 rounds, with the rejected translation and error message)
      4. `apply --batch <this run's batches>` → `export` → `validate --complete`
      5. **validation repair pass** over the whole catalogue (`runner/translate.py`):
-        - a kept translation that drops only an English grammar placeholder (plural `%s`, pronoun slots such as `{her}`, `{them}`, `{theyre}`, `{THEY}`, `{HAS}`, `{s}`) is accepted by the validator and listed as a warning
+        - a kept translation that drops only a pronoun or plural brace slot (`{them}`, `{their}`, `{theyre}`, `{THEY}`, `{HAS}`, `{s}`) is accepted by the validator and listed as a warning. A missing `%s` is always an error, because the game shows the English line without it. A language with `slot_words` in its `work/config.json` (currently `ja`) translates what goes into those slots: they are written into the `.po` and the slots are required
         - every flagged entry (kept or newly translated) is sent back to the model with its rejected translation and the validator message, through `repair-map`, for up to 2 rounds
         - entries still failing fall back to the English source and are listed as "fell back to English (needs review)"
      6. `consistency`
