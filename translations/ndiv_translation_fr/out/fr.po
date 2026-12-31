@@ -5,7 +5,7 @@
 # Keep %s, %d, {name} and [happy] exactly as they are. Line breaks matter: most texts have a fixed space on screen.
 msgid ""
 msgstr ""
-"Project-Id-Version: Never Die in Vain 0.8.0-alpha\n"
+"Project-Id-Version: Never Die in Vain\n"
 "Language: Français (France)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2912,7 +2912,7 @@ msgid "OPEN FOLDER"
 msgstr "OUVRIR LE DOSSIER"
 
 #. interface
-#: scripts/bug_note.gd scripts/custom_background.gd scripts/custom_missions/operation_objectives.gd scripts/hud_objectives.gd scripts/pilots_page.gd scripts/quick_setup.gd
+#: scripts/bug_note.gd scripts/custom_background.gd scripts/custom_missions/operation_objectives.gd scripts/hud_objectives.gd scripts/map_import_page.gd scripts/pilots_page.gd
 msgid "DONE"
 msgstr "TERMINÉ"
 
@@ -4069,13 +4069,11 @@ msgstr "12 caractères max"
 
 #. interface
 #: scripts/callsign_picker.gd
-#, c-format
 msgid "Another pilot already flies as %s."
 msgstr "Un autre pilote vole déjà avec l’indicatif %s."
 
 #. interface
 #: scripts/callsign_picker.gd
-#, c-format
 msgid "On the list: your wingmates will call you %s on the radio."
 msgstr "Sur la liste : vos équipiers vous appelleront %s à la radio."
 
@@ -4651,7 +4649,7 @@ msgstr ""
 
 #. interface, TSF research
 #. Japanese in the game: 衛士
-#: scripts/chat_log.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/placements.gd scripts/custom_pilots.gd scripts/hud.gd scripts/menu.gd
+#: scripts/chat_log.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/placements.gd scripts/custom_pilots.gd scripts/distress.gd scripts/hud.gd
 msgid "PILOT"
 msgstr "PILOTE"
 
@@ -6063,7 +6061,7 @@ msgid "DESTROYER-CLASS"
 msgstr "DESTROYER"
 
 #. interface, mission, archive
-#: scripts/collision_warn.gd scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/fort_class.gd data/sorties/hive_landing/push_counter.json:beats.11.marker_label
+#: scripts/collision_warn.gd scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/fort_class.gd scripts/pintle_cam.gd
 msgid "FORT-CLASS"
 msgstr "FORT"
 
@@ -6309,6 +6307,44 @@ msgstr ""
 msgid ""
 "%s %s: %s\n"
 "   at: %s (%s:%d)"
+msgstr ""
+
+#. interface
+#: scripts/crash.gd
+msgid "GFX change: "
+msgstr ""
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/crash.gd
+#, c-format
+msgid ""
+"The engine's own lines:\n"
+"%s\n"
+msgstr ""
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/crash.gd
+#, c-format
+msgid ""
+"The first different errors:\n"
+"%s\n"
+msgstr ""
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/crash.gd
+#, c-format
+msgid ""
+"The last graphics changes, oldest first:\n"
+"%s\n"
+msgstr ""
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/crash.gd
+msgid "--- First errors and last graphics changes ---\n"
 msgstr ""
 
 #. interface
@@ -6718,8 +6754,8 @@ msgstr ""
 
 #. interface
 #: scripts/credits_page.gd
-msgid "THIRD-PARTY MATERIAL"
-msgstr "ÉLÉMENTS TIERS"
+msgid "ORIGINAL AUTHOR"
+msgstr "AUTEUR ORIGINAL"
 
 #. interface
 #: scripts/credits_page.gd
@@ -8746,12 +8782,12 @@ msgid "ENEMY TSFs"
 msgstr "TSF ENNEMIS"
 
 #. interface, mission, archive
-#: scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd data/sorties/hive_landing_horde/heavy_trench.json:beats.2.marker_label data/sorties/laserjagd_v2/sortie.json:hardship.reasons.4.en data/terminal_lore.json:entries.6.title
+#: scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd scripts/pintle_cam.gd data/sorties/hive_landing_horde/heavy_trench.json:beats.2.marker_label data/sorties/laserjagd_v2/sortie.json:hardship.reasons.4.en data/terminal_lore.json:entries.6.title
 msgid "HEAVY LASER-CLASS"
 msgstr "HEAVY LASER"
 
 #. interface
-#: scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd
+#: scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd scripts/os_config.gd scripts/pintle_cam.gd scripts/tsf_os.gd
 msgid "BIG BETA"
 msgstr "GROS BETA"
 
@@ -11357,6 +11393,16 @@ msgstr "Un prototype sur lequel les moddeurs peuvent bâtir, pas un ennemi fini.
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
+msgid "Model by depibon. Events and objectives can tell when it's killed."
+msgstr "Modèle de depibon. Les événements et objectifs peuvent détecter sa destruction."
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd
+msgid "Events and objectives can't tell when it's killed. Of these, only the Fort-Laser works with them so far."
+msgstr "Les événements et objectifs ne peuvent pas détecter sa destruction. À ce jour, seul le Fort-Laser les prend en charge."
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd
 msgid "IF LOST"
 msgstr "SI PERDU"
 
@@ -11598,6 +11644,38 @@ msgstr "Un autre événement attend celui-ci (APRÈS). Modifiez d’abord celui-
 #, c-format
 msgid "That's event %d in EVENTS, where it can do more too."
 msgstr "C’est l’événement %d dans ÉVÉNEMENTS, où il peut en faire plus aussi."
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd scripts/custom_missions/operation_waves.gd scripts/hud.gd scripts/hud_fan.gd scripts/stat_chart.gd scripts/tsf_stats.gd
+msgid "SPEED"
+msgstr "VITESSE"
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd scripts/custom_missions/operation_waves.gd
+#, c-format
+msgid "%d KM/H"
+msgstr "%d KM/H"
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/custom_missions/tsf_fit.gd scripts/game.gd scripts/quick_menu.gd scripts/quick_setup.gd
+msgid "STANDARD"
+msgstr "STANDARD"
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd
+msgid "How fast it flies on its way. In a fight it moves as it likes."
+msgstr "Vitesse à laquelle il vole en route. En combat, il se déplace à sa guise."
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd
+#, c-format
+msgid "The fastest it drives, on roads and off. STANDARD: %d km/h on a road, %d across country."
+msgstr "Vitesse maximale de déplacement, sur route et hors route. STANDARD : %d km/h sur route, %d hors route."
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd
+msgid "The fastest it drives. STANDARD is its own top speed."
+msgstr "Vitesse maximale de déplacement. STANDARD correspond à sa propre vitesse de pointe."
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -12281,7 +12359,7 @@ msgid "TIMES"
 msgstr "FOIS"
 
 #. interface
-#: scripts/custom_missions/operation_events.gd
+#: scripts/custom_missions/operation_events.gd scripts/custom_missions/operations_page.gd
 msgid "NO LIMIT"
 msgstr "SANS LIMITE"
 
@@ -13288,17 +13366,6 @@ msgid "PICK THE POINT"
 msgstr "CHOISIR LE POINT"
 
 #. interface
-#: scripts/custom_missions/operation_waves.gd scripts/hud.gd scripts/hud_fan.gd scripts/stat_chart.gd scripts/tsf_stats.gd
-msgid "SPEED"
-msgstr "VITESSE"
-
-#. interface
-#: scripts/custom_missions/operation_waves.gd
-#, c-format
-msgid "%d KM/H"
-msgstr "%d KM/H"
-
-#. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "How fast they walk in."
 msgstr "Vitesse à laquelle elles avancent."
@@ -13768,7 +13835,7 @@ msgstr "EN CRÉER UNE"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid ""
-"MISSION picks the mission and where it's flown. The empty maps at the end of the list have no BETA and no objectives: everything on them is yours.\n"
+"MISSION picks the mission and where it's flown. The empty maps at the end of the list have no BETA and no objectives: everything on them is yours. MAP IMPORT, under them, makes a map from your own height picture.\n"
 "RULES sets what the mission allows (a rule you changed turns amber): GRADE, SCRIPTED BREACH, HOLD (a time, or NO END), EVACUATION (UNTIL ALL ARE OUT keeps the hold going till the town is empty), WAVES (STANDARD or ENDLESS), the waves' SIZE, SPREAD and GAPS, their share of TANK-, GRAPPLER-, WARRIOR- and DESTROYER-CLASS (STANDARD keeps the mission's own mix), LASER-CLASS, HEAVY LASER, FORT-CLASS, WEATHER, TIME OF DAY, START, RESPAWNS, TAKEOVER, MODE, KILL GOAL and ROLL (FRESH for a new roll each flight, FIXED to fly the same one).\n"
 "TIME OF DAY: DAWN, DAY, DUSK or NIGHT, with any WEATHER. AS BRIEFED keeps the mission's own. It changes how the map looks, not how the BETA fight. At night, 8 turns on your TSF's flashlight.\n"
 "START: STANDARD, or ORBITAL DROP: your flight comes down from orbit near the front, in place of its pad, hangar or carrier, or at your START POINT if you put one down (UNITS). ENTER skips the drop. With your wing, everyone drops together, and only the host can skip it, for everyone. CO-OP only.\n"
@@ -13780,17 +13847,17 @@ msgid ""
 "COPY AS TEXT puts the whole mission on the clipboard, to send to someone or give to an AI. PASTE TEXT opens one that was sent to you.\n"
 "YOUR BRIEFING is what the pilots get before they fly: up to 8 lines, each said on its own. YOUR NAME is shown with the mission."
 msgstr ""
-"MISSION choisit la mission et le lieu où elle se déroule. Les cartes vides en fin de liste n'ont ni BETA ni objectifs : tout ce qui s'y trouve vient de vous.\n"
-"RÈGLES fixe ce que la mission autorise (une règle modifiée passe en ambre) : GRADE, BRÈCHE SCÉNARISÉE, MAINTIEN (une durée, ou SANS FIN), ÉVACUATION (JUSQU'À CE QUE TOUS SOIENT SORTIS fait durer le maintien jusqu'à ce que la ville soit vide), VAGUES (STANDARD ou INFINIES), leur TAILLE, leur DISPERSION et leurs INTERVALLES, leur part de TANK, GRAPPLER, WARRIOR et DESTROYER (STANDARD garde le mélange de la mission), LASER, HEAVY LASER, FORT, la MÉTÉO, l'HEURE, le DÉPART, les RÉAPPARITIONS, la PRISE DE CONTRÔLE, le MODE, l'OBJECTIF D'ÉLIMINATIONS et le TIRAGE (NOUVEAU pour un nouveau tirage à chaque sortie, FIXE pour voler avec le même).\n"
-"HEURE : AUBE, JOUR, CRÉPUSCULE ou NUIT, avec n'importe quelle MÉTÉO. TEL QUE BRIEFÉ conserve celle de la mission. Cela change l'aspect de la carte, pas la façon dont les BETA combattent. La nuit, 8 allume la lampe de votre TSF.\n"
-"DÉPART : STANDARD, ou DROP ORBITAL : votre escadrille descend de l'orbite près du front, à la place de sa plateforme, de son hangar ou de son navire porteur, ou à votre POINT DE DÉPART si vous en avez placé un (UNITÉS). ENTER passe le largage. Avec votre escadre, tout le monde saute ensemble, et seul l'hôte peut le passer, pour tout le monde. CO-OP uniquement.\n"
-"RÉAPPARITIONS (OFF, 3, 5, 10 ou ILLIMITÉ, pour chaque joueur) : quand votre TSF est abattu, un pilote de réserve en prend une nouvelle quelques secondes plus tard, au POINT DE RÉAPPARITION ou au POSTE DE COMMANDEMENT le plus proche si vous en avez placé, sinon au départ de l'escadrille.\n"
-"PRISE DE CONTRÔLE (CO-OP) : quand votre TSF est abattu, prenez le contrôle d'une machine de l'une de vos ESCADRILLES DE TSF (UNITÉS). TAB choisit laquelle, maintenez T pour la prendre. Chaque machine ne peut être prise qu'une fois. Si les RÉAPPARITIONS sont aussi activées, la première des deux options qui se présente.\n"
-"MODE : CO-OP, ou PvP avec votre escadre : ÉQUIPES (deux équipes) ou CHACUN POUR SOI. Les BETA combattent toujours tout le monde. Aucun ailier IA ne vole, et le PvP exige des RÉAPPARITIONS (ILLIMITÉ sauf si vous choisissez un nombre). OBJECTIF D'ÉLIMINATIONS : la première équipe ou le premier pilote à atteindre ce nombre d'éliminations gagne ; AUCUN joue jusqu'à la fin prévue par la mission.\n"
-"ENREGISTRER garde vos modifications dans votre fichier. La première fois, il demande un nom. ENREGISTRER SOUS… en crée une nouvelle copie.\n"
-"OUVRIR UNE MISSION PERSONNALISÉE liste les vôtres, puis les exemples du jeu.\n"
-"COPIER EN TEXTE place toute la mission dans le presse-papiers, pour l'envoyer à quelqu'un ou la donner à une IA. COLLER LE TEXTE ouvre celle qu'on vous a envoyée.\n"
-"VOTRE BRIEFING est ce que les pilotes reçoivent avant de voler : jusqu'à 8 lignes, chacune dite séparément. VOTRE NOM s'affiche avec la mission."
+"MISSION choisit la mission et le lieu où elle se déroule. Les cartes vides à la fin de la liste n’ont ni BETA ni objectifs : tout ce qui s’y trouve vous appartient. MAP IMPORT, juste en dessous, crée une carte à partir de votre propre image de hauteur.\n"
+"RULES définit ce que la mission autorise (une règle que vous avez modifiée passe en ambre) : GRADE, SCRIPTED BREACH, HOLD (une durée, ou NO END), EVACUATION (UNTIL ALL ARE OUT prolonge la tenue jusqu’à ce que la ville soit vidée), WAVES (STANDARD ou ENDLESS), la SIZE, le SPREAD et les GAPS des vagues, leur part de TANK, GRAPPLER, WARRIOR et DESTROYER (STANDARD conserve le mélange propre à la mission), LASER, HEAVY LASER, FORT, WEATHER, TIME OF DAY, START, RESPAWNS, TAKEOVER, MODE, KILL GOAL et ROLL (FRESH pour un nouveau tirage à chaque vol, FIXED pour voler avec le même).\n"
+"TIME OF DAY : DAWN, DAY, DUSK ou NIGHT, avec n’importe quel WEATHER. AS BRIEFED conserve celui de la mission. Cela change l’apparence de la carte, pas la façon dont les BETA combattent. La nuit, 8 allume la lampe de votre TSF.\n"
+"START : STANDARD, ou ORBITAL DROP : votre escadrille descend depuis l’orbite près du front, à la place de sa plateforme, de son hangar ou de son porte-avions, ou à votre START POINT si vous en avez placé un (UNITS). ENTER saute la chute. Avec votre escadre, tout le monde chute ensemble, et seul l’hôte peut la sauter, pour tout le monde. CO-OP uniquement.\n"
+"RESPAWNS (OFF, 3, 5, 10 ou UNLIMITED, pour chaque joueur) : quand votre TSF est perdu, un pilote de réserve en reprend une nouvelle quelques secondes plus tard, au RESPAWN POINT ou COMMAND POST le plus proche si vous en avez placé, sinon au point de départ de l’escadrille.\n"
+"TAKEOVER (CO-OP) : quand votre TSF est perdu, prenez les commandes d’une machine de l’un de vos TSF FLIGHT (UNITS). TAB choisit laquelle, maintenez T pour la prendre. Chaque machine ne peut être prise qu’une fois. Avec RESPAWNS activé aussi, c’est la première des deux éventualités qui s’applique.\n"
+"MODE : CO-OP, ou PvP avec votre escadre : TEAMS (deux équipes) ou FREE FOR ALL. Les BETA continuent de combattre tout le monde. Aucun ailier IA ne vole, et le PvP exige RESPAWNS (UNLIMITED sauf si vous choisissez un nombre). KILL GOAL : la première équipe ou le premier pilote à atteindre ce nombre d’éliminations gagne ; NONE se joue jusqu’à la fin propre à la mission.\n"
+"SAVE conserve vos modifications dans votre fichier. La première fois, il demande un nom. SAVE AS… crée une nouvelle copie.\n"
+"OPEN A CUSTOM MISSION liste les vôtres, puis les exemples du jeu.\n"
+"COPY AS TEXT place toute la mission dans le presse-papiers, pour l’envoyer à quelqu’un ou la donner à une IA. PASTE TEXT ouvre celle qu’on vous a envoyée.\n"
+"YOUR BRIEFING est ce que les pilotes reçoivent avant de partir : jusqu’à 8 lignes, chacune énoncée séparément. YOUR NAME s’affiche avec la mission."
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -13982,14 +14049,14 @@ msgid ""
 "Once it's primed, each of you can pick FLY or WATCH on the mission board (CO-OP only). With WATCH your TSF flies itself and you get the free camera. F6 takes the controls, and F6 again hands them back. Your TSF can be hurt and lost like any other. There's no live map, stopping or x2 and x4 with a wing.\n"
 "If your TSF is lost, F6 while you spectate is the free camera. The host can turn the free camera off in HOST SETTINGS.\n"
 "Players can join one that's already started if the host ticks that in HOST SETTINGS. It has to be CO-OP, on an empty map, ASHFALL, SADO ISLAND, LASERJAGD: HORDE or HIVE BEACH: HORDE, and the flight needs a free place: an AI wingman keeps theirs. They land at the RESPAWN POINT or COMMAND POST nearest the flight, else at the flight's start.\n"
-"Custom missions are off the record: nobody's pilot is lost, and there are no medals or XP. Your kills earn commissary credits, doubled if you win, and a win drops cards and cosmetics, unless you joined after the halfway point. WATCH earns nothing, even if you take the controls."
+"Custom missions are off the record: nobody's pilot is lost, and there are no medals. Your kills earn commissary credits, doubled if you win. A win you come back from gives XP by the mission's grade, if you have the kills for it (15 for D, 40 for C, 90 for B, 160 for A, 240 for S), and a win drops cards and cosmetics. None of those if you joined after the halfway point. WATCH earns nothing, even if you take the controls."
 msgstr ""
-"Seul : VOLER sur TEST, ou MISSIONS PERSONNALISÉES dans le menu principal. REGARDER à côté la joue avec la caméra libre, comme sur TEST. MODIFIER y ouvre la mission ici.\n"
-"Avec votre escadre : choisissez-la dans l’onglet MISSIONS PERSONNALISÉES du tableau des missions, puis activez-la comme n’importe quelle sortie. Tout le monde vole la même, même sans le fichier.\n"
-"Une fois activée, chacun de vous peut choisir VOLER ou REGARDER sur le tableau des missions (COOP uniquement). Avec REGARDER, votre TSF se pilote toute seule et vous avez la caméra libre. F6 prend les commandes, et F6 les rend à nouveau. Votre TSF peut être touchée et perdue comme n’importe quelle autre. Il n’y a ni carte en direct, ni arrêt, ni x2 et x4 avec une escadre.\n"
-"Si votre TSF est perdue, F6 pendant que vous observez donne la caméra libre. L’hôte peut désactiver la caméra libre dans PARAMÈTRES D’HÔTE.\n"
-"Des joueurs peuvent rejoindre une mission déjà commencée si l’hôte coche cette option dans PARAMÈTRES D’HÔTE. Il faut que ce soit en COOP, sur une carte vide, ASHFALL, SADO ISLAND, LASERJAGD : HORDE ou HIVE BEACH : HORDE, et que l’escadre ait une place libre : un ailier IA garde la sienne. Ils se posent au POINT DE RÉAPPARITION ou au POSTE DE COMMANDEMENT le plus proche de l’escadre, sinon au point de départ de l’escadre.\n"
-"Les missions personnalisées sont hors classement : le pilote de personne n’est perdu, et il n’y a ni médailles ni XP. Vos éliminations rapportent des crédits de l’économat, doublés si vous gagnez, et une victoire lâche des cartes et des cosmétiques, sauf si vous avez rejoint après la mi-parcours. REGARDER ne rapporte rien, même si vous prenez les commandes."
+"Seul : FLY sur TEST, ou CUSTOM MISSIONS sur le menu principal. WATCH juste à côté joue la mission avec la caméra libre, comme dans TEST. EDIT, sur place, ouvre la mission ici.\n"
+"Avec votre escadre : choisissez-la dans l’onglet CUSTOM MISSIONS du tableau des missions, puis préparez-la comme n’importe quelle sortie. Tout le monde vole la même, même sans le fichier.\n"
+"Une fois qu’elle est préparée, chacun de vous peut choisir FLY ou WATCH sur le tableau des missions (CO-OP uniquement). Avec WATCH, votre TSF vole tout seul et vous disposez de la caméra libre. F6 prend les commandes, et F6 à nouveau les rend. Votre TSF peut être endommagé et perdu comme n’importe quel autre. Il n’y a ni carte en direct, ni arrêt, ni x2 et x4 avec une escadre.\n"
+"Si votre TSF est perdu, F6 pendant que vous observez donne la caméra libre. L’hôte peut désactiver la caméra libre dans HOST SETTINGS.\n"
+"Des joueurs peuvent rejoindre une partie déjà commencée si l’hôte coche cette option dans HOST SETTINGS. Il faut que ce soit en CO-OP, sur une carte vide, ASHFALL, SADO ISLAND, LASERJAGD: HORDE ou HIVE BEACH: HORDE, et l’escadrille doit avoir une place libre : un ailier IA garde la sienne. Ils atterrissent au RESPAWN POINT ou COMMAND POST le plus proche de l’escadrille, sinon au point de départ de l’escadrille.\n"
+"Les missions personnalisées sont hors classement : aucun pilote n’est perdu, et il n’y a pas de médailles. Vos éliminations rapportent des crédits de l’intendance, doublés si vous gagnez. Une victoire dont vous revenez donne de l’XP selon la note de la mission, si vous avez les éliminations requises (15 pour D, 40 pour C, 90 pour B, 160 pour A, 240 pour S), et une victoire fait tomber des cartes et des cosmétiques. Rien de tout cela si vous avez rejoint après la mi-parcours. WATCH ne rapporte rien, même si vous prenez les commandes."
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -14310,6 +14377,16 @@ msgstr "Ou une carte vide : ni BETA, ni objectifs."
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
+msgid "Or your own map, from a height picture."
+msgstr "Ou votre propre carte, à partir d’une image de hauteur."
+
+#. interface
+#: scripts/custom_missions/operations_page.gd scripts/map_import_page.gd scripts/mods_page.gd
+msgid "MAP IMPORT"
+msgstr "MAP IMPORT"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
 #, c-format
 msgid "Your units and events are for %s. Start again on %s?"
 msgstr "Vos unités et événements sont prévus pour %s. Recommencer sur %s ?"
@@ -14361,11 +14438,6 @@ msgid "SCRIPTED BREACH"
 msgstr "BRÈCHE SCRIPTÉE"
 
 #. interface
-#: scripts/custom_missions/operations_page.gd scripts/custom_missions/tsf_fit.gd scripts/game.gd scripts/quick_menu.gd scripts/quick_setup.gd scripts/settings_rows.gd
-msgid "STANDARD"
-msgstr "STANDARD"
-
-#. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "EVACUATION"
 msgstr "ÉVACUATION"
@@ -14401,7 +14473,7 @@ msgid "OPENING"
 msgstr "OUVERTURE"
 
 #. interface, mission
-#: scripts/custom_missions/operations_page.gd scripts/custom_missions/variant.gd scripts/pad_input.gd scripts/pool_game.gd scripts/tsf_os.gd data/sorties/black_marrow/sortie.json:stages.0.name
+#: scripts/custom_missions/operations_page.gd scripts/custom_missions/variant.gd scripts/map_import_page.gd scripts/pad_input.gd scripts/pool_game.gd scripts/tsf_os.gd
 msgid "START"
 msgstr "DÉBUT"
 
@@ -14551,6 +14623,41 @@ msgstr "CONÇUE POUR 1"
 #, c-format
 msgid "BUILT FOR %d"
 msgstr "CONÇUE POUR %d"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "WINGMEN'S SPEED"
+msgstr "VITESSE DES AILIERS"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "250 KM/H"
+msgstr "250 KM/H"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "300 KM/H"
+msgstr "300 KM/H"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "350 KM/H"
+msgstr "350 KM/H"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "400 KM/H"
+msgstr "400 KM/H"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "500 KM/H"
+msgstr "500 KM/H"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "600 KM/H"
+msgstr "600 KM/H"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -14805,7 +14912,7 @@ msgid "SHIP'S CAPTAIN"
 msgstr "CAPITAINE DU NAVIRE"
 
 #. interface
-#: scripts/custom_missions/own_radio.gd
+#: scripts/custom_missions/own_radio.gd scripts/os_config.gd
 msgid "SOLDIER"
 msgstr "SOLDIER"
 
@@ -15288,7 +15395,7 @@ msgid "LE POIDS DU SILENCE"
 msgstr "LE POIDS DU SILENCE"
 
 #. interface
-#: scripts/custom_missions/placements.gd scripts/funeral.gd scripts/funeral_3d.gd
+#: scripts/custom_missions/placements.gd scripts/funeral.gd scripts/funeral_3d.gd scripts/start_check.gd
 msgid "NEVER DIE IN VAIN"
 msgstr "NEVER DIE IN VAIN"
 
@@ -17248,7 +17355,7 @@ msgid "AIRBORNE"
 msgstr "EN VOL"
 
 #. interface
-#: scripts/death_log.gd scripts/game.gd scripts/swarm_state.gd
+#: scripts/death_log.gd scripts/game.gd scripts/map_import_page.gd scripts/swarm_state.gd
 msgid "GROUND"
 msgstr "AU SOL"
 
@@ -17396,6 +17503,31 @@ msgstr "POUSSÉE"
 #: scripts/destroyer_impact.gd
 msgid "CATASTROPHIC"
 msgstr "CATASTROPHIQUE"
+
+#. interface
+#: scripts/distress.gd
+msgid "TSF DOWN"
+msgstr "TSF ABATTU"
+
+#. interface
+#: scripts/distress.gd
+msgid "SOS"
+msgstr "SOS"
+
+#. interface, TSF research
+#: scripts/distress.gd scripts/pod_pickup.gd scripts/xinba/research/QuadGuns.gd scripts/xinba/research/RecoveryUI.gd
+msgid "POD"
+msgstr "CAPSULE"
+
+#. interface
+#: scripts/distress.gd
+msgid "DISTRESS BEACON ON"
+msgstr "BALISE DE DÉTRESSE ACTIVÉE"
+
+#. interface
+#: scripts/distress.gd
+msgid "DISTRESS BEACON OFF"
+msgstr "BALISE DE DÉTRESSE DÉSACTIVÉE"
 
 #. interface
 #: scripts/dive/insertion.gd
@@ -19673,7 +19805,7 @@ msgid "RETRO"
 msgstr "RÉTRO"
 
 #. interface, mission
-#: scripts/game.gd data/missions/incursion.json:difficulty_name
+#: scripts/game.gd scripts/map_import_page.gd data/missions/incursion.json:difficulty_name
 msgid "MEDIUM"
 msgstr "MOYEN"
 
@@ -20553,6 +20685,11 @@ msgid "VN LARGE"
 msgstr "VN GRAND"
 
 #. interface
+#: scripts/game.gd scripts/settings_rows.gd
+msgid "BOLD"
+msgstr "MARQUÉ"
+
+#. interface
 #: scripts/game.gd
 msgid "SLIGHT"
 msgstr "LÉGER"
@@ -20990,14 +21127,19 @@ msgid "OUT OF REACH - USE OTHER HAND"
 msgstr "HORS DE PORTÉE - UTILISEZ L’AUTRE MAIN"
 
 #. interface
+#: scripts/hand_grab.gd scripts/pod_carry.gd
+msgid "PILOT IN HAND - TAKE THEM HOME"
+msgstr "PILOTE EN MAIN - RAMENEZ-LE À LA BASE"
+
+#. interface
 #: scripts/hand_grab.gd
 msgid "POD IN HAND - TAKE IT HOME"
 msgstr "CAPSULE EN MAIN - RAMENEZ-LA"
 
 #. interface
 #: scripts/hand_grab.gd
-msgid "REACHING FOR THE POD"
-msgstr "TEND LA MAIN VERS LA CAPSULE"
+msgid "REACHING"
+msgstr "PRÉHENSION"
 
 #. interface
 #: scripts/hand_grab.gd
@@ -21078,6 +21220,12 @@ msgstr "VISUAL grab (the hand has you)"
 #: scripts/hatch_cam.gd
 msgid "VISUAL drag starts (torn out of the seat toward the mouth)"
 msgstr "VISUAL drag starts (torn out of the seat toward the mouth)"
+
+#. interface
+#: scripts/heavy_laser.gd
+#, c-format
+msgid "%s x%d, %.1f damage"
+msgstr "%s x%d, %.1f dégâts"
 
 #. interface
 #: scripts/heavy_laser.gd
@@ -21568,12 +21716,6 @@ msgid "Being listed doesn't mean friends can connect. If they see OFFLINE: see t
 msgstr "Être listé ne garantit pas que vos amis puissent se connecter. S’ils voient OFFLINE : voir la FAQ, MULTIJOUEUR."
 
 #. interface
-#: scripts/hosting.gd
-#, c-format
-msgid "HOSTING  port %d   pilots %d/%d   password %s   %s"
-msgstr "HÉBERGEMENT  port %d   pilotes %d/%d   mot de passe %s   %s"
-
-#. interface
 #: scripts/hosting.gd scripts/net_panel.gd scripts/server_browser.gd
 msgid "IN SORTIE"
 msgstr "EN SORTIE"
@@ -21603,6 +21745,17 @@ msgstr ""
 #: scripts/hosting.gd
 msgid "your public IP"
 msgstr "votre IP publique"
+
+#. interface
+#: scripts/hosting.gd
+msgid "HOSTING  [-]"
+msgstr "HÉBERGEMENT  [-]"
+
+#. interface
+#: scripts/hosting.gd
+#, c-format
+msgid "HOSTING  %d/%d  [+]"
+msgstr "HÉBERGEMENT  %d/%d  [+]"
 
 #. interface
 #: scripts/hud.gd
@@ -22707,6 +22860,16 @@ msgid " SINKING"
 msgstr " COULE"
 
 #. interface
+#: scripts/hud.gd scripts/last_resort.gd scripts/main_debrief.gd scripts/op_respawn.gd scripts/pvp_match.gd
+msgid "EJECTED"
+msgstr "ÉJECTION"
+
+#. interface
+#: scripts/hud.gd scripts/mode_figure.gd
+msgid "ON FOOT"
+msgstr "À PIED"
+
+#. interface
 #: scripts/hud.gd
 msgid "PROP DRY"
 msgstr "PROPERGOL VIDE"
@@ -22956,6 +23119,11 @@ msgstr "IMPACT CHAR  /  ÉJECTÉ DU W.E.E.V."
 #: scripts/hud.gd
 msgid "SIDEARM ONLY - NOWHERE TO HIDE"
 msgstr "ARME DE POING SEULEMENT - AUCUN ABRI"
+
+#. interface
+#: scripts/hud.gd
+msgid "IN SAFE HANDS"
+msgstr "ENTRE DE BONNES MAINS"
 
 #. interface
 #: scripts/hud.gd
@@ -25408,11 +25576,6 @@ msgid "EJECT FAILURE - BLOCK JAMMED  (INTEGRITY %d%%)"
 msgstr "ÉJECTION IMPOSSIBLE - BLOC BLOQUÉ  (INTÉGRITÉ %d%%)"
 
 #. interface
-#: scripts/last_resort.gd scripts/main_debrief.gd scripts/op_respawn.gd scripts/pvp_match.gd
-msgid "EJECTED"
-msgstr "ÉJECTION"
-
-#. interface
 #: scripts/last_resort.gd
 #, c-format
 msgid "%s BREACHED"
@@ -25439,6 +25602,16 @@ msgstr "ATTERRISSEZ D’ABORD"
 #: scripts/last_resort.gd
 msgid "BRAKE FIRST"
 msgstr "FREINEZ D’ABORD"
+
+#. interface
+#: scripts/last_resort.gd
+msgid "PICKED UP - HOLD ON"
+msgstr "RÉCUPÉRÉ - TENEZ BON"
+
+#. interface
+#: scripts/last_resort.gd scripts/story_sortie.gd
+msgid "SET DOWN - YOU'RE SAFE"
+msgstr "DÉPOSÉ - VOUS ÊTES EN SÉCURITÉ"
 
 #. interface
 #: scripts/last_resort.gd
@@ -26844,7 +27017,7 @@ msgid "Deleted."
 msgstr ""
 
 #. interface
-#: scripts/lore_graphic.gd scripts/target_id.gd
+#: scripts/lore_graphic.gd scripts/pintle_cam.gd scripts/target_id.gd scripts/tsf_os.gd
 msgid "SOLDIER-CLASS"
 msgstr "SOLDIER"
 
@@ -29811,6 +29984,496 @@ msgstr "0%d A QUITTÉ LA SORTIE"
 msgid "0%d (KIA) WENT BACK TO THE LOBBY"
 msgstr "0%d (KIA) A REGAGNÉ LE SALON"
 
+#. interface
+#: scripts/map_import.gd
+msgid "the file is over 300 MB"
+msgstr "le fichier dépasse 300 Mo"
+
+#. interface
+#: scripts/map_import.gd
+msgid "it has to be a .png, .raw or .r16 file"
+msgstr "il faut un fichier .png, .raw ou .r16"
+
+#. interface
+#: scripts/map_import.gd
+msgid "a RAW16 file has to be a square of 16-bit heights, and this isn't one"
+msgstr "un fichier RAW16 doit être un carré de hauteurs en 16 bits, et celui-ci n’en est pas un"
+
+#. interface
+#: scripts/map_import.gd
+msgid "it isn't a PNG picture"
+msgstr "ce n’est pas une image PNG"
+
+#. interface
+#: scripts/map_import.gd
+msgid "the PNG is damaged"
+msgstr "le PNG est endommagé"
+
+#. interface
+#: scripts/map_import.gd
+msgid "the PNG can't be read"
+msgstr "le PNG est illisible"
+
+#. interface
+#: scripts/map_import.gd
+msgid "It isn't square, so only the middle of it is used."
+msgstr "Il n’est pas carré, seule sa partie centrale est donc utilisée."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "TOWN %d"
+msgstr "VILLE %d"
+
+#. interface
+#: scripts/map_import.gd
+msgid "The start is in the water. The ground there will be raised."
+msgstr "Le départ est dans l’eau. Le sol y sera rehaussé."
+
+#. interface
+#: scripts/map_import.gd
+msgid "The start is on a steep slope. The ground there will be levelled."
+msgstr "Le départ est sur une pente raide. Le sol y sera nivelé."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "%s is partly in the water. The ground there will be raised."
+msgstr "%s est partiellement dans l’eau. Le sol y sera rehaussé."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "%s is on steep ground, so it will stand on a shelf cut into the slope."
+msgstr "%s se trouve sur un terrain pentu, il reposera donc sur un palier creusé dans la pente."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "Road %d crosses the water. It will run on a bank."
+msgstr "La route %d traverse l’eau. Elle longera une berge."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "Road %d crosses a very steep slope. It will be cut into it."
+msgstr "La route %d franchit une pente très raide. Elle y sera taillée."
+
+#. interface
+#: scripts/map_import.gd
+msgid "Shaping the ground"
+msgstr "Modelage du terrain"
+
+#. interface
+#: scripts/map_import.gd
+msgid "Placing towns, roads and forest"
+msgstr "Placement des villes, des routes et de la forêt"
+
+#. interface
+#: scripts/map_import.gd
+msgid "Packing the map"
+msgstr "Compactage de la carte"
+
+#. interface
+#: scripts/map_import.gd
+msgid "An imported map. No BETA, no objectives."
+msgstr "Carte importée. Aucun BETA, aucun objectif."
+
+#. interface, mission
+#: scripts/map_import.gd data/missions/open_asagiri.json:params.0.0 data/missions/open_coast.json:params.0.0 data/missions/open_dustbowl.json:params.0.0 data/missions/open_hive_naval.json:params.0.0 data/missions/open_kitayama.json:params.0.0
+msgid "SECTOR"
+msgstr "SECTEUR"
+
+#. interface
+#: scripts/map_import.gd scripts/sortie_gen.gd
+msgid "THE FARP"
+msgstr "LE FARP"
+
+#. interface
+#: scripts/map_import.gd
+msgid "Made with MAP IMPORT."
+msgstr "Réalisée avec MAP IMPORT."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "road %d"
+msgstr "route %d"
+
+#. interface
+#: scripts/map_import.gd
+msgid "MAP IMPORT wrote"
+msgstr "MAP IMPORT a écrit"
+
+#. interface
+#: scripts/map_import.gd
+msgid "that .json is too big to be a map's"
+msgstr "ce .json est trop volumineux pour être celui d’une carte"
+
+#. interface
+#: scripts/map_import.gd
+msgid "that .json isn't a map from EXPORT MAP DATA"
+msgstr "ce .json n’est pas une carte issue d’EXPORT MAP DATA"
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "This mission is on %s, a map you don't have. Ask the host for its mod, put it in your mods folder and tick it in MODS."
+msgstr "Cette mission se déroule sur %s, une carte que vous ne possédez pas. Demandez son mod à l’hôte, placez-le dans votre dossier de mods et cochez-le dans MODS."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "Your copy of the map %s isn't the same as the host's. Ask the host for theirs."
+msgstr "Votre copie de la carte %s n’est pas la même que celle de l’hôte. Demandez-la à l’hôte."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "VILLAGE"
+msgstr "VILLAGE"
+
+#. interface, mission
+#: scripts/map_import_page.gd scripts/tac_map.gd data/sorties/refugee/sortie.json:stages.1.name
+msgid "TOWN"
+msgstr "VILLE"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "ROAD"
+msgstr "ROUTE"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Click where the wing starts. Leave it out and the game picks a flat, dry spot."
+msgstr "Cliquez à l’endroit où commence l’escadre. Laissez-le de côté et le jeu choisira un endroit plat et sec."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Click to place a village. Right-click one to remove it."
+msgstr "Cliquez pour placer un village. Clic droit sur un village pour le supprimer."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Click to place a small town. Right-click one to remove it."
+msgstr "Cliquez pour placer une petite ville. Clic droit sur une ville pour la supprimer."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Click along the road's line. Right-click to finish it. Away from a line being drawn, right-click a road to remove it."
+msgstr "Cliquez le long du tracé de la route. Faites un clic droit pour le terminer. Hors d’un tracé en cours, un clic droit sur une route la supprime."
+
+#. interface
+#: scripts/map_import_page.gd scripts/menu.gd
+msgid "RESTART NOW"
+msgstr "REDÉMARRER"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "the map's name"
+msgstr "le nom de la carte"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "LOWEST POINT"
+msgstr "POINT LE PLUS BAS"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "How high the picture's black is."
+msgstr "Hauteur du noir de l’image."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "HIGHEST POINT"
+msgstr "POINT LE PLUS HAUT"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "How high the picture's white is."
+msgstr "Hauteur du blanc de l’image."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "EASE CLIFFS"
+msgstr "ADOUCIR LES FALAISES"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "The steepest slope left. TSFs, tanks and BETA can't use a cliff. 0 leaves the ground as it is."
+msgstr "La pente la plus raide conservée. Les TSF, les chars et les BETA ne peuvent pas franchir une falaise. 0 laisse le terrain tel quel."
+
+#. interface
+#: scripts/map_import_page.gd scripts/settings_rows.gd
+msgid "SMOOTH"
+msgstr "FLUIDE"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "For ground that comes out in steps, as an 8-bit picture's does."
+msgstr "Pour un terrain rendu par paliers, comme une image 8 bits."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "SEA: ON"
+msgstr "MER : OUI"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "SEA: OFF"
+msgstr "MER : NON"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "WATER LEVEL"
+msgstr "NIVEAU DE L’EAU"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Everything under this height is sea."
+msgstr "En dessous de cette altitude, tout est mer."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "COVER"
+msgstr "COUVERTURE"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "FOREST"
+msgstr "FORÊT"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "How much of the high ground is wooded. Drawn when the map is made."
+msgstr "Proportion des hauteurs couverte de bois. Dessinée à la création de la carte."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "FIELDS"
+msgstr "CHAMPS"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "How much of the flat ground is farmed. Drawn when the map is made."
+msgstr "Proportion des terrains plats cultivée. Dessinée à la création de la carte."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "TREE LINE"
+msgstr "LIGNE DES ARBRES"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "No trees higher than this over the water or the low ground."
+msgstr "Aucun arbre plus haut que cette limite au-dessus de l’eau ou des terrains bas."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "CLICK THE MAP TO PLACE"
+msgstr "CLIQUEZ SUR LA CARTE POUR PLACER"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "LET THE GAME PICK THE START"
+msgstr "LAISSER LE JEU CHOISIR LE DÉPART"
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "REMOVE THE LAST ROAD (%d ROAD%s)"
+msgstr "SUPPRIMER LA DERNIÈRE ROUTE (%d ROUTE%s)"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "FINISH"
+msgstr "TERMINER"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "MAKE THE MAP"
+msgstr "CRÉER LA CARTE"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "MAKE IT AGAIN"
+msgstr "LA REFAIRE"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "START ON ANOTHER"
+msgstr "RECOMMENCER AVEC UNE AUTRE"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Turn a height picture into a map for your missions. White is high, black is low, north is up. It covers 32 km a side."
+msgstr "Transformez une image de hauteur en carte pour vos missions. Le blanc est haut, le noir est bas, le nord est en haut. Elle couvre 32 km de côté."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Best: a 16-bit greyscale PNG or a RAW16 file, square, 1025 px or more. An 8-bit PNG works but comes out rougher."
+msgstr "Idéal : un PNG en niveaux de gris 16 bits ou un fichier RAW16, carré, de 1025 px ou plus. Un PNG 8 bits fonctionne mais donne un rendu plus grossier."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "CHOOSE A PICTURE"
+msgstr "CHOISIR UNE IMAGE"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Choose a height picture"
+msgstr "Choisissez une image de hauteur"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "CHANGE ONE OF YOUR MAPS"
+msgstr "MODIFIER UNE DE VOS CARTES"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "EXPORT MAP DATA"
+msgstr "EXPORTER LES DONNÉES DE LA CARTE"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "A map's heights, towns and roads as files other programs can read. Change them and open them here as a new map."
+msgstr "Les hauteurs, villes et routes d’une carte sous forme de fichiers lisibles par d’autres programmes. Modifiez-les et ouvrez-les ici comme une nouvelle carte."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "EXPORT"
+msgstr "EXPORTER"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Save the map's data"
+msgstr "Enregistrer les données de la carte"
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Couldn't export it: %s."
+msgstr "Impossible de l’exporter : %s."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Saved %s and %s.r16."
+msgstr "%s et %s.r16 enregistrés."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "SMALL"
+msgstr "PETITE"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "LARGE"
+msgstr "GRANDE"
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Can't use %s: %s."
+msgstr "Impossible d’utiliser %s : %s."
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/map_import_page.gd
+msgid " It's an 8-bit picture, so the ground is smoothed to hide its steps."
+msgstr " C’est une image 8 bits, le terrain est donc lissé pour masquer ses marches."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Can't open %s: %s."
+msgstr "Impossible d’ouvrir %s : %s."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Opened. MAKE THE MAP makes it a new map of your own."
+msgstr "Ouvert. CRÉER LA CARTE en fait une nouvelle carte qui vous appartient."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Couldn't open it: %s."
+msgstr "Impossible de l’ouvrir : %s."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Missions already made on this map keep their places, so check them after a big change."
+msgstr "Les missions déjà créées sur cette carte gardent leurs positions, alors vérifiez-les après une modification importante."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "This map isn't made yet. Press it again to throw it away."
+msgstr "Cette carte n’est pas encore créée. Appuyez encore une fois pour l’abandonner."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "The mission you had open has unsaved changes. Press RESTART NOW again to lose them, or press DONE and save it first."
+msgstr "La mission que vous aviez ouverte comporte des modifications non enregistrées. Appuyez encore une fois sur REDÉMARRER MAINTENANT pour les perdre, ou appuyez sur TERMINÉ et enregistrez-la d’abord."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "This map isn't made yet. Press DONE again to leave it."
+msgstr "Cette carte n’est pas encore créée. Appuyez encore une fois sur TERMINÉ pour la quitter."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Give the map a name first."
+msgstr "Donnez d’abord un nom à la carte."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Making the map..."
+msgstr "Création de la carte..."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Couldn't save the map: %s."
+msgstr "Impossible d’enregistrer la carte : %s."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Made. RESTART NOW, then pick %s in the MISSION BUILDER's map list. It's the mod mods/%s: give that folder to anyone you play it with."
+msgstr "C’est fait. REDÉMARRER MAINTENANT, puis choisissez %s dans la liste des cartes du CONSTRUCTEUR DE MISSIONS. C’est le mod mods/%s : donnez ce dossier à toute personne avec qui vous y jouez."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "No picture yet"
+msgstr "Aucune image pour l’instant"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "missions stay inside this line"
+msgstr "les missions restent à l’intérieur de cette ligne"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Working..."
+msgstr "Traitement en cours..."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Red is steeper than %d degrees"
+msgstr "Le rouge est plus raide que %d degrés"
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "%d villages and towns is the most."
+msgstr "%d villages et villes au maximum."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "%d roads is the most."
+msgstr "%d routes au maximum."
+
 #. interface, loadout
 #: scripts/mech_v3.gd data/equipment/shields/t92.json:name
 msgid "TYPE-92"
@@ -30311,11 +30974,6 @@ msgstr ""
 "\n"
 "Le jeu tournait sous DIRECTX 12, il utilisera donc VULKAN au prochain démarrage\n"
 "(PARAMÈTRES > GRAPHIQUES > MOTEUR DE RENDU)."
-
-#. interface
-#: scripts/menu.gd
-msgid "RESTART NOW"
-msgstr "REDÉMARRER"
 
 #. interface
 #: scripts/menu.gd
@@ -31134,8 +31792,8 @@ msgstr "CARTES OUVERTES  (sans BETA)"
 
 #. interface
 #: scripts/mission_board.gd
-msgid "OFF THE RECORD: nobody dies, no medals. You still earn credits and cards."
-msgstr "NON OFFICIEL : personne ne meurt, aucune médaille. Vous gagnez quand même des crédits et des cartes."
+msgid "OFF THE RECORD: nobody dies, no medals. You still earn XP, credits and cards."
+msgstr "OFF THE RECORD : personne ne meurt, pas de médailles. Vous gagnez quand même de l’XP, des crédits et des cartes."
 
 #. interface
 #: scripts/mission_board.gd
@@ -31794,11 +32452,6 @@ msgstr "RASANT"
 #: scripts/mode_figure.gd
 msgid "LEAP"
 msgstr "SAUT"
-
-#. interface
-#: scripts/mode_figure.gd
-msgid "ON FOOT"
-msgstr "À PIED"
 
 #. interface
 #: scripts/mode_figure.gd
@@ -33509,12 +34162,12 @@ msgid "LEAVE AS IT IS"
 msgstr "LAISSER TEL QUEL"
 
 #. interface
-#: scripts/os_config.gd
+#: scripts/os_config.gd scripts/radio_wheel.gd
 msgid "TURN ON"
 msgstr "ACTIVER"
 
 #. interface
-#: scripts/os_config.gd
+#: scripts/os_config.gd scripts/radio_wheel.gd
 msgid "TURN OFF"
 msgstr "DÉSACTIVER"
 
@@ -34392,8 +35045,10 @@ msgstr "MERCI"
 msgid "%s went into your INVENTORY  (I)."
 msgstr "%s rejoint votre INVENTAIRE  (I)."
 
-#. interface, mission
-#: scripts/peep_vend.gd scripts/story_route.gd data/sorties/laserjagd/sortie.json:stages.2.name data/sorties/laserjagd/sortie.json:mission.steps.2 data/sorties/laserjagd_line/sortie.json:mission.steps.2 data/sorties/laserjagd_v2/sortie.json:stages.1.name
+#. interface
+#. The flap on a vending machine: push it open. Not an advance (that's the entry without a context).
+#: scripts/peep_vend.gd
+msgctxt "vending machine"
 msgid "PUSH"
 msgstr "POUSSER"
 
@@ -34848,11 +35503,27 @@ msgstr ""
 "\n"
 "Retrait des cadres. Ses quartiers ont été vidés. Son nom ne figure pas sur le mur."
 
+#. interface, briefing
+#. Japanese in the game: 今日から、あなたたちの新しい編隊長よ。
+#: scripts/pilot_gen.gd data/briefing_lines.json:lines.324.en
+msgid "From today, your new flight lead."
+msgstr "À partir d’aujourd’hui, voici votre chef d’escadrille."
+
+#. interface, briefing
+#. Japanese in the game: %sから転属よ。
+#: scripts/pilot_gen.gd data/briefing_lines.json:lines.325.en
+msgid "Transferred in from the %s."
+msgstr "Mutation depuis %s."
+
 #. interface
 #: scripts/pilot_gen.gd
-#, c-format
-msgid "NEW PILOT%s  新任紹介"
-msgstr "NOUVEAU PILOTE%s  新任紹介"
+msgid "NEW PILOTS  新任紹介"
+msgstr "NOUVEAUX PILOTES  新任紹介"
+
+#. interface
+#: scripts/pilot_gen.gd
+msgid "NEW PILOT  新任紹介"
+msgstr "NOUVEAU PILOTE  新任紹介"
 
 #. interface
 #: scripts/pilot_mech.gd
@@ -35335,6 +36006,11 @@ msgid "SPACE / CLICK  swing as the ring closes     ESC  leave the table"
 msgstr "ESPACE / CLIC  frappez quand l’anneau se referme     ESC  quitter la table"
 
 #. interface
+#: scripts/pintle_cam.gd scripts/reaver.gd
+msgid "REAVER"
+msgstr "REAVER"
+
+#. interface
 #: scripts/pintle_cam.gd scripts/quick_menu.gd scripts/vr_controls.gd
 msgid "PINTLE AUTO"
 msgstr "SUPPORTS AUTO"
@@ -35362,41 +36038,48 @@ msgstr "ALT %3d  %3d km/h"
 
 #. interface
 #: scripts/pod_pickup.gd
-msgid "POD OUT OF REACH"
-msgstr "CAPSULE HORS DE PORTÉE"
-
-#. interface
-#: scripts/pod_pickup.gd
-msgid "SETTING THE POD DOWN"
-msgstr "DÉPOSE DE LA CAPSULE"
-
-#. interface
-#: scripts/pod_pickup.gd
-msgid "PICKING UP THE POD"
-msgstr "RÉCUPÉRATION DE LA CAPSULE"
+msgid "OUT OF REACH"
+msgstr "HORS DE PORTÉE"
 
 #. interface
 #: scripts/pod_pickup.gd
 #, c-format
-msgid "HOLD %s  SET THE POD DOWN"
-msgstr "MAINTENIR %s  DÉPOSER LA CAPSULE"
+msgid "SETTING THE %s DOWN"
+msgstr "DÉPOSE DE %s"
 
 #. interface
 #: scripts/pod_pickup.gd
 #, c-format
-msgid "HOLD %s  PICK UP THE POD"
-msgstr "MAINTENIR %s  RÉCUPÉRER LA CAPSULE"
+msgid "PICKING UP THE %s"
+msgstr "PRISE DE %s"
 
 #. interface
 #: scripts/pod_pickup.gd
 #, c-format
+msgid "HOLD %s  SET THE %s DOWN"
+msgstr "MAINTENIR %s  DÉPOSER %s"
+
+#. interface
+#: scripts/pod_pickup.gd
+#, c-format
+msgid "HOLD %s  PICK UP THE %s"
+msgstr "MAINTENIR %s  PRENDRE %s"
+
+#. interface
+#: scripts/pod_pickup.gd
+msgid "PILOT %d m  -  GET BESIDE THEM"
+msgstr "PILOTE %d m  -  PLACEZ-VOUS À CÔTÉ"
+
+#. interface
+#: scripts/pod_pickup.gd
 msgid "POD %d m  -  GET BESIDE IT"
 msgstr "CAPSULE %d m  -  METTEZ-VOUS À CÔTÉ"
 
 #. interface
 #: scripts/pod_pickup.gd
-msgid "POD  -  COME LOW AND SLOW"
-msgstr "CAPSULE  -  APPROCHEZ BAS ET LENTEMENT"
+#, c-format
+msgid "%s  -  COME LOW AND SLOW"
+msgstr "%s  -  VOL BAS ET LENT"
 
 #. interface
 #: scripts/pod_pickup.gd
@@ -35408,15 +36091,20 @@ msgstr "DÉPOSEZ BAS ET LENTEMENT"
 msgid "NOT ON THE WATER - FIND LAND OR A DECK"
 msgstr "PAS SUR L’EAU - TROUVEZ LA TERRE OU UN PONT"
 
-#. interface, TSF research
-#: scripts/pod_pickup.gd scripts/xinba/research/QuadGuns.gd scripts/xinba/research/RecoveryUI.gd
-msgid "POD"
-msgstr "CAPSULE"
+#. interface
+#: scripts/pod_pickup.gd
+msgid "PILOT SET DOWN - SAFE"
+msgstr "PILOTE DÉPOSÉ - EN SÉCURITÉ"
 
 #. interface
 #: scripts/pod_pickup.gd scripts/story_sortie.gd
 msgid "POD SET DOWN - PILOT SAFE"
 msgstr "CAPSULE DÉPOSÉE - PILOTE SAIN ET SAUF"
+
+#. interface
+#: scripts/pod_pickup.gd
+msgid "PILOT SET DOWN - NOT SAFE HERE"
+msgstr "PILOTE DÉPOSÉ - PAS EN SÉCURITÉ ICI"
 
 #. interface
 #: scripts/pod_pickup.gd
@@ -36409,8 +37097,10 @@ msgstr "VOUS AVEZ ÉLIMINÉ %s"
 msgid "KILLED BY %s"
 msgstr "TUEUR : %s"
 
-#. interface, mission
-#: scripts/pvp_match.gd data/missions/training_cqb.json:briefing.1.slide.cards.1.name
+#. interface
+#. A drawn PvP match: a tie. Not drawing a sword (that's the entry without a context).
+#: scripts/pvp_match.gd
+msgctxt "match result"
 msgid "DRAW"
 msgstr "ÉGALITÉ"
 
@@ -36991,6 +37681,11 @@ msgid "BETA AT THE POD"
 msgstr "BETA SUR LA CAPSULE"
 
 #. interface
+#: scripts/radio_wheel.gd
+msgid "BEACON"
+msgstr "BALISE"
+
+#. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/radio_wheel.gd
 msgid "YOU: ALL "
@@ -37099,11 +37794,6 @@ msgstr "REPLI APPROUVÉ PAR LE CP : "
 #, c-format
 msgid "GRANTED (%s)"
 msgstr "ACCORDÉ (%s)"
-
-#. interface
-#: scripts/reaver.gd
-msgid "REAVER"
-msgstr "REAVER"
 
 #. interface
 #: scripts/reaver.gd
@@ -37395,11 +38085,6 @@ msgstr "retour à DIRECTX 12, le pilote Vulkan d’AMD a planté : session"
 #, c-format
 msgid "%ssession %s on %s ended: %s. Done: %s"
 msgstr ""
-
-#. interface
-#: scripts/render_fallback.gd
-msgid "the engine stopped itself (0xC0000409 in the game's own file), not the renderer"
-msgstr "le moteur s’est arrêté de lui-même (0xC0000409 dans le fichier du jeu), pas le moteur de rendu"
 
 #. interface
 #: scripts/render_fallback.gd
@@ -39550,6 +40235,26 @@ msgstr "DU CALME"
 
 #. interface
 #: scripts/settings_rows.gd
+msgid "AUTO TERRAIN FOLLOW"
+msgstr "SUIVI AUTOMATIQUE DU TERRAIN"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "ON: switching between NOE and jump mode turns terrain follow on by itself. OFF: both start without it, so your height is up to you. X still turns it on and off.  Applies at your next switch."
+msgstr "ACTIVÉ : le passage entre NOE et le mode saut active le suivi du terrain tout seul. DÉSACTIVÉ : les deux démarrent sans lui, votre altitude est donc à votre charge. X l’active et le désactive toujours.  S’applique au prochain basculement."
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "DISTRESS BEACONS"
+msgstr "BALISES DE DÉTRESSE"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "Marks pilots in trouble, each with its own shape, colour and sound: pink for a TSF that's down, amber for an escape pod, yellow for a pilot on foot. STANDARD: small. BOLD: big, with their name. OFF: no marks or sound. Turn your own on or off from the radio wheel.  Applies at once."
+msgstr "Signale les pilotes en détresse, chacun avec sa propre forme, sa couleur et son signal sonore : rose pour un TSF abattu, ambre pour une capsule d’évacuation, jaune pour un pilote à pied. STANDARD : petit. BOLD : grand, avec son nom. DÉSACTIVÉ : ni marque ni son. Vous pouvez activer ou désactiver le vôtre depuis la roue radio.  S’applique immédiatement."
+
+#. interface
+#: scripts/settings_rows.gd
 msgid "FLIGHT PATH MARKER"
 msgstr "MARQUEUR DE TRAJECTOIRE"
 
@@ -39605,11 +40310,6 @@ msgstr "DISCRET : un petit triangle pâle au-dessus de chaque pilote de votre es
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "BOLD"
-msgstr "MARQUÉ"
-
-#. interface
-#: scripts/settings_rows.gd
 msgid "ONE LINE: the other flight shows as one line on the roster, \"SHIDEN FLIGHT 3/4\". EACH PILOT: a row for every pilot of it, under your own flight's.  Applies at once."
 msgstr "UNE LIGNE : l’autre escadrille tient sur une seule ligne dans la liste, « ESCADRILLE SHIDEN 3/4 ». CHAQUE PILOTE : une ligne pour chaque pilote de cette escadrille, sous celles de votre escadrille.  S’applique immédiatement."
 
@@ -39632,11 +40332,6 @@ msgstr "ROTATION VR"
 #: scripts/settings_rows.gd
 msgid "In a VR headset, the right stick turns your TSF: SMOOTH for as long as it's held, or in STEPS, so far for each flick, which is easier on the stomach."
 msgstr "Dans un casque VR, le stick droit fait tourner votre TSF : FLUIDE tant que vous le maintenez, ou par PALIERS, d’un angle fixe à chaque impulsion, ce qui est plus doux pour l’estomac."
-
-#. interface
-#: scripts/settings_rows.gd
-msgid "SMOOTH"
-msgstr "FLUIDE"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40163,11 +40858,6 @@ msgstr "LE POSTE"
 
 #. interface
 #: scripts/sortie_gen.gd
-msgid "THE FARP"
-msgstr "LE FARP"
-
-#. interface
-#: scripts/sortie_gen.gd
 msgid "ROUTE A"
 msgstr "ROUTE A"
 
@@ -40670,6 +41360,39 @@ msgid "Black Marrow - split cockpit liner"
 msgstr "Black Marrow - doublure de cockpit fendue"
 
 #. interface
+#: scripts/start_check.gd
+#, c-format
+msgid ""
+"The game can't start because a mod's files are missing.\n"
+"\n"
+"override.cfg, in the game's folder, tells the game to load this, and it isn't there:\n"
+"%s\n"
+"\n"
+msgstr ""
+"Le jeu ne peut pas démarrer car des fichiers d’un mod sont manquants.\n"
+"\n"
+"override.cfg, dans le dossier du jeu, demande au jeu de charger ceci, et il est introuvable :\n"
+"%s\n"
+"\n"
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/start_check.gd
+#, c-format
+msgid ""
+"To play without the mod, delete override.cfg. To play with it, install the mod again.\n"
+"\n"
+"Deleting override.cfg also puts RENDERER and RENDER THREAD back to their defaults. Your saves stay as they are.\n"
+"\n"
+"The game's folder: %s"
+msgstr ""
+"Pour jouer sans le mod, supprimez override.cfg. Pour jouer avec, réinstallez le mod.\n"
+"\n"
+"Supprimer override.cfg remet aussi RENDERER et RENDER THREAD à leurs valeurs par défaut. Vos sauvegardes restent intactes.\n"
+"\n"
+"Dossier du jeu : %s"
+
+#. interface
 #: scripts/stat_chart.gd
 msgid "ACCEL"
 msgstr "ACCÉL."
@@ -41030,6 +41753,11 @@ msgstr "DÉPART"
 #: scripts/story_route.gd
 msgid "ALT LZ"
 msgstr "ALT LZ"
+
+#. interface, mission
+#: scripts/story_route.gd data/sorties/laserjagd/sortie.json:stages.2.name data/sorties/laserjagd/sortie.json:mission.steps.2 data/sorties/laserjagd_line/sortie.json:mission.steps.2 data/sorties/laserjagd_v2/sortie.json:stages.1.name data/sorties/line_cull/sortie.json:stages.1.name
+msgid "PUSH"
+msgstr "POUSSER"
 
 #. interface
 #: scripts/story_route.gd
@@ -41880,11 +42608,6 @@ msgstr "LASERS (confirmés)"
 #: scripts/tac_map.gd
 msgid "FRONT LINE"
 msgstr "LIGNE DE FRONT"
-
-#. interface, mission
-#: scripts/tac_map.gd data/sorties/refugee/sortie.json:stages.1.name
-msgid "TOWN"
-msgstr "VILLE"
 
 #. interface
 #: scripts/tac_map.gd
@@ -43937,11 +44660,6 @@ msgstr "À QUELLE DISTANCE ? UN NOMBRE EN MÈTRES."
 
 #. interface
 #: scripts/tsf_os.gd
-msgid "AUTOFIRE ONLY ENGAGES TANK, GRAPPLER, DESTROYER AND LASER-CLASS."
-msgstr "LE TIR AUTOMATIQUE N'ENGAGE QUE LES TANK, GRAPPLER, DESTROYER ET LASER."
-
-#. interface
-#: scripts/tsf_os.gd
 msgid "RESET"
 msgstr "RÉINITIALISER"
 
@@ -43957,8 +44675,8 @@ msgstr "ÇA NE LAISSE RIEN À ABATTRE."
 
 #. interface
 #: scripts/tsf_os.gd
-msgid "WHICH? TANKS, GRAPPLERS, DESTROYERS, LASERS OR ALL."
-msgstr "LESQUELS ? TANKS, GRAPPLERS, DESTROYERS, LASERS OU TOUS."
+msgid "WHICH? TANKS, GRAPPLERS, DESTROYERS, LASERS, SOLDIERS, BIG BETA OR ALL."
+msgstr "LESQUELS ? TANKS, GRAPPLERS, DESTROYERS, LASERS, SOLDIERS, GROS BETA OU TOUS."
 
 #. interface
 #: scripts/tsf_os.gd
@@ -44459,8 +45177,8 @@ msgstr "  RANGE 300:  L’AUTOFIRE MAINTIENT AU-DELÀ DE 300 M.  RANGE FULL: SAN
 
 #. interface
 #: scripts/tsf_os.gd
-msgid "  TARGET TANKS:  OR GRAPPLERS, DESTROYERS, LASERS, ALL"
-msgstr "  TARGET TANKS:  OU GRAPPLERS, DESTROYERS, LASERS, ALL"
+msgid "  TARGET TANKS:  OR GRAPPLERS, DESTROYERS, LASERS, SOLDIERS, BIG, ALL"
+msgstr "  TARGET TANKS :  OU GRAPPLERS, DESTROYERS, LASERS, SOLDIERS, BIG, ALL"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46616,11 +47334,6 @@ msgid "Start at FARP Mizuho, on the west side of the basin. No BETA, no objectiv
 msgstr "Départ à la FARP Mizuho, sur le flanc ouest du bassin. Aucun BETA, aucun objectif."
 
 #. mission
-#: data/missions/open_asagiri.json:params.0.0 data/missions/open_coast.json:params.0.0 data/missions/open_dustbowl.json:params.0.0 data/missions/open_hive_naval.json:params.0.0 data/missions/open_kitayama.json:params.0.0 data/missions/open_kunihara.json:params.0.0
-msgid "SECTOR"
-msgstr "SECTEUR"
-
-#. mission
 #: data/missions/open_asagiri.json:params.0.1
 msgid "Sakura to Toge"
 msgstr "De Sakura à Toge"
@@ -48338,6 +49051,11 @@ msgstr "RANGER"
 #: data/missions/training_cqb.json:briefing.1.slide.cards.0.key
 msgid "hold H + both clicks"
 msgstr "maintenez H + les deux clics"
+
+#. mission
+#: data/missions/training_cqb.json:briefing.1.slide.cards.1.name
+msgid "DRAW"
+msgstr "ÉGALITÉ"
 
 #. mission
 #: data/missions/training_cqb.json:briefing.1.slide.cards.2.name
@@ -56291,53 +57009,281 @@ msgstr "À partir d’aujourd’hui, un des nôtres. Souhaitez-lui la bienvenue.
 msgid "From today, they're all one of us. Make them welcome."
 msgstr "À partir d’aujourd’hui, ils sont tous des nôtres. Souhaitez-leur la bienvenue."
 
-#. briefing
-#. Japanese in the game: 今日から、あなたたちの新しい編隊長よ。
-#: data/briefing_lines.json:lines.324.en
-msgid "From today, your new flight lead."
-msgstr "À partir d’aujourd’hui, voici votre chef d’escadrille."
-
 #. briefing. Speaker: HQ
 #. Japanese in the game: 目標はこのハイヴだ。我々はブラック・マロウと呼んでいる。外から叩いて落ちたハイヴは一つもない。だから今回は、中に入る。
-#: data/briefing_lines.json:lines.325.en
+#: data/briefing_lines.json:lines.326.en
 msgid "Your target is this Hive. We call it Black Marrow. Nobody has ever brought one down from the outside, so this time we're going in."
 msgstr "Votre cible est cette Hive. Nous l’appelons Black Marrow. Personne n’a jamais réussi à en abattre une depuis l’extérieur, alors cette fois, nous entrons."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: お前たちは軌道から降下し、クレーターの南の縁に降りる。周辺の光線級は砲撃で黙らせたが、いずれ次が上がってくる。地上に長居はするな。
-#: data/briefing_lines.json:lines.326.en
+#: data/briefing_lines.json:lines.327.en
 msgid "You'll drop from orbit and come down on the south rim of the crater. The shelling has silenced the Laser-class around it, but more will come up sooner or later, so don't linger on the surface."
 msgstr "Vous larguerez depuis l’orbite et descendrez sur le rebord sud du cratère. Le bombardement a fait taire les Lasers aux alentours, mais d’autres remonteront tôt ou tard, alors ne traînez pas en surface."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 国連のハルバード隊が先に降りて、北側で派手に暴れる。BETAがそちらに気を取られている間に、お前たちは地下へ入れ。
-#: data/briefing_lines.json:lines.327.en
+#: data/briefing_lines.json:lines.328.en
 msgid "The UN's Halberd divers go in ahead of you and make as much noise as they can to the north. While the BETA are busy with them, you get underground."
 msgstr "Les plongeurs Halberd de l’ONU passent devant vous et font le plus de bruit possible au nord. Pendant que les BETA sont occupés avec eux, vous descendez sous terre."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 入口は四つあり、どれを選んでも下で合流する。途中、生きた膜がトンネルを塞いでいる。開くまで撃ち込め。
-#: data/briefing_lines.json:lines.328.en
+#: data/briefing_lines.json:lines.329.en
 msgid "There are four ways in, and they all join up further down. You'll find living membranes closing off the tunnels. Keep shooting them until they open."
 msgstr "Il y a quatre entrées, et elles se rejoignent toutes plus bas. Vous trouverez des membranes vivantes qui bouchent les tunnels. Continuez à tirer dessus jusqu’à ce qu’elles s’ouvrent."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 一番下までは道のりで十五キロ、深さは二千メートルになる。補給は届かない。無線も途中で切れる。
-#: data/briefing_lines.json:lines.329.en
+#: data/briefing_lines.json:lines.330.en
 msgid "It's fifteen kilometres of tunnel to the bottom, two thousand metres down. We can't get supplies to you, and you'll lose the radio partway."
 msgstr "Quinze kilomètres de tunnel jusqu’au fond, à deux mille mètres de profondeur. Nous ne pourrons pas vous ravitailler, et vous perdrez la radio en chemin."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 一番下に、このハイヴを動かしている上位存在がいる。長い腕で機体を掴みにくる。誰かが捕まったら、残りの者が本体を撃て。そうすれば放す。
-#: data/briefing_lines.json:lines.330.en
+#: data/briefing_lines.json:lines.331.en
 msgid "At the very bottom is the Superior, the thing that runs this Hive. It has long arms, and it will try to grab you. If it gets hold of someone, the rest of you shoot the body. That makes it let go."
 msgstr "Tout au fond se trouve le Superior, ce qui fait fonctionner cette Hive. Il a de longs bras et il essaiera de vous attraper. S’il s’empare de quelqu’un, les autres, tirez sur le corps. Ça le fera lâcher."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: あれを殺せば、ハイヴは止まると見ている。まだ誰も確かめていない。お前たちが最初になる。
-#: data/briefing_lines.json:lines.331.en
+#: data/briefing_lines.json:lines.332.en
 msgid "We believe the Hive stops when it dies. Nobody has ever confirmed that. You'll be the first."
 msgstr "Nous pensons que la Hive s’arrête quand il meurt. Personne ne l’a jamais confirmé. Vous serez les premiers."
+
+#. radio
+#. Japanese in the game: 燃料タンクと弾薬キャニスターを、群れから離れた場所に落とす。周囲を警戒しつつ、一機ずつ補給しろ。
+#: data/radio_flight_calls.json:lines.st_cl_cp_stop.en
+msgid "I'm dropping a fuel tank and ammunition canisters on a clear spot away from the herds. Set up a perimeter and fill up one at a time."
+msgstr "Je largue un réservoir de carburant et des caisses de munitions sur un point dégagé, loin des troupeaux. Établissez un périmètre et ravitailler un par un."
+
+#. radio
+#. Japanese in the game: シデン小隊が二機やられた！群れのど真ん中で孤立している！救援に向かえ！
+#: data/radio_flight_calls.json:lines.st_cl_sh_help.en
+msgid "Shiden Flight's lost two machines, and they're stuck in the middle of that herd! Get over there!"
+msgstr "L'escadrille Shiden a perdu deux machines, et elle est coincée au milieu de ce troupeau ! Foncez là-bas !"
+
+#. radio
+#. Japanese in the game: CP。君たちの担当区域、浜から平原の縁までにBETAがおよそ千。トンネルからまだ出てくる。数を減らせ。上陸は君たち次第だ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_horde.en
+msgid "CP. We estimate about a thousand BETA in your sector, from the strand to the edge of the plain, and more coming up out of the tunnels. Thin them out. The landing waits on you."
+msgstr "CP. Nous estimons à environ un millier de BETA dans votre secteur, de la plage jusqu'à la lisière de la plaine, et d'autres remontent des tunnels. Éclaircissez-les. Le débarquement dépend de vous."
+
+#. radio
+#. Japanese in the game: サンダーボルトが甲板を離れた。浜沿いに低く入ってくる。西側では射線に注意しろ。
+#: data/radio_flight_calls.json:lines.st_hh_cf_a10.en
+msgid "The Thunderbolts are off their deck. They're coming in low along the strand, so watch your fire on the west side."
+msgstr "Les Thunderbolts ont quitté leur pont. Ils arrivent bas le long de la plage, alors attention à votre tir côté ouest."
+
+#. radio
+#. Japanese in the game: これ以上は待てない。上陸艇を今出す。残りを浜に近づけるな。
+#: data/radio_flight_calls.json:lines.st_hh_cp_secure_t.en
+msgid "We can't wait any longer. The landing craft are going in now. Keep whatever's left of them off the strand."
+msgstr "Nous ne pouvons pas attendre davantage. Les chalands de débarquement partent maintenant. Empêchez ce qu'il en reste d'atteindre la plage."
+
+#. radio
+#. Japanese in the game: FOBの補給フレームが浜の水際に立った。四ベイ、いつでも使える。
+#: data/radio_flight_calls.json:lines.st_hh_cf_frames.en
+msgid "The FOB's reloading frames are up on the strand by the water line. Four bays, ready when you are."
+msgstr "Les cadres de ravitaillement du FOB sont en place sur la plage, au bord de l'eau. Quatre baies, prêtes quand vous voudrez."
+
+#. radio
+#. Japanese in the game: 今なら少し時間がある。できるならFOBのフレームで再装備しろ。命令ではないが、私ならそうする。この静けさがいつまで続くかわからない。
+#: data/radio_flight_calls.json:lines.st_hh_cp_reload.en
+msgid "You've got a window. Rearm at the FOB's frames if you can. It isn't an order, but I'd take it. Nobody knows how long this quiet will last."
+msgstr "Vous avez une fenêtre. Réarmez aux cadres du FOB si vous pouvez. Ce n'est pas un ordre, mais je le prendrais. Personne ne sait combien de temps durera ce calme."
+
+#. radio
+#. Japanese in the game: 重光線級だ。二体、ドリフトの入口の西、クレーターの縁にいる。艦隊を撃っている。誰かが止めなければ、沖の艦を全部沈められる。君たちが行け。
+#: data/radio_flight_calls.json:lines.st_hh_cp_heavy.en
+msgid "Two Heavy Laser-class, up on the crater rim west of the drift mouth. They're firing on the fleet, and they'll sink every ship out there if nobody stops them. That's you."
+msgstr "Deux Heavy Laser, sur la crête du cratère à l'ouest de l'entrée du drift. Ils tirent sur la flotte et ils couleront tous les navires au large si personne ne les arrête. C'est à vous."
+
+#. radio
+#. Japanese in the game: 艦隊はもう持たない。今すぐ仕留めろ！
+#: data/radio_flight_calls.json:lines.st_hh_cp_hurry.en
+msgid "The fleet can't take much more of this. Kill them now!"
+msgstr "La flotte n'en supportera pas davantage. Abattez-les maintenant !"
+
+#. radio
+#. Japanese in the game: 発進を許可する。南の街道に沿って国原へ向かえ。市街に着くまで、途中にBETAはいない。
+#: data/radio_flight_calls.json:lines.st_in_cp_launch.en
+msgid "You're cleared to launch. Follow the south road up to Kunihara. There's nothing in your way until you reach the city."
+msgstr "Vous êtes autorisés à décoller. Suivez la route sud jusqu'à Kunihara. Rien sur votre chemin jusqu'à la ville."
+
+#. radio
+#. Japanese in the game: BETAの主力は北の街道を下って、まっすぐ市街へ向かっている。入ってきたところを叩け。
+#: data/radio_flight_calls.json:lines.st_in_cp_north.en
+msgid "The main stream is coming down the north road, straight at the city. Kill them as they come in."
+msgstr "Le flux principal descend la route nord, droit sur la ville. Abattez-les au fur et à mesure qu'ils arrivent."
+
+#. radio
+#. Japanese in the game: エレベーター上げ。格納庫甲板、退避せよ。
+#: data/radio_flight_calls.json:lines.st_hl_sc_elevators.en
+msgid "Elevators coming up. Hangar deck, clear the lifts."
+msgstr "Ascenseurs en montée. Pont hangar, dégagez les ascenseurs."
+
+#. radio
+#. Japanese in the game: 発艦せよ、発艦せよ！海神がやられている、今すぐ出ろ！
+#: data/radio_flight_calls.json:lines.st_hl_sc_launch.en
+msgid "Launch, launch, launch! The Wadatsumi are getting torn apart out there, go now!"
+msgstr "Décollage, décollage, décollage ! Les Wadatsumi sont en train d'être déchirés là-bas, sortez maintenant !"
+
+#. radio
+#. Japanese in the game: 浜の前線基地で補給トラックが動いている。いったん戻って補給しろ。それから進撃だ。
+#: data/radio_flight_calls.json:lines.st_hl_cp_fob.en
+msgid "The rig trucks are running at the FOB on the strand. Get back down there, rearm and refuel, and then we push."
+msgstr "Les camions de ravitaillement tournent au FOB sur la plage. Redescendez là-bas, réarmez et refaites le plein, puis on pousse."
+
+#. radio
+#. Japanese in the game: 紫電小隊が坑道内で通信途絶。進入して状況を確認しろ。ライト点灯。
+#: data/radio_flight_calls.json:lines.st_hl_cp_taka_in.en
+msgid "Shiden's gone silent in the drift. Get in there and find out what happened. Lamps on."
+msgstr "Shiden ne répond plus dans le drift. Entrez et découvrez ce qui s'est passé. Feux allumés."
+
+#. radio
+#. Japanese in the game: 撤退を許可する。海へ出ろ。母艦へ戻れ。
+#: data/radio_flight_calls.json:lines.st_hl_cp_abort.en
+msgid "You're cleared to withdraw. Get out over the water and back to the carrier."
+msgstr "Vous êtes autorisés à décrocher. Sortez au-dessus de l'eau et rejoignez le porte-avions."
+
+#. radio
+#. Japanese in the game: ハイヴの東側から要塞級が出てきた！工兵に向かってまっすぐ進んでいる、止めろ！
+#: data/radio_flight_calls.json:lines.st_hl_cp_fort_gate.en
+msgid "a Fort-class has come out of the east side of the Hive, and it's heading straight for the engineers! Stop it!"
+msgstr "un Fort est sorti du côté est de la Hive, et il fonce droit sur les sapeurs ! Arrêtez-le !"
+
+#. radio
+#. Japanese in the game: 発進を許可する。海から敵だ、防潮堤へ急げ。
+#: data/radio_flight_calls.json:lines.st_sw_cp_launch.en
+msgid "You're cleared to launch. The enemy is coming from the sea, so get to the wall fast."
+msgstr "Vous êtes autorisés à décoller. L'ennemi arrive par la mer, alors rejoignez la digue au plus vite."
+
+#. radio
+#. Japanese in the game: カタパルトへ前進。足をプレートに載せろ。
+#: data/radio_flight_calls.json:lines.st_sw_cp_moveup.en
+msgid "Move up onto the catapults. Feet on the plates."
+msgstr "Avancez sur les catapultes. Pieds sur les plaques."
+
+#. radio
+#. Japanese in the game: 砲兵が射撃を開始した。先にAL弾、続いて榴弾だ。弾着までは高度を上げるな。
+#: data/radio_flight_calls.json:lines.st_sj_cp_firemission_al_go__b.en
+msgid "The guns are firing now. Anti-laser rounds first, then high explosive. Stay low until they land."
+msgstr "L'artillerie tire maintenant. Obus anti-laser d'abord, puis explosifs. Restez bas jusqu'à l'impact."
+
+#. radio
+#. Japanese in the game: 支援砲撃を開始した。そちらの突入に合わせて弾着する。AL弾、続いて榴弾だ。高度を低く保て。
+#: data/radio_flight_calls.json:lines.st_sj_cp_firemission_al_go__c.en
+msgid "Your fire mission is on its way, timed to your run. Anti-laser rounds, then high explosive. Keep your altitude down."
+msgstr "Votre mission de tir est lancée, calée sur votre passe. Obus anti-laser, puis explosifs. Gardez une altitude basse."
+
+#. radio
+#. Japanese in the game: 砲兵が支援射撃を開始した。まずAL弾、その直後に榴弾が着弾する。上昇するな。
+#: data/radio_flight_calls.json:lines.st_sj_cp_firemission_al_go__d.en
+msgid "The artillery is firing for you. The anti-laser rounds go in first and the high explosive right behind them. Don't climb."
+msgstr "L'artillerie tire pour vous. Les obus anti-laser partent en premier, les explosifs juste derrière. Ne montez pas."
+
+#. radio
+#. Japanese in the game: そこまでだ。浜の数は十分に減った。上陸部隊が向かっている。海岸、確保。
+#: data/radio_flight_calls.json:lines.st_hh_cp_secure.en
+msgid "That's enough. The beach is thinned out, and the landing force is on its way in. The beach is secure."
+msgstr "C'est assez. La plage est éclaircie, et la force de débarquement arrive. La plage est sécurisée."
+
+#. radio
+#. Japanese in the game: 全部隊へ、第一陣の上陸艇が接岸する。戦車、装甲車、その後に砲兵。戦術機部隊、揚陸の間は線を守れ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_deploy.en
+msgid "All units, the first landing craft are running in. Tanks and IFVs first, then the guns. TSFs, hold the line while they come ashore."
+msgstr "À toutes les unités, les premiers chalands de débarquement arrivent. Les chars et les VCI d'abord, puis l'artillerie. TSF, tenez la ligne pendant qu'ils débarquent."
+
+#. radio
+#. Japanese in the game: また一隻やられた！艦首から沈んでいく！急いでくれ！
+#: data/radio_flight_calls.json:lines.st_hh_cf_sinking.en
+msgid "We've lost another one! She's going down by the bow! Hurry!"
+msgstr "On en a encore perdu un ! Il sombre par l'avant ! Vite !"
+
+#. radio
+#. Japanese in the game: 気をつけろ。周りに普通の光線級もいる、それに縁の上に要塞級だ。上がった瞬間に見られるぞ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_guards.en
+msgid "Be careful. There are ordinary Laser-class round them as well, and a Fort-class on the rim. The moment you come up, they'll see you."
+msgstr "Faites attention. Il y a aussi des Laser ordinaires autour d'eux, et un Fort sur la crête. Dès que vous montez, ils vous voient."
+
+#. radio
+#. Japanese in the game: 戦艦に直撃！火災、傾いている！あれを止めてくれ！
+#: data/radio_flight_calls.json:lines.st_hh_cf_sinking2.en
+msgid "Direct hit on a battleship! She's on fire and listing! Stop those things!"
+msgstr "Coup direct sur un cuirassé ! Il est en feu et il gîte ! Arrêtez ces choses !"
+
+#. radio
+#. Japanese in the game: 重光線級、二体とも撃破を確認！艦隊から礼を言う。縁から離れろ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_heavy_dead.en
+msgid "Both Heavy Laser-class confirmed down! The fleet thanks you. Get clear of that rim."
+msgstr "Les deux Heavy Laser confirmés abattus ! La flotte vous remercie. Dégagez de cette crête."
+
+#. radio
+#. Japanese in the game: 最後の一体は艦砲が仕留めた。縁から離れて陸軍と合流しろ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_heavy_late.en
+msgid "The fleet's guns finished the last one. Get clear of that rim and join up with the army."
+msgstr "Les canons de la flotte ont eu le dernier. Dégagez de cette crête et rejoignez l'armée."
+
+#. radio
+#. Japanese in the game: 全部隊へ、陸軍がドリフトの入口へ前進する。戦術機部隊、エプロンに残る光線級を片付けろ。艦砲が仕事をできるように。
+#: data/radio_flight_calls.json:lines.st_hh_cp_push.en
+msgid "All units, the army is moving up for the drift mouth. TSFs, clear out what's left of the Laser-class on the apron so the fleet's guns can work."
+msgstr "À toutes les unités, l'armée monte vers l'entrée du drift. TSF, nettoyez ce qui reste de Laser sur l'aire de départ pour que les canons de la flotte puissent travailler."
+
+#. radio
+#. Japanese in the game: 陸軍がドリフトの入口に着いた。陣地を固めるまで一緒に守れ。流れてくる連中を寄せつけるな。
+#: data/radio_flight_calls.json:lines.st_hh_cp_gate_hold.en
+msgid "The army's at the drift mouth. Hold it with them until they've dug in. Keep those streams off them."
+msgstr "L'armée est à l'entrée du drift. Tenez-la avec eux jusqu'à ce qu'ils se retranchent. Ne laissez pas les vagues les atteindre."
+
+#. radio
+#. Japanese in the game: 要塞級はまだいるが、陸軍は入口に着いた。陸軍と一緒に守れ。残りは艦砲に任せろ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_gate_hold_t.en
+msgid "There are still Fort-class out there, but the army's reached the drift mouth. Hold it with them. Leave the rest to the fleet's guns."
+msgstr "Il reste encore des Fort, mais l'armée a atteint l'entrée du drift. Tenez-la avec eux. Laissez le reste aux canons de la flotte."
+
+#. radio
+#. Japanese in the game: そこまでだ。陸軍はドリフトの入口に陣取った。よくやった。空母に戻れ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_done.en
+msgid "That's it. The army's dug in at the drift mouth. Good work. Head back to the carrier."
+msgstr "C'est terminé. L'armée est retranchée à l'entrée du drift. Bon travail. Retournez au porte-avions."
+
+#. radio
+#. Japanese in the game: 西の高台に重光線級！艦隊を撃っている！一番近いのはお前たちだ。射線の下にもぐって、戦艦がやられる前に潰せ！
+#: data/radio_flight_calls.json:lines.st_hl_cp_hl_fleet.en
+msgid "Heavy Laser-class on the high ground to the west, and it's firing on the fleet! You're the closest. Get in under its line and kill it before it takes the battleships!"
+msgstr "Heavy Laser sur les hauteurs à l'ouest, et il tire sur la flotte ! Vous êtes les plus proches. Passez sous sa ligne de tir et abattez-le avant qu'il ne s'en prenne aux cuirassés !"
+
+#. radio
+#. Japanese in the game: 突入路、確保。門は陸軍が押さえた。よくやった。第二段階はここから始まる。
+#: data/radio_flight_calls.json:lines.st_hl_cp_done.en
+msgid "The way in is marked and the army has the gate. Well done. Phase two starts from here."
+msgstr "La voie d'entrée est balisée et l'armée tient la porte. Bien joué. La phase deux commence ici."
+
+#. radio
+#. Japanese in the game: 了解。門まで後退しろ。
+#: data/radio_flight_calls.json:lines.st_hl_cp_pull_back.en
+msgid "Understood. Pull back to the gate."
+msgstr "Compris. Repliez-vous sur la porte."
+
+#. radio
+#. Japanese in the game: 了解した。離脱して帰投しろ。市街は別の小隊に引き継がせる。
+#: data/radio_flight_calls.json:lines.st_in_cp_abort.en
+msgid "Understood. Break off and come home. Another flight will take over in the city."
+msgstr "Compris. Décrochez et rentrez. Une autre escadrille prendra la relève en ville."
+
+#. radio
+#. Japanese in the game: 奴らが潮見に入った！市街に降りてバスに近づけるな！
+#: data/radio_flight_calls.json:lines.st_sw_cp_city.en
+msgid "They're through and into Shiomi! Get down into the streets and keep them off the buses!"
+msgstr "Ils sont passés et entrent dans Shiomi ! Descendez dans les rues et empêchez-les d'atteindre les bus !"
+
+#. radio
+#. Japanese in the game: 衛星がレーザー級を捕捉した。二つの集団に分かれていて、それぞれ十体ほど、二千メートルほど離れている。そちらは手前の集団を、シデンは奥の集団を叩け。砲兵が先に撃ち込むが、あの数では大半が撃ち落とされる。当てにするな。
+#: data/radio_flight_calls.json:lines.st_aj_cp_satfix2.en
+msgid "The satellites have fixed the Laser-class. They're split into two clusters of about ten each, a couple of kilometres apart. You take the near one; Shiden, the far one. The guns will fire on them ahead of you, but with that many, most of the shells will be shot down, so don't count on them."
+msgstr "Les satellites ont localisé les Laser. Ils sont répartis en deux groupes d'une dizaine chacun, à quelques kilomètres l'un de l'autre. Vous prenez le proche ; Shiden, le lointain. L'artillerie tirera sur eux avant vous, mais avec un tel nombre, la plupart des obus seront abattus, alors ne comptez pas dessus."
 
 #. radio
 #: data/radio_lines.json:speakers.OD.name

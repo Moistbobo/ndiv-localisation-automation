@@ -314,14 +314,15 @@ runner/
 tests/                pytest suite: fixture POTs, fixture workspace, fake provider, real tools/ndiv_loc.py
 ```
 
-## Roadmap
-
-- **Knowledge bank** (`knowledge/` distilled lore cards, entity lookup, file-context cards, gap report in PRs),
-  built separately from the Muv-Luv Codex; only the distilled, cited bank would be committed here.
-- **LLM QA/fix pass** generating `zz_fixes` batches from consistency findings before publishing.
-- Reuse hints for changed msgids: `run --reword-hints` shows the model the earlier source and translation. Off by
-  default until a side-by-side comparison is approved. The report always lists reworded strings.
-
 ## Credits
 
 - **Iggor Gearsanov**: insight on the Russian translation, which led to the review of universe terms and callsigns.
+
+## License
+
+MIT — see [LICENSE](LICENSE). Anyone is free to do anything they want with the code and the generated
+translations: use, copy, modify, merge, publish, distribute, sublicense, and/or sell them.
+
+Note on running it yourself: translation runs call an LLM API and are billed to the `LLM_API_KEY` you supply.
+A full translation of one language costs up to about **$1**; an update for a new game version costs roughly
+**$0.30–$0.50** per language.

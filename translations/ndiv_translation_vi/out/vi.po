@@ -5,7 +5,7 @@
 # Keep %s, %d, {name} and [happy] exactly as they are. Line breaks matter: most texts have a fixed space on screen.
 msgid ""
 msgstr ""
-"Project-Id-Version: Never Die in Vain 0.8.0-alpha\n"
+"Project-Id-Version: Never Die in Vain\n"
 "Language: Tiếng Việt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2910,7 +2910,7 @@ msgid "OPEN FOLDER"
 msgstr "MỞ THƯ MỤC"
 
 #. interface
-#: scripts/bug_note.gd scripts/custom_background.gd scripts/custom_missions/operation_objectives.gd scripts/hud_objectives.gd scripts/pilots_page.gd scripts/quick_setup.gd
+#: scripts/bug_note.gd scripts/custom_background.gd scripts/custom_missions/operation_objectives.gd scripts/hud_objectives.gd scripts/map_import_page.gd scripts/pilots_page.gd
 msgid "DONE"
 msgstr "XONG"
 
@@ -4067,13 +4067,11 @@ msgstr "Tối đa 12 ký tự"
 
 #. interface
 #: scripts/callsign_picker.gd
-#, c-format
 msgid "Another pilot already flies as %s."
 msgstr "Đã có phi công khác dùng mã gọi %s."
 
 #. interface
 #: scripts/callsign_picker.gd
-#, c-format
 msgid "On the list: your wingmates will call you %s on the radio."
 msgstr "Đã có trong danh sách: đồng đội yểm hộ sẽ gọi bạn là %s trên vô tuyến."
 
@@ -4649,7 +4647,7 @@ msgstr ""
 
 #. interface, TSF research
 #. Japanese in the game: 衛士
-#: scripts/chat_log.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/placements.gd scripts/custom_pilots.gd scripts/hud.gd scripts/menu.gd
+#: scripts/chat_log.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/placements.gd scripts/custom_pilots.gd scripts/distress.gd scripts/hud.gd
 msgid "PILOT"
 msgstr "PHI CÔNG"
 
@@ -6061,7 +6059,7 @@ msgid "DESTROYER-CLASS"
 msgstr "LỚP DESTROYER"
 
 #. interface, mission, archive
-#: scripts/collision_warn.gd scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/fort_class.gd data/sorties/hive_landing/push_counter.json:beats.11.marker_label
+#: scripts/collision_warn.gd scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/fort_class.gd scripts/pintle_cam.gd
 msgid "FORT-CLASS"
 msgstr "LỚP FORT"
 
@@ -6307,6 +6305,44 @@ msgstr ""
 msgid ""
 "%s %s: %s\n"
 "   at: %s (%s:%d)"
+msgstr ""
+
+#. interface
+#: scripts/crash.gd
+msgid "GFX change: "
+msgstr ""
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/crash.gd
+#, c-format
+msgid ""
+"The engine's own lines:\n"
+"%s\n"
+msgstr ""
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/crash.gd
+#, c-format
+msgid ""
+"The first different errors:\n"
+"%s\n"
+msgstr ""
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/crash.gd
+#, c-format
+msgid ""
+"The last graphics changes, oldest first:\n"
+"%s\n"
+msgstr ""
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/crash.gd
+msgid "--- First errors and last graphics changes ---\n"
 msgstr ""
 
 #. interface
@@ -6716,8 +6752,8 @@ msgstr ""
 
 #. interface
 #: scripts/credits_page.gd
-msgid "THIRD-PARTY MATERIAL"
-msgstr "TÀI LIỆU BÊN THỨ BA"
+msgid "ORIGINAL AUTHOR"
+msgstr "TÁC GIẢ GỐC"
 
 #. interface
 #: scripts/credits_page.gd
@@ -8744,12 +8780,12 @@ msgid "ENEMY TSFs"
 msgstr "CÁC TSF ĐỊCH"
 
 #. interface, mission, archive
-#: scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd data/sorties/hive_landing_horde/heavy_trench.json:beats.2.marker_label data/sorties/laserjagd_v2/sortie.json:hardship.reasons.4.en data/terminal_lore.json:entries.6.title
+#: scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd scripts/pintle_cam.gd data/sorties/hive_landing_horde/heavy_trench.json:beats.2.marker_label data/sorties/laserjagd_v2/sortie.json:hardship.reasons.4.en data/terminal_lore.json:entries.6.title
 msgid "HEAVY LASER-CLASS"
 msgstr "LỚP HEAVY LASER"
 
 #. interface
-#: scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd
+#: scripts/custom_missions/live_map.gd scripts/custom_missions/operation_editor.gd scripts/os_config.gd scripts/pintle_cam.gd scripts/tsf_os.gd
 msgid "BIG BETA"
 msgstr "BETA KHỔNG LỒ"
 
@@ -11351,6 +11387,16 @@ msgstr "Một nguyên mẫu để người làm mod xây dựng tiếp, không p
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
+msgid "Model by depibon. Events and objectives can tell when it's killed."
+msgstr "Mô hình của depibon. Sự kiện và mục tiêu có thể biết khi nó bị tiêu diệt."
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd
+msgid "Events and objectives can't tell when it's killed. Of these, only the Fort-Laser works with them so far."
+msgstr "Sự kiện và mục tiêu không biết được khi nó bị tiêu diệt. Trong số này, hiện chỉ có Fort-Laser là hoạt động với chúng."
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd
 msgid "IF LOST"
 msgstr "NẾU MẤT"
 
@@ -11592,6 +11638,38 @@ msgstr "Một sự kiện khác đang chờ sự kiện này (SAU). Hãy đổi 
 #, c-format
 msgid "That's event %d in EVENTS, where it can do more too."
 msgstr "Đó là sự kiện %d trong SỰ KIỆN, nơi nó có thể làm nhiều thứ hơn."
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd scripts/custom_missions/operation_waves.gd scripts/hud.gd scripts/hud_fan.gd scripts/stat_chart.gd scripts/tsf_stats.gd
+msgid "SPEED"
+msgstr "TỐC ĐỘ"
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd scripts/custom_missions/operation_waves.gd
+#, c-format
+msgid "%d KM/H"
+msgstr "%d KM/H"
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/custom_missions/tsf_fit.gd scripts/game.gd scripts/quick_menu.gd scripts/quick_setup.gd
+msgid "STANDARD"
+msgstr "TIÊU CHUẨN"
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd
+msgid "How fast it flies on its way. In a fight it moves as it likes."
+msgstr "Tốc độ nó bay trên đường di chuyển. Khi giao chiến, nó di chuyển theo ý mình."
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd
+#, c-format
+msgid "The fastest it drives, on roads and off. STANDARD: %d km/h on a road, %d across country."
+msgstr "Tốc độ chạy tối đa, trên đường và ngoài đường. TIÊU CHUẨN: %d km/h trên đường, %d ngoài địa hình."
+
+#. interface
+#: scripts/custom_missions/operation_editor.gd
+msgid "The fastest it drives. STANDARD is its own top speed."
+msgstr "Tốc độ chạy tối đa. TIÊU CHUẨN là tốc độ tối đa của chính nó."
 
 #. interface
 #: scripts/custom_missions/operation_editor.gd
@@ -12275,7 +12353,7 @@ msgid "TIMES"
 msgstr "LẦN"
 
 #. interface
-#: scripts/custom_missions/operation_events.gd
+#: scripts/custom_missions/operation_events.gd scripts/custom_missions/operations_page.gd
 msgid "NO LIMIT"
 msgstr "KHÔNG GIỚI HẠN"
 
@@ -13282,17 +13360,6 @@ msgid "PICK THE POINT"
 msgstr "CHỌN ĐIỂM"
 
 #. interface
-#: scripts/custom_missions/operation_waves.gd scripts/hud.gd scripts/hud_fan.gd scripts/stat_chart.gd scripts/tsf_stats.gd
-msgid "SPEED"
-msgstr "TỐC ĐỘ"
-
-#. interface
-#: scripts/custom_missions/operation_waves.gd
-#, c-format
-msgid "%d KM/H"
-msgstr "%d KM/H"
-
-#. interface
 #: scripts/custom_missions/operation_waves.gd
 msgid "How fast they walk in."
 msgstr "Tốc độ chúng tiến vào."
@@ -13762,7 +13829,7 @@ msgstr "CÁCH TẠO"
 #. interface
 #: scripts/custom_missions/operations_page.gd
 msgid ""
-"MISSION picks the mission and where it's flown. The empty maps at the end of the list have no BETA and no objectives: everything on them is yours.\n"
+"MISSION picks the mission and where it's flown. The empty maps at the end of the list have no BETA and no objectives: everything on them is yours. MAP IMPORT, under them, makes a map from your own height picture.\n"
 "RULES sets what the mission allows (a rule you changed turns amber): GRADE, SCRIPTED BREACH, HOLD (a time, or NO END), EVACUATION (UNTIL ALL ARE OUT keeps the hold going till the town is empty), WAVES (STANDARD or ENDLESS), the waves' SIZE, SPREAD and GAPS, their share of TANK-, GRAPPLER-, WARRIOR- and DESTROYER-CLASS (STANDARD keeps the mission's own mix), LASER-CLASS, HEAVY LASER, FORT-CLASS, WEATHER, TIME OF DAY, START, RESPAWNS, TAKEOVER, MODE, KILL GOAL and ROLL (FRESH for a new roll each flight, FIXED to fly the same one).\n"
 "TIME OF DAY: DAWN, DAY, DUSK or NIGHT, with any WEATHER. AS BRIEFED keeps the mission's own. It changes how the map looks, not how the BETA fight. At night, 8 turns on your TSF's flashlight.\n"
 "START: STANDARD, or ORBITAL DROP: your flight comes down from orbit near the front, in place of its pad, hangar or carrier, or at your START POINT if you put one down (UNITS). ENTER skips the drop. With your wing, everyone drops together, and only the host can skip it, for everyone. CO-OP only.\n"
@@ -13774,17 +13841,17 @@ msgid ""
 "COPY AS TEXT puts the whole mission on the clipboard, to send to someone or give to an AI. PASTE TEXT opens one that was sent to you.\n"
 "YOUR BRIEFING is what the pilots get before they fly: up to 8 lines, each said on its own. YOUR NAME is shown with the mission."
 msgstr ""
-"NHIỆM VỤ chọn nhiệm vụ và nơi bay. Các bản đồ trống ở cuối danh sách không có BETA và không có mục tiêu: mọi thứ trên đó là của bạn.\n"
-"QUY TẮC đặt những gì nhiệm vụ cho phép (một quy tắc bạn đã đổi sẽ chuyển màu hổ phách): XẾP HẠNG, ĐỘT PHÁ THEO KỊCH BẢN, GIỮ (một khoảng thời gian, hoặc KHÔNG KẾT THÚC), DI TẢN (ĐẾN KHI TẤT CẢ ĐÃ RA giữ việc phòng giữ tiếp diễn cho đến khi thị trấn trống), ĐỢT (TIÊU CHUẨN hoặc VÔ TẬN), KÍCH CỠ, ĐỘ RỘNG và KHOẢNG CÁCH của các đợt, tỷ lệ LỚP TANK, LỚP GRAPPLER, LỚP WARRIOR và LỚP DESTROYER (TIÊU CHUẨN giữ nguyên thành phần của nhiệm vụ), LỚP LASER, HEAVY LASER, LỚP FORT, THỜI TIẾT, THỜI GIAN TRONG NGÀY, XUẤT PHÁT, HỒI SINH, TIẾP QUẢN, CHẾ ĐỘ, MỤC TIÊU TIÊU DIỆT và NGẪU NHIÊN (MỚI cho kết quả mới mỗi phi đội, CỐ ĐỊNH để bay cùng một kết quả).\n"
-"THỜI GIAN TRONG NGÀY: BÌNH MINH, BAN NGÀY, HOÀNG HÔN hoặc BAN ĐÊM, với bất kỳ THỜI TIẾT nào. THEO TÓM TẮT giữ thiết lập của nhiệm vụ. Nó thay đổi vẻ ngoài của bản đồ, không thay đổi cách BETA chiến đấu. Vào ban đêm, phím 8 bật đèn pin của TSF.\n"
-"XUẤT PHÁT: TIÊU CHUẨN, hoặc ORBITAL DROP: phi đội của bạn hạ từ quỹ đạo xuống gần tiền tuyến, thay cho bệ phóng, nhà chứa hoặc tàu sân bay, hoặc tại ĐIỂM XUẤT PHÁT của bạn nếu bạn đặt một điểm (ĐƠN VỊ). ENTER bỏ qua màn thả. Khi có phi đoàn, mọi người thả cùng nhau, và chỉ máy chủ mới có thể bỏ qua cho tất cả. Chỉ CO-OP.\n"
-"HỒI SINH (TẮT, 3, 5, 10 hoặc KHÔNG GIỚI HẠN, cho mỗi người chơi): khi TSF của bạn bị mất, vài giây sau một phi công dự bị nhận một máy bay mới, tại ĐIỂM HỒI SINH hoặc TRẠM CHỈ HUY gần nhất nếu bạn có đặt, nếu không thì tại điểm xuất phát của phi đội.\n"
-"TIẾP QUẢN (CO-OP): khi TSF của bạn bị mất, tiếp quản một máy bay thuộc một trong các PHI ĐỘI TSF của bạn (ĐƠN VỊ). TAB chọn máy nào, giữ T để chiếm. Mỗi máy chỉ chiếm được một lần. Nếu cũng bật HỒI SINH, cái nào đến trước thì dùng.\n"
-"CHẾ ĐỘ: CO-OP, hoặc PvP với phi đoàn của bạn: ĐỘI (hai đội) hoặc TẤT CẢ TỰ DO. BETA vẫn đánh mọi người. Không có đồng đội AI nào bay, và PvP cần HỒI SINH (KHÔNG GIỚI HẠN trừ khi bạn chọn một con số). MỤC TIÊU TIÊU DIỆT: đội hoặc phi công đầu tiên đạt số lần tiêu diệt đó sẽ thắng; KHÔNG CÓ sẽ chơi đến hết phần kịch bản của chính nhiệm vụ.\n"
-"LƯU giữ các thay đổi của bạn trong tệp. Lần đầu sẽ hỏi tên. LƯU THÀNH… tạo bản sao mới.\n"
+"MỤC NHIỆM VỤ chọn nhiệm vụ và nơi bay. Những bản đồ trống ở cuối danh sách không có BETA và không có mục tiêu: mọi thứ trên đó là của bạn. NHẬP BẢN ĐỒ, nằm bên dưới, tạo bản đồ từ ảnh độ cao của riêng bạn.\n"
+"LUẬT đặt ra những gì nhiệm vụ cho phép (luật bạn đã đổi sẽ chuyển sang màu hổ phách): XẾP HẠNG, ĐỘT PHÁ THEO KỊCH BẢN, CẦM CỰ (một mốc thời gian, hoặc KHÔNG KẾT THÚC), DI TẢN (ĐẾN KHI MỌI NGƯỜI ĐÃ RA HẾT giữ cuộc cầm cự cho đến khi thị trấn trống rỗng), CÁC ĐỢT (TIÊU CHUẨN hay VÔ TẬN), SỐ LƯỢNG, ĐỘ PHÂN TÁN và KHOẢNG CÁCH của các đợt, tỷ lệ LỚP TANK, LỚP GRAPPLER, LỚP WARRIOR và LỚP DESTROYER của chúng (TIÊU CHUẨN giữ nguyên thành phần của nhiệm vụ), LỚP LASER, LỚP HEAVY LASER, LỚP FORT, THỜI TIẾT, GIỜ TRONG NGÀY, BẮT ĐẦU, HỒI SINH, TIẾP QUẢN, CHẾ ĐỘ, MỤC TIÊU TIÊU DIỆT và BỐC NGẪU NHIÊN (MỚI để mỗi phi đội bốc một lần mới, CỐ ĐỊNH để bay cùng một kết quả).\n"
+"GIỜ TRONG NGÀY: BÌNH MINH, BAN NGÀY, HOÀNG HÔN hay BAN ĐÊM, với bất kỳ THỜI TIẾT nào. NHƯ TRONG TÓM TẮT giữ nguyên cái của nhiệm vụ. Nó thay đổi diện mạo bản đồ, không thay đổi cách BETA chiến đấu. Vào ban đêm, phím 8 bật đèn pin của TSF.\n"
+"BẮT ĐẦU: TIÊU CHUẨN, hoặc THẢ TỪ QUỸ ĐẠO: phi đội của bạn rơi xuống từ quỹ đạo gần tiền tuyến, thay cho bệ đáp, nhà chứa hay tàu sân bay của phi đội, hoặc tại ĐIỂM XUẤT PHÁT nếu bạn có đặt một điểm (ĐƠN VỊ). ENTER bỏ qua cú thả. Khi bay cùng phi đoàn, mọi người cùng thả, và chỉ chủ phòng mới có thể bỏ qua cho tất cả. Chỉ CO-OP.\n"
+"HỒI SINH (TẮT, 3, 5, 10 hoặc KHÔNG GIỚI HẠN, cho từng người chơi): khi TSF của bạn bị hạ, vài giây sau một phi công dự bị sẽ nhận một chiếc mới, tại ĐIỂM HỒI SINH hoặc SỞ CHỈ HUY gần nhất nếu bạn có đặt, nếu không thì tại điểm xuất phát của phi đội.\n"
+"TIẾP QUẢN (CO-OP): khi TSF của bạn bị hạ, hãy tiếp quản một máy bay trong các PHI ĐỘI TSF của bạn (ĐƠN VỊ). TAB chọn chiếc nào, giữ T để tiếp quản. Mỗi máy bay chỉ tiếp quản được một lần. Nếu bật cả HỒI SINH, cái nào đến trước thì dùng cái đó.\n"
+"CHẾ ĐỘ: CO-OP, hoặc PvP với phi đoàn của bạn: ĐỘI (hai đội) hoặc HỖN CHIẾN. BETA vẫn đánh tất cả mọi người. Không có phi công yểm hộ AI nào bay, và PvP cần HỒI SINH (KHÔNG GIỚI HẠN trừ khi bạn chọn một con số). MỤC TIÊU TIÊU DIỆT: đội hoặc phi công đầu tiên đạt số lần tiêu diệt đó sẽ thắng; KHÔNG thì chơi đến hết nhiệm vụ.\n"
+"LƯU giữ các thay đổi của bạn trong tệp. Lần đầu, nó sẽ hỏi tên. LƯU THÀNH… tạo một bản sao mới.\n"
 "MỞ NHIỆM VỤ TÙY CHỈNH liệt kê các nhiệm vụ của bạn, rồi đến các ví dụ của game.\n"
-"SAO CHÉP DẠNG VĂN BẢN đưa toàn bộ nhiệm vụ vào bộ nhớ tạm, để gửi cho ai đó hoặc đưa cho AI. DÁN VĂN BẢN mở nhiệm vụ được gửi cho bạn.\n"
-"TÓM TẮT CỦA BẠN là những gì phi công nhận được trước khi bay: tối đa 8 dòng, mỗi dòng được đọc riêng. TÊN CỦA BẠN được hiển thị cùng nhiệm vụ."
+"SAO CHÉP DẠNG VĂN BẢN đưa toàn bộ nhiệm vụ vào clipboard, để gửi cho ai đó hoặc đưa cho một AI. DÁN VĂN BẢN mở nhiệm vụ được gửi cho bạn.\n"
+"TÓM TẮT CỦA BẠN là những gì phi công nhận được trước khi bay: tối đa 8 dòng, mỗi dòng đọc riêng. TÊN CỦA BẠN được hiển thị cùng nhiệm vụ."
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -13976,14 +14043,14 @@ msgid ""
 "Once it's primed, each of you can pick FLY or WATCH on the mission board (CO-OP only). With WATCH your TSF flies itself and you get the free camera. F6 takes the controls, and F6 again hands them back. Your TSF can be hurt and lost like any other. There's no live map, stopping or x2 and x4 with a wing.\n"
 "If your TSF is lost, F6 while you spectate is the free camera. The host can turn the free camera off in HOST SETTINGS.\n"
 "Players can join one that's already started if the host ticks that in HOST SETTINGS. It has to be CO-OP, on an empty map, ASHFALL, SADO ISLAND, LASERJAGD: HORDE or HIVE BEACH: HORDE, and the flight needs a free place: an AI wingman keeps theirs. They land at the RESPAWN POINT or COMMAND POST nearest the flight, else at the flight's start.\n"
-"Custom missions are off the record: nobody's pilot is lost, and there are no medals or XP. Your kills earn commissary credits, doubled if you win, and a win drops cards and cosmetics, unless you joined after the halfway point. WATCH earns nothing, even if you take the controls."
+"Custom missions are off the record: nobody's pilot is lost, and there are no medals. Your kills earn commissary credits, doubled if you win. A win you come back from gives XP by the mission's grade, if you have the kills for it (15 for D, 40 for C, 90 for B, 160 for A, 240 for S), and a win drops cards and cosmetics. None of those if you joined after the halfway point. WATCH earns nothing, even if you take the controls."
 msgstr ""
-"Một mình: BAY trong THỬ, hoặc NHIỆM VỤ TÙY CHỈNH ở menu chính. XEM bên cạnh phát nhiệm vụ với camera tự do, như trong THỬ. SỬA ở đó mở nhiệm vụ tại đây.\n"
-"Cùng phi đoàn: chọn nó ở thẻ NHIỆM VỤ TÙY CHỈNH trên bảng nhiệm vụ, rồi kích hoạt nó như mọi xuất kích. Mọi người bay cùng một nhiệm vụ, kể cả khi không có tệp.\n"
-"Khi đã kích hoạt, mỗi người có thể chọn BAY hoặc XEM trên bảng nhiệm vụ (chỉ CO-OP). Với XEM, TSF của bạn tự bay và bạn có camera tự do. F6 nhận quyền điều khiển, và F6 lần nữa trả lại. TSF của bạn có thể bị bắn hỏng và mất như bất kỳ chiếc nào khác. Không có bản đồ trực tiếp, dừng hay x2 và x4 khi bay cùng phi đoàn.\n"
-"Nếu TSF của bạn bị mất, bấm F6 khi đang quan sát sẽ bật camera tự do. Chủ phòng có thể tắt camera tự do trong CÀI ĐẶT CHỦ PHÒNG.\n"
-"Người chơi có thể tham gia nhiệm vụ đã bắt đầu nếu chủ phòng đánh dấu điều đó trong CÀI ĐẶT CHỦ PHÒNG. Nó phải là CO-OP, trên bản đồ trống, ASHFALL, SADO ISLAND, LASERJAGD: HORDE hoặc HIVE BEACH: HORDE, và phi đội cần còn chỗ trống: đồng đội yểm hộ AI vẫn giữ chỗ của mình. Họ đáp xuống ĐIỂM HỒI SINH hoặc SỞ CHỈ HUY gần phi đội nhất, nếu không thì ở điểm xuất phát của phi đội.\n"
-"Nhiệm vụ tùy chỉnh không tính vào thành tích: không phi công nào bị mất, không có huy chương hay XP. Số tiêu diệt của bạn kiếm Tín dụng Quân nhu, nhân đôi nếu thắng, và khi thắng sẽ rơi thẻ và ngoại trang, trừ khi bạn tham gia sau nửa chặng. XEM không nhận được gì, kể cả khi bạn cầm quyền điều khiển."
+"Chơi một mình: chọn BAY trong THỬ NGHIỆM, hoặc NHIỆM VỤ TÙY CHỈNH ở menu chính. XEM bên cạnh sẽ chạy nhiệm vụ với camera tự do, giống như trong THỬ NGHIỆM. SỬA ở đó sẽ mở nhiệm vụ tại đây.\n"
+"Khi bay cùng phi đoàn: chọn nó ở thẻ NHIỆM VỤ TÙY CHỈNH trên bảng nhiệm vụ, rồi chọn sẵn nó như mọi chuyến xuất kích. Mọi người bay cùng một nhiệm vụ, kể cả khi không có tệp.\n"
+"Khi đã chọn sẵn, mỗi người có thể chọn BAY hoặc XEM trên bảng nhiệm vụ (chỉ CO-OP). Với XEM, TSF của bạn tự bay và bạn có camera tự do. F6 cầm lái, nhấn F6 lần nữa để trả lại quyền điều khiển. TSF của bạn vẫn có thể bị thương và bị hạ như bất kỳ chiếc nào khác. Khi bay cùng phi đoàn thì không có bản đồ trực tiếp, không dừng được, cũng không có x2 và x4.\n"
+"Nếu TSF của bạn bị hạ, nhấn F6 khi đang xem sẽ bật camera tự do. Chủ phòng có thể tắt camera tự do trong CÀI ĐẶT CHỦ PHÒNG.\n"
+"Người chơi có thể tham gia một nhiệm vụ đã bắt đầu nếu chủ phòng đánh dấu mục đó trong CÀI ĐẶT CHỦ PHÒNG. Nó phải là CO-OP, trên bản đồ trống, ASHFALL, SADO ISLAND, LASERJAGD: HORDE hoặc HIVE BEACH: HORDE, và phi đội cần còn chỗ trống: phi công yểm hộ AI vẫn giữ chỗ của mình. Họ đáp xuống ĐIỂM HỒI SINH hoặc SỞ CHỈ HUY gần phi đội nhất, nếu không thì tại điểm xuất phát của phi đội.\n"
+"Nhiệm vụ tùy chỉnh không được tính vào hồ sơ: không ai mất phi công, và không có huy chương. Số lần tiêu diệt của bạn kiếm được Tín dụng Quân nhu, gấp đôi nếu bạn thắng. Một chiến thắng mà bạn quay về sẽ cho XP theo xếp hạng của nhiệm vụ, nếu bạn có đủ số lần tiêu diệt (15 cho D, 40 cho C, 90 cho B, 160 cho A, 240 cho S), và chiến thắng sẽ rơi thẻ và đồ trang trí. Không có gì trong số đó nếu bạn tham gia sau khi đã đi quá nửa. XEM không kiếm được gì, kể cả khi bạn cầm lái."
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -14303,6 +14370,16 @@ msgstr "Hoặc một bản đồ trống: không BETA, không mục tiêu."
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
+msgid "Or your own map, from a height picture."
+msgstr "Hoặc bản đồ của riêng bạn, từ ảnh độ cao."
+
+#. interface
+#: scripts/custom_missions/operations_page.gd scripts/map_import_page.gd scripts/mods_page.gd
+msgid "MAP IMPORT"
+msgstr "NHẬP BẢN ĐỒ"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
 #, c-format
 msgid "Your units and events are for %s. Start again on %s?"
 msgstr "Đơn vị và sự kiện của bạn dành cho %s. Bắt đầu lại trên %s?"
@@ -14354,11 +14431,6 @@ msgid "SCRIPTED BREACH"
 msgstr "ĐỘT PHÁ THEO KỊCH BẢN"
 
 #. interface
-#: scripts/custom_missions/operations_page.gd scripts/custom_missions/tsf_fit.gd scripts/game.gd scripts/quick_menu.gd scripts/quick_setup.gd scripts/settings_rows.gd
-msgid "STANDARD"
-msgstr "TIÊU CHUẨN"
-
-#. interface
 #: scripts/custom_missions/operations_page.gd
 msgid "EVACUATION"
 msgstr "DI TẢN"
@@ -14394,7 +14466,7 @@ msgid "OPENING"
 msgstr "ĐANG MỞ"
 
 #. interface, mission
-#: scripts/custom_missions/operations_page.gd scripts/custom_missions/variant.gd scripts/pad_input.gd scripts/pool_game.gd scripts/tsf_os.gd data/sorties/black_marrow/sortie.json:stages.0.name
+#: scripts/custom_missions/operations_page.gd scripts/custom_missions/variant.gd scripts/map_import_page.gd scripts/pad_input.gd scripts/pool_game.gd scripts/tsf_os.gd
 msgid "START"
 msgstr "BẮT ĐẦU"
 
@@ -14544,6 +14616,41 @@ msgstr "DÀNH CHO 1 NGƯỜI"
 #, c-format
 msgid "BUILT FOR %d"
 msgstr "DÀNH CHO %d NGƯỜI"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "WINGMEN'S SPEED"
+msgstr "TỐC ĐỘ PHI CÔNG YỂM HỘ"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "250 KM/H"
+msgstr "250 KM/H"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "300 KM/H"
+msgstr "300 KM/H"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "350 KM/H"
+msgstr "350 KM/H"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "400 KM/H"
+msgstr "400 KM/H"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "500 KM/H"
+msgstr "500 KM/H"
+
+#. interface
+#: scripts/custom_missions/operations_page.gd
+msgid "600 KM/H"
+msgstr "600 KM/H"
 
 #. interface
 #: scripts/custom_missions/operations_page.gd
@@ -14798,7 +14905,7 @@ msgid "SHIP'S CAPTAIN"
 msgstr "THUYỀN TRƯỞNG"
 
 #. interface
-#: scripts/custom_missions/own_radio.gd
+#: scripts/custom_missions/own_radio.gd scripts/os_config.gd
 msgid "SOLDIER"
 msgstr "LÍNH"
 
@@ -15281,7 +15388,7 @@ msgid "LE POIDS DU SILENCE"
 msgstr "LE POIDS DU SILENCE"
 
 #. interface
-#: scripts/custom_missions/placements.gd scripts/funeral.gd scripts/funeral_3d.gd
+#: scripts/custom_missions/placements.gd scripts/funeral.gd scripts/funeral_3d.gd scripts/start_check.gd
 msgid "NEVER DIE IN VAIN"
 msgstr "NEVER DIE IN VAIN"
 
@@ -17237,7 +17344,7 @@ msgid "AIRBORNE"
 msgstr "TRÊN KHÔNG"
 
 #. interface
-#: scripts/death_log.gd scripts/game.gd scripts/swarm_state.gd
+#: scripts/death_log.gd scripts/game.gd scripts/map_import_page.gd scripts/swarm_state.gd
 msgid "GROUND"
 msgstr "MẶT ĐẤT"
 
@@ -17385,6 +17492,31 @@ msgstr "ĐẨY MẠNH"
 #: scripts/destroyer_impact.gd
 msgid "CATASTROPHIC"
 msgstr "THẢM KHỐC"
+
+#. interface
+#: scripts/distress.gd
+msgid "TSF DOWN"
+msgstr "TSF GẶP NẠN"
+
+#. interface
+#: scripts/distress.gd
+msgid "SOS"
+msgstr "SOS"
+
+#. interface, TSF research
+#: scripts/distress.gd scripts/pod_pickup.gd scripts/xinba/research/QuadGuns.gd scripts/xinba/research/RecoveryUI.gd
+msgid "POD"
+msgstr "KHOANG"
+
+#. interface
+#: scripts/distress.gd
+msgid "DISTRESS BEACON ON"
+msgstr "BẬT TÍN HIỆU CỨU NẠN"
+
+#. interface
+#: scripts/distress.gd
+msgid "DISTRESS BEACON OFF"
+msgstr "TẮT TÍN HIỆU CỨU NẠN"
 
 #. interface
 #: scripts/dive/insertion.gd
@@ -19661,7 +19793,7 @@ msgid "RETRO"
 msgstr "RETRO"
 
 #. interface, mission
-#: scripts/game.gd data/missions/incursion.json:difficulty_name
+#: scripts/game.gd scripts/map_import_page.gd data/missions/incursion.json:difficulty_name
 msgid "MEDIUM"
 msgstr "TRUNG BÌNH"
 
@@ -20541,6 +20673,11 @@ msgid "VN LARGE"
 msgstr "VN LỚN"
 
 #. interface
+#: scripts/game.gd scripts/settings_rows.gd
+msgid "BOLD"
+msgstr "ĐẬM"
+
+#. interface
 #: scripts/game.gd
 msgid "SLIGHT"
 msgstr "NHẸ"
@@ -20978,14 +21115,19 @@ msgid "OUT OF REACH - USE OTHER HAND"
 msgstr "NGOÀI TẦM VỚI - DÙNG TAY KIA"
 
 #. interface
+#: scripts/hand_grab.gd scripts/pod_carry.gd
+msgid "PILOT IN HAND - TAKE THEM HOME"
+msgstr "ĐANG GIỮ PHI CÔNG - ĐƯA HỌ VỀ"
+
+#. interface
 #: scripts/hand_grab.gd
 msgid "POD IN HAND - TAKE IT HOME"
 msgstr "ĐÃ CẦM KHOANG - MANG VỀ NHÀ"
 
 #. interface
 #: scripts/hand_grab.gd
-msgid "REACHING FOR THE POD"
-msgstr "ĐANG VỚI LẤY KHOANG"
+msgid "REACHING"
+msgstr "ĐANG VỚI TỚI"
 
 #. interface
 #: scripts/hand_grab.gd
@@ -21066,6 +21208,12 @@ msgstr "HÌNH ẢNH chộp (bàn tay đã bắt được bạn)"
 #: scripts/hatch_cam.gd
 msgid "VISUAL drag starts (torn out of the seat toward the mouth)"
 msgstr "HÌNH ẢNH bắt đầu kéo (bị giật khỏi ghế về phía miệng)"
+
+#. interface
+#: scripts/heavy_laser.gd
+#, c-format
+msgid "%s x%d, %.1f damage"
+msgstr "%s x%d, %.1f sát thương"
 
 #. interface
 #: scripts/heavy_laser.gd
@@ -21556,12 +21704,6 @@ msgid "Being listed doesn't mean friends can connect. If they see OFFLINE: see t
 msgstr "Được liệt kê không có nghĩa là bạn bè kết nối được. Nếu họ thấy OFFLINE: xem FAQ, mục CHƠI NHIỀU NGƯỜI."
 
 #. interface
-#: scripts/hosting.gd
-#, c-format
-msgid "HOSTING  port %d   pilots %d/%d   password %s   %s"
-msgstr "ĐANG TỔ CHỨC  cổng %d   phi công %d/%d   mật khẩu %s   %s"
-
-#. interface
 #: scripts/hosting.gd scripts/net_panel.gd scripts/server_browser.gd
 msgid "IN SORTIE"
 msgstr "TRONG XUẤT KÍCH"
@@ -21591,6 +21733,17 @@ msgstr ""
 #: scripts/hosting.gd
 msgid "your public IP"
 msgstr "IP công cộng của bạn"
+
+#. interface
+#: scripts/hosting.gd
+msgid "HOSTING  [-]"
+msgstr "ĐANG MỞ PHÒNG  [-]"
+
+#. interface
+#: scripts/hosting.gd
+#, c-format
+msgid "HOSTING  %d/%d  [+]"
+msgstr "ĐANG MỞ PHÒNG  %d/%d  [+]"
 
 #. interface
 #: scripts/hud.gd
@@ -22695,6 +22848,16 @@ msgid " SINKING"
 msgstr " ĐANG CHÌM"
 
 #. interface
+#: scripts/hud.gd scripts/last_resort.gd scripts/main_debrief.gd scripts/op_respawn.gd scripts/pvp_match.gd
+msgid "EJECTED"
+msgstr "ĐÃ THOÁT HIỂM"
+
+#. interface
+#: scripts/hud.gd scripts/mode_figure.gd
+msgid "ON FOOT"
+msgstr "ĐI BỘ"
+
+#. interface
 #: scripts/hud.gd
 msgid "PROP DRY"
 msgstr "HẾT NHIÊN LIỆU ĐẨY"
@@ -22942,6 +23105,11 @@ msgstr "VA CHẠM TANK  /  BỊ VĂNG KHỎI W.E.E.V."
 #: scripts/hud.gd
 msgid "SIDEARM ONLY - NOWHERE TO HIDE"
 msgstr "CHỈ CÓ SÚNG NGẮN - HẾT CHỖ TRỐN"
+
+#. interface
+#: scripts/hud.gd
+msgid "IN SAFE HANDS"
+msgstr "TRONG TAY AN TOÀN"
 
 #. interface
 #: scripts/hud.gd
@@ -25394,11 +25562,6 @@ msgid "EJECT FAILURE - BLOCK JAMMED  (INTEGRITY %d%%)"
 msgstr "THOÁT HIỂM THẤT BẠI - KHỐI BỊ KẸT  (ĐỘ NGUYÊN VẸN %d%%)"
 
 #. interface
-#: scripts/last_resort.gd scripts/main_debrief.gd scripts/op_respawn.gd scripts/pvp_match.gd
-msgid "EJECTED"
-msgstr "ĐÃ THOÁT HIỂM"
-
-#. interface
 #: scripts/last_resort.gd
 #, c-format
 msgid "%s BREACHED"
@@ -25425,6 +25588,16 @@ msgstr "HẠ CÁNH TRƯỚC"
 #: scripts/last_resort.gd
 msgid "BRAKE FIRST"
 msgstr "PHANH TRƯỚC"
+
+#. interface
+#: scripts/last_resort.gd
+msgid "PICKED UP - HOLD ON"
+msgstr "ĐÃ ĐƯỢC ĐÓN - BÁM CHẮC"
+
+#. interface
+#: scripts/last_resort.gd scripts/story_sortie.gd
+msgid "SET DOWN - YOU'RE SAFE"
+msgstr "ĐÃ ĐẶT XUỐNG - BẠN AN TOÀN RỒI"
 
 #. interface
 #: scripts/last_resort.gd
@@ -26830,7 +27003,7 @@ msgid "Deleted."
 msgstr ""
 
 #. interface
-#: scripts/lore_graphic.gd scripts/target_id.gd
+#: scripts/lore_graphic.gd scripts/pintle_cam.gd scripts/target_id.gd scripts/tsf_os.gd
 msgid "SOLDIER-CLASS"
 msgstr "LỚP SOLDIER"
 
@@ -29796,6 +29969,496 @@ msgstr "0%d ĐÃ RỜI XUẤT KÍCH"
 msgid "0%d (KIA) WENT BACK TO THE LOBBY"
 msgstr "0%d (TỬ TRẬN) ĐÃ QUAY VỀ SẢNH CHỜ"
 
+#. interface
+#: scripts/map_import.gd
+msgid "the file is over 300 MB"
+msgstr "tệp lớn hơn 300 MB"
+
+#. interface
+#: scripts/map_import.gd
+msgid "it has to be a .png, .raw or .r16 file"
+msgstr "phải là tệp .png, .raw hoặc .r16"
+
+#. interface
+#: scripts/map_import.gd
+msgid "a RAW16 file has to be a square of 16-bit heights, and this isn't one"
+msgstr "tệp RAW16 phải là một hình vuông gồm các giá trị độ cao 16-bit, và tệp này không phải vậy"
+
+#. interface
+#: scripts/map_import.gd
+msgid "it isn't a PNG picture"
+msgstr "đây không phải ảnh PNG"
+
+#. interface
+#: scripts/map_import.gd
+msgid "the PNG is damaged"
+msgstr "tệp PNG bị hỏng"
+
+#. interface
+#: scripts/map_import.gd
+msgid "the PNG can't be read"
+msgstr "không đọc được tệp PNG"
+
+#. interface
+#: scripts/map_import.gd
+msgid "It isn't square, so only the middle of it is used."
+msgstr "Nó không phải hình vuông, nên chỉ phần giữa được dùng."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "TOWN %d"
+msgstr "THỊ TRẤN %d"
+
+#. interface
+#: scripts/map_import.gd
+msgid "The start is in the water. The ground there will be raised."
+msgstr "Điểm xuất phát nằm dưới nước. Mặt đất ở đó sẽ được nâng lên."
+
+#. interface
+#: scripts/map_import.gd
+msgid "The start is on a steep slope. The ground there will be levelled."
+msgstr "Điểm xuất phát nằm trên dốc đứng. Mặt đất ở đó sẽ được san phẳng."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "%s is partly in the water. The ground there will be raised."
+msgstr "%s có một phần dưới nước. Mặt đất ở đó sẽ được nâng lên."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "%s is on steep ground, so it will stand on a shelf cut into the slope."
+msgstr "%s nằm trên đất dốc, nên nó sẽ đứng trên một thềm cắt vào sườn dốc."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "Road %d crosses the water. It will run on a bank."
+msgstr "Đường %d cắt qua mặt nước. Nó sẽ chạy trên một bờ đất."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "Road %d crosses a very steep slope. It will be cut into it."
+msgstr "Đường %d cắt qua một sườn dốc rất đứng. Nó sẽ được khắc vào sườn dốc."
+
+#. interface
+#: scripts/map_import.gd
+msgid "Shaping the ground"
+msgstr "Đang tạo địa hình"
+
+#. interface
+#: scripts/map_import.gd
+msgid "Placing towns, roads and forest"
+msgstr "Đang đặt thị trấn, đường và rừng"
+
+#. interface
+#: scripts/map_import.gd
+msgid "Packing the map"
+msgstr "Đang đóng gói bản đồ"
+
+#. interface
+#: scripts/map_import.gd
+msgid "An imported map. No BETA, no objectives."
+msgstr "Bản đồ đã nhập. Không có BETA, không có mục tiêu."
+
+#. interface, mission
+#: scripts/map_import.gd data/missions/open_asagiri.json:params.0.0 data/missions/open_coast.json:params.0.0 data/missions/open_dustbowl.json:params.0.0 data/missions/open_hive_naval.json:params.0.0 data/missions/open_kitayama.json:params.0.0
+msgid "SECTOR"
+msgstr "KHU VỰC"
+
+#. interface
+#: scripts/map_import.gd scripts/sortie_gen.gd
+msgid "THE FARP"
+msgstr "ĐIỂM FARP"
+
+#. interface
+#: scripts/map_import.gd
+msgid "Made with MAP IMPORT."
+msgstr "Được tạo bằng MAP IMPORT."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "road %d"
+msgstr "đường %d"
+
+#. interface
+#: scripts/map_import.gd
+msgid "MAP IMPORT wrote"
+msgstr "MAP IMPORT đã ghi"
+
+#. interface
+#: scripts/map_import.gd
+msgid "that .json is too big to be a map's"
+msgstr "tệp .json đó quá lớn, không thể là của một bản đồ"
+
+#. interface
+#: scripts/map_import.gd
+msgid "that .json isn't a map from EXPORT MAP DATA"
+msgstr "tệp .json đó không phải bản đồ xuất từ EXPORT MAP DATA"
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "This mission is on %s, a map you don't have. Ask the host for its mod, put it in your mods folder and tick it in MODS."
+msgstr "Nhiệm vụ này diễn ra trên %s, bản đồ bạn không có. Hãy xin chủ phòng mod của bản đồ đó, đặt vào thư mục mods của bạn và tích chọn trong MODS."
+
+#. interface
+#: scripts/map_import.gd
+#, c-format
+msgid "Your copy of the map %s isn't the same as the host's. Ask the host for theirs."
+msgstr "Bản sao bản đồ %s của bạn không giống của chủ phòng. Hãy xin chủ phòng bản của họ."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "VILLAGE"
+msgstr "LÀNG"
+
+#. interface, mission
+#: scripts/map_import_page.gd scripts/tac_map.gd data/sorties/refugee/sortie.json:stages.1.name
+msgid "TOWN"
+msgstr "THỊ TRẤN"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "ROAD"
+msgstr "ĐƯỜNG"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Click where the wing starts. Leave it out and the game picks a flat, dry spot."
+msgstr "Nhấp vào nơi phi đoàn bắt đầu. Bỏ qua thì game sẽ tự chọn một chỗ bằng phẳng, khô ráo."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Click to place a village. Right-click one to remove it."
+msgstr "Nhấp để đặt một ngôi làng. Nhấp chuột phải vào làng để xóa."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Click to place a small town. Right-click one to remove it."
+msgstr "Nhấp để đặt một thị trấn nhỏ. Nhấp chuột phải vào đó để xóa."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Click along the road's line. Right-click to finish it. Away from a line being drawn, right-click a road to remove it."
+msgstr "Nhấp dọc theo tuyến đường. Nhấp chuột phải để kết thúc. Khi không ở trên tuyến đang vẽ, nhấp chuột phải vào một con đường để xóa nó."
+
+#. interface
+#: scripts/map_import_page.gd scripts/menu.gd
+msgid "RESTART NOW"
+msgstr "KHỞI ĐỘNG LẠI NGAY"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "the map's name"
+msgstr "tên bản đồ"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "LOWEST POINT"
+msgstr "ĐIỂM THẤP NHẤT"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "How high the picture's black is."
+msgstr "Màu đen của ảnh ứng với độ cao nào."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "HIGHEST POINT"
+msgstr "ĐIỂM CAO NHẤT"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "How high the picture's white is."
+msgstr "Màu trắng của ảnh ứng với độ cao nào."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "EASE CLIFFS"
+msgstr "GIẢM VÁCH ĐỨNG"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "The steepest slope left. TSFs, tanks and BETA can't use a cliff. 0 leaves the ground as it is."
+msgstr "Độ dốc tối đa còn lại. TSF, xe tăng và BETA không thể đi qua vách đứng. 0 giữ nguyên địa hình."
+
+#. interface
+#: scripts/map_import_page.gd scripts/settings_rows.gd
+msgid "SMOOTH"
+msgstr "MƯỢT"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "For ground that comes out in steps, as an 8-bit picture's does."
+msgstr "Dành cho địa hình bị chia bậc, như ảnh 8-bit."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "SEA: ON"
+msgstr "BIỂN: BẬT"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "SEA: OFF"
+msgstr "BIỂN: TẮT"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "WATER LEVEL"
+msgstr "MỰC NƯỚC"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Everything under this height is sea."
+msgstr "Mọi thứ dưới độ cao này đều là biển."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "COVER"
+msgstr "LỚP PHỦ"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "FOREST"
+msgstr "RỪNG"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "How much of the high ground is wooded. Drawn when the map is made."
+msgstr "Tỷ lệ đất cao có rừng. Được vẽ khi tạo bản đồ."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "FIELDS"
+msgstr "ĐỒNG RUỘNG"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "How much of the flat ground is farmed. Drawn when the map is made."
+msgstr "Tỷ lệ đất bằng được canh tác. Được vẽ khi tạo bản đồ."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "TREE LINE"
+msgstr "GIỚI HẠN CÂY"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "No trees higher than this over the water or the low ground."
+msgstr "Không có cây nào cao hơn mức này trên mặt nước hoặc đất thấp."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "CLICK THE MAP TO PLACE"
+msgstr "NHẤP VÀO BẢN ĐỒ ĐỂ ĐẶT"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "LET THE GAME PICK THE START"
+msgstr "ĐỂ GAME TỰ CHỌN ĐIỂM XUẤT PHÁT"
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "REMOVE THE LAST ROAD (%d ROAD%s)"
+msgstr "XÓA ĐƯỜNG CUỐI CÙNG (%d ĐƯỜNG%s)"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "FINISH"
+msgstr "HOÀN TẤT"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "MAKE THE MAP"
+msgstr "TẠO BẢN ĐỒ"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "MAKE IT AGAIN"
+msgstr "TẠO LẠI"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "START ON ANOTHER"
+msgstr "BẮT ĐẦU BẢN KHÁC"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Turn a height picture into a map for your missions. White is high, black is low, north is up. It covers 32 km a side."
+msgstr "Chuyển ảnh độ cao thành bản đồ cho các nhiệm vụ của bạn. Trắng là cao, đen là thấp, hướng bắc ở trên. Bản đồ rộng 32 km mỗi cạnh."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Best: a 16-bit greyscale PNG or a RAW16 file, square, 1025 px or more. An 8-bit PNG works but comes out rougher."
+msgstr "Tốt nhất: ảnh PNG thang xám 16-bit hoặc tệp RAW16, dạng vuông, từ 1025 px trở lên. PNG 8-bit vẫn dùng được nhưng sẽ thô hơn."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "CHOOSE A PICTURE"
+msgstr "CHỌN ẢNH"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Choose a height picture"
+msgstr "Chọn ảnh độ cao"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "CHANGE ONE OF YOUR MAPS"
+msgstr "SỬA MỘT BẢN ĐỒ CỦA BẠN"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "EXPORT MAP DATA"
+msgstr "XUẤT DỮ LIỆU BẢN ĐỒ"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "A map's heights, towns and roads as files other programs can read. Change them and open them here as a new map."
+msgstr "Độ cao, thị trấn và đường sá của bản đồ dưới dạng tệp mà chương trình khác đọc được. Hãy sửa chúng rồi mở ở đây thành bản đồ mới."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "EXPORT"
+msgstr "XUẤT"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Save the map's data"
+msgstr "Lưu dữ liệu bản đồ"
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Couldn't export it: %s."
+msgstr "Không thể xuất: %s."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Saved %s and %s.r16."
+msgstr "Đã lưu %s và %s.r16."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "SMALL"
+msgstr "NHỎ"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "LARGE"
+msgstr "LỚN"
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Can't use %s: %s."
+msgstr "Không dùng được %s: %s."
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/map_import_page.gd
+msgid " It's an 8-bit picture, so the ground is smoothed to hide its steps."
+msgstr " Đây là ảnh 8-bit nên mặt đất được làm mượt để che các bậc."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Can't open %s: %s."
+msgstr "Không mở được %s: %s."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Opened. MAKE THE MAP makes it a new map of your own."
+msgstr "Đã mở. TẠO BẢN ĐỒ sẽ biến nó thành bản đồ mới của riêng bạn."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Couldn't open it: %s."
+msgstr "Không thể mở: %s."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Missions already made on this map keep their places, so check them after a big change."
+msgstr "Các nhiệm vụ đã tạo trên bản đồ này vẫn giữ nguyên vị trí, nên hãy kiểm tra lại sau khi thay đổi lớn."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "This map isn't made yet. Press it again to throw it away."
+msgstr "Bản đồ này chưa được tạo. Nhấn lần nữa để bỏ nó đi."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "The mission you had open has unsaved changes. Press RESTART NOW again to lose them, or press DONE and save it first."
+msgstr "Nhiệm vụ bạn đang mở có thay đổi chưa lưu. Nhấn RESTART NOW lần nữa để bỏ chúng, hoặc nhấn DONE và lưu trước."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "This map isn't made yet. Press DONE again to leave it."
+msgstr "Bản đồ này chưa được tạo. Nhấn DONE lần nữa để rời đi."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Give the map a name first."
+msgstr "Hãy đặt tên cho bản đồ trước."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Making the map..."
+msgstr "Đang tạo bản đồ..."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Couldn't save the map: %s."
+msgstr "Không thể lưu bản đồ: %s."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Made. RESTART NOW, then pick %s in the MISSION BUILDER's map list. It's the mod mods/%s: give that folder to anyone you play it with."
+msgstr "Đã tạo. RESTART NOW, rồi chọn %s trong danh sách bản đồ của TRÌNH DỰNG NHIỆM VỤ. Đó là mod mods/%s: hãy đưa thư mục đó cho bất kỳ ai chơi cùng bạn."
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "No picture yet"
+msgstr "Chưa có ảnh"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "missions stay inside this line"
+msgstr "các nhiệm vụ nằm trong đường này"
+
+#. interface
+#: scripts/map_import_page.gd
+msgid "Working..."
+msgstr "Đang xử lý..."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "Red is steeper than %d degrees"
+msgstr "Màu đỏ là dốc hơn %d độ"
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "%d villages and towns is the most."
+msgstr "Tối đa %d làng và thị trấn."
+
+#. interface
+#: scripts/map_import_page.gd
+#, c-format
+msgid "%d roads is the most."
+msgstr "Tối đa %d đường."
+
 #. interface, loadout
 #: scripts/mech_v3.gd data/equipment/shields/t92.json:name
 msgid "TYPE-92"
@@ -30296,11 +30959,6 @@ msgstr ""
 "\n"
 "Nó đang chạy trên DIRECTX 12, nên game sẽ dùng VULKAN từ lần khởi động tới\n"
 "(CÀI ĐẶT > ĐỒ HỌA > TRÌNH KẾT XUẤT)."
-
-#. interface
-#: scripts/menu.gd
-msgid "RESTART NOW"
-msgstr "KHỞI ĐỘNG LẠI NGAY"
 
 #. interface
 #: scripts/menu.gd
@@ -31119,8 +31777,8 @@ msgstr "BẢN ĐỒ TRỐNG  (không có BETA)"
 
 #. interface
 #: scripts/mission_board.gd
-msgid "OFF THE RECORD: nobody dies, no medals. You still earn credits and cards."
-msgstr "NGOÀI GHI CHÉP: không ai chết, không có huy chương. Bạn vẫn kiếm được tín dụng và thẻ."
+msgid "OFF THE RECORD: nobody dies, no medals. You still earn XP, credits and cards."
+msgstr "KHÔNG CHÍNH THỨC: không ai chết, không có huân chương. Bạn vẫn kiếm được XP, tín dụng và thẻ."
 
 #. interface
 #: scripts/mission_board.gd
@@ -31779,11 +32437,6 @@ msgstr "LƯỚT"
 #: scripts/mode_figure.gd
 msgid "LEAP"
 msgstr "NHẢY"
-
-#. interface
-#: scripts/mode_figure.gd
-msgid "ON FOOT"
-msgstr "ĐI BỘ"
 
 #. interface
 #: scripts/mode_figure.gd
@@ -33494,12 +34147,12 @@ msgid "LEAVE AS IT IS"
 msgstr "GIỮ NGUYÊN"
 
 #. interface
-#: scripts/os_config.gd
+#: scripts/os_config.gd scripts/radio_wheel.gd
 msgid "TURN ON"
 msgstr "BẬT"
 
 #. interface
-#: scripts/os_config.gd
+#: scripts/os_config.gd scripts/radio_wheel.gd
 msgid "TURN OFF"
 msgstr "TẮT"
 
@@ -34377,8 +35030,10 @@ msgstr "CẢM ƠN"
 msgid "%s went into your INVENTORY  (I)."
 msgstr "%s đã vào TÚI ĐỒ  (I)."
 
-#. interface, mission
-#: scripts/peep_vend.gd scripts/story_route.gd data/sorties/laserjagd/sortie.json:stages.2.name data/sorties/laserjagd/sortie.json:mission.steps.2 data/sorties/laserjagd_line/sortie.json:mission.steps.2 data/sorties/laserjagd_v2/sortie.json:stages.1.name
+#. interface
+#. The flap on a vending machine: push it open. Not an advance (that's the entry without a context).
+#: scripts/peep_vend.gd
+msgctxt "vending machine"
 msgid "PUSH"
 msgstr "ĐẨY"
 
@@ -34833,11 +35488,27 @@ msgstr ""
 "\n"
 "Bị xóa khỏi danh bạ. Khu ở của họ đã bị thu dọn. Tên họ không có trên tường."
 
+#. interface, briefing
+#. Japanese in the game: 今日から、あなたたちの新しい編隊長よ。
+#: scripts/pilot_gen.gd data/briefing_lines.json:lines.324.en
+msgid "From today, your new flight lead."
+msgstr "Từ hôm nay, đây là trưởng phi đội mới của các bạn."
+
+#. interface, briefing
+#. Japanese in the game: %sから転属よ。
+#: scripts/pilot_gen.gd data/briefing_lines.json:lines.325.en
+msgid "Transferred in from the %s."
+msgstr "Được điều chuyển từ %s."
+
 #. interface
 #: scripts/pilot_gen.gd
-#, c-format
-msgid "NEW PILOT%s  新任紹介"
-msgstr "PHI CÔNG MỚI%s  新任紹介"
+msgid "NEW PILOTS  新任紹介"
+msgstr "PHI CÔNG MỚI  新任紹介"
+
+#. interface
+#: scripts/pilot_gen.gd
+msgid "NEW PILOT  新任紹介"
+msgstr "PHI CÔNG MỚI  新任紹介"
 
 #. interface
 #: scripts/pilot_mech.gd
@@ -35320,6 +35991,11 @@ msgid "SPACE / CLICK  swing as the ring closes     ESC  leave the table"
 msgstr "SPACE / CLICK  vung gậy khi vòng thu lại     ESC  rời bàn"
 
 #. interface
+#: scripts/pintle_cam.gd scripts/reaver.gd
+msgid "REAVER"
+msgstr "REAVER"
+
+#. interface
 #: scripts/pintle_cam.gd scripts/quick_menu.gd scripts/vr_controls.gd
 msgid "PINTLE AUTO"
 msgstr "GIÁ VAI TỰ ĐỘNG"
@@ -35347,41 +36023,48 @@ msgstr "CAO %3d  %3d km/h"
 
 #. interface
 #: scripts/pod_pickup.gd
-msgid "POD OUT OF REACH"
-msgstr "KHOANG NGOÀI TẦM VỚI"
-
-#. interface
-#: scripts/pod_pickup.gd
-msgid "SETTING THE POD DOWN"
-msgstr "ĐANG ĐẶT KHOANG XUỐNG"
-
-#. interface
-#: scripts/pod_pickup.gd
-msgid "PICKING UP THE POD"
-msgstr "ĐANG NHẶT KHOANG"
+msgid "OUT OF REACH"
+msgstr "NGOÀI TẦM VỚI"
 
 #. interface
 #: scripts/pod_pickup.gd
 #, c-format
-msgid "HOLD %s  SET THE POD DOWN"
-msgstr "GIỮ %s  ĐẶT KHOANG XUỐNG"
+msgid "SETTING THE %s DOWN"
+msgstr "ĐANG ĐẶT %s XUỐNG"
 
 #. interface
 #: scripts/pod_pickup.gd
 #, c-format
-msgid "HOLD %s  PICK UP THE POD"
-msgstr "GIỮ %s  NHẶT KHOANG"
+msgid "PICKING UP THE %s"
+msgstr "ĐANG NHẤC %s LÊN"
 
 #. interface
 #: scripts/pod_pickup.gd
 #, c-format
+msgid "HOLD %s  SET THE %s DOWN"
+msgstr "GIỮ %s  ĐẶT %s XUỐNG"
+
+#. interface
+#: scripts/pod_pickup.gd
+#, c-format
+msgid "HOLD %s  PICK UP THE %s"
+msgstr "GIỮ %s  NHẤC %s LÊN"
+
+#. interface
+#: scripts/pod_pickup.gd
+msgid "PILOT %d m  -  GET BESIDE THEM"
+msgstr "PHI CÔNG %d m  -  HÃY ĐẾN BÊN HỌ"
+
+#. interface
+#: scripts/pod_pickup.gd
 msgid "POD %d m  -  GET BESIDE IT"
 msgstr "KHOANG %d m  -  LẠI GẦN NÓ"
 
 #. interface
 #: scripts/pod_pickup.gd
-msgid "POD  -  COME LOW AND SLOW"
-msgstr "KHOANG  -  HẠ THẤP VÀ BAY CHẬM"
+#, c-format
+msgid "%s  -  COME LOW AND SLOW"
+msgstr "%s  -  BAY THẤP VÀ CHẬM"
 
 #. interface
 #: scripts/pod_pickup.gd
@@ -35393,15 +36076,20 @@ msgstr "ĐẶT XUỐNG THẤP VÀ CHẬM"
 msgid "NOT ON THE WATER - FIND LAND OR A DECK"
 msgstr "KHÔNG PHẢI TRÊN MẶT NƯỚC - TÌM ĐẤT LIỀN HOẶC SÀN TÀU"
 
-#. interface, TSF research
-#: scripts/pod_pickup.gd scripts/xinba/research/QuadGuns.gd scripts/xinba/research/RecoveryUI.gd
-msgid "POD"
-msgstr "KHOANG"
+#. interface
+#: scripts/pod_pickup.gd
+msgid "PILOT SET DOWN - SAFE"
+msgstr "ĐÃ ĐẶT PHI CÔNG XUỐNG - AN TOÀN"
 
 #. interface
 #: scripts/pod_pickup.gd scripts/story_sortie.gd
 msgid "POD SET DOWN - PILOT SAFE"
 msgstr "ĐÃ ĐẶT KHOANG - PHI CÔNG AN TOÀN"
+
+#. interface
+#: scripts/pod_pickup.gd
+msgid "PILOT SET DOWN - NOT SAFE HERE"
+msgstr "ĐÃ ĐẶT PHI CÔNG XUỐNG - KHÔNG AN TOÀN Ở ĐÂY"
 
 #. interface
 #: scripts/pod_pickup.gd
@@ -36394,8 +37082,10 @@ msgstr "BẠN ĐÃ HẠ %s"
 msgid "KILLED BY %s"
 msgstr "BỊ HẠ BỞI %s"
 
-#. interface, mission
-#: scripts/pvp_match.gd data/missions/training_cqb.json:briefing.1.slide.cards.1.name
+#. interface
+#. A drawn PvP match: a tie. Not drawing a sword (that's the entry without a context).
+#: scripts/pvp_match.gd
+msgctxt "match result"
 msgid "DRAW"
 msgstr "HÒA"
 
@@ -36975,6 +37665,11 @@ msgid "BETA AT THE POD"
 msgstr "BETA ĐANG Ở KHOANG"
 
 #. interface
+#: scripts/radio_wheel.gd
+msgid "BEACON"
+msgstr "PHAO TÍN HIỆU"
+
+#. interface
 #. Part of a longer text: joined to other words in the game.
 #: scripts/radio_wheel.gd
 msgid "YOU: ALL "
@@ -37083,11 +37778,6 @@ msgstr "CP CHẤP THUẬN RÚT QUÂN: "
 #, c-format
 msgid "GRANTED (%s)"
 msgstr "CHẤP THUẬN (%s)"
-
-#. interface
-#: scripts/reaver.gd
-msgid "REAVER"
-msgstr "REAVER"
 
 #. interface
 #: scripts/reaver.gd
@@ -37379,11 +38069,6 @@ msgstr "back to DIRECTX 12, AMD's Vulkan driver crashed: session"
 #, c-format
 msgid "%ssession %s on %s ended: %s. Done: %s"
 msgstr ""
-
-#. interface
-#: scripts/render_fallback.gd
-msgid "the engine stopped itself (0xC0000409 in the game's own file), not the renderer"
-msgstr "engine tự dừng (0xC0000409 trong tệp của chính trò chơi), không phải trình kết xuất"
 
 #. interface
 #: scripts/render_fallback.gd
@@ -39534,6 +40219,26 @@ msgstr "GIỮ VỮNG"
 
 #. interface
 #: scripts/settings_rows.gd
+msgid "AUTO TERRAIN FOLLOW"
+msgstr "TỰ ĐỘNG BÁM ĐỊA HÌNH"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "ON: switching between NOE and jump mode turns terrain follow on by itself. OFF: both start without it, so your height is up to you. X still turns it on and off.  Applies at your next switch."
+msgstr "BẬT: khi chuyển giữa NOE và chế độ nhảy, tính năng bám địa hình sẽ tự bật. TẮT: cả hai đều bắt đầu mà không có nó, nên độ cao là do bạn quyết định. Phím X vẫn bật và tắt nó.  Áp dụng ở lần chuyển tiếp theo."
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "DISTRESS BEACONS"
+msgstr "PHAO TÍN HIỆU CẤP CỨU"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "Marks pilots in trouble, each with its own shape, colour and sound: pink for a TSF that's down, amber for an escape pod, yellow for a pilot on foot. STANDARD: small. BOLD: big, with their name. OFF: no marks or sound. Turn your own on or off from the radio wheel.  Applies at once."
+msgstr "Đánh dấu các phi công gặp nạn, mỗi người có hình dạng, màu và âm thanh riêng: hồng cho TSF gặp nạn, hổ phách cho khoang thoát hiểm, vàng cho phi công đi bộ. TIÊU CHUẨN: nhỏ. ĐẬM: lớn, kèm tên. TẮT: không dấu hiệu hay âm thanh. Bật hoặc tắt của riêng bạn từ vòng radio.  Áp dụng ngay lập tức."
+
+#. interface
+#: scripts/settings_rows.gd
 msgid "FLIGHT PATH MARKER"
 msgstr "DẤU ĐƯỜNG BAY"
 
@@ -39589,11 +40294,6 @@ msgstr "NHẸ: một tam giác nhỏ mờ trên mỗi người trong phi đội,
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "BOLD"
-msgstr "ĐẬM"
-
-#. interface
-#: scripts/settings_rows.gd
 msgid "ONE LINE: the other flight shows as one line on the roster, \"SHIDEN FLIGHT 3/4\". EACH PILOT: a row for every pilot of it, under your own flight's.  Applies at once."
 msgstr "MỘT DÒNG: phi đội kia hiện thành một dòng trên danh sách, \"PHI ĐỘI SHIDEN 3/4\". TỪNG PHI CÔNG: một hàng cho mỗi phi công của phi đội đó, dưới phi đội của bạn.  Có hiệu lực ngay."
 
@@ -39616,11 +40316,6 @@ msgstr "XOAY TRONG VR"
 #: scripts/settings_rows.gd
 msgid "In a VR headset, the right stick turns your TSF: SMOOTH for as long as it's held, or in STEPS, so far for each flick, which is easier on the stomach."
 msgstr "Trong kính VR, cần phải xoay TSF của bạn: MƯỢT khi giữ cần liên tục, hoặc THEO NẤC, mỗi lần gẩy xoay một khoảng cố định, dễ chịu hơn cho dạ dày."
-
-#. interface
-#: scripts/settings_rows.gd
-msgid "SMOOTH"
-msgstr "MƯỢT"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40147,11 +40842,6 @@ msgstr "CỨ ĐIỂM"
 
 #. interface
 #: scripts/sortie_gen.gd
-msgid "THE FARP"
-msgstr "ĐIỂM FARP"
-
-#. interface
-#: scripts/sortie_gen.gd
 msgid "ROUTE A"
 msgstr "LỘ TRÌNH A"
 
@@ -40648,6 +41338,39 @@ msgid "Black Marrow - split cockpit liner"
 msgstr "Black Marrow - split cockpit liner"
 
 #. interface
+#: scripts/start_check.gd
+#, c-format
+msgid ""
+"The game can't start because a mod's files are missing.\n"
+"\n"
+"override.cfg, in the game's folder, tells the game to load this, and it isn't there:\n"
+"%s\n"
+"\n"
+msgstr ""
+"Trò chơi không thể khởi động vì thiếu tệp của một mod.\n"
+"\n"
+"Tệp override.cfg trong thư mục trò chơi báo cho trò chơi tải thứ này, nhưng nó không có ở đó:\n"
+"%s\n"
+"\n"
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/start_check.gd
+#, c-format
+msgid ""
+"To play without the mod, delete override.cfg. To play with it, install the mod again.\n"
+"\n"
+"Deleting override.cfg also puts RENDERER and RENDER THREAD back to their defaults. Your saves stay as they are.\n"
+"\n"
+"The game's folder: %s"
+msgstr ""
+"Để chơi mà không có mod, hãy xóa override.cfg. Để chơi cùng mod, hãy cài lại mod.\n"
+"\n"
+"Xóa override.cfg cũng đưa RENDERER và RENDER THREAD về mặc định. Bản lưu của bạn vẫn giữ nguyên.\n"
+"\n"
+"Thư mục trò chơi: %s"
+
+#. interface
 #: scripts/stat_chart.gd
 msgid "ACCEL"
 msgstr "GIA TỐC"
@@ -41008,6 +41731,11 @@ msgstr "KHỞI HÀNH"
 #: scripts/story_route.gd
 msgid "ALT LZ"
 msgstr "LZ PHỤ"
+
+#. interface, mission
+#: scripts/story_route.gd data/sorties/laserjagd/sortie.json:stages.2.name data/sorties/laserjagd/sortie.json:mission.steps.2 data/sorties/laserjagd_line/sortie.json:mission.steps.2 data/sorties/laserjagd_v2/sortie.json:stages.1.name data/sorties/line_cull/sortie.json:stages.1.name
+msgid "PUSH"
+msgstr "ĐẨY"
 
 #. interface
 #: scripts/story_route.gd
@@ -41858,11 +42586,6 @@ msgstr "LỚP LASER (xác nhận)"
 #: scripts/tac_map.gd
 msgid "FRONT LINE"
 msgstr "TIỀN TUYẾN"
-
-#. interface, mission
-#: scripts/tac_map.gd data/sorties/refugee/sortie.json:stages.1.name
-msgid "TOWN"
-msgstr "THỊ TRẤN"
 
 #. interface
 #: scripts/tac_map.gd
@@ -43915,11 +44638,6 @@ msgstr "BAO XA? MỘT SỐ TÍNH BẰNG MÉT."
 
 #. interface
 #: scripts/tsf_os.gd
-msgid "AUTOFIRE ONLY ENGAGES TANK, GRAPPLER, DESTROYER AND LASER-CLASS."
-msgstr "TỰ ĐỘNG BẮN CHỈ NHẮM LỚP TANK, GRAPPLER, DESTROYER VÀ LASER."
-
-#. interface
-#: scripts/tsf_os.gd
 msgid "RESET"
 msgstr "ĐẶT LẠI"
 
@@ -43935,8 +44653,8 @@ msgstr "NHƯ VẬY KHÔNG CÒN GÌ ĐỂ BẮN."
 
 #. interface
 #: scripts/tsf_os.gd
-msgid "WHICH? TANKS, GRAPPLERS, DESTROYERS, LASERS OR ALL."
-msgstr "LOẠI NÀO? TANK, GRAPPLER, DESTROYER, LASER HAY TẤT CẢ."
+msgid "WHICH? TANKS, GRAPPLERS, DESTROYERS, LASERS, SOLDIERS, BIG BETA OR ALL."
+msgstr "LOẠI NÀO? TANK, GRAPPLER, DESTROYER, LASER, SOLDIER, BETA LỚN HAY TẤT CẢ."
 
 #. interface
 #: scripts/tsf_os.gd
@@ -44437,8 +45155,8 @@ msgstr "  RANGE 300:  TỰ ĐỘNG KHAI HỎA GIỮ MỤC TIÊU QUÁ 300 M.  RAN
 
 #. interface
 #: scripts/tsf_os.gd
-msgid "  TARGET TANKS:  OR GRAPPLERS, DESTROYERS, LASERS, ALL"
-msgstr "  TARGET TANKS:  HOẶC GRAPPLERS, DESTROYERS, LASERS, ALL"
+msgid "  TARGET TANKS:  OR GRAPPLERS, DESTROYERS, LASERS, SOLDIERS, BIG, ALL"
+msgstr "  MỤC TIÊU TANK:  HOẶC GRAPPLER, DESTROYER, LASER, SOLDIER, LỚN, TẤT CẢ"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -46594,11 +47312,6 @@ msgid "Start at FARP Mizuho, on the west side of the basin. No BETA, no objectiv
 msgstr "Bắt đầu tại FARP Mizuho, ở phía tây của bồn địa. Không có BETA, không có mục tiêu."
 
 #. mission
-#: data/missions/open_asagiri.json:params.0.0 data/missions/open_coast.json:params.0.0 data/missions/open_dustbowl.json:params.0.0 data/missions/open_hive_naval.json:params.0.0 data/missions/open_kitayama.json:params.0.0 data/missions/open_kunihara.json:params.0.0
-msgid "SECTOR"
-msgstr "KHU VỰC"
-
-#. mission
 #: data/missions/open_asagiri.json:params.0.1
 msgid "Sakura to Toge"
 msgstr "Sakura đến Toge"
@@ -48316,6 +49029,11 @@ msgstr "CẤT SÚNG"
 #: data/missions/training_cqb.json:briefing.1.slide.cards.0.key
 msgid "hold H + both clicks"
 msgstr "giữ H + cả hai nút chuột"
+
+#. mission
+#: data/missions/training_cqb.json:briefing.1.slide.cards.1.name
+msgid "DRAW"
+msgstr "HÒA"
 
 #. mission
 #: data/missions/training_cqb.json:briefing.1.slide.cards.2.name
@@ -56269,53 +56987,281 @@ msgstr "Từ hôm nay, người đó là một người trong chúng ta. Hãy ch
 msgid "From today, they're all one of us. Make them welcome."
 msgstr "Từ hôm nay, tất cả họ đều là một trong chúng ta. Hãy chào đón họ."
 
-#. briefing
-#. Japanese in the game: 今日から、あなたたちの新しい編隊長よ。
-#: data/briefing_lines.json:lines.324.en
-msgid "From today, your new flight lead."
-msgstr "Từ hôm nay, đây là trưởng phi đội mới của các bạn."
-
 #. briefing. Speaker: HQ
 #. Japanese in the game: 目標はこのハイヴだ。我々はブラック・マロウと呼んでいる。外から叩いて落ちたハイヴは一つもない。だから今回は、中に入る。
-#: data/briefing_lines.json:lines.325.en
+#: data/briefing_lines.json:lines.326.en
 msgid "Your target is this Hive. We call it Black Marrow. Nobody has ever brought one down from the outside, so this time we're going in."
 msgstr "Mục tiêu của các bạn là Tổ này. Chúng tôi gọi nó là Black Marrow. Chưa ai từng hạ được một Tổ từ bên ngoài, nên lần này chúng ta sẽ vào trong."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: お前たちは軌道から降下し、クレーターの南の縁に降りる。周辺の光線級は砲撃で黙らせたが、いずれ次が上がってくる。地上に長居はするな。
-#: data/briefing_lines.json:lines.326.en
+#: data/briefing_lines.json:lines.327.en
 msgid "You'll drop from orbit and come down on the south rim of the crater. The shelling has silenced the Laser-class around it, but more will come up sooner or later, so don't linger on the surface."
 msgstr "Các bạn sẽ thả từ quỹ đạo và đáp xuống vành phía nam của miệng hố. Loạt pháo kích đã làm câm lũ lớp Laser quanh đó, nhưng sớm hay muộn sẽ có thêm con kéo lên, nên đừng nán lại trên mặt đất."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 国連のハルバード隊が先に降りて、北側で派手に暴れる。BETAがそちらに気を取られている間に、お前たちは地下へ入れ。
-#: data/briefing_lines.json:lines.327.en
+#: data/briefing_lines.json:lines.328.en
 msgid "The UN's Halberd divers go in ahead of you and make as much noise as they can to the north. While the BETA are busy with them, you get underground."
 msgstr "Đội Halberd của LHQ sẽ vào trước các bạn và gây ồn ào hết mức về phía bắc. Trong lúc BETA bận đối phó với họ, các bạn xuống dưới lòng đất."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 入口は四つあり、どれを選んでも下で合流する。途中、生きた膜がトンネルを塞いでいる。開くまで撃ち込め。
-#: data/briefing_lines.json:lines.328.en
+#: data/briefing_lines.json:lines.329.en
 msgid "There are four ways in, and they all join up further down. You'll find living membranes closing off the tunnels. Keep shooting them until they open."
 msgstr "Có bốn lối vào, và chúng đều hội tụ ở sâu bên dưới. Các bạn sẽ thấy những màng sống bịt kín các đường hầm. Cứ bắn vào chúng cho tới khi chúng mở ra."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 一番下までは道のりで十五キロ、深さは二千メートルになる。補給は届かない。無線も途中で切れる。
-#: data/briefing_lines.json:lines.329.en
+#: data/briefing_lines.json:lines.330.en
 msgid "It's fifteen kilometres of tunnel to the bottom, two thousand metres down. We can't get supplies to you, and you'll lose the radio partway."
 msgstr "Từ đây tới đáy là mười lăm ki-lô-mét đường hầm, sâu hai nghìn mét. Chúng ta không thể tiếp tế cho các bạn, và các bạn sẽ mất liên lạc vô tuyến giữa chừng."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: 一番下に、このハイヴを動かしている上位存在がいる。長い腕で機体を掴みにくる。誰かが捕まったら、残りの者が本体を撃て。そうすれば放す。
-#: data/briefing_lines.json:lines.330.en
+#: data/briefing_lines.json:lines.331.en
 msgid "At the very bottom is the Superior, the thing that runs this Hive. It has long arms, and it will try to grab you. If it gets hold of someone, the rest of you shoot the body. That makes it let go."
 msgstr "Ở tận đáy là Superior, thứ điều khiển Tổ này. Nó có những cánh tay dài, và nó sẽ cố túm lấy các bạn. Nếu nó bắt được ai đó, những người còn lại hãy bắn vào thân nó. Như vậy nó sẽ thả ra."
 
 #. briefing. Speaker: HQ
 #. Japanese in the game: あれを殺せば、ハイヴは止まると見ている。まだ誰も確かめていない。お前たちが最初になる。
-#: data/briefing_lines.json:lines.331.en
+#: data/briefing_lines.json:lines.332.en
 msgid "We believe the Hive stops when it dies. Nobody has ever confirmed that. You'll be the first."
 msgstr "Chúng tôi tin rằng Tổ sẽ ngừng khi nó chết. Chưa ai từng xác nhận điều đó. Các bạn sẽ là những người đầu tiên."
+
+#. radio
+#. Japanese in the game: 燃料タンクと弾薬キャニスターを、群れから離れた場所に落とす。周囲を警戒しつつ、一機ずつ補給しろ。
+#: data/radio_flight_calls.json:lines.st_cl_cp_stop.en
+msgid "I'm dropping a fuel tank and ammunition canisters on a clear spot away from the herds. Set up a perimeter and fill up one at a time."
+msgstr "Tôi thả một thùng nhiên liệu và các thùng đạn xuống một chỗ trống cách xa bầy đàn. Dựng vòng đai phòng thủ và tiếp tế từng chiếc một."
+
+#. radio
+#. Japanese in the game: シデン小隊が二機やられた！群れのど真ん中で孤立している！救援に向かえ！
+#: data/radio_flight_calls.json:lines.st_cl_sh_help.en
+msgid "Shiden Flight's lost two machines, and they're stuck in the middle of that herd! Get over there!"
+msgstr "Phi đội Shiden đã mất hai máy bay, và họ đang kẹt giữa bầy đàn đó! Tới đó ngay!"
+
+#. radio
+#. Japanese in the game: CP。君たちの担当区域、浜から平原の縁までにBETAがおよそ千。トンネルからまだ出てくる。数を減らせ。上陸は君たち次第だ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_horde.en
+msgid "CP. We estimate about a thousand BETA in your sector, from the strand to the edge of the plain, and more coming up out of the tunnels. Thin them out. The landing waits on you."
+msgstr "CP. Chúng tôi ước tính khoảng một nghìn BETA trong khu vực của các bạn, từ bờ biển đến rìa đồng bằng, và còn nhiều con nữa đang bò lên từ các đường hầm. Làm mỏng chúng đi. Cuộc đổ bộ đang chờ các bạn."
+
+#. radio
+#. Japanese in the game: サンダーボルトが甲板を離れた。浜沿いに低く入ってくる。西側では射線に注意しろ。
+#: data/radio_flight_calls.json:lines.st_hh_cf_a10.en
+msgid "The Thunderbolts are off their deck. They're coming in low along the strand, so watch your fire on the west side."
+msgstr "Thunderbolts đã rời boong. Chúng bay thấp dọc theo bờ biển, nên cẩn thận đường đạn ở phía tây."
+
+#. radio
+#. Japanese in the game: これ以上は待てない。上陸艇を今出す。残りを浜に近づけるな。
+#: data/radio_flight_calls.json:lines.st_hh_cp_secure_t.en
+msgid "We can't wait any longer. The landing craft are going in now. Keep whatever's left of them off the strand."
+msgstr "Không thể chờ thêm được nữa. Tàu đổ bộ đang vào ngay bây giờ. Đừng để những con còn sót lại tiến ra bờ."
+
+#. radio
+#. Japanese in the game: FOBの補給フレームが浜の水際に立った。四ベイ、いつでも使える。
+#: data/radio_flight_calls.json:lines.st_hh_cf_frames.en
+msgid "The FOB's reloading frames are up on the strand by the water line. Four bays, ready when you are."
+msgstr "Các khung nạp lại của FOB đã dựng trên bờ ngay sát mép nước. Bốn khoang, sẵn sàng khi các bạn tới."
+
+#. radio
+#. Japanese in the game: 今なら少し時間がある。できるならFOBのフレームで再装備しろ。命令ではないが、私ならそうする。この静けさがいつまで続くかわからない。
+#: data/radio_flight_calls.json:lines.st_hh_cp_reload.en
+msgid "You've got a window. Rearm at the FOB's frames if you can. It isn't an order, but I'd take it. Nobody knows how long this quiet will last."
+msgstr "Các bạn có một khoảng trống. Nếu được thì hãy nạp lại vũ khí ở các khung của FOB. Đây không phải mệnh lệnh, nhưng tôi thì sẽ làm. Chẳng ai biết sự yên tĩnh này kéo dài được bao lâu."
+
+#. radio
+#. Japanese in the game: 重光線級だ。二体、ドリフトの入口の西、クレーターの縁にいる。艦隊を撃っている。誰かが止めなければ、沖の艦を全部沈められる。君たちが行け。
+#: data/radio_flight_calls.json:lines.st_hh_cp_heavy.en
+msgid "Two Heavy Laser-class, up on the crater rim west of the drift mouth. They're firing on the fleet, and they'll sink every ship out there if nobody stops them. That's you."
+msgstr "Hai con lớp Heavy Laser, trên vành miệng hố phía tây cửa hầm. Chúng đang bắn vào hạm đội, và sẽ đánh chìm mọi tàu ngoài kia nếu không ai chặn chúng. Đó là các bạn."
+
+#. radio
+#. Japanese in the game: 艦隊はもう持たない。今すぐ仕留めろ！
+#: data/radio_flight_calls.json:lines.st_hh_cp_hurry.en
+msgid "The fleet can't take much more of this. Kill them now!"
+msgstr "Hạm đội không chịu được thêm nữa đâu. Hạ chúng ngay!"
+
+#. radio
+#. Japanese in the game: 発進を許可する。南の街道に沿って国原へ向かえ。市街に着くまで、途中にBETAはいない。
+#: data/radio_flight_calls.json:lines.st_in_cp_launch.en
+msgid "You're cleared to launch. Follow the south road up to Kunihara. There's nothing in your way until you reach the city."
+msgstr "Được phép xuất kích. Đi theo đường phía nam lên Kunihara. Không có gì chắn đường cho đến khi tới thành phố."
+
+#. radio
+#. Japanese in the game: BETAの主力は北の街道を下って、まっすぐ市街へ向かっている。入ってきたところを叩け。
+#: data/radio_flight_calls.json:lines.st_in_cp_north.en
+msgid "The main stream is coming down the north road, straight at the city. Kill them as they come in."
+msgstr "Lực lượng chính đang tràn xuống đường phía bắc, nhắm thẳng vào thành phố. Hạ chúng khi chúng tiến vào."
+
+#. radio
+#. Japanese in the game: エレベーター上げ。格納庫甲板、退避せよ。
+#: data/radio_flight_calls.json:lines.st_hl_sc_elevators.en
+msgid "Elevators coming up. Hangar deck, clear the lifts."
+msgstr "Thang nâng đang lên. Boong chứa máy bay, dọn đường cho thang nâng."
+
+#. radio
+#. Japanese in the game: 発艦せよ、発艦せよ！海神がやられている、今すぐ出ろ！
+#: data/radio_flight_calls.json:lines.st_hl_sc_launch.en
+msgid "Launch, launch, launch! The Wadatsumi are getting torn apart out there, go now!"
+msgstr "Xuất kích, xuất kích, xuất kích! Wadatsumi đang bị xé nát ngoài kia, đi ngay!"
+
+#. radio
+#. Japanese in the game: 浜の前線基地で補給トラックが動いている。いったん戻って補給しろ。それから進撃だ。
+#: data/radio_flight_calls.json:lines.st_hl_cp_fob.en
+msgid "The rig trucks are running at the FOB on the strand. Get back down there, rearm and refuel, and then we push."
+msgstr "Xe tiếp tế đang hoạt động ở FOB trên bờ. Quay lại đó, nạp vũ khí và nhiên liệu, rồi ta tiến."
+
+#. radio
+#. Japanese in the game: 紫電小隊が坑道内で通信途絶。進入して状況を確認しろ。ライト点灯。
+#: data/radio_flight_calls.json:lines.st_hl_cp_taka_in.en
+msgid "Shiden's gone silent in the drift. Get in there and find out what happened. Lamps on."
+msgstr "Shiden đã mất liên lạc trong hầm. Vào đó và tìm xem chuyện gì đã xảy ra. Bật đèn."
+
+#. radio
+#. Japanese in the game: 撤退を許可する。海へ出ろ。母艦へ戻れ。
+#: data/radio_flight_calls.json:lines.st_hl_cp_abort.en
+msgid "You're cleared to withdraw. Get out over the water and back to the carrier."
+msgstr "Được phép rút lui. Ra trên mặt nước và quay về tàu sân bay."
+
+#. radio
+#. Japanese in the game: ハイヴの東側から要塞級が出てきた！工兵に向かってまっすぐ進んでいる、止めろ！
+#: data/radio_flight_calls.json:lines.st_hl_cp_fort_gate.en
+msgid "a Fort-class has come out of the east side of the Hive, and it's heading straight for the engineers! Stop it!"
+msgstr "Một con lớp Fort đã chui ra từ phía đông của Tổ, và nó đang đi thẳng về phía công binh! Chặn nó lại!"
+
+#. radio
+#. Japanese in the game: 発進を許可する。海から敵だ、防潮堤へ急げ。
+#: data/radio_flight_calls.json:lines.st_sw_cp_launch.en
+msgid "You're cleared to launch. The enemy is coming from the sea, so get to the wall fast."
+msgstr "Được phép xuất kích. Địch đang từ biển tới, nên tới tường chắn thật nhanh."
+
+#. radio
+#. Japanese in the game: カタパルトへ前進。足をプレートに載せろ。
+#: data/radio_flight_calls.json:lines.st_sw_cp_moveup.en
+msgid "Move up onto the catapults. Feet on the plates."
+msgstr "Tiến lên máy phóng. Đặt chân lên bản đạp."
+
+#. radio
+#. Japanese in the game: 砲兵が射撃を開始した。先にAL弾、続いて榴弾だ。弾着までは高度を上げるな。
+#: data/radio_flight_calls.json:lines.st_sj_cp_firemission_al_go__b.en
+msgid "The guns are firing now. Anti-laser rounds first, then high explosive. Stay low until they land."
+msgstr "Pháo binh đang bắn. Trước là đạn chống laser, sau là đạn nổ mạnh. Giữ thấp cho đến khi đạn rơi."
+
+#. radio
+#. Japanese in the game: 支援砲撃を開始した。そちらの突入に合わせて弾着する。AL弾、続いて榴弾だ。高度を低く保て。
+#: data/radio_flight_calls.json:lines.st_sj_cp_firemission_al_go__c.en
+msgid "Your fire mission is on its way, timed to your run. Anti-laser rounds, then high explosive. Keep your altitude down."
+msgstr "Nhiệm vụ bắn hỗ trợ của các bạn đang tới, canh đúng lúc các bạn lao vào. Đạn chống laser, rồi đến đạn nổ mạnh. Giữ độ cao thấp."
+
+#. radio
+#. Japanese in the game: 砲兵が支援射撃を開始した。まずAL弾、その直後に榴弾が着弾する。上昇するな。
+#: data/radio_flight_calls.json:lines.st_sj_cp_firemission_al_go__d.en
+msgid "The artillery is firing for you. The anti-laser rounds go in first and the high explosive right behind them. Don't climb."
+msgstr "Pháo binh đang bắn yểm trợ cho các bạn. Đạn chống laser vào trước, đạn nổ mạnh ngay sau đó. Đừng leo cao."
+
+#. radio
+#. Japanese in the game: そこまでだ。浜の数は十分に減った。上陸部隊が向かっている。海岸、確保。
+#: data/radio_flight_calls.json:lines.st_hh_cp_secure.en
+msgid "That's enough. The beach is thinned out, and the landing force is on its way in. The beach is secure."
+msgstr "Thế là đủ. Quân địch trên bãi đã bị làm mỏng, và lực lượng đổ bộ đang tiến vào. Bãi biển đã được giữ."
+
+#. radio
+#. Japanese in the game: 全部隊へ、第一陣の上陸艇が接岸する。戦車、装甲車、その後に砲兵。戦術機部隊、揚陸の間は線を守れ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_deploy.en
+msgid "All units, the first landing craft are running in. Tanks and IFVs first, then the guns. TSFs, hold the line while they come ashore."
+msgstr "Toàn bộ đơn vị, những tàu đổ bộ đầu tiên đang vào. Xe tăng và xe bộ binh trước, rồi đến pháo binh. TSF, giữ tuyến trong lúc họ lên bờ."
+
+#. radio
+#. Japanese in the game: また一隻やられた！艦首から沈んでいく！急いでくれ！
+#: data/radio_flight_calls.json:lines.st_hh_cf_sinking.en
+msgid "We've lost another one! She's going down by the bow! Hurry!"
+msgstr "Ta mất thêm một chiếc nữa! Nó đang chìm từ mũi! Nhanh lên!"
+
+#. radio
+#. Japanese in the game: 気をつけろ。周りに普通の光線級もいる、それに縁の上に要塞級だ。上がった瞬間に見られるぞ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_guards.en
+msgid "Be careful. There are ordinary Laser-class round them as well, and a Fort-class on the rim. The moment you come up, they'll see you."
+msgstr "Cẩn thận. Có cả lớp Laser thường ở quanh chúng, và một con lớp Fort trên vành miệng hố. Các bạn vừa ló lên là chúng thấy ngay."
+
+#. radio
+#. Japanese in the game: 戦艦に直撃！火災、傾いている！あれを止めてくれ！
+#: data/radio_flight_calls.json:lines.st_hh_cf_sinking2.en
+msgid "Direct hit on a battleship! She's on fire and listing! Stop those things!"
+msgstr "Trúng trực tiếp một chiến hạm! Nó đang cháy và nghiêng! Chặn những con đó lại!"
+
+#. radio
+#. Japanese in the game: 重光線級、二体とも撃破を確認！艦隊から礼を言う。縁から離れろ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_heavy_dead.en
+msgid "Both Heavy Laser-class confirmed down! The fleet thanks you. Get clear of that rim."
+msgstr "Đã xác nhận cả hai con lớp Heavy Laser bị hạ! Hạm đội cảm ơn các bạn. Rời khỏi vành miệng hố đó."
+
+#. radio
+#. Japanese in the game: 最後の一体は艦砲が仕留めた。縁から離れて陸軍と合流しろ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_heavy_late.en
+msgid "The fleet's guns finished the last one. Get clear of that rim and join up with the army."
+msgstr "Pháo hạm của hạm đội đã hạ con cuối cùng. Rời khỏi vành miệng hố đó và hội quân với lục quân."
+
+#. radio
+#. Japanese in the game: 全部隊へ、陸軍がドリフトの入口へ前進する。戦術機部隊、エプロンに残る光線級を片付けろ。艦砲が仕事をできるように。
+#: data/radio_flight_calls.json:lines.st_hh_cp_push.en
+msgid "All units, the army is moving up for the drift mouth. TSFs, clear out what's left of the Laser-class on the apron so the fleet's guns can work."
+msgstr "Toàn bộ đơn vị, lục quân đang tiến lên cửa hầm. TSF, dọn sạch những con lớp Laser còn lại trên bãi trước để pháo hạm của hạm đội hoạt động."
+
+#. radio
+#. Japanese in the game: 陸軍がドリフトの入口に着いた。陣地を固めるまで一緒に守れ。流れてくる連中を寄せつけるな。
+#: data/radio_flight_calls.json:lines.st_hh_cp_gate_hold.en
+msgid "The army's at the drift mouth. Hold it with them until they've dug in. Keep those streams off them."
+msgstr "Lục quân đã tới cửa hầm. Cùng họ giữ nó cho đến khi họ đào xong công sự. Đừng để những dòng BETA tràn tới chỗ họ."
+
+#. radio
+#. Japanese in the game: 要塞級はまだいるが、陸軍は入口に着いた。陸軍と一緒に守れ。残りは艦砲に任せろ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_gate_hold_t.en
+msgid "There are still Fort-class out there, but the army's reached the drift mouth. Hold it with them. Leave the rest to the fleet's guns."
+msgstr "Vẫn còn lớp Fort ngoài kia, nhưng lục quân đã tới cửa hầm. Cùng họ giữ nó. Phần còn lại để pháo hạm của hạm đội lo."
+
+#. radio
+#. Japanese in the game: そこまでだ。陸軍はドリフトの入口に陣取った。よくやった。空母に戻れ。
+#: data/radio_flight_calls.json:lines.st_hh_cp_done.en
+msgid "That's it. The army's dug in at the drift mouth. Good work. Head back to the carrier."
+msgstr "Xong rồi. Lục quân đã đóng quân ở cửa hầm. Làm tốt lắm. Quay về tàu sân bay."
+
+#. radio
+#. Japanese in the game: 西の高台に重光線級！艦隊を撃っている！一番近いのはお前たちだ。射線の下にもぐって、戦艦がやられる前に潰せ！
+#: data/radio_flight_calls.json:lines.st_hl_cp_hl_fleet.en
+msgid "Heavy Laser-class on the high ground to the west, and it's firing on the fleet! You're the closest. Get in under its line and kill it before it takes the battleships!"
+msgstr "Lớp Heavy Laser trên cao điểm phía tây, và nó đang bắn vào hạm đội! Các bạn gần nhất. Luồn xuống dưới đường đạn của nó và hạ nó trước khi nó bắn chìm các chiến hạm!"
+
+#. radio
+#. Japanese in the game: 突入路、確保。門は陸軍が押さえた。よくやった。第二段階はここから始まる。
+#: data/radio_flight_calls.json:lines.st_hl_cp_done.en
+msgid "The way in is marked and the army has the gate. Well done. Phase two starts from here."
+msgstr "Đường vào đã được đánh dấu và lục quân đã giữ cổng. Làm tốt lắm. Giai đoạn hai bắt đầu từ đây."
+
+#. radio
+#. Japanese in the game: 了解。門まで後退しろ。
+#: data/radio_flight_calls.json:lines.st_hl_cp_pull_back.en
+msgid "Understood. Pull back to the gate."
+msgstr "Rõ. Rút về cổng."
+
+#. radio
+#. Japanese in the game: 了解した。離脱して帰投しろ。市街は別の小隊に引き継がせる。
+#: data/radio_flight_calls.json:lines.st_in_cp_abort.en
+msgid "Understood. Break off and come home. Another flight will take over in the city."
+msgstr "Rõ. Tách khỏi và quay về căn cứ. Một phi đội khác sẽ tiếp quản trong thành phố."
+
+#. radio
+#. Japanese in the game: 奴らが潮見に入った！市街に降りてバスに近づけるな！
+#: data/radio_flight_calls.json:lines.st_sw_cp_city.en
+msgid "They're through and into Shiomi! Get down into the streets and keep them off the buses!"
+msgstr "Chúng đã chọc thủng và vào Shiomi! Xuống đường phố và đừng để chúng tới gần xe buýt!"
+
+#. radio
+#. Japanese in the game: 衛星がレーザー級を捕捉した。二つの集団に分かれていて、それぞれ十体ほど、二千メートルほど離れている。そちらは手前の集団を、シデンは奥の集団を叩け。砲兵が先に撃ち込むが、あの数では大半が撃ち落とされる。当てにするな。
+#: data/radio_flight_calls.json:lines.st_aj_cp_satfix2.en
+msgid "The satellites have fixed the Laser-class. They're split into two clusters of about ten each, a couple of kilometres apart. You take the near one; Shiden, the far one. The guns will fire on them ahead of you, but with that many, most of the shells will be shot down, so don't count on them."
+msgstr "Vệ tinh đã xác định được lớp Laser. Chúng chia thành hai cụm, mỗi cụm khoảng mười con, cách nhau vài ki-lô-mét. Các bạn đánh cụm gần; Shiden đánh cụm xa. Pháo binh sẽ bắn vào chúng trước khi các bạn tới, nhưng với số lượng đó, phần lớn đạn sẽ bị bắn hạ, nên đừng trông vào."
 
 #. radio
 #: data/radio_lines.json:speakers.OD.name

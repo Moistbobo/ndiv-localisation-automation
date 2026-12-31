@@ -25,6 +25,8 @@ DEFAULT_PLURAL_FORMS: dict[str, tuple[int, str]] = {
     "la": (2, "(n != 1)"),
     "el": (2, "(n != 1)"),
     "vi": (1, "0"),
+    "id": (1, "0"),
+    "ko": (1, "0"),
 }
 
 

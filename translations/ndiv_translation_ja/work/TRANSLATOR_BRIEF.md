@@ -122,9 +122,9 @@ or `install`; a coordinator does that after all chunks are in.
   bilingual subtitles). Keep it. For a fixed bilingual UI label whose Japanese half is already the correct term,
   the Japanese half alone is acceptable (`FLIGHT 2  /  第2小隊` → `第2小隊`); for bilingual story lines
   (`Japanese\nEnglish`), keep the Japanese line unchanged, translate the English line, and keep the newline count.
-- Japanese does not need English grammar placeholders (`{her}`, `{them}`, `{their}`, `{HAS}`, `{THEY}`, `{s}`) or
-  English plural/verb suffix `%s`. Rewrite those lines naturally without the English grammar element, keep all
-  real placeholders in the same order, and report the index so the coordinator can add it to
-  `placeholder_exceptions` in `work/config.json`.
+- Japanese does not need English grammar placeholders (`{her}`, `{them}`, `{their}`, `{HAS}`, `{THEY}`, `{s}`).
+  Rewrite those lines naturally without them and keep all other placeholders in the same order.
+- An English plural/verb suffix `%s` (`ROAD%s`, `WIN%s`) must be kept: without it the game shows the English line.
+  Put it straight after the English word it belongs to (`%d ROAD%s`), never after a Japanese word.
 - Use omission rather than forcing gendered pronouns. Yuma is male in the story; the player in playtesting and
   multiplayer must stay gender-neutral. Named characters' genders are in `work/speaker_map.md` and the glossary.

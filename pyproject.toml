@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "ndiv-localisation-automation"
 version = "0.1.0"
 description = "Automated translation pipeline for Never Die in Vain (NDIV) localisations"
+license = { text = "MIT" }
 requires-python = ">=3.11"
 dependencies = [
     "polib>=1.2,<2",
