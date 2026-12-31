@@ -338,9 +338,9 @@ Class names take no `BETA` suffix or plural; count with `体`.
   so the coordinator can add it to `placeholder_exceptions` in `work/config.json`. Never leave an English
   pronoun or verb form inside a Japanese sentence.
 - **English plural/verb suffix `%s`:** strings such as `%d more sortie%s`, `%d model%s`, `%d TARGET%s HIT`,
-  `GROUP%s`, `WIN%s` use `%s` only to add an English plural or verb ending. Japanese has no such suffix: rewrite
-  the line without that suffix placeholder, keep the other placeholders in order, and report the index for
-  `placeholder_exceptions`. Do not append a Japanese character to a Latin stem through `%s`.
+  `GROUP%s`, `WIN%s` use `%s` only to add an English plural or verb ending. The `%s` must still be kept: the game
+  shows the English line when a `%` specifier is missing. Keep the English word it belongs to and put `%s` straight
+  after it (`REMOVE THE LAST ROAD (%d ROAD%s)` → `最後の道路を削除（%d ROAD%s）`). Never put it after a Japanese word.
 - **Faces and markup:** leading `[sad]`, `[happy]`, `[serious]`, `[shy]`, `[neutral]` tags are engine keys: keep
   them in English at the very start. Keep `[E]`, `[MMB]`, `[%s]`, `<...>` and all `%` format specifiers intact.
 - **Shared English strings:** POT msgids are unique and have no `msgctxt`. Pick a phrasing that works in every
