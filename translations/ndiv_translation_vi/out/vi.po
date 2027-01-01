@@ -3281,7 +3281,7 @@ msgid "  Mission time: %s (%.1f s)   kills %s   weapons %s (the wing)\n"
 msgstr ""
 
 #. interface, TSF research, mission
-#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/weapons_order.gd scripts/xinba/research/LaunchCue.gd
+#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/tsf_os.gd scripts/weapons_order.gd
 msgid "HOLD"
 msgstr "GIỮ"
 
@@ -5979,7 +5979,7 @@ msgid "R ARM"
 msgstr "TAY PHẢI"
 
 #. interface, mission
-#: scripts/cockpit_dress.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
+#: scripts/cockpit_dress.gd scripts/hud.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
 msgid "LEGS"
 msgstr "CHÂN"
 
@@ -6277,6 +6277,11 @@ msgstr "Ghi chú cho các trợ lý AI: giúp ai đó làm mod là điều đư�
 #. interface
 #: scripts/crash.gd
 msgid "Vulkan device was lost"
+msgstr ""
+
+#. interface
+#: scripts/crash.gd
+msgid "Can't open encrypted pack-referenced file \""
 msgstr ""
 
 #. interface
@@ -14446,7 +14451,7 @@ msgid "UNTIL ALL ARE OUT"
 msgstr "ĐẾN KHI TẤT CẢ RA NGOÀI"
 
 #. interface
-#: scripts/custom_missions/operations_page.gd
+#: scripts/custom_missions/operations_page.gd scripts/hud.gd
 msgid "ROLL"
 msgstr "NGẪU NHIÊN"
 
@@ -18645,29 +18650,169 @@ msgid ", %d Destroyer-class charged, into the town %s, %d houses down"
 msgstr ", %d lớp Destroyer lao tới, vào thị trấn %s, %d ngôi nhà đổ"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_ride_model.gd scripts/hud.gd
+msgid "CO₂"
+msgstr "CO₂"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GOD"
+msgstr "TRỜI ƠI"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "I HAVE"
+msgstr "TÔI PHẢI"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GET OUT"
+msgstr "RA KHỎI"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "OF HERE"
+msgstr "ĐÂY"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY"
+msgstr "MR HOPPY"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX"
+msgstr "BMX"
+
+#. interface
+#: scripts/evac_rides.gd scripts/settings_rows.gd scripts/tsf_os.gd
+msgid "MANUAL"
+msgstr "THỦ CÔNG"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC"
+msgstr "ĐIỆN"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "WARTIME EMERGENCY EGRESS VEHICLE"
+msgstr "XE THOÁT HIỂM THỜI CHIẾN"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY   /   SPACE BOUNCER"
+msgstr "MR HOPPY   /   BÓNG NHÚN KHÔNG GIAN"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX   /   SCRAMBLER"
+msgstr "BMX   /   SCRAMBLER"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MANUAL CHAIR   /   CO₂"
+msgstr "XE LĂN THƯỜNG   /   CO₂"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC CHAIR   /   TYPE 86"
+msgstr "XE LĂN ĐIỆN   /   TYPE 86"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Electric scooter • boost and drift"
+msgstr "Xe scooter điện • tăng tốc và drift"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Keep bouncing for height and distance"
+msgstr "Nhún liên tục để lên cao và đi xa"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Pedal hard, bunny hop and spin the bars"
+msgstr "Đạp mạnh, nhảy bunny hop và xoay ghi đông"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Slow push rims • explosive extinguisher boost"
+msgstr "Đẩy vành chậm • bình chữa cháy phóng nổ"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Steady drive • no special moves"
+msgstr "Chạy đều • không có chiêu đặc biệt"
+
+#. interface
+#: scripts/evac_rides.gd
 msgid "BACKFLIP"
 msgstr "LỘN NGỬA"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "FRONTFLIP"
 msgstr "LỘN TRƯỚC"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "LEFT 360"
 msgstr "XOAY TRÁI 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "RIGHT 360"
 msgstr "XOAY PHẢI 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "TAILWHIP"
 msgstr "QUẬT ĐUÔI"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BACK TUCK"
+msgstr "LỘN SAU"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "FRONT TUCK"
+msgstr "LỘN TRƯỚC"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT LEFT"
+msgstr "XOAY TRÒN TRÁI"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT RIGHT"
+msgstr "XOAY TRÒN PHẢI"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "STAR JUMP"
+msgstr "NHẢY SAO"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BARSPIN"
+msgstr "XOAY GHI ĐÔNG"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "LEFT ROLL"
+msgstr "LỘN TRÁI"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "RIGHT ROLL"
+msgstr "LỘN PHẢI"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "NO HANDS"
+msgstr "KHÔNG TAY"
 
 #. interface
 #: scripts/evac_scooter.gd
@@ -20058,7 +20203,7 @@ msgid "QUARTER"
 msgstr "MỘT PHẦN TƯ"
 
 #. interface
-#: scripts/game.gd
+#: scripts/game.gd scripts/tsf_os.gd
 msgid "HALF"
 msgstr "MỘT NỬA"
 
@@ -23060,8 +23205,8 @@ msgstr "[%s]  MỞ KHOANG / RỜI ĐI"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/hud.gd
 #, c-format
-msgid "       [%s]  DEPLOY W.E.E.V. SCOOTER"
-msgstr "       [%s]  TRIỂN KHAI XE W.E.E.V."
+msgid "       [%s]  DEPLOY %s"
+msgstr "       [%s]  TRIỂN KHAI %s"
 
 #. interface
 #: scripts/hud.gd
@@ -23098,8 +23243,8 @@ msgstr "KHÔNG THẤY BETA"
 
 #. interface
 #: scripts/hud.gd
-msgid "TANK IMPACT  /  THROWN FROM W.E.E.V."
-msgstr "VA CHẠM TANK  /  BỊ VĂNG KHỎI W.E.E.V."
+msgid "TANK IMPACT  /  THROWN FROM RIDE"
+msgstr "VA CHẠM TANK  /  BỊ HẤT KHỎI XE"
 
 #. interface
 #: scripts/hud.gd
@@ -23119,9 +23264,13 @@ msgstr "TỰ HỦY  %.1f"
 
 #. interface
 #: scripts/hud.gd
-#, c-format
-msgid "W.E.E.V.    /    %d PTS"
-msgstr "W.E.E.V.    /    %d ĐIỂM"
+msgid "CHAIN"
+msgstr "XÍCH"
+
+#. interface
+#: scripts/hud.gd
+msgid "DRIVE"
+msgstr "TIẾN"
 
 #. interface
 #: scripts/hud.gd
@@ -23145,6 +23294,49 @@ msgstr "PHANH ĐỂ DỪNG"
 #, c-format
 msgid "%s  GET OFF"
 msgstr "%s  XUỐNG XE"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "REBOUND   %d / 6"
+msgstr "NẢY LẠI   %d / 6"
+
+#. interface
+#: scripts/hud.gd
+msgid "SPRINT"
+msgstr "NƯỚC RÚT"
+
+#. interface
+#: scripts/hud.gd
+msgid "BUNNY HOP READY"
+msgstr "SẴN SÀNG NHẢY THỎ"
+
+#. interface
+#: scripts/hud.gd
+msgid "DISCHARGING"
+msgstr "ĐANG XẢ"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "PRESSURE   %d%%"
+msgstr "ÁP SUẤT   %d%%"
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/hud.gd
+msgid "MOTOR   /   "
+msgstr "MÔ TƠ   /   "
+
+#. interface
+#: scripts/hud.gd
+msgid "REVERSE"
+msgstr "LÙI"
+
+#. interface, TSF research
+#: scripts/hud.gd scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
+msgid "READY"
+msgstr "SẴN SÀNG"
 
 #. interface
 #: scripts/hud.gd
@@ -23178,8 +23370,38 @@ msgstr "%s/%s XOAY    %s QUẬT ĐUÔI    GIỮ %s NHÌN SAU"
 
 #. interface
 #: scripts/hud.gd
-msgid "WARTIME EMERGENCY EGRESS VEHICLE"
-msgstr "XE THOÁT HIỂM THỜI CHIẾN"
+#, c-format
+msgid "%s GET OFF    HOLD %s LOOK BACK"
+msgstr "%s XUỐNG XE    GIỮ %s NHÌN LẠI"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s/%s FLIP    %s/%s "
+msgstr "%s/%s LẬT    %s/%s "
+
+#. interface, mission
+#: scripts/hud.gd data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
+msgid "SPIN"
+msgstr "XOAY"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "HOLD %s OR %s TO BOUNCE"
+msgstr "GIỮ %s HOẶC %s ĐỂ NẢY"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s SPRINT   %s HOP   %s SKID"
+msgstr "%s NƯỚC RÚT   %s NHẢY   %s TRƯỢT"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s EXTINGUISHER    %s HOP"
+msgstr "%s BÌNH CHỮA CHÁY    %s NHẢY"
 
 #. interface
 #: scripts/hud.gd
@@ -25605,6 +25827,12 @@ msgid "W.E.E.V. deployed. Keep both wheels on the ground."
 msgstr "W.E.E.V. đã triển khai. Giữ cả hai bánh trên mặt đất."
 
 #. interface
+#: scripts/last_resort.gd
+#, c-format
+msgid "%s deployed. Get clear of the pod."
+msgstr "%s đã triển khai. Tránh xa khoang ra."
+
+#. interface
 #: scripts/lead_orders.gd
 msgid "THINK FOR YOURSELVES"
 msgstr "TỰ MÌNH SUY NGHĨ ĐI"
@@ -26056,11 +26284,6 @@ msgstr "F1 hiển thị mọi điều khiển trong buồng lái, bất cứ lú
 msgid "COULDN'T LOAD. CLOSE THE GAME AND START IT AGAIN."
 msgstr "KHÔNG THỂ TẢI. HÃY ĐÓNG GAME VÀ KHỞI ĐỘNG LẠI."
 
-#. interface, TSF research
-#: scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
-msgid "READY"
-msgstr "SẴN SÀNG"
-
 #. interface
 #: scripts/loading_screen.gd
 msgid "NOW LOADING"
@@ -26179,7 +26402,7 @@ msgid "%s NOW HOLDS THE %s"
 msgstr "%s GIỜ CẦM %s"
 
 #. interface
-#: scripts/loadout_editor.gd
+#: scripts/loadout_editor.gd scripts/sword_cqb.gd
 msgid "GUN"
 msgstr "SÚNG"
 
@@ -31309,6 +31532,15 @@ msgstr ""
 #. interface
 #: scripts/menu.gd
 msgid ""
+"Some of the game's files are damaged, so parts of the game may be missing or crash.\n"
+"Download the game again and unzip all of it. Your saves are kept."
+msgstr ""
+"Một số tệp của trò chơi bị hỏng, nên một phần trò chơi có thể bị thiếu hoặc bị treo.\n"
+"Hãy tải lại trò chơi và giải nén toàn bộ. Dữ liệu lưu của bạn vẫn được giữ."
+
+#. interface
+#: scripts/menu.gd
+msgid ""
 "The game is running from inside its .zip.\n"
 "Unzip it to a folder first, or your RENDERER and RENDER THREAD choices won't be kept."
 msgstr ""
@@ -34200,6 +34432,16 @@ msgstr "CAMERA CỦA TỰ ĐỘNG BẮN"
 #: scripts/os_config.gd
 msgid "HUD BRIGHTNESS"
 msgstr "ĐỘ SÁNG HUD"
+
+#. interface
+#: scripts/os_config.gd
+msgid "QUICK TURN  (TWO KEYS TOGETHER)"
+msgstr "QUAY NHANH  (HAI PHÍM CÙNG LÚC)"
+
+#. interface
+#: scripts/os_config.gd
+msgid "HOLD TO TURN"
+msgstr "GIỮ ĐỂ QUAY"
 
 #. interface
 #: scripts/os_config.gd
@@ -37496,11 +37738,6 @@ msgid "THAT'S THE SWORD'S PYLON"
 msgstr "ĐÓ LÀ GIÁ TREO CỦA KIẾM"
 
 #. interface
-#: scripts/rack_panel.gd scripts/resupply.gd
-msgid "CAN'T CARRY A TYPE 87"
-msgstr "KHÔNG MANG ĐƯỢC TYPE 87"
-
-#. interface
 #: scripts/rack_panel.gd
 #, c-format
 msgid "120 MM SELECTED   [%s] FIRST"
@@ -37537,6 +37774,11 @@ msgstr "TAY ĐÓ DÙNG KHẨU SÚNG KHÁC"
 #: scripts/rack_panel.gd
 msgid "DROPS YOUR "
 msgstr "LÀM RƠI "
+
+#. interface
+#: scripts/rack_panel.gd
+msgid "PYLON'S GUN"
+msgstr "SÚNG GIÁ TREO"
 
 #. interface
 #: scripts/rack_panel.gd
@@ -38422,6 +38664,11 @@ msgstr "KHÔNG CÒN TAY RẢNH"
 #: scripts/resupply.gd
 msgid "A SWORD'S THERE ALREADY"
 msgstr "ĐÃ CÓ SẴN MỘT THANH KIẾM"
+
+#. interface
+#: scripts/resupply.gd
+msgid "CAN'T CARRY A TYPE 87"
+msgstr "KHÔNG MANG ĐƯỢC TYPE 87"
 
 #. interface
 #: scripts/resupply.gd
@@ -39589,8 +39836,13 @@ msgstr "TƯ THẾ"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER"
-msgstr "XE TAY GA"
+msgid "ESCAPE RIDES"
+msgstr "XE TRỐN THOÁT"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "LOADING SCREEN"
+msgstr "MÀN HÌNH TẢI"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -39808,13 +40060,13 @@ msgstr "Thư mục user-dropbox. Thả các tệp MP3, OGG hoặc WAV vào đó;
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER STYLE METER"
-msgstr "THANH PHONG CÁCH XE TAY GA"
+msgid "ESCAPE RIDE STYLE METER"
+msgstr "THANH PHONG CÁCH XE TRỐN THOÁT"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
-msgstr "Trên xe tay ga W.E.E.V.: thanh phong cách (thực hiện chiêu thức và drifts sẽ làm đầy, thanh tự cạn dần, và nhân điểm của bạn), điểm số và thành tích tốt nhất phiên này. TẮT sẽ ẩn chúng; điểm vẫn được tính.  Áp dụng ngay."
+msgid "On stunt-capable escape rides, the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
+msgstr "Trên các xe trốn thoát có thể biểu diễn, hiển thị thanh phong cách (chiêu thức và drift nạp đầy thanh, thanh tự hao dần và nhân số điểm của bạn), điểm số và thành tích tốt nhất của bạn trong phiên này. TẮT sẽ ẩn chúng; điểm vẫn được tính.  Áp dụng ngay."
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40011,11 +40263,6 @@ msgid "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes 
 msgstr "TỰ ĐỘNG: sau khi Alt + W vào một BETA đã khóa, cú chém tự thực hiện khi nó vào tầm lưỡi kiếm. THỦ CÔNG: cú lao đưa bạn tới đó và bạn tự nhả nút.  Có hiệu lực ngay."
 
 #. interface
-#: scripts/settings_rows.gd scripts/tsf_os.gd
-msgid "MANUAL"
-msgstr "THỦ CÔNG"
-
-#. interface
 #: scripts/settings_rows.gd
 msgid "JUMP SLASH ASSIST"
 msgstr "HỖ TRỢ CHÉM KHI NHẢY"
@@ -40156,6 +40403,16 @@ msgstr "TƯ THẾ TRƯỢT MẶT ĐẤT"
 #: scripts/settings_rows.gd
 msgid "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once."
 msgstr "BẬT: khi tăng tốc sát mặt đất, TSF của bạn hạ xuống tư thế trượt thấp và rộng. TẮT: tư thế gốc.  Có hiệu lực ngay."
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "HATE MODE"
+msgstr "CHẾ ĐỘ HATE"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "ON: the loading screen shows real hate comments about this game instead of tips. Some of them swear."
+msgstr "BẬT: màn hình tải sẽ hiển thị các bình luận ghét bỏ thật về trò chơi này thay vì mẹo. Một số bình luận có chửi thề."
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41222,7 +41479,7 @@ msgid "BETA GROUPS DESTROYED: %d OF %d"
 msgstr "NHÓM BETA ĐÃ DIỆT: %d TRÊN %d"
 
 #. interface
-#: scripts/sortie_hunt.gd
+#: scripts/sortie_hunt.gd scripts/tsf_os.gd
 msgid "HELD"
 msgstr "GIỮ ĐƯỢC"
 
@@ -44363,6 +44620,76 @@ msgstr "THU PHÓNG"
 msgid "LAMPS"
 msgstr "ĐÈN"
 
+#. interface, mission
+#: scripts/tsf_os.gd data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
+msgid "PIVOT"
+msgstr "XOAY TRỤ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "PIVOTS"
+msgstr "TRỤC XOAY"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICKTURN"
+msgstr "QUAY NHANH"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATE"
+msgstr "XOAY"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATION"
+msgstr "ĐỘ XOAY"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "HOLDING"
+msgstr "ĐANG GIỮ"
+
+#. interface
+#: scripts/tsf_os.gd scripts/tsf_stats.gd
+msgid "TURN"
+msgstr "XOAY"
+
+#. interface
+#: scripts/tsf_os.gd data/controls_card.json:combos.1.1.title
+msgid "TURNS"
+msgstr "XOAY"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICK"
+msgstr "NHANH"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREES"
+msgstr "ĐỘ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREE"
+msgstr "ĐỘ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEG"
+msgstr "ĐỘ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "WHILE"
+msgstr "TRONG KHI"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "KEYS"
+msgstr "PHÍM"
+
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR FIREMODE BURST"
@@ -44547,6 +44874,21 @@ msgstr "TÊN LỬA ƯU TIÊN TẮT"
 #: scripts/tsf_os.gd
 msgid "HELP MACHINE"
 msgstr "TRỢ GIÚP MÁY"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 75"
+msgstr "QUAY 75"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 180"
+msgstr "QUAY 180"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN HELD"
+msgstr "QUAY KHI GIỮ"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -44815,6 +45157,29 @@ msgstr "Ý BẠN LÀ:  %s"
 #: scripts/tsf_os.gd
 msgid "TYPE HELP FOR COMMANDS."
 msgstr "GÕ HELP ĐỂ XEM LỆNH."
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "QUICK TURN:  %s"
+msgstr "QUAY NHANH:  %s"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "FOR AS LONG AS YOU HOLD IT"
+msgstr "CHỪNG NÀO BẠN CÒN GIỮ"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "%d DEGREES"
+msgstr "%d ĐỘ"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "HOW FAR? TURN %d TO 180, OR TURN HELD."
+msgstr "QUAY BAO XA? QUAY %d ĐẾN 180, HOẶC QUAY KHI GIỮ."
 
 #. interface
 #: scripts/tsf_os.gd
@@ -45120,6 +45485,11 @@ msgstr "START PYLONS OUT / STOWED / AUTO:  KHI BẮT ĐẦU XUẤT KÍCH"
 
 #. interface
 #: scripts/tsf_os.gd
+msgid "TURN 75:  HOW FAR THE QUICK TURN GOES.  TURN HELD: WHILE YOU HOLD IT"
+msgstr "QUAY 75:  QUAY NHANH ĐI ĐƯỢC BAO XA.  QUAY KHI GIỮ: TRONG KHI BẠN GIỮ"
+
+#. interface
+#: scripts/tsf_os.gd
 msgid "LIGHTS ON / OFF:  THE FLASHLIGHT"
 msgstr "LIGHTS ON / OFF:  ĐÈN PIN"
 
@@ -45271,11 +45641,6 @@ msgstr "THỐNG KÊ TSF %s: %s"
 #: scripts/tsf_stats.gd
 msgid "LIMBS"
 msgstr "CHI"
-
-#. interface
-#: scripts/tsf_stats.gd
-msgid "TURN"
-msgstr "XOAY"
 
 #. interface
 #: scripts/tsf_stats.gd
@@ -46675,11 +47040,6 @@ msgstr "lộn thùng"
 #: data/controls_card.json:combos.1.0.rows.2.1
 msgid "tap: retro kick"
 msgstr "nhấn nhẹ: phụt ngược"
-
-#. interface
-#: data/controls_card.json:combos.1.1.title
-msgid "TURNS"
-msgstr "XOAY"
 
 #. interface
 #: data/controls_card.json:combos.1.1.rows.0.1
@@ -49080,16 +49440,6 @@ msgstr "CƠ ĐỘNG NÂNG CAO TSF (MÁY MÔ PHỎNG CỦA ĐẠI ÚY KURENAI)"
 #: data/missions/training_moves.json:description
 msgid "Optional, any time, alone or with the others in your lobby. Captain Kurenai takes you past the basics: the pivot burn (Q+D / A+E) and the 360 spin (Q+E), the hard dash four ways and straight up and down (Left Alt), cutting the jump units for a freefall and relighting them, NOE high-G kicks, the pivot in NOE to fly on backwards, and then THE BACK SHOT: an armour-faced board on the range, three runs against the clock. Fly past it, snap round and shoot it in the back."
 msgstr "Tùy chọn, bất cứ lúc nào, một mình hoặc cùng người khác trong sảnh chờ. Đại úy Kurenai đưa bạn vượt qua những điều cơ bản: đốt xoay trụ (Q+D / A+E) và xoay 360 (Q+E), lao nhanh mạnh theo bốn hướng và thẳng lên/xuống (Left Alt), tắt cụm nhảy để rơi tự do rồi khởi động lại, các cú giật G cao kiểu NOE, xoay trụ trong NOE để bay lùi, và cuối cùng là PHÁT SAU LƯNG: một tấm bảng bọc giáp ở bãi bắn, ba lượt tính giờ. Bay vượt qua nó, xoay ngoặt và bắn vào lưng."
-
-#. mission
-#: data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
-msgid "PIVOT"
-msgstr "XOAY TRỤ"
-
-#. mission
-#: data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
-msgid "SPIN"
-msgstr "XOAY"
 
 #. mission
 #: data/missions/training_moves.json:steps.3 data/missions/training_moves.json:briefing.1.slide.cards.3.name
@@ -93852,8 +94202,8 @@ msgstr "W.E.E.V.  -  Phương tiện Thoát hiểm Khẩn cấp Thời chiến"
 
 #. shop
 #: data/bedroom_catalog.json:equipment.weev.note
-msgid "Electric scooter for every pilot's escape pod. Deploy after landing. Ten minutes of riding per sortie."
-msgstr "Xe scooter điện cho khoang thoát hiểm của mỗi phi công. Triển khai sau khi hạ cánh. Đi được mười phút mỗi lần xuất kích."
+msgid "Escape pod fleet for every pilot. Pick the scooter, Mr Hoppy, BMX, manual or electric wheelchair after landing."
+msgstr "Đội khoang thoát hiểm cho mọi phi công. Sau khi hạ cánh, hãy chọn xe scooter, Mr Hoppy, BMX, xe lăn tay hoặc xe lăn điện."
 
 #. card game
 #: data/beta_bash.json:cards.0.name
@@ -95259,6 +95609,11 @@ msgid "Kanaya Station"
 msgstr "Ga Kanaya"
 
 #. television
+#: data/cutscenes/news_cat.json:events.5.label data/cutscenes/news_cat.json:events.13.label
+msgid "KANAYA STN."
+msgstr "GA KANAYA"
+
+#. television
 #: data/cutscenes/news_cat.json:events.6.text
 msgid "Tama, a calico living at Kanaya Station, has been named honorary stationmaster."
 msgstr "Tama, một con mèo tam thể sống tại ga Kanaya, đã được phong làm trưởng ga danh dự."
@@ -95314,6 +95669,11 @@ msgid "I'm Reiko Hanamura."
 msgstr "Tôi là Reiko Hanamura."
 
 #. television
+#: data/cutscenes/news_front.json:events.7.label
+msgid "OKAYAMA FRONT"
+msgstr "MẶT TRẬN OKAYAMA"
+
+#. television
 #: data/cutscenes/news_front.json:events.8.text
 msgid "Heavy fighting on the Okayama front has entered its third day."
 msgstr "Giao tranh ác liệt tại mặt trận Okayama đã bước sang ngày thứ ba."
@@ -95344,6 +95704,11 @@ msgid "If ordered to evacuate, take one bag, your ration book and identification
 msgstr "Nếu nhận lệnh di tản, hãy mang theo một túi đồ, sổ khẩu phần và giấy tờ tùy thân."
 
 #. television
+#: data/cutscenes/news_front.json:events.17.label
+msgid "KOBE"
+msgstr "KOBE"
+
+#. television
 #: data/cutscenes/news_front.json:events.18.text
 msgid "Shelters in Kobe and Osaka will remain open overnight."
 msgstr "Các khu trú ẩn ở Kobe và Osaka sẽ tiếp tục mở qua đêm."
@@ -95352,6 +95717,11 @@ msgstr "Các khu trú ẩn ở Kobe và Osaka sẽ tiếp tục mở qua đêm."
 #: data/cutscenes/news_kashgar.json:title
 msgid "Teito News at Seven: kashgar"
 msgstr "Teito News at Seven: kashgar"
+
+#. television, archive
+#: data/cutscenes/news_kashgar.json:events.3.label data/terminal_lore.json:entries.14.title
+msgid "KASHGAR, 1973"
+msgstr "KASHGAR, 1973"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.4.text
@@ -95392,6 +95762,11 @@ msgstr "Trong số đó có Kenji Ota, 81 tuổi, người có con gái đã t�
 #: data/cutscenes/news_kashgar.json:events.13.text
 msgid "\"Back then, we thought Japan was safe,\" Mr Ota said."
 msgstr "\"Hồi đó, chúng tôi tưởng Nhật Bản an toàn,\" ông Ota nói."
+
+#. television
+#: data/cutscenes/news_kashgar.json:events.14.label
+msgid "HIBIYA PARK"
+msgstr "CÔNG VIÊN HIBIYA"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.15.text
@@ -95454,6 +95829,11 @@ msgid "Refugee Liberation Front leaflets found at scene"
 msgstr "Tìm thấy truyền đơn của Refugee Liberation Front tại hiện trường"
 
 #. television
+#: data/cutscenes/news_rlf.json:events.5.label data/cutscenes/news_rlf.json:events.14.label
+msgid "NAGOYA"
+msgstr "NAGOYA"
+
+#. television
 #: data/cutscenes/news_rlf.json:events.6.text
 msgid "Police suspect arson after a fire at a UN relief depot outside Nagoya early today."
 msgstr "Cảnh sát nghi ngờ có kẻ đốt phá sau vụ cháy tại một kho cứu trợ của LHQ ngoại ô Nagoya sáng sớm nay."
@@ -95482,6 +95862,481 @@ msgstr "Cảnh sát cho biết số hàng bị phá hủy vốn dành cho các t
 #: data/cutscenes/news_rlf.json:events.15.text
 msgid "Police are questioning three people."
 msgstr "Cảnh sát đang thẩm vấn ba người."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:title
+msgid "BWS World News: australia"
+msgstr "BWS World News: australia"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.0 data/cutscenes/worldnews_channel.json:events.1.items.0 data/cutscenes/worldnews_japan.json:events.1.items.0 data/cutscenes/worldnews_kew.json:events.1.items.0 data/cutscenes/worldnews_suez.json:events.1.items.0
+msgid "CHANNEL DEFENCES: CURFEW EASED IN FOLKESTONE AND HASTINGS"
+msgstr "PHÒNG THỦ EO BIỂN: NỚI LỎNG GIỚI NGHIÊM Ở FOLKESTONE VÀ HASTINGS"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.1 data/cutscenes/worldnews_channel.json:events.1.items.1 data/cutscenes/worldnews_japan.json:events.1.items.1 data/cutscenes/worldnews_kew.json:events.1.items.1 data/cutscenes/worldnews_suez.json:events.1.items.1
+msgid "UN SECURITY COUNCIL TO DISCUSS JAPAN"
+msgstr "HỘI ĐỒNG BẢO AN LHQ SẼ THẢO LUẬN VỀ NHẬT BẢN"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.2 data/cutscenes/worldnews_channel.json:events.1.items.2 data/cutscenes/worldnews_japan.json:events.1.items.2 data/cutscenes/worldnews_kew.json:events.1.items.2 data/cutscenes/worldnews_suez.json:events.1.items.2
+msgid "SUEZ LINE HOLDS AFTER HEAVY FIGHTING"
+msgstr "TUYẾN SUEZ TRỤ VỮNG SAU GIAO TRANH ÁC LIỆT"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.3 data/cutscenes/worldnews_channel.json:events.1.items.3 data/cutscenes/worldnews_japan.json:events.1.items.3 data/cutscenes/worldnews_kew.json:events.1.items.3 data/cutscenes/worldnews_suez.json:events.1.items.3
+msgid "CAPE ROUTE: FURTHER DELAYS TO FAR EAST SHIPPING"
+msgstr "TUYẾN HẢO VỌNG: VẬN TẢI VIỄN ĐÔNG TIẾP TỤC BỊ CHẬM TRỄ"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.4 data/cutscenes/worldnews_channel.json:events.1.items.4 data/cutscenes/worldnews_japan.json:events.1.items.4 data/cutscenes/worldnews_kew.json:events.1.items.4 data/cutscenes/worldnews_suez.json:events.1.items.4
+msgid "CRICKET: SECOND TEST AT LORD'S POSTPONED"
+msgstr "CRICKET: TRẬN TEST THỨ HAI TẠI LORD'S BỊ HOÃN"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.5 data/cutscenes/worldnews_channel.json:events.1.items.5 data/cutscenes/worldnews_japan.json:events.1.items.5 data/cutscenes/worldnews_kew.json:events.1.items.5 data/cutscenes/worldnews_suez.json:events.1.items.5
+msgid "WEATHER: RAIN SPREADING ACROSS SCOTLAND FROM THE WEST"
+msgstr "THỜI TIẾT: MƯA LAN RỘNG KHẮP SCOTLAND TỪ PHÍA TÂY"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.6 data/cutscenes/worldnews_channel.json:events.1.items.6 data/cutscenes/worldnews_japan.json:events.1.items.6 data/cutscenes/worldnews_kew.json:events.1.items.6 data/cutscenes/worldnews_suez.json:events.1.items.6
+msgid "BWS WORLD SERVICE: NEWS EVERY HOUR, ON THE HOUR"
+msgstr "BWS WORLD SERVICE: TIN TỨC MỖI GIỜ, ĐÚNG GIỜ"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.2.label
+msgid "BRISBANE"
+msgstr "BRISBANE"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.4.text
+msgid "Australia has agreed to take in another twenty"
+msgstr "Úc đã đồng ý tiếp nhận thêm hai mươi"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.title
+msgid "AUSTRALIA TO TAKE 20,000 MORE REFUGEES"
+msgstr "ÚC TIẾP NHẬN THÊM 20,000 NGƯỜI TỊ NẠN"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.sub
+msgid "First ships due in Brisbane next month"
+msgstr "Những con tàu đầu tiên dự kiến đến Brisbane vào tháng tới"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.6.text
+msgid "thousand refugees over the coming year,"
+msgstr "nghìn người tị nạn trong năm tới,"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.7.text
+msgid "most of them from camps in South-East Asia."
+msgstr "phần lớn từ các trại ở Đông Nam Á."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.9.text
+msgid "The government in Canberra says the first"
+msgstr "Chính phủ ở Canberra cho biết những con tàu đầu tiên"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.10.text
+msgid "ships should reach Brisbane next month."
+msgstr "sẽ đến Brisbane vào tháng tới."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.12.text
+msgid "Farmers in Queensland have welcomed the decision."
+msgstr "Nông dân ở Queensland hoan nghênh quyết định này."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.13.text
+msgid "They say they've been short of workers all through this year's harvest."
+msgstr "Họ nói rằng họ đã thiếu lao động suốt mùa thu hoạch năm nay."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.14.label
+msgid "QUEENSLAND"
+msgstr "QUEENSLAND"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.15.text
+msgid "Local councils, though,"
+msgstr "Tuy nhiên, chính quyền địa phương"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.16.text
+msgid "are warning that they'll need more money for housing and"
+msgstr "cảnh báo rằng họ sẽ cần thêm tiền cho nhà ở và"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.17.text
+msgid "doctors before large numbers can be settled outside the cities,"
+msgstr "bác sĩ trước khi có thể định cư số lượng lớn người ngoài các thành phố,"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.18.text
+msgid "and that's still being argued over with the states."
+msgstr "và điều đó vẫn đang được tranh luận với các bang."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:title
+msgid "BWS World News: channel"
+msgstr "BWS World News: channel"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.3.label
+msgid "FOLKESTONE"
+msgstr "FOLKESTONE"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.4.text
+msgid "Here in Britain,"
+msgstr "Tại Anh,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.title
+msgid "CHANNEL COAST: QUIETEST WEEK SINCE APRIL"
+msgstr "BỜ EO BIỂN: TUẦN YÊN ẮNG NHẤT KỂ TỪ THÁNG TƯ"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.sub
+msgid "European units dug in with British Army in Kent and Sussex"
+msgstr "Các đơn vị châu Âu cố thủ cùng Lục quân Anh tại Kent và Sussex"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.6.text
+msgid "commanders on the Channel coast are"
+msgstr "các chỉ huy ở bờ eo biển đang"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.7.text
+msgid "reporting the quietest week since April."
+msgstr "báo cáo tuần yên ắng nhất kể từ tháng Tư."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.9.text
+msgid "European units remain dug in alongside"
+msgstr "Các đơn vị châu Âu vẫn cố thủ cùng"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.10.text
+msgid "the British Army in Kent and Sussex,"
+msgstr "Lục quân Anh ở Kent và Sussex,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.11.text
+msgid "though officers warn the lull may not last."
+msgstr "dù các sĩ quan cảnh báo sự yên ắng có thể không kéo dài."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.12.text
+msgid "In London,"
+msgstr "Tại London,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.13.text
+msgid "ministers from several of the European governments in exile met"
+msgstr "các bộ trưởng từ một số chính phủ châu Âu lưu vong đã gặp nhau"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.14.text
+msgid "to discuss the refugee camps in northern England and Scotland."
+msgstr "để thảo luận về các trại tị nạn ở phía bắc nước Anh và Xcốt-len."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.16.text
+msgid "They want families who've spent more than a year in"
+msgstr "Họ muốn những gia đình đã sống hơn một năm trong"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.17.text
+msgid "temporary housing moved into proper homes before the winter."
+msgstr "nhà tạm được chuyển vào những ngôi nhà tử tế trước mùa đông."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.18.label
+msgid "SCOTLAND"
+msgstr "XCỐT-LEN"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.19.text
+msgid "The government says it'll set out its plans next week."
+msgstr "Chính phủ cho biết sẽ trình bày kế hoạch vào tuần tới."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:title
+msgid "BWS World News: japan"
+msgstr "Bản tin Thế giới BWS: Nhật Bản"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.3.text
+msgid "Hello, and welcome to World News from the British World Service."
+msgstr "Xin chào, và chào mừng đến với Bản tin Thế giới của British World Service."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.title
+msgid "CLARE WHITFIELD"
+msgstr "CLARE WHITFIELD"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.sub
+msgid "World News  /  London"
+msgstr "Bản tin Thế giới  /  London"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.5.text
+msgid "I'm Clare Whitfield."
+msgstr "Tôi là Clare Whitfield."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.0 data/cutscenes/worldnews_suez.json:events.3.withheld.0
+msgid "PICTURES RESTRICTED"
+msgstr "HÌNH ẢNH BỊ HẠN CHẾ"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.1 data/cutscenes/worldnews_suez.json:events.3.withheld.1
+msgid "DEFENCE ADVISORY NOTICE"
+msgstr "THÔNG BÁO CỐ VẤN QUỐC PHÒNG"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.2 data/cutscenes/worldnews_suez.json:events.3.withheld.2
+msgid "BRITISH WORLD SERVICE"
+msgstr "BRITISH WORLD SERVICE"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.7.text
+msgid "We begin in Japan,"
+msgstr "Chúng ta bắt đầu tại Nhật Bản,"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.title
+msgid "JAPAN: HEAVY FIGHTING AROUND OKAYAMA"
+msgstr "NHẬT BẢN: GIAO TRANH ÁC LIỆT QUANH OKAYAMA"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.sub
+msgid "Evacuation orders extended further east"
+msgstr "Lệnh di tản mở rộng thêm về phía đông"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.9.text
+msgid "where the Imperial Army is trying to hold its positions"
+msgstr "nơi Lục quân Đế quốc đang cố giữ vị trí"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.10.text
+msgid "around Okayama after a third day of heavy fighting."
+msgstr "quanh Okayama sau ngày thứ ba giao tranh ác liệt."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.11.label
+msgid "JAPAN"
+msgstr "NHẬT BẢN"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.12.text
+msgid "Japan's Defence Ministry says the line is intact,"
+msgstr "Bộ Quốc phòng Nhật Bản nói rằng phòng tuyến vẫn nguyên vẹn,"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.13.text
+msgid "but evacuation orders now cover several more districts further east."
+msgstr "nhưng lệnh di tản nay đã bao trùm thêm nhiều quận huyện về phía đông."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.15.text
+msgid "The UN Security Council meets in New York tomorrow"
+msgstr "Hội đồng Bảo an LHQ họp tại New York vào ngày mai"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.16.text
+msgid "to consider Japan's request for more help."
+msgstr "để xem xét yêu cầu hỗ trợ thêm của Nhật Bản."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.18.text
+msgid "Washington says American ships will be made"
+msgstr "Washington cho biết tàu Mỹ sẽ được"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.19.text
+msgid "available to carry civilians and supplies."
+msgstr "huy động để chở dân thường và tiếp tế."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.20.label
+msgid "UN, NEW YORK"
+msgstr "LHQ, NEW YORK"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.21.text
+msgid "There's been no decision on sending American ground troops."
+msgstr "Chưa có quyết định nào về việc gửi bộ binh Mỹ."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:title
+msgid "BWS World News: kew"
+msgstr "Bản tin Thế giới BWS: Kew"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.3.label data/cutscenes/worldnews_kew.json:events.16.label
+msgid "KEW GARDENS"
+msgstr "KEW GARDENS"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.4.text
+msgid "At Kew Gardens in London,"
+msgstr "Tại Kew Gardens ở London,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.title
+msgid "KEW GARDENS: A ROSE FROM NORMANDY"
+msgstr "KEW GARDENS: MỘT ĐÓA HỒNG TỪ NORMANDY"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.sub
+msgid "Grown from seeds carried in a tea tin"
+msgstr "Trồng từ hạt mang trong hộp trà"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.6.text
+msgid "staff are cataloguing plants that refugees"
+msgstr "nhân viên đang lập danh mục các loài cây mà người tị nạn"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.7.text
+msgid "brought to Britain from continental Europe."
+msgstr "đã mang đến Anh từ lục địa châu Âu."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.9.text
+msgid "Among them is a pink rose from a village garden in Normandy,"
+msgstr "Trong số đó có một đóa hồng phấn từ vườn nhà ở một làng tại Normandy,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.10.text
+msgid "grown from seeds carried across the"
+msgstr "trồng từ hạt được mang qua"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.11.text
+msgid "Channel in a tea tin by Odette Lefèvre."
+msgstr "eo biển Manche trong một hộp trà bởi Odette Lefèvre."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.12.text
+msgid "The rose flowered at Kew for the first time this week."
+msgstr "Đóa hồng đã nở lần đầu tiên tại Kew trong tuần này."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.14.text
+msgid "Mrs Lefèvre, who's ninety-two, came to see it on Tuesday."
+msgstr "Bà Lefèvre, chín mươi hai tuổi, đã đến xem nó vào thứ Ba."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.15.text
+msgid "She said it smelled just as she remembered."
+msgstr "Bà nói nó có mùi hương đúng như bà nhớ."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.17.text
+msgid "Kew's botanists are now trying to work out which variety it is,"
+msgstr "Các nhà thực vật học của Kew đang cố xác định xem đó là giống nào,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.18.text
+msgid "and if it does well,"
+msgstr "và nếu nó phát triển tốt,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.19.text
+msgid "cuttings will go to other gardens around the country."
+msgstr "những cành giâm sẽ được gửi tới các khu vườn khác trên khắp cả nước."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:title
+msgid "BWS World News: suez"
+msgstr "BWS World News: suez"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.4.text
+msgid "In Egypt,"
+msgstr "Tại Ai Cập,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.title
+msgid "SUEZ LINE: HEAVY ATTACK BEATEN BACK"
+msgstr "SUEZ LINE: ĐẨY LÙI ĐỢT TẤN CÔNG MẠNH"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.sub
+msgid "Food running short in Nile refugee camps"
+msgstr "Lương thực cạn kiệt trong các trại tị nạn ven sông Nile"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.6.text
+msgid "United Nations and Egyptian forces say they've driven"
+msgstr "Liên Hợp Quốc và quân đội Ai Cập cho biết họ đã đẩy lùi"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.7.text
+msgid "back the heaviest attack on the Suez line this year."
+msgstr "đợt tấn công mạnh nhất vào tuyến Suez trong năm nay."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.9.text
+msgid "A military spokesman in Ismailia said"
+msgstr "Một phát ngôn viên quân sự tại Ismailia cho biết"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.10.text
+msgid "every sector of the line was still holding."
+msgstr "mọi khu vực của tuyến phòng thủ vẫn trụ vững."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.11.text
+msgid "He gave no casualty figures,"
+msgstr "Ông không đưa ra con số thương vong,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.12.text
+msgid "and reporters haven't been allowed near the front."
+msgstr "và các phóng viên vẫn chưa được phép tới gần tiền tuyến."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.14.text
+msgid "Behind the line,"
+msgstr "Phía sau tuyến phòng thủ,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.15.text
+msgid "aid agencies in Cairo are warning of food"
+msgstr "các tổ chức viện trợ tại Cairo đang cảnh báo về tình trạng thiếu"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.16.text
+msgid "shortages in the camps along the Nile."
+msgstr "lương thực trong các trại dọc sông Nile."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.17.label
+msgid "CAIRO"
+msgstr "CAIRO"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.18.text
+msgid "Several cargo ships carrying food and medicine"
+msgstr "Nhiều tàu chở hàng chở lương thực và thuốc men"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.19.text
+msgid "have been sent to the Far East instead,"
+msgstr "đã được điều sang Viễn Đông thay vào đó,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.20.text
+msgid "and the next convoy round the Cape isn't due for another three weeks."
+msgstr "và đoàn tàu tiếp theo vòng qua Mũi Hảo Vọng phải ba tuần nữa mới đến."
 
 #. loadout
 #: data/equipment/guns/amws21s.json:about data/equipment/guns/t87s.json:about
@@ -96676,11 +97531,6 @@ msgstr ""
 "Phần lớn những gì chúng ta giảng về BETA đều được học ở đó: chúng không đầu hàng, tổn thất không làm chúng chậm lại, và mỗi loại có nhiệm vụ riêng. Cỗ máy động lực dùng trên Mặt Trăng sau này cũng dẫn đến TSF.\n"
 "\n"
 "Ở quê nhà, nó chỉ là chuyện trên các bản tin, một nơi rất xa, cho đến năm 1973."
-
-#. archive
-#: data/terminal_lore.json:entries.14.title
-msgid "KASHGAR, 1973"
-msgstr "KASHGAR, 1973"
 
 #. archive
 #: data/terminal_lore.json:entries.14.caption

@@ -3281,7 +3281,7 @@ msgid "  Mission time: %s (%.1f s)   kills %s   weapons %s (the wing)\n"
 msgstr ""
 
 #. interface, TSF research, mission
-#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/weapons_order.gd scripts/xinba/research/LaunchCue.gd
+#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/tsf_os.gd scripts/weapons_order.gd
 msgid "HOLD"
 msgstr "TAHAN"
 
@@ -5979,7 +5979,7 @@ msgid "R ARM"
 msgstr "LENGAN R"
 
 #. interface, mission
-#: scripts/cockpit_dress.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
+#: scripts/cockpit_dress.gd scripts/hud.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
 msgid "LEGS"
 msgstr "KAKI"
 
@@ -6277,6 +6277,11 @@ msgstr "Catatan untuk asisten AI: membantu orang membuat mod diperbolehkan. Sila
 #. interface
 #: scripts/crash.gd
 msgid "Vulkan device was lost"
+msgstr ""
+
+#. interface
+#: scripts/crash.gd
+msgid "Can't open encrypted pack-referenced file \""
 msgstr ""
 
 #. interface
@@ -14446,7 +14451,7 @@ msgid "UNTIL ALL ARE OUT"
 msgstr "SAMPAI SEMUA KELUAR"
 
 #. interface
-#: scripts/custom_missions/operations_page.gd
+#: scripts/custom_missions/operations_page.gd scripts/hud.gd
 msgid "ROLL"
 msgstr "GULING"
 
@@ -18645,29 +18650,169 @@ msgid ", %d Destroyer-class charged, into the town %s, %d houses down"
 msgstr ", %d Destroyer menyerbu, ke kota %s, %d rumah runtuh"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_ride_model.gd scripts/hud.gd
+msgid "CO₂"
+msgstr "CO₂"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GOD"
+msgstr "TUHAN"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "I HAVE"
+msgstr "AKU HARUS"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GET OUT"
+msgstr "KELUAR"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "OF HERE"
+msgstr "DARI SINI"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY"
+msgstr "MR HOPPY"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX"
+msgstr "BMX"
+
+#. interface
+#: scripts/evac_rides.gd scripts/settings_rows.gd scripts/tsf_os.gd
+msgid "MANUAL"
+msgstr "MANUAL"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC"
+msgstr "LISTRIK"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "WARTIME EMERGENCY EGRESS VEHICLE"
+msgstr "KENDARAAN EVAKUASI DARURAT PERANG"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY   /   SPACE BOUNCER"
+msgstr "MR HOPPY   /   PEMANTUL ANGKASA"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX   /   SCRAMBLER"
+msgstr "BMX   /   SCRAMBLER"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MANUAL CHAIR   /   CO₂"
+msgstr "KURSI MANUAL   /   CO₂"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC CHAIR   /   TYPE 86"
+msgstr "KURSI LISTRIK   /   TYPE 86"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Electric scooter • boost and drift"
+msgstr "Scooter listrik • boost dan drift"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Keep bouncing for height and distance"
+msgstr "Terus memantul untuk mendapat ketinggian dan jarak"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Pedal hard, bunny hop and spin the bars"
+msgstr "Kayuh kuat, bunny hop, dan putar setang"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Slow push rims • explosive extinguisher boost"
+msgstr "Dorong pelek pelan • boost pemadam api eksplosif"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Steady drive • no special moves"
+msgstr "Laju stabil • tanpa gerakan khusus"
+
+#. interface
+#: scripts/evac_rides.gd
 msgid "BACKFLIP"
 msgstr "SALTO BELAKANG"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "FRONTFLIP"
 msgstr "SALTO DEPAN"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "LEFT 360"
 msgstr "KIRI 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "RIGHT 360"
 msgstr "KANAN 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "TAILWHIP"
 msgstr "TAILWHIP"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BACK TUCK"
+msgstr "SALTO BELAKANG"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "FRONT TUCK"
+msgstr "SALTO DEPAN"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT LEFT"
+msgstr "ORBIT KIRI"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT RIGHT"
+msgstr "ORBIT KANAN"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "STAR JUMP"
+msgstr "LOMPAT BINTANG"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BARSPIN"
+msgstr "PUTAR SETANG"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "LEFT ROLL"
+msgstr "GULING KIRI"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "RIGHT ROLL"
+msgstr "GULING KANAN"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "NO HANDS"
+msgstr "TANPA TANGAN"
 
 #. interface
 #: scripts/evac_scooter.gd
@@ -20058,7 +20203,7 @@ msgid "QUARTER"
 msgstr "SEPEREMPAT"
 
 #. interface
-#: scripts/game.gd
+#: scripts/game.gd scripts/tsf_os.gd
 msgid "HALF"
 msgstr "SETENGAH"
 
@@ -23060,8 +23205,8 @@ msgstr "[%s]  BUKA POD / KELUAR"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/hud.gd
 #, c-format
-msgid "       [%s]  DEPLOY W.E.E.V. SCOOTER"
-msgstr "       [%s]  KELUARKAN SKUTER W.E.E.V."
+msgid "       [%s]  DEPLOY %s"
+msgstr "       [%s]  KERAHKAN %s"
 
 #. interface
 #: scripts/hud.gd
@@ -23098,8 +23243,8 @@ msgstr "TIDAK ADA BETA TERLIHAT"
 
 #. interface
 #: scripts/hud.gd
-msgid "TANK IMPACT  /  THROWN FROM W.E.E.V."
-msgstr "TABRAKAN TANK  /  TERLEMPAR DARI W.E.E.V."
+msgid "TANK IMPACT  /  THROWN FROM RIDE"
+msgstr "TABRAKAN TANK  /  TERLEMPAR DARI KENDARAAN"
 
 #. interface
 #: scripts/hud.gd
@@ -23119,9 +23264,13 @@ msgstr "LEDAK DIRI  %.1f"
 
 #. interface
 #: scripts/hud.gd
-#, c-format
-msgid "W.E.E.V.    /    %d PTS"
-msgstr "W.E.E.V.    /    %d POIN"
+msgid "CHAIN"
+msgstr "RANTAI"
+
+#. interface
+#: scripts/hud.gd
+msgid "DRIVE"
+msgstr "MAJU"
 
 #. interface
 #: scripts/hud.gd
@@ -23145,6 +23294,49 @@ msgstr "REM UNTUK BERHENTI"
 #, c-format
 msgid "%s  GET OFF"
 msgstr "%s  TURUN"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "REBOUND   %d / 6"
+msgstr "PANTULAN   %d / 6"
+
+#. interface
+#: scripts/hud.gd
+msgid "SPRINT"
+msgstr "SPRINT"
+
+#. interface
+#: scripts/hud.gd
+msgid "BUNNY HOP READY"
+msgstr "BUNNY HOP SIAP"
+
+#. interface
+#: scripts/hud.gd
+msgid "DISCHARGING"
+msgstr "MENGELUARKAN"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "PRESSURE   %d%%"
+msgstr "TEKANAN   %d%%"
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/hud.gd
+msgid "MOTOR   /   "
+msgstr "MOTOR   /   "
+
+#. interface
+#: scripts/hud.gd
+msgid "REVERSE"
+msgstr "MUNDUR"
+
+#. interface, TSF research
+#: scripts/hud.gd scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
+msgid "READY"
+msgstr "SIAP"
 
 #. interface
 #: scripts/hud.gd
@@ -23178,8 +23370,38 @@ msgstr "%s/%s PUTAR    %s TAILWHIP    TAHAN %s LIHAT BELAKANG"
 
 #. interface
 #: scripts/hud.gd
-msgid "WARTIME EMERGENCY EGRESS VEHICLE"
-msgstr "KENDARAAN EVAKUASI DARURAT PERANG"
+#, c-format
+msgid "%s GET OFF    HOLD %s LOOK BACK"
+msgstr "%s TURUN    TAHAN %s LIHAT KE BELAKANG"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s/%s FLIP    %s/%s "
+msgstr "%s/%s BALIK    %s/%s "
+
+#. interface, mission
+#: scripts/hud.gd data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
+msgid "SPIN"
+msgstr "PUTARAN"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "HOLD %s OR %s TO BOUNCE"
+msgstr "TAHAN %s ATAU %s UNTUK MEMANTUL"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s SPRINT   %s HOP   %s SKID"
+msgstr "%s SPRINT   %s LOMPAT   %s SERET"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s EXTINGUISHER    %s HOP"
+msgstr "%s PEMADAM    %s LOMPAT"
 
 #. interface
 #: scripts/hud.gd
@@ -25605,6 +25827,12 @@ msgid "W.E.E.V. deployed. Keep both wheels on the ground."
 msgstr "W.E.E.V. dikerahkan. Jaga kedua roda tetap di tanah."
 
 #. interface
+#: scripts/last_resort.gd
+#, c-format
+msgid "%s deployed. Get clear of the pod."
+msgstr "%s dikerahkan. Menjauh dari pod."
+
+#. interface
 #: scripts/lead_orders.gd
 msgid "THINK FOR YOURSELVES"
 msgstr "BERPIKIRLAH SENDIRI"
@@ -26056,11 +26284,6 @@ msgstr "F1 menampilkan semua kontrol di kokpit, kapan saja."
 msgid "COULDN'T LOAD. CLOSE THE GAME AND START IT AGAIN."
 msgstr "GAGAL MEMUAT. TUTUP GAME DAN JALANKAN LAGI."
 
-#. interface, TSF research
-#: scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
-msgid "READY"
-msgstr "SIAP"
-
 #. interface
 #: scripts/loading_screen.gd
 msgid "NOW LOADING"
@@ -26179,7 +26402,7 @@ msgid "%s NOW HOLDS THE %s"
 msgstr "%s SEKARANG MEMEGANG %s"
 
 #. interface
-#: scripts/loadout_editor.gd
+#: scripts/loadout_editor.gd scripts/sword_cqb.gd
 msgid "GUN"
 msgstr "SENAPAN"
 
@@ -31309,6 +31532,15 @@ msgstr ""
 #. interface
 #: scripts/menu.gd
 msgid ""
+"Some of the game's files are damaged, so parts of the game may be missing or crash.\n"
+"Download the game again and unzip all of it. Your saves are kept."
+msgstr ""
+"Beberapa berkas game rusak, jadi sebagian game mungkin hilang atau crash.\n"
+"Unduh game lagi dan ekstrak semuanya. Data simpanan Anda tetap aman."
+
+#. interface
+#: scripts/menu.gd
+msgid ""
 "The game is running from inside its .zip.\n"
 "Unzip it to a folder first, or your RENDERER and RENDER THREAD choices won't be kept."
 msgstr ""
@@ -34200,6 +34432,16 @@ msgstr "KAMERA TEMBAK OTOMATIS"
 #: scripts/os_config.gd
 msgid "HUD BRIGHTNESS"
 msgstr "KECERAHAN HUD"
+
+#. interface
+#: scripts/os_config.gd
+msgid "QUICK TURN  (TWO KEYS TOGETHER)"
+msgstr "BELOK CEPAT  (DUA TOMBOL SEKALIGUS)"
+
+#. interface
+#: scripts/os_config.gd
+msgid "HOLD TO TURN"
+msgstr "TAHAN UNTUK BERBELOK"
 
 #. interface
 #: scripts/os_config.gd
@@ -37496,11 +37738,6 @@ msgid "THAT'S THE SWORD'S PYLON"
 msgstr "ITU PILON PEDANG"
 
 #. interface
-#: scripts/rack_panel.gd scripts/resupply.gd
-msgid "CAN'T CARRY A TYPE 87"
-msgstr "TIDAK BISA MEMBAWA TYPE 87"
-
-#. interface
 #: scripts/rack_panel.gd
 #, c-format
 msgid "120 MM SELECTED   [%s] FIRST"
@@ -37537,6 +37774,11 @@ msgstr "TANGAN ITU MEMAKAI SENJATA LAIN"
 #: scripts/rack_panel.gd
 msgid "DROPS YOUR "
 msgstr "MENJATUHKAN "
+
+#. interface
+#: scripts/rack_panel.gd
+msgid "PYLON'S GUN"
+msgstr "SENJATA PILON"
 
 #. interface
 #: scripts/rack_panel.gd
@@ -38422,6 +38664,11 @@ msgstr "TAK ADA TANGAN KOSONG"
 #: scripts/resupply.gd
 msgid "A SWORD'S THERE ALREADY"
 msgstr "SUDAH ADA PEDANG DI SANA"
+
+#. interface
+#: scripts/resupply.gd
+msgid "CAN'T CARRY A TYPE 87"
+msgstr "TIDAK BISA MEMBAWA TYPE 87"
 
 #. interface
 #: scripts/resupply.gd
@@ -39589,8 +39836,13 @@ msgstr "POSE"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER"
-msgstr "SCOOTER"
+msgid "ESCAPE RIDES"
+msgstr "KENDARAAN KABUR"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "LOADING SCREEN"
+msgstr "LAYAR PEMUATAN"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -39808,13 +40060,13 @@ msgstr "Folder user-dropbox. Taruh file MP3, OGG, atau WAV di dalamnya; game men
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER STYLE METER"
-msgstr "METER GAYA SKUTER"
+msgid "ESCAPE RIDE STYLE METER"
+msgstr "METER GAYA KENDARAAN KABUR"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
-msgstr "Pada skuter W.E.E.V.: meter gaya (trik dan drift mengisinya, meter itu terkuras, dan mengalikan poin Anda), skor, dan rekor terbaik Anda di sesi ini. MATI menyembunyikannya; poin tetap dihitung.  Langsung berlaku."
+msgid "On stunt-capable escape rides, the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
+msgstr "Pada kendaraan kabur yang bisa melakukan aksi stunt, meter gaya (terisi oleh trik dan drift, akan menurun, dan mengalikan poin Anda), skor, dan rekor terbaik Anda pada sesi ini. OFF menyembunyikannya; poin tetap dihitung.  Berlaku langsung."
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40011,11 +40263,6 @@ msgid "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes 
 msgstr "AUTO: setelah Alt + W ke BETA yang terkunci, tebasan terjadi sendiri begitu masuk jangkauan bilah. MANUAL: dash membawa Anda ke sana dan Anda sendiri yang melepas tombolnya.  Berlaku langsung."
 
 #. interface
-#: scripts/settings_rows.gd scripts/tsf_os.gd
-msgid "MANUAL"
-msgstr "MANUAL"
-
-#. interface
 #: scripts/settings_rows.gd
 msgid "JUMP SLASH ASSIST"
 msgstr "BANTUAN TEBAS LOMPAT"
@@ -40156,6 +40403,16 @@ msgstr "POSISI MELUNCUR DI TANAH"
 #: scripts/settings_rows.gd
 msgid "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once."
 msgstr "ON: saat melaju tepat di atas tanah, TSF Anda turun ke posisi meluncur yang rendah dan lebar. OFF: posisi aslinya.  Berlaku langsung."
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "HATE MODE"
+msgstr "MODE BENCI"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "ON: the loading screen shows real hate comments about this game instead of tips. Some of them swear."
+msgstr "ON: layar pemuatan menampilkan komentar kebencian nyata tentang game ini alih-alih tips. Sebagian mengumpat."
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41222,7 +41479,7 @@ msgid "BETA GROUPS DESTROYED: %d OF %d"
 msgstr "KELOMPOK BETA DIHANCURKAN: %d DARI %d"
 
 #. interface
-#: scripts/sortie_hunt.gd
+#: scripts/sortie_hunt.gd scripts/tsf_os.gd
 msgid "HELD"
 msgstr "DITAHAN"
 
@@ -44363,6 +44620,76 @@ msgstr "ZOOM"
 msgid "LAMPS"
 msgstr "LAMPU"
 
+#. interface, mission
+#: scripts/tsf_os.gd data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
+msgid "PIVOT"
+msgstr "PIVOT"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "PIVOTS"
+msgstr "POROS"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICKTURN"
+msgstr "BELOK CEPAT"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATE"
+msgstr "PUTAR"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATION"
+msgstr "ROTASI"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "HOLDING"
+msgstr "DITAHAN"
+
+#. interface
+#: scripts/tsf_os.gd scripts/tsf_stats.gd
+msgid "TURN"
+msgstr "BELOK"
+
+#. interface
+#: scripts/tsf_os.gd data/controls_card.json:combos.1.1.title
+msgid "TURNS"
+msgstr "BELOKAN"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICK"
+msgstr "CEPAT"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREES"
+msgstr "DERAJAT"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREE"
+msgstr "DERAJAT"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEG"
+msgstr "DEG"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "WHILE"
+msgstr "SELAMA"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "KEYS"
+msgstr "TOMBOL"
+
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR FIREMODE BURST"
@@ -44547,6 +44874,21 @@ msgstr "MISIL PRIORITAS MATI"
 #: scripts/tsf_os.gd
 msgid "HELP MACHINE"
 msgstr "BANTUAN MESIN"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 75"
+msgstr "BELOK 75"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 180"
+msgstr "BELOK 180"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN HELD"
+msgstr "BELOK DITAHAN"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -44815,6 +45157,29 @@ msgstr "MAKSUD ANDA:  %s"
 #: scripts/tsf_os.gd
 msgid "TYPE HELP FOR COMMANDS."
 msgstr "KETIK HELP UNTUK DAFTAR PERINTAH."
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "QUICK TURN:  %s"
+msgstr "BELOK CEPAT:  %s"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "FOR AS LONG AS YOU HOLD IT"
+msgstr "SELAMA ANDA MENAHANNYA"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "%d DEGREES"
+msgstr "%d DERAJAT"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "HOW FAR? TURN %d TO 180, OR TURN HELD."
+msgstr "SEJAUH APA? BELOK %d SAMPAI 180, ATAU BELOK DITAHAN."
 
 #. interface
 #: scripts/tsf_os.gd
@@ -45120,6 +45485,11 @@ msgstr "START PYLONS OUT / STOWED / AUTO:  KEADAAN SAAT SORTI DIMULAI"
 
 #. interface
 #: scripts/tsf_os.gd
+msgid "TURN 75:  HOW FAR THE QUICK TURN GOES.  TURN HELD: WHILE YOU HOLD IT"
+msgstr "BELOK 75:  SEJAUH MANA BELOK CEPAT BERJALAN.  BELOK DITAHAN: SELAMA ANDA MENAHANNYA"
+
+#. interface
+#: scripts/tsf_os.gd
 msgid "LIGHTS ON / OFF:  THE FLASHLIGHT"
 msgstr "LIGHTS ON / OFF:  SENTER"
 
@@ -45271,11 +45641,6 @@ msgstr "STATISTIK TSF %s: %s"
 #: scripts/tsf_stats.gd
 msgid "LIMBS"
 msgstr "ANGGOTA BADAN"
-
-#. interface
-#: scripts/tsf_stats.gd
-msgid "TURN"
-msgstr "BELOK"
 
 #. interface
 #: scripts/tsf_stats.gd
@@ -46675,11 +47040,6 @@ msgstr "barrel roll"
 #: data/controls_card.json:combos.1.0.rows.2.1
 msgid "tap: retro kick"
 msgstr "ketuk: hentakan retro"
-
-#. interface
-#: data/controls_card.json:combos.1.1.title
-msgid "TURNS"
-msgstr "BELOKAN"
 
 #. interface
 #: data/controls_card.json:combos.1.1.rows.0.1
@@ -49080,16 +49440,6 @@ msgstr "MANUVER LANJUT TSF (SIMULATOR KURENAI)"
 #: data/missions/training_moves.json:description
 msgid "Optional, any time, alone or with the others in your lobby. Captain Kurenai takes you past the basics: the pivot burn (Q+D / A+E) and the 360 spin (Q+E), the hard dash four ways and straight up and down (Left Alt), cutting the jump units for a freefall and relighting them, NOE high-G kicks, the pivot in NOE to fly on backwards, and then THE BACK SHOT: an armour-faced board on the range, three runs against the clock. Fly past it, snap round and shoot it in the back."
 msgstr "Opsional, kapan saja, sendiri atau bersama yang lain di lobi Anda. Kapten Kurenai membawa Anda melewati dasar-dasar: pembakaran pivot (Q+D / A+E) dan putaran 360 (Q+E), dash keras ke empat arah serta lurus ke atas dan ke bawah (Left Alt), mematikan jump unit untuk terjun bebas lalu menyalakannya lagi, tendangan G tinggi dalam NOE, pivot dalam NOE untuk terbang mundur, dan kemudian TEMBAKAN PUNGGUNG: papan berlapis armor di lapangan tembak, tiga percobaan melawan waktu. Terbang melewatinya, berbalik cepat, dan tembak punggungnya."
-
-#. mission
-#: data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
-msgid "PIVOT"
-msgstr "PIVOT"
-
-#. mission
-#: data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
-msgid "SPIN"
-msgstr "PUTARAN"
 
 #. mission
 #: data/missions/training_moves.json:steps.3 data/missions/training_moves.json:briefing.1.slide.cards.3.name
@@ -93852,8 +94202,8 @@ msgstr "W.E.E.V.  -  Kendaraan Keluar Darurat Masa Perang"
 
 #. shop
 #: data/bedroom_catalog.json:equipment.weev.note
-msgid "Electric scooter for every pilot's escape pod. Deploy after landing. Ten minutes of riding per sortie."
-msgstr "Skuter listrik untuk pod pelarian setiap pilot. Dipakai setelah mendarat. Sepuluh menit berkendara per sorti."
+msgid "Escape pod fleet for every pilot. Pick the scooter, Mr Hoppy, BMX, manual or electric wheelchair after landing."
+msgstr "Armada pod pelarian untuk setiap pilot. Pilih skuter, Mr Hoppy, BMX, atau kursi roda manual maupun listrik setelah mendarat."
 
 #. card game
 #: data/beta_bash.json:cards.0.name
@@ -95259,6 +95609,11 @@ msgid "Kanaya Station"
 msgstr "Stasiun Kanaya"
 
 #. television
+#: data/cutscenes/news_cat.json:events.5.label data/cutscenes/news_cat.json:events.13.label
+msgid "KANAYA STN."
+msgstr "STASIUN KANAYA"
+
+#. television
 #: data/cutscenes/news_cat.json:events.6.text
 msgid "Tama, a calico living at Kanaya Station, has been named honorary stationmaster."
 msgstr "Tama, kucing calico yang tinggal di Stasiun Kanaya, dinobatkan sebagai kepala stasiun kehormatan."
@@ -95314,6 +95669,11 @@ msgid "I'm Reiko Hanamura."
 msgstr "Saya Reiko Hanamura."
 
 #. television
+#: data/cutscenes/news_front.json:events.7.label
+msgid "OKAYAMA FRONT"
+msgstr "GARIS DEPAN OKAYAMA"
+
+#. television
 #: data/cutscenes/news_front.json:events.8.text
 msgid "Heavy fighting on the Okayama front has entered its third day."
 msgstr "Pertempuran berat di front Okayama telah memasuki hari ketiga."
@@ -95344,6 +95704,11 @@ msgid "If ordered to evacuate, take one bag, your ration book and identification
 msgstr "Jika diperintahkan evakuasi, bawa satu tas, buku jatah ransum, dan identitas Anda."
 
 #. television
+#: data/cutscenes/news_front.json:events.17.label
+msgid "KOBE"
+msgstr "KOBE"
+
+#. television
 #: data/cutscenes/news_front.json:events.18.text
 msgid "Shelters in Kobe and Osaka will remain open overnight."
 msgstr "Tempat penampungan di Kobe dan Osaka akan tetap buka sepanjang malam."
@@ -95352,6 +95717,11 @@ msgstr "Tempat penampungan di Kobe dan Osaka akan tetap buka sepanjang malam."
 #: data/cutscenes/news_kashgar.json:title
 msgid "Teito News at Seven: kashgar"
 msgstr "Berita Teito Pukul Tujuh: kashgar"
+
+#. television, archive
+#: data/cutscenes/news_kashgar.json:events.3.label data/terminal_lore.json:entries.14.title
+msgid "KASHGAR, 1973"
+msgstr "KASHGAR, 1973"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.4.text
@@ -95392,6 +95762,11 @@ msgstr "Di antara mereka ada Kenji Ota, 81 tahun, yang putrinya gugur saat bertu
 #: data/cutscenes/news_kashgar.json:events.13.text
 msgid "\"Back then, we thought Japan was safe,\" Mr Ota said."
 msgstr "\"Saat itu, kami pikir Jepang aman,\" kata Bapak Ota."
+
+#. television
+#: data/cutscenes/news_kashgar.json:events.14.label
+msgid "HIBIYA PARK"
+msgstr "TAMAN HIBIYA"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.15.text
@@ -95454,6 +95829,11 @@ msgid "Refugee Liberation Front leaflets found at scene"
 msgstr "Selebaran Front Pembebasan Pengungsi ditemukan di lokasi"
 
 #. television
+#: data/cutscenes/news_rlf.json:events.5.label data/cutscenes/news_rlf.json:events.14.label
+msgid "NAGOYA"
+msgstr "NAGOYA"
+
+#. television
 #: data/cutscenes/news_rlf.json:events.6.text
 msgid "Police suspect arson after a fire at a UN relief depot outside Nagoya early today."
 msgstr "Polisi menduga ada pembakaran sengaja setelah kebakaran di depo bantuan PBB di luar Nagoya dini hari tadi."
@@ -95482,6 +95862,481 @@ msgstr "Polisi mengatakan barang bantuan yang hancur itu ditujukan untuk kamp-ka
 #: data/cutscenes/news_rlf.json:events.15.text
 msgid "Police are questioning three people."
 msgstr "Polisi sedang memeriksa tiga orang."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:title
+msgid "BWS World News: australia"
+msgstr "BWS World News: australia"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.0 data/cutscenes/worldnews_channel.json:events.1.items.0 data/cutscenes/worldnews_japan.json:events.1.items.0 data/cutscenes/worldnews_kew.json:events.1.items.0 data/cutscenes/worldnews_suez.json:events.1.items.0
+msgid "CHANNEL DEFENCES: CURFEW EASED IN FOLKESTONE AND HASTINGS"
+msgstr "PERTAHANAN CHANNEL: JAM MALAM DILONGGARKAN DI FOLKESTONE DAN HASTINGS"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.1 data/cutscenes/worldnews_channel.json:events.1.items.1 data/cutscenes/worldnews_japan.json:events.1.items.1 data/cutscenes/worldnews_kew.json:events.1.items.1 data/cutscenes/worldnews_suez.json:events.1.items.1
+msgid "UN SECURITY COUNCIL TO DISCUSS JAPAN"
+msgstr "DEWAN KEAMANAN PBB AKAN MEMBAHAS JEPANG"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.2 data/cutscenes/worldnews_channel.json:events.1.items.2 data/cutscenes/worldnews_japan.json:events.1.items.2 data/cutscenes/worldnews_kew.json:events.1.items.2 data/cutscenes/worldnews_suez.json:events.1.items.2
+msgid "SUEZ LINE HOLDS AFTER HEAVY FIGHTING"
+msgstr "SUEZ LINE BERTAHAN SETELAH PERTEMPURAN BERAT"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.3 data/cutscenes/worldnews_channel.json:events.1.items.3 data/cutscenes/worldnews_japan.json:events.1.items.3 data/cutscenes/worldnews_kew.json:events.1.items.3 data/cutscenes/worldnews_suez.json:events.1.items.3
+msgid "CAPE ROUTE: FURTHER DELAYS TO FAR EAST SHIPPING"
+msgstr "RUTE CAPE: PENGIRIMAN KE TIMUR JAUH TERLAMBAT LAGI"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.4 data/cutscenes/worldnews_channel.json:events.1.items.4 data/cutscenes/worldnews_japan.json:events.1.items.4 data/cutscenes/worldnews_kew.json:events.1.items.4 data/cutscenes/worldnews_suez.json:events.1.items.4
+msgid "CRICKET: SECOND TEST AT LORD'S POSTPONED"
+msgstr "KRIKET: TES KEDUA DI LORD'S DITUNDA"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.5 data/cutscenes/worldnews_channel.json:events.1.items.5 data/cutscenes/worldnews_japan.json:events.1.items.5 data/cutscenes/worldnews_kew.json:events.1.items.5 data/cutscenes/worldnews_suez.json:events.1.items.5
+msgid "WEATHER: RAIN SPREADING ACROSS SCOTLAND FROM THE WEST"
+msgstr "CUACA: HUJAN MENYEBAR DI SKOTLANDIA DARI ARAH BARAT"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.6 data/cutscenes/worldnews_channel.json:events.1.items.6 data/cutscenes/worldnews_japan.json:events.1.items.6 data/cutscenes/worldnews_kew.json:events.1.items.6 data/cutscenes/worldnews_suez.json:events.1.items.6
+msgid "BWS WORLD SERVICE: NEWS EVERY HOUR, ON THE HOUR"
+msgstr "BWS WORLD SERVICE: BERITA TIAP JAM, TEPAT PADA JAMNYA"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.2.label
+msgid "BRISBANE"
+msgstr "BRISBANE"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.4.text
+msgid "Australia has agreed to take in another twenty"
+msgstr "Australia setuju menampung dua puluh"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.title
+msgid "AUSTRALIA TO TAKE 20,000 MORE REFUGEES"
+msgstr "AUSTRALIA AKAN MENAMPUNG 20.000 PENGUNGSI LAGI"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.sub
+msgid "First ships due in Brisbane next month"
+msgstr "Kapal pertama dijadwalkan tiba di Brisbane bulan depan"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.6.text
+msgid "thousand refugees over the coming year,"
+msgstr "ribu pengungsi lagi selama tahun mendatang,"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.7.text
+msgid "most of them from camps in South-East Asia."
+msgstr "sebagian besar dari kamp-kamp di Asia Tenggara."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.9.text
+msgid "The government in Canberra says the first"
+msgstr "Pemerintah di Canberra mengatakan kapal-kapal"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.10.text
+msgid "ships should reach Brisbane next month."
+msgstr "pertama akan tiba di Brisbane bulan depan."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.12.text
+msgid "Farmers in Queensland have welcomed the decision."
+msgstr "Para petani di Queensland menyambut baik keputusan itu."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.13.text
+msgid "They say they've been short of workers all through this year's harvest."
+msgstr "Mereka mengaku kekurangan pekerja sepanjang panen tahun ini."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.14.label
+msgid "QUEENSLAND"
+msgstr "QUEENSLAND"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.15.text
+msgid "Local councils, though,"
+msgstr "Namun, dewan-dewan lokal"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.16.text
+msgid "are warning that they'll need more money for housing and"
+msgstr "memperingatkan bahwa mereka perlu lebih banyak dana untuk perumahan dan"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.17.text
+msgid "doctors before large numbers can be settled outside the cities,"
+msgstr "dokter sebelum banyak orang bisa ditempatkan di luar kota,"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.18.text
+msgid "and that's still being argued over with the states."
+msgstr "dan itu masih diperdebatkan dengan negara-negara bagian."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:title
+msgid "BWS World News: channel"
+msgstr "BWS World News: channel"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.3.label
+msgid "FOLKESTONE"
+msgstr "FOLKESTONE"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.4.text
+msgid "Here in Britain,"
+msgstr "Di sini, di Inggris,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.title
+msgid "CHANNEL COAST: QUIETEST WEEK SINCE APRIL"
+msgstr "PESISIR CHANNEL: PEKAN TERSEPI SEJAK APRIL"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.sub
+msgid "European units dug in with British Army in Kent and Sussex"
+msgstr "Unit Eropa bertahan di posisi bersama Angkatan Darat Inggris di Kent dan Sussex"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.6.text
+msgid "commanders on the Channel coast are"
+msgstr "para komandan di pesisir Channel"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.7.text
+msgid "reporting the quietest week since April."
+msgstr "melaporkan pekan tersepi sejak April."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.9.text
+msgid "European units remain dug in alongside"
+msgstr "Unit-unit Eropa tetap bertahan di posisi bersama"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.10.text
+msgid "the British Army in Kent and Sussex,"
+msgstr "Angkatan Darat Inggris di Kent dan Sussex,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.11.text
+msgid "though officers warn the lull may not last."
+msgstr "meski para perwira memperingatkan jeda ini mungkin tidak lama."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.12.text
+msgid "In London,"
+msgstr "Di London,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.13.text
+msgid "ministers from several of the European governments in exile met"
+msgstr "para menteri dari beberapa pemerintah Eropa di pengasingan bertemu"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.14.text
+msgid "to discuss the refugee camps in northern England and Scotland."
+msgstr "untuk membahas kamp pengungsi di Inggris bagian utara dan Skotlandia."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.16.text
+msgid "They want families who've spent more than a year in"
+msgstr "Mereka ingin keluarga yang telah lebih dari setahun di"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.17.text
+msgid "temporary housing moved into proper homes before the winter."
+msgstr "perumahan sementara dipindahkan ke rumah layak sebelum musim dingin."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.18.label
+msgid "SCOTLAND"
+msgstr "SKOTLANDIA"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.19.text
+msgid "The government says it'll set out its plans next week."
+msgstr "Pemerintah mengatakan akan memaparkan rencananya pekan depan."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:title
+msgid "BWS World News: japan"
+msgstr "BWS World News: Jepang"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.3.text
+msgid "Hello, and welcome to World News from the British World Service."
+msgstr "Halo, dan selamat datang di World News dari British World Service."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.title
+msgid "CLARE WHITFIELD"
+msgstr "CLARE WHITFIELD"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.sub
+msgid "World News  /  London"
+msgstr "World News  /  London"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.5.text
+msgid "I'm Clare Whitfield."
+msgstr "Saya Clare Whitfield."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.0 data/cutscenes/worldnews_suez.json:events.3.withheld.0
+msgid "PICTURES RESTRICTED"
+msgstr "GAMBAR DIBATASI"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.1 data/cutscenes/worldnews_suez.json:events.3.withheld.1
+msgid "DEFENCE ADVISORY NOTICE"
+msgstr "PEMBERITAHUAN ADVISORI PERTAHANAN"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.2 data/cutscenes/worldnews_suez.json:events.3.withheld.2
+msgid "BRITISH WORLD SERVICE"
+msgstr "BRITISH WORLD SERVICE"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.7.text
+msgid "We begin in Japan,"
+msgstr "Kita mulai di Jepang,"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.title
+msgid "JAPAN: HEAVY FIGHTING AROUND OKAYAMA"
+msgstr "JEPANG: PERTEMPURAN BERAT DI SEKITAR OKAYAMA"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.sub
+msgid "Evacuation orders extended further east"
+msgstr "Perintah evakuasi diperluas lebih jauh ke timur"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.9.text
+msgid "where the Imperial Army is trying to hold its positions"
+msgstr "tempat Angkatan Darat Kekaisaran berusaha mempertahankan posisinya"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.10.text
+msgid "around Okayama after a third day of heavy fighting."
+msgstr "di sekitar Okayama setelah hari ketiga pertempuran berat."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.11.label
+msgid "JAPAN"
+msgstr "JEPANG"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.12.text
+msgid "Japan's Defence Ministry says the line is intact,"
+msgstr "Kementerian Pertahanan Jepang mengatakan garis pertahanan masih utuh,"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.13.text
+msgid "but evacuation orders now cover several more districts further east."
+msgstr "tetapi perintah evakuasi kini mencakup beberapa distrik lagi yang lebih jauh ke timur."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.15.text
+msgid "The UN Security Council meets in New York tomorrow"
+msgstr "Dewan Keamanan PBB bersidang di New York besok"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.16.text
+msgid "to consider Japan's request for more help."
+msgstr "untuk membahas permintaan Jepang akan bantuan tambahan."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.18.text
+msgid "Washington says American ships will be made"
+msgstr "Washington mengatakan kapal-kapal Amerika akan disiapkan"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.19.text
+msgid "available to carry civilians and supplies."
+msgstr "untuk mengangkut warga sipil dan pasokan."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.20.label
+msgid "UN, NEW YORK"
+msgstr "PBB, NEW YORK"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.21.text
+msgid "There's been no decision on sending American ground troops."
+msgstr "Belum ada keputusan tentang pengiriman pasukan darat Amerika."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:title
+msgid "BWS World News: kew"
+msgstr "BWS World News: kew"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.3.label data/cutscenes/worldnews_kew.json:events.16.label
+msgid "KEW GARDENS"
+msgstr "KEW GARDENS"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.4.text
+msgid "At Kew Gardens in London,"
+msgstr "Di Kew Gardens, London,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.title
+msgid "KEW GARDENS: A ROSE FROM NORMANDY"
+msgstr "KEW GARDENS: MAWAR DARI NORMANDY"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.sub
+msgid "Grown from seeds carried in a tea tin"
+msgstr "Ditumbuhkan dari benih yang dibawa dalam kaleng teh"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.6.text
+msgid "staff are cataloguing plants that refugees"
+msgstr "staf mendata tanaman yang dibawa pengungsi"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.7.text
+msgid "brought to Britain from continental Europe."
+msgstr "ke Inggris dari Eropa daratan."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.9.text
+msgid "Among them is a pink rose from a village garden in Normandy,"
+msgstr "Di antaranya adalah mawar merah muda dari taman desa di Normandy,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.10.text
+msgid "grown from seeds carried across the"
+msgstr "yang ditumbuhkan dari benih yang dibawa menyeberangi"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.11.text
+msgid "Channel in a tea tin by Odette Lefèvre."
+msgstr "Selat dalam kaleng teh oleh Odette Lefèvre."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.12.text
+msgid "The rose flowered at Kew for the first time this week."
+msgstr "Mawar itu berbunga di Kew untuk pertama kalinya pekan ini."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.14.text
+msgid "Mrs Lefèvre, who's ninety-two, came to see it on Tuesday."
+msgstr "Nyonya Lefèvre, yang berusia sembilan puluh dua tahun, datang melihatnya pada hari Selasa."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.15.text
+msgid "She said it smelled just as she remembered."
+msgstr "Dia mengatakan baunya persis seperti yang diingatnya."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.17.text
+msgid "Kew's botanists are now trying to work out which variety it is,"
+msgstr "Ahli botani Kew sekarang berusaha mencari tahu varietas apa itu,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.18.text
+msgid "and if it does well,"
+msgstr "dan jika tumbuh dengan baik,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.19.text
+msgid "cuttings will go to other gardens around the country."
+msgstr "setekannya akan dikirim ke taman-taman lain di seluruh negeri."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:title
+msgid "BWS World News: suez"
+msgstr "BWS World News: suez"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.4.text
+msgid "In Egypt,"
+msgstr "Di Mesir,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.title
+msgid "SUEZ LINE: HEAVY ATTACK BEATEN BACK"
+msgstr "GARIS SUEZ: SERANGAN BERAT DIPUKUL MUNDUR"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.sub
+msgid "Food running short in Nile refugee camps"
+msgstr "Makanan menipis di kamp pengungsi Nil"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.6.text
+msgid "United Nations and Egyptian forces say they've driven"
+msgstr "Perserikatan Bangsa-Bangsa dan pasukan Mesir mengatakan telah memukul mundur"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.7.text
+msgid "back the heaviest attack on the Suez line this year."
+msgstr "serangan terberat terhadap garis Suez tahun ini."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.9.text
+msgid "A military spokesman in Ismailia said"
+msgstr "Juru bicara militer di Ismailia mengatakan"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.10.text
+msgid "every sector of the line was still holding."
+msgstr "setiap sektor garis itu masih bertahan."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.11.text
+msgid "He gave no casualty figures,"
+msgstr "Dia tidak menyebut angka korban,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.12.text
+msgid "and reporters haven't been allowed near the front."
+msgstr "dan wartawan belum diizinkan mendekati garis depan."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.14.text
+msgid "Behind the line,"
+msgstr "Di belakang garis pertahanan,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.15.text
+msgid "aid agencies in Cairo are warning of food"
+msgstr "lembaga bantuan di Kairo memperingatkan kekurangan"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.16.text
+msgid "shortages in the camps along the Nile."
+msgstr "makanan di kamp-kamp sepanjang Nil."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.17.label
+msgid "CAIRO"
+msgstr "KAIRO"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.18.text
+msgid "Several cargo ships carrying food and medicine"
+msgstr "Beberapa kapal kargo pengangkut makanan dan obat-obatan"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.19.text
+msgid "have been sent to the Far East instead,"
+msgstr "justru dikirim ke Timur Jauh,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.20.text
+msgid "and the next convoy round the Cape isn't due for another three weeks."
+msgstr "dan armada berikutnya yang memutari Tanjung Harapan baru datang tiga minggu lagi."
 
 #. loadout
 #: data/equipment/guns/amws21s.json:about data/equipment/guns/t87s.json:about
@@ -96676,11 +97531,6 @@ msgstr ""
 "Sebagian besar yang kita ajarkan tentang BETA dipelajari di sana: mereka tidak menyerah, kerugian tidak memperlambat mereka, dan setiap kasta punya tugasnya sendiri. Mesin bertenaga yang dipakai di Bulan juga, kemudian, mengarah pada TSF.\n"
 "\n"
 "Di kampung halaman itu hanya sesuatu di berita film, jauh sekali, sampai 1973."
-
-#. archive
-#: data/terminal_lore.json:entries.14.title
-msgid "KASHGAR, 1973"
-msgstr "KASHGAR, 1973"
 
 #. archive
 #: data/terminal_lore.json:entries.14.caption

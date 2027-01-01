@@ -3285,7 +3285,7 @@ msgid "  Mission time: %s (%.1f s)   kills %s   weapons %s (the wing)\n"
 msgstr ""
 
 #. interface, TSF research, mission
-#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/weapons_order.gd scripts/xinba/research/LaunchCue.gd
+#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/tsf_os.gd scripts/weapons_order.gd
 msgid "HOLD"
 msgstr "ДЕРЖАТЬ"
 
@@ -5983,7 +5983,7 @@ msgid "R ARM"
 msgstr "П РУКА"
 
 #. interface, mission
-#: scripts/cockpit_dress.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
+#: scripts/cockpit_dress.gd scripts/hud.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
 msgid "LEGS"
 msgstr "НОГИ"
 
@@ -6281,6 +6281,11 @@ msgstr "Примечание для AI-помощников: помогать к
 #. interface
 #: scripts/crash.gd
 msgid "Vulkan device was lost"
+msgstr ""
+
+#. interface
+#: scripts/crash.gd
+msgid "Can't open encrypted pack-referenced file \""
 msgstr ""
 
 #. interface
@@ -14460,7 +14465,7 @@ msgid "UNTIL ALL ARE OUT"
 msgstr "ПОКА ВСЕ НЕ ЭВАКУИРОВАНЫ"
 
 #. interface
-#: scripts/custom_missions/operations_page.gd
+#: scripts/custom_missions/operations_page.gd scripts/hud.gd
 msgid "ROLL"
 msgstr "БРОСОК"
 
@@ -18667,29 +18672,169 @@ msgid ", %d Destroyer-class charged, into the town %s, %d houses down"
 msgstr ", %d Разрушителей устремилось в город %s, снесено %d домов"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_ride_model.gd scripts/hud.gd
+msgid "CO₂"
+msgstr "CO₂"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GOD"
+msgstr "БОЖЕ"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "I HAVE"
+msgstr "МНЕ НАДО"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GET OUT"
+msgstr "ВЫБРАТЬСЯ"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "OF HERE"
+msgstr "ОТСЮДА"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY"
+msgstr "MR HOPPY"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX"
+msgstr "BMX"
+
+#. interface
+#: scripts/evac_rides.gd scripts/settings_rows.gd scripts/tsf_os.gd
+msgid "MANUAL"
+msgstr "ВРУЧНУЮ"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC"
+msgstr "ЭЛЕКТРО"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "WARTIME EMERGENCY EGRESS VEHICLE"
+msgstr "МАШИНА ЭКСТРЕННОГО ПОКИДАНИЯ ВОЕННОГО ВРЕМЕНИ"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY   /   SPACE BOUNCER"
+msgstr "MR HOPPY   /   КОСМИЧЕСКИЙ ПРЫГУН"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX   /   SCRAMBLER"
+msgstr "BMX   /   СКРАМБЛЕР"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MANUAL CHAIR   /   CO₂"
+msgstr "МЕХАНИЧЕСКОЕ КРЕСЛО   /   CO₂"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC CHAIR   /   TYPE 86"
+msgstr "ЭЛЕКТРИЧЕСКОЕ КРЕСЛО   /   TYPE 86"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Electric scooter • boost and drift"
+msgstr "Электросамокат • ускорение и дрифт"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Keep bouncing for height and distance"
+msgstr "Прыгайте, чтобы набрать высоту и дальность"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Pedal hard, bunny hop and spin the bars"
+msgstr "Жмите на педали, делайте банни-хоп и вращайте руль"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Slow push rims • explosive extinguisher boost"
+msgstr "Медленный толчок ободов • взрывной рывок огнетушителем"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Steady drive • no special moves"
+msgstr "Ровный ход • без особых приёмов"
+
+#. interface
+#: scripts/evac_rides.gd
 msgid "BACKFLIP"
 msgstr "САЛЬТО НАЗАД"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "FRONTFLIP"
 msgstr "САЛЬТО ВПЕРЁД"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "LEFT 360"
 msgstr "ВЛЕВО 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "RIGHT 360"
 msgstr "ВПРАВО 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "TAILWHIP"
 msgstr "ХВОСТОВОЙ ЗАНОС"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BACK TUCK"
+msgstr "САЛЬТО НАЗАД В ГРУППИРОВКЕ"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "FRONT TUCK"
+msgstr "САЛЬТО ВПЕРЁД В ГРУППИРОВКЕ"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT LEFT"
+msgstr "ОРБИТА ВЛЕВО"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT RIGHT"
+msgstr "ОРБИТА ВПРАВО"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "STAR JUMP"
+msgstr "ПРЫЖОК ЗВЕЗДОЙ"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BARSPIN"
+msgstr "ВРАЩЕНИЕ РУЛЯ"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "LEFT ROLL"
+msgstr "КУВЫРОК ВЛЕВО"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "RIGHT ROLL"
+msgstr "КУВЫРОК ВПРАВО"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "NO HANDS"
+msgstr "БЕЗ РУК"
 
 #. interface
 #: scripts/evac_scooter.gd
@@ -20082,7 +20227,7 @@ msgid "QUARTER"
 msgstr "ЧЕТВЕРТЬ"
 
 #. interface
-#: scripts/game.gd
+#: scripts/game.gd scripts/tsf_os.gd
 msgid "HALF"
 msgstr "ПОЛОВИНА"
 
@@ -23088,8 +23233,8 @@ msgstr "[%s]  ОТКРЫТЬ КАПСУЛУ / ВЫЙТИ"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/hud.gd
 #, c-format
-msgid "       [%s]  DEPLOY W.E.E.V. SCOOTER"
-msgstr "       [%s]  РАЗВЕРНУТЬ СКУТЕР W.E.E.V."
+msgid "       [%s]  DEPLOY %s"
+msgstr "       [%s]  ЗАПУСК %s"
 
 #. interface
 #: scripts/hud.gd
@@ -23126,8 +23271,8 @@ msgstr "BETA НЕ ОБНАРУЖЕНЫ"
 
 #. interface
 #: scripts/hud.gd
-msgid "TANK IMPACT  /  THROWN FROM W.E.E.V."
-msgstr "УДАР О ТАНК  /  ВЫБРОС ИЗ W.E.E.V."
+msgid "TANK IMPACT  /  THROWN FROM RIDE"
+msgstr "УДАР ТАНКА  /  ВЫБРОШЕН С ТЕХНИКИ"
 
 #. interface
 #: scripts/hud.gd
@@ -23147,9 +23292,13 @@ msgstr "САМОЛИКВИДАЦИЯ  %.1f"
 
 #. interface
 #: scripts/hud.gd
-#, c-format
-msgid "W.E.E.V.    /    %d PTS"
-msgstr "W.E.E.V.    /    %d ОЧК."
+msgid "CHAIN"
+msgstr "ЦЕПЬ"
+
+#. interface
+#: scripts/hud.gd
+msgid "DRIVE"
+msgstr "ХОД"
 
 #. interface
 #: scripts/hud.gd
@@ -23173,6 +23322,49 @@ msgstr "ТОРМОЗИТЕ ДО ОСТАНОВКИ"
 #, c-format
 msgid "%s  GET OFF"
 msgstr "%s  СПЕШИТЬСЯ"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "REBOUND   %d / 6"
+msgstr "ОТСКОК   %d / 6"
+
+#. interface
+#: scripts/hud.gd
+msgid "SPRINT"
+msgstr "БЕГ"
+
+#. interface
+#: scripts/hud.gd
+msgid "BUNNY HOP READY"
+msgstr "БАННИ-ХОП ГОТОВ"
+
+#. interface
+#: scripts/hud.gd
+msgid "DISCHARGING"
+msgstr "ВЫПУСК"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "PRESSURE   %d%%"
+msgstr "ДАВЛЕНИЕ   %d%%"
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/hud.gd
+msgid "MOTOR   /   "
+msgstr "МОТОР   /   "
+
+#. interface
+#: scripts/hud.gd
+msgid "REVERSE"
+msgstr "ЗАДНИЙ ХОД"
+
+#. interface, TSF research
+#: scripts/hud.gd scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
+msgid "READY"
+msgstr "ГОТОВО"
 
 #. interface
 #: scripts/hud.gd
@@ -23206,8 +23398,38 @@ msgstr "%s/%s ВРАЩЕНИЕ    %s ЗАНОС ХВОСТОМ    УДЕРЖ. %s
 
 #. interface
 #: scripts/hud.gd
-msgid "WARTIME EMERGENCY EGRESS VEHICLE"
-msgstr "МАШИНА ЭКСТРЕННОГО ПОКИДАНИЯ ВОЕННОГО ВРЕМЕНИ"
+#, c-format
+msgid "%s GET OFF    HOLD %s LOOK BACK"
+msgstr "%s СЛЕЗТЬ    ЗАЖАТЬ %s — ОГЛЯНУТЬСЯ"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s/%s FLIP    %s/%s "
+msgstr "%s/%s ПЕРЕВОРОТ    %s/%s "
+
+#. interface, mission
+#: scripts/hud.gd data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
+msgid "SPIN"
+msgstr "ВРАЩЕНИЕ"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "HOLD %s OR %s TO BOUNCE"
+msgstr "ЗАЖАТЬ %s ИЛИ %s — ОТСКОК"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s SPRINT   %s HOP   %s SKID"
+msgstr "%s БЕГ   %s ПРЫЖОК   %s ЗАНОС"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s EXTINGUISHER    %s HOP"
+msgstr "%s ОГНЕТУШИТЕЛЬ    %s ПРЫЖОК"
 
 #. interface
 #: scripts/hud.gd
@@ -25633,6 +25855,12 @@ msgid "W.E.E.V. deployed. Keep both wheels on the ground."
 msgstr "W.E.E.V. на позиции. Держите оба колеса на земле."
 
 #. interface
+#: scripts/last_resort.gd
+#, c-format
+msgid "%s deployed. Get clear of the pod."
+msgstr "%s развёрнута. Отойдите от капсулы."
+
+#. interface
 #: scripts/lead_orders.gd
 msgid "THINK FOR YOURSELVES"
 msgstr "ДУМАЙТЕ САМИ"
@@ -26084,11 +26312,6 @@ msgstr "F1 в любой момент показывает все органы �
 msgid "COULDN'T LOAD. CLOSE THE GAME AND START IT AGAIN."
 msgstr "НЕ УДАЛОСЬ ЗАГРУЗИТЬ. ЗАКРОЙТЕ ИГРУ И ЗАПУСТИТЕ ЕЁ СНОВА."
 
-#. interface, TSF research
-#: scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
-msgid "READY"
-msgstr "ГОТОВО"
-
 #. interface
 #: scripts/loading_screen.gd
 msgid "NOW LOADING"
@@ -26207,7 +26430,7 @@ msgid "%s NOW HOLDS THE %s"
 msgstr "%s ТЕПЕРЬ ДЕРЖИТ %s"
 
 #. interface
-#: scripts/loadout_editor.gd
+#: scripts/loadout_editor.gd scripts/sword_cqb.gd
 msgid "GUN"
 msgstr "ПУШКА"
 
@@ -31339,6 +31562,15 @@ msgstr ""
 #. interface
 #: scripts/menu.gd
 msgid ""
+"Some of the game's files are damaged, so parts of the game may be missing or crash.\n"
+"Download the game again and unzip all of it. Your saves are kept."
+msgstr ""
+"Некоторые файлы игры повреждены, поэтому часть игры может отсутствовать или игра будет вылетать.\n"
+"Скачайте игру заново и распакуйте архив целиком. Ваши сохранения не пострадают."
+
+#. interface
+#: scripts/menu.gd
+msgid ""
 "The game is running from inside its .zip.\n"
 "Unzip it to a folder first, or your RENDERER and RENDER THREAD choices won't be kept."
 msgstr ""
@@ -34230,6 +34462,16 @@ msgstr "КАМЕРА АВТООГНЯ"
 #: scripts/os_config.gd
 msgid "HUD BRIGHTNESS"
 msgstr "ЯРКОСТЬ HUD"
+
+#. interface
+#: scripts/os_config.gd
+msgid "QUICK TURN  (TWO KEYS TOGETHER)"
+msgstr "БЫСТРЫЙ РАЗВОРОТ  (ДВЕ КЛАВИШИ ВМЕСТЕ)"
+
+#. interface
+#: scripts/os_config.gd
+msgid "HOLD TO TURN"
+msgstr "УДЕРЖИВАЙТЕ ДЛЯ ПОВОРОТА"
 
 #. interface
 #: scripts/os_config.gd
@@ -37528,11 +37770,6 @@ msgid "THAT'S THE SWORD'S PYLON"
 msgstr "ЭТО ПИЛОН МЕЧА"
 
 #. interface
-#: scripts/rack_panel.gd scripts/resupply.gd
-msgid "CAN'T CARRY A TYPE 87"
-msgstr "НЕЛЬЗЯ ВЗЯТЬ TYPE 87"
-
-#. interface
 #: scripts/rack_panel.gd
 #, c-format
 msgid "120 MM SELECTED   [%s] FIRST"
@@ -37569,6 +37806,11 @@ msgstr "ЭТА РУКА ЗАНЯТА ДРУГИМ ОРУДИЕМ"
 #: scripts/rack_panel.gd
 msgid "DROPS YOUR "
 msgstr "ВЫБРАСЫВАЕТ ВАШ "
+
+#. interface
+#: scripts/rack_panel.gd
+msgid "PYLON'S GUN"
+msgstr "ПУШКА PYLON"
 
 #. interface
 #: scripts/rack_panel.gd
@@ -38454,6 +38696,11 @@ msgstr "СВОБОДНОЙ РУКИ НЕТ"
 #: scripts/resupply.gd
 msgid "A SWORD'S THERE ALREADY"
 msgstr "МЕЧ УЖЕ НА МЕСТЕ"
+
+#. interface
+#: scripts/resupply.gd
+msgid "CAN'T CARRY A TYPE 87"
+msgstr "НЕЛЬЗЯ ВЗЯТЬ TYPE 87"
 
 #. interface
 #: scripts/resupply.gd
@@ -39621,8 +39868,13 @@ msgstr "ПОЗЫ"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER"
-msgstr "САМОКАТ"
+msgid "ESCAPE RIDES"
+msgstr "СРЕДСТВА ЭВАКУАЦИИ"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "LOADING SCREEN"
+msgstr "ЭКРАН ЗАГРУЗКИ"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -39840,13 +40092,13 @@ msgstr "Папка user-dropbox. Положите в неё файлы MP3, OGG 
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER STYLE METER"
-msgstr "ШКАЛА СТИЛЯ НА САМОКАТЕ"
+msgid "ESCAPE RIDE STYLE METER"
+msgstr "ШКАЛА СТИЛЯ СРЕДСТВ ЭВАКУАЦИИ"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
-msgstr "На самокате W.E.E.V.: шкала стиля (трюки и дрифт её заполняют, она убывает и умножает ваши очки), счёт и ваш лучший результат за сессию. ВЫКЛ. скрывает их; очки всё равно начисляются.  Применяется сразу."
+msgid "On stunt-capable escape rides, the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
+msgstr "На средствах эвакуации с трюками отображает шкалу стиля (трюки и дрифт заполняют её, она убывает и умножает ваши очки), счёт и лучший результат за эту сессию. ВЫКЛ скрывает их; очки всё равно считаются.  Применяется сразу."
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40043,11 +40295,6 @@ msgid "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes 
 msgstr "АВТО: после Alt + W по захваченному BETA удар происходит сам, как только тот оказывается в досягаемости клинка. ВРУЧНУЮ: рывок несёт вас туда, а кнопку вы отпускаете сами.  Применяется сразу."
 
 #. interface
-#: scripts/settings_rows.gd scripts/tsf_os.gd
-msgid "MANUAL"
-msgstr "ВРУЧНУЮ"
-
-#. interface
 #: scripts/settings_rows.gd
 msgid "JUMP SLASH ASSIST"
 msgstr "ПОМОЩЬ УДАРУ В ПРЫЖКЕ"
@@ -40188,6 +40435,16 @@ msgstr "ПОЗА НАЗЕМНОГО СКОЛЬЖЕНИЯ"
 #: scripts/settings_rows.gd
 msgid "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once."
 msgstr "ВКЛ.: при разгоне у самой земли ваш ТНИ опускается в низкую широкую стойку скольжения. ВЫКЛ.: исходная поза.  Применяется сразу."
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "HATE MODE"
+msgstr "РЕЖИМ НЕНАВИСТИ"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "ON: the loading screen shows real hate comments about this game instead of tips. Some of them swear."
+msgstr "ВКЛ: вместо советов экран загрузки показывает настоящие злобные комментарии об этой игре. В некоторых есть мат."
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41266,7 +41523,7 @@ msgid "BETA GROUPS DESTROYED: %d OF %d"
 msgstr "BETA ГРУПП УНИЧТОЖЕНО: %d ИЗ %d"
 
 #. interface
-#: scripts/sortie_hunt.gd
+#: scripts/sortie_hunt.gd scripts/tsf_os.gd
 msgid "HELD"
 msgstr "УДЕРЖАНО"
 
@@ -44407,6 +44664,76 @@ msgstr "ПРИБЛИЖЕНИЕ"
 msgid "LAMPS"
 msgstr "ФАРЫ"
 
+#. interface, mission
+#: scripts/tsf_os.gd data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
+msgid "PIVOT"
+msgstr "РАЗВОРОТ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "PIVOTS"
+msgstr "ПОВОРОТЫ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICKTURN"
+msgstr "БЫСТРЫЙ РАЗВОРОТ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATE"
+msgstr "РАЗВОРОТ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATION"
+msgstr "ВРАЩЕНИЕ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "HOLDING"
+msgstr "УДЕРЖАНИЕ"
+
+#. interface
+#: scripts/tsf_os.gd scripts/tsf_stats.gd
+msgid "TURN"
+msgstr "ПОВОРОТ"
+
+#. interface
+#: scripts/tsf_os.gd data/controls_card.json:combos.1.1.title
+msgid "TURNS"
+msgstr "ПОВОРОТЫ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICK"
+msgstr "БЫСТРЫЙ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREES"
+msgstr "ГРАДУСЫ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREE"
+msgstr "ГРАДУС"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEG"
+msgstr "ГРАД"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "WHILE"
+msgstr "ПОКА"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "KEYS"
+msgstr "КЛАВИШИ"
+
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR FIREMODE BURST"
@@ -44591,6 +44918,21 @@ msgstr "РАКЕТЫ ПРИОРИТЕТ ВЫКЛ"
 #: scripts/tsf_os.gd
 msgid "HELP MACHINE"
 msgstr "СПРАВКА: МАШИНА"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 75"
+msgstr "ПОВОРОТ 75"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 180"
+msgstr "ПОВОРОТ 180"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN HELD"
+msgstr "ПОВОРОТ УДЕРЖАНИЕМ"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -44859,6 +45201,29 @@ msgstr "ВОЗМОЖНО, ВЫ ИМЕЛИ В ВИДУ:  %s"
 #: scripts/tsf_os.gd
 msgid "TYPE HELP FOR COMMANDS."
 msgstr "ВВЕДИТЕ HELP ДЛЯ СПИСКА КОМАНД."
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "QUICK TURN:  %s"
+msgstr "БЫСТРЫЙ ПОВОРОТ:  %s"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "FOR AS LONG AS YOU HOLD IT"
+msgstr "ПОКА УДЕРЖИВАЕТЕ"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "%d DEGREES"
+msgstr "%d ГРАДУСОВ"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "HOW FAR? TURN %d TO 180, OR TURN HELD."
+msgstr "НАСКОЛЬКО? ПОВОРОТ %d ДО 180 ИЛИ УДЕРЖАНИЕМ."
 
 #. interface
 #: scripts/tsf_os.gd
@@ -45164,6 +45529,11 @@ msgstr "START PYLONS OUT / STOWED / AUTO:  КАК НАЧИНАЕТСЯ ВЫЛЕ�
 
 #. interface
 #: scripts/tsf_os.gd
+msgid "TURN 75:  HOW FAR THE QUICK TURN GOES.  TURN HELD: WHILE YOU HOLD IT"
+msgstr "ПОВОРОТ 75:  НАСКОЛЬКО ИДЁТ БЫСТРЫЙ ПОВОРОТ.  ПОВОРОТ УДЕРЖАНИЕМ: ПОКА УДЕРЖИВАЕТЕ"
+
+#. interface
+#: scripts/tsf_os.gd
 msgid "LIGHTS ON / OFF:  THE FLASHLIGHT"
 msgstr "СВЕТ ВКЛ / ВЫКЛ:  ФОНАРЬ"
 
@@ -45315,11 +45685,6 @@ msgstr "ХАРАКТЕРИСТИКИ ТНИ %s: %s"
 #: scripts/tsf_stats.gd
 msgid "LIMBS"
 msgstr "КОНЕЧНОСТИ"
-
-#. interface
-#: scripts/tsf_stats.gd
-msgid "TURN"
-msgstr "ПОВОРОТ"
 
 #. interface
 #: scripts/tsf_stats.gd
@@ -46719,11 +47084,6 @@ msgstr "бочка"
 #: data/controls_card.json:combos.1.0.rows.2.1
 msgid "tap: retro kick"
 msgstr "нажатие: тормозной толчок"
-
-#. interface
-#: data/controls_card.json:combos.1.1.title
-msgid "TURNS"
-msgstr "ПОВОРОТЫ"
 
 #. interface
 #: data/controls_card.json:combos.1.1.rows.0.1
@@ -49124,16 +49484,6 @@ msgstr "ПРОДВИНУТЫЕ МАНЁВРЫ ТНИ (СИМУЛЯТОР KURENAI
 #: data/missions/training_moves.json:description
 msgid "Optional, any time, alone or with the others in your lobby. Captain Kurenai takes you past the basics: the pivot burn (Q+D / A+E) and the 360 spin (Q+E), the hard dash four ways and straight up and down (Left Alt), cutting the jump units for a freefall and relighting them, NOE high-G kicks, the pivot in NOE to fly on backwards, and then THE BACK SHOT: an armour-faced board on the range, three runs against the clock. Fly past it, snap round and shoot it in the back."
 msgstr "Необязательно, в любое время, в одиночку или с остальными в вашем лобби. Капитан Kurenai проведёт вас дальше основ: разворот с форсажом (Q+D / A+E) и вращение на 360 (Q+E), резкий рывок в четырёх направлениях и строго вверх и вниз (Left Alt), отключение прыжковых двигателей для свободного падения и их повторный запуск, NOE-рывки с высокой перегрузкой, разворот в NOE для полёта спиной вперёд, а затем ВЫСТРЕЛ В СПИНУ: бронированный щит на полигоне, три захода на время. Пролетите мимо, резко развернитесь и стреляйте ему в спину."
-
-#. mission
-#: data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
-msgid "PIVOT"
-msgstr "РАЗВОРОТ"
-
-#. mission
-#: data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
-msgid "SPIN"
-msgstr "ВРАЩЕНИЕ"
 
 #. mission
 #: data/missions/training_moves.json:steps.3 data/missions/training_moves.json:briefing.1.slide.cards.3.name
@@ -93896,8 +94246,8 @@ msgstr "W.E.E.V.  -  Аварийное средство эвакуации во
 
 #. shop
 #: data/bedroom_catalog.json:equipment.weev.note
-msgid "Electric scooter for every pilot's escape pod. Deploy after landing. Ten minutes of riding per sortie."
-msgstr "Электросамокат для капсулы спасения каждого пилота. Развернуть после посадки. Десять минут езды за вылет."
+msgid "Escape pod fleet for every pilot. Pick the scooter, Mr Hoppy, BMX, manual or electric wheelchair after landing."
+msgstr "Флот спасательных капсул для каждого пилота. После посадки выберите самокат, Mr Hoppy, BMX, обычную или электрическую инвалидную коляску."
 
 #. card game
 #: data/beta_bash.json:cards.0.name
@@ -95303,6 +95653,11 @@ msgid "Kanaya Station"
 msgstr "Станция Kanaya"
 
 #. television
+#: data/cutscenes/news_cat.json:events.5.label data/cutscenes/news_cat.json:events.13.label
+msgid "KANAYA STN."
+msgstr "KANAYA STN."
+
+#. television
 #: data/cutscenes/news_cat.json:events.6.text
 msgid "Tama, a calico living at Kanaya Station, has been named honorary stationmaster."
 msgstr "Tama, трёхцветная кошка, живущая на станции Kanaya, назначена почётным начальником станции."
@@ -95358,6 +95713,11 @@ msgid "I'm Reiko Hanamura."
 msgstr "Меня зовут Reiko Hanamura."
 
 #. television
+#: data/cutscenes/news_front.json:events.7.label
+msgid "OKAYAMA FRONT"
+msgstr "OKAYAMA FRONT"
+
+#. television
 #: data/cutscenes/news_front.json:events.8.text
 msgid "Heavy fighting on the Okayama front has entered its third day."
 msgstr "Тяжёлые бои на фронте Okayama идут уже третий день."
@@ -95388,6 +95748,11 @@ msgid "If ordered to evacuate, take one bag, your ration book and identification
 msgstr "При приказе об эвакуации возьмите одну сумку, продовольственную карточку и удостоверение личности."
 
 #. television
+#: data/cutscenes/news_front.json:events.17.label
+msgid "KOBE"
+msgstr "KOBE"
+
+#. television
 #: data/cutscenes/news_front.json:events.18.text
 msgid "Shelters in Kobe and Osaka will remain open overnight."
 msgstr "Убежища в Kobe и Osaka останутся открытыми до утра."
@@ -95396,6 +95761,11 @@ msgstr "Убежища в Kobe и Osaka останутся открытыми д
 #: data/cutscenes/news_kashgar.json:title
 msgid "Teito News at Seven: kashgar"
 msgstr "Новости Teito в семь: kashgar"
+
+#. television, archive
+#: data/cutscenes/news_kashgar.json:events.3.label data/terminal_lore.json:entries.14.title
+msgid "KASHGAR, 1973"
+msgstr "KASHGAR, 1973"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.4.text
@@ -95436,6 +95806,11 @@ msgstr "Среди них был 81-летний Kenji Ota, чья дочь по
 #: data/cutscenes/news_kashgar.json:events.13.text
 msgid "\"Back then, we thought Japan was safe,\" Mr Ota said."
 msgstr "«Тогда мы считали, что Япония в безопасности», — сказал господин Ota."
+
+#. television
+#: data/cutscenes/news_kashgar.json:events.14.label
+msgid "HIBIYA PARK"
+msgstr "HIBIYA PARK"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.15.text
@@ -95498,6 +95873,11 @@ msgid "Refugee Liberation Front leaflets found at scene"
 msgstr "На месте найдены листовки Refugee Liberation Front"
 
 #. television
+#: data/cutscenes/news_rlf.json:events.5.label data/cutscenes/news_rlf.json:events.14.label
+msgid "NAGOYA"
+msgstr "NAGOYA"
+
+#. television
 #: data/cutscenes/news_rlf.json:events.6.text
 msgid "Police suspect arson after a fire at a UN relief depot outside Nagoya early today."
 msgstr "Полиция подозревает поджог после пожара на складе гуманитарной помощи ООН под Nagoya, произошедшего сегодня рано утром."
@@ -95526,6 +95906,481 @@ msgstr "По словам полиции, уничтоженные грузы п
 #: data/cutscenes/news_rlf.json:events.15.text
 msgid "Police are questioning three people."
 msgstr "Полиция допрашивает трёх человек."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:title
+msgid "BWS World News: australia"
+msgstr "BWS World News: Австралия"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.0 data/cutscenes/worldnews_channel.json:events.1.items.0 data/cutscenes/worldnews_japan.json:events.1.items.0 data/cutscenes/worldnews_kew.json:events.1.items.0 data/cutscenes/worldnews_suez.json:events.1.items.0
+msgid "CHANNEL DEFENCES: CURFEW EASED IN FOLKESTONE AND HASTINGS"
+msgstr "ОБОРОНА ЛА-МАНША: КОМЕНДАНТСКИЙ ЧАС СМЯГЧЁН В FOLKESTONE И HASTINGS"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.1 data/cutscenes/worldnews_channel.json:events.1.items.1 data/cutscenes/worldnews_japan.json:events.1.items.1 data/cutscenes/worldnews_kew.json:events.1.items.1 data/cutscenes/worldnews_suez.json:events.1.items.1
+msgid "UN SECURITY COUNCIL TO DISCUSS JAPAN"
+msgstr "СОВЕТ БЕЗОПАСНОСТИ ООН ОБСУДИТ ЯПОНИЮ"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.2 data/cutscenes/worldnews_channel.json:events.1.items.2 data/cutscenes/worldnews_japan.json:events.1.items.2 data/cutscenes/worldnews_kew.json:events.1.items.2 data/cutscenes/worldnews_suez.json:events.1.items.2
+msgid "SUEZ LINE HOLDS AFTER HEAVY FIGHTING"
+msgstr "ЛИНИЯ SUEZ ДЕРЖИТСЯ ПОСЛЕ ТЯЖЁЛЫХ БОЁВ"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.3 data/cutscenes/worldnews_channel.json:events.1.items.3 data/cutscenes/worldnews_japan.json:events.1.items.3 data/cutscenes/worldnews_kew.json:events.1.items.3 data/cutscenes/worldnews_suez.json:events.1.items.3
+msgid "CAPE ROUTE: FURTHER DELAYS TO FAR EAST SHIPPING"
+msgstr "МАРШРУТ ВОКРУГ МЫСА: ОЧЕРЕДНЫЕ ЗАДЕРЖКИ РЕЙСОВ НА ДАЛЬНИЙ ВОСТОК"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.4 data/cutscenes/worldnews_channel.json:events.1.items.4 data/cutscenes/worldnews_japan.json:events.1.items.4 data/cutscenes/worldnews_kew.json:events.1.items.4 data/cutscenes/worldnews_suez.json:events.1.items.4
+msgid "CRICKET: SECOND TEST AT LORD'S POSTPONED"
+msgstr "КРИКЕТ: ВТОРОЙ ТЕСТ В LORD'S ОТЛОЖЕН"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.5 data/cutscenes/worldnews_channel.json:events.1.items.5 data/cutscenes/worldnews_japan.json:events.1.items.5 data/cutscenes/worldnews_kew.json:events.1.items.5 data/cutscenes/worldnews_suez.json:events.1.items.5
+msgid "WEATHER: RAIN SPREADING ACROSS SCOTLAND FROM THE WEST"
+msgstr "ПОГОДА: ДОЖДЬ НАДВИГАЕТСЯ НА ШОТЛАНДИЮ С ЗАПАДА"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.6 data/cutscenes/worldnews_channel.json:events.1.items.6 data/cutscenes/worldnews_japan.json:events.1.items.6 data/cutscenes/worldnews_kew.json:events.1.items.6 data/cutscenes/worldnews_suez.json:events.1.items.6
+msgid "BWS WORLD SERVICE: NEWS EVERY HOUR, ON THE HOUR"
+msgstr "BWS WORLD SERVICE: НОВОСТИ КАЖДЫЙ ЧАС, РОВНО В НАЧАЛЕ ЧАСА"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.2.label
+msgid "BRISBANE"
+msgstr "BRISBANE"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.4.text
+msgid "Australia has agreed to take in another twenty"
+msgstr "Австралия согласилась принять ещё двадцать"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.title
+msgid "AUSTRALIA TO TAKE 20,000 MORE REFUGEES"
+msgstr "АВСТРАЛИЯ ПРИМЕТ ЕЩЁ 20,000 БЕЖЕНЦЕВ"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.sub
+msgid "First ships due in Brisbane next month"
+msgstr "Первые суда прибудут в Brisbane в следующем месяце"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.6.text
+msgid "thousand refugees over the coming year,"
+msgstr "тысяч беженцев в течение следующего года,"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.7.text
+msgid "most of them from camps in South-East Asia."
+msgstr "большинство — из лагерей в Юго-Восточной Азии."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.9.text
+msgid "The government in Canberra says the first"
+msgstr "Правительство в Canberra сообщает, что первые"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.10.text
+msgid "ships should reach Brisbane next month."
+msgstr "суда должны прибыть в Brisbane в следующем месяце."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.12.text
+msgid "Farmers in Queensland have welcomed the decision."
+msgstr "Фермеры в Queensland приветствовали это решение."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.13.text
+msgid "They say they've been short of workers all through this year's harvest."
+msgstr "Они говорят, что на протяжении всего нынешнего урожая им не хватало работников."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.14.label
+msgid "QUEENSLAND"
+msgstr "QUEENSLAND"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.15.text
+msgid "Local councils, though,"
+msgstr "Местные советы, однако,"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.16.text
+msgid "are warning that they'll need more money for housing and"
+msgstr "предупреждают, что им потребуется больше денег на жильё и"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.17.text
+msgid "doctors before large numbers can be settled outside the cities,"
+msgstr "врачей, чтобы расселить большое число переселенцев за пределами городов,"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.18.text
+msgid "and that's still being argued over with the states."
+msgstr "и об этом всё ещё идут споры со штатами."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:title
+msgid "BWS World News: channel"
+msgstr "BWS World News: Ла-Манш"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.3.label
+msgid "FOLKESTONE"
+msgstr "FOLKESTONE"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.4.text
+msgid "Here in Britain,"
+msgstr "Здесь, в Британии,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.title
+msgid "CHANNEL COAST: QUIETEST WEEK SINCE APRIL"
+msgstr "ПОБЕРЕЖЬЕ ЛА-МАНША: САМАЯ ТИХАЯ НЕДЕЛЯ С АПРЕЛЯ"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.sub
+msgid "European units dug in with British Army in Kent and Sussex"
+msgstr "Европейские подразделения окопались вместе с британской армией в Kent и Sussex"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.6.text
+msgid "commanders on the Channel coast are"
+msgstr "командиры на побережье Ла-Манша"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.7.text
+msgid "reporting the quietest week since April."
+msgstr "сообщают о самой тихой неделе с апреля."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.9.text
+msgid "European units remain dug in alongside"
+msgstr "Европейские подразделения по-прежнему окопаны рядом с"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.10.text
+msgid "the British Army in Kent and Sussex,"
+msgstr "британской армией в Kent и Sussex,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.11.text
+msgid "though officers warn the lull may not last."
+msgstr "хотя офицеры предупреждают, что затишье может оказаться недолгим."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.12.text
+msgid "In London,"
+msgstr "В London,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.13.text
+msgid "ministers from several of the European governments in exile met"
+msgstr "встретились министры нескольких европейских правительств в изгнании"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.14.text
+msgid "to discuss the refugee camps in northern England and Scotland."
+msgstr "чтобы обсудить лагеря беженцев на севере Англии и в Шотландии."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.16.text
+msgid "They want families who've spent more than a year in"
+msgstr "Они хотят, чтобы семьи, прожившие больше года во"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.17.text
+msgid "temporary housing moved into proper homes before the winter."
+msgstr "временном жилье, переехали в нормальные дома до зимы."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.18.label
+msgid "SCOTLAND"
+msgstr "ШОТЛАНДИЯ"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.19.text
+msgid "The government says it'll set out its plans next week."
+msgstr "Правительство заявляет, что на следующей неделе представит свои планы."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:title
+msgid "BWS World News: japan"
+msgstr "BWS Мировые новости: Япония"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.3.text
+msgid "Hello, and welcome to World News from the British World Service."
+msgstr "Здравствуйте, и добро пожаловать в «Мировые новости» от Британской всемирной службы."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.title
+msgid "CLARE WHITFIELD"
+msgstr "CLARE WHITFIELD"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.sub
+msgid "World News  /  London"
+msgstr "Мировые новости  /  Лондон"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.5.text
+msgid "I'm Clare Whitfield."
+msgstr "Меня зовут Clare Whitfield."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.0 data/cutscenes/worldnews_suez.json:events.3.withheld.0
+msgid "PICTURES RESTRICTED"
+msgstr "ВИДЕО НЕДОСТУПНО"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.1 data/cutscenes/worldnews_suez.json:events.3.withheld.1
+msgid "DEFENCE ADVISORY NOTICE"
+msgstr "УВЕДОМЛЕНИЕ ОБОРОННОГО СОВЕТА"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.2 data/cutscenes/worldnews_suez.json:events.3.withheld.2
+msgid "BRITISH WORLD SERVICE"
+msgstr "БРИТАНСКАЯ ВСЕМИРНАЯ СЛУЖБА"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.7.text
+msgid "We begin in Japan,"
+msgstr "Начнём с Японии,"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.title
+msgid "JAPAN: HEAVY FIGHTING AROUND OKAYAMA"
+msgstr "ЯПОНИЯ: ТЯЖЁЛЫЕ БОИ В РАЙОНЕ OKAYAMA"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.sub
+msgid "Evacuation orders extended further east"
+msgstr "Приказы об эвакуации распространили дальше на восток"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.9.text
+msgid "where the Imperial Army is trying to hold its positions"
+msgstr "где Императорская армия пытается удержать свои позиции"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.10.text
+msgid "around Okayama after a third day of heavy fighting."
+msgstr "в районе Okayama после третьего дня тяжёлых боёв."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.11.label
+msgid "JAPAN"
+msgstr "ЯПОНИЯ"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.12.text
+msgid "Japan's Defence Ministry says the line is intact,"
+msgstr "Министерство обороны Японии заявляет, что линия цела,"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.13.text
+msgid "but evacuation orders now cover several more districts further east."
+msgstr "но приказы об эвакуации теперь охватывают ещё несколько районов дальше на восток."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.15.text
+msgid "The UN Security Council meets in New York tomorrow"
+msgstr "Совет Безопасности ООН соберётся в Нью-Йорке завтра"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.16.text
+msgid "to consider Japan's request for more help."
+msgstr "чтобы рассмотреть просьбу Японии о дополнительной помощи."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.18.text
+msgid "Washington says American ships will be made"
+msgstr "Вашингтон заявляет, что американские корабли будут предоставлены"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.19.text
+msgid "available to carry civilians and supplies."
+msgstr "для перевозки гражданских лиц и грузов."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.20.label
+msgid "UN, NEW YORK"
+msgstr "ООН, НЬЮ-ЙОРК"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.21.text
+msgid "There's been no decision on sending American ground troops."
+msgstr "Решение об отправке американских сухопутных войск не принято."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:title
+msgid "BWS World News: kew"
+msgstr "BWS Мировые новости: Kew"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.3.label data/cutscenes/worldnews_kew.json:events.16.label
+msgid "KEW GARDENS"
+msgstr "KEW GARDENS"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.4.text
+msgid "At Kew Gardens in London,"
+msgstr "В Kew Gardens в Лондоне,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.title
+msgid "KEW GARDENS: A ROSE FROM NORMANDY"
+msgstr "KEW GARDENS: РОЗА ИЗ НОРМАНДИИ"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.sub
+msgid "Grown from seeds carried in a tea tin"
+msgstr "Выращена из семян, привезённых в чайной жестянке"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.6.text
+msgid "staff are cataloguing plants that refugees"
+msgstr "сотрудники каталогизируют растения, которые беженцы"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.7.text
+msgid "brought to Britain from continental Europe."
+msgstr "привезли в Британию с континентальной Европы."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.9.text
+msgid "Among them is a pink rose from a village garden in Normandy,"
+msgstr "Среди них — розовая роза из деревенского сада в Нормандии,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.10.text
+msgid "grown from seeds carried across the"
+msgstr "выращенная из семян, привезённых через"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.11.text
+msgid "Channel in a tea tin by Odette Lefèvre."
+msgstr "Ла-Манш в чайной жестянке, которую везла Odette Lefèvre."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.12.text
+msgid "The rose flowered at Kew for the first time this week."
+msgstr "Роза впервые расцвела в Kew на этой неделе."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.14.text
+msgid "Mrs Lefèvre, who's ninety-two, came to see it on Tuesday."
+msgstr "Госпожа Lefèvre, которой девяносто два года, приехала посмотреть на неё во вторник."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.15.text
+msgid "She said it smelled just as she remembered."
+msgstr "Она сказала, что аромат точно такой, каким она его помнила."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.17.text
+msgid "Kew's botanists are now trying to work out which variety it is,"
+msgstr "Ботаники из Kew сейчас пытаются определить, что это за сорт,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.18.text
+msgid "and if it does well,"
+msgstr "и если он приживётся,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.19.text
+msgid "cuttings will go to other gardens around the country."
+msgstr "черенки отправят в другие сады по всей стране."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:title
+msgid "BWS World News: suez"
+msgstr "BWS Мировые новости: suez"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.4.text
+msgid "In Egypt,"
+msgstr "В Египте,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.title
+msgid "SUEZ LINE: HEAVY ATTACK BEATEN BACK"
+msgstr "ЛИНИЯ СУЭЦА: МАССИРОВАННАЯ АТАКА ОТБИТА"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.sub
+msgid "Food running short in Nile refugee camps"
+msgstr "В лагерях беженцев на Ниле заканчивается продовольствие"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.6.text
+msgid "United Nations and Egyptian forces say they've driven"
+msgstr "Силы ООН и Египта сообщают, что отбили"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.7.text
+msgid "back the heaviest attack on the Suez line this year."
+msgstr "самую тяжёлую атаку на линию Суэца в этом году."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.9.text
+msgid "A military spokesman in Ismailia said"
+msgstr "Военный представитель в Исмаилии заявил,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.10.text
+msgid "every sector of the line was still holding."
+msgstr "что все участки линии по-прежнему удерживаются."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.11.text
+msgid "He gave no casualty figures,"
+msgstr "Он не привёл данных о потерях,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.12.text
+msgid "and reporters haven't been allowed near the front."
+msgstr "а журналистов к передовой не пускают."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.14.text
+msgid "Behind the line,"
+msgstr "А за линией,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.15.text
+msgid "aid agencies in Cairo are warning of food"
+msgstr "гуманитарные организации в Каире предупреждают о нехватке продовольствия"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.16.text
+msgid "shortages in the camps along the Nile."
+msgstr "в лагерях вдоль Нила."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.17.label
+msgid "CAIRO"
+msgstr "КАИР"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.18.text
+msgid "Several cargo ships carrying food and medicine"
+msgstr "Несколько грузовых судов с продовольствием и медикаментами"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.19.text
+msgid "have been sent to the Far East instead,"
+msgstr "были направлены вместо этого на Дальний Восток,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.20.text
+msgid "and the next convoy round the Cape isn't due for another three weeks."
+msgstr "а следующий конвой вокруг мыса Доброй Надежды ожидается только через три недели."
 
 #. loadout
 #: data/equipment/guns/amws21s.json:about data/equipment/guns/t87s.json:about
@@ -96720,11 +97575,6 @@ msgstr ""
 "Почти всё, чему мы учим о BETA, было узнано там: они не сдаются, потери их не останавливают, и у каждой касты своё дело. Силовая техника, применявшаяся на Луне, позже привела и к созданию ТНИ.\n"
 "\n"
 "Дома это было чем-то из кинохроники, где-то далеко, — до 1973 года."
-
-#. archive
-#: data/terminal_lore.json:entries.14.title
-msgid "KASHGAR, 1973"
-msgstr "KASHGAR, 1973"
 
 #. archive
 #: data/terminal_lore.json:entries.14.caption

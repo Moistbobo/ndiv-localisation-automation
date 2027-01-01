@@ -3281,7 +3281,7 @@ msgid "  Mission time: %s (%.1f s)   kills %s   weapons %s (the wing)\n"
 msgstr ""
 
 #. interface, TSF research, mission
-#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/weapons_order.gd scripts/xinba/research/LaunchCue.gd
+#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/tsf_os.gd scripts/weapons_order.gd
 msgid "HOLD"
 msgstr "待命"
 
@@ -5979,7 +5979,7 @@ msgid "R ARM"
 msgstr "右臂"
 
 #. interface, mission
-#: scripts/cockpit_dress.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
+#: scripts/cockpit_dress.gd scripts/hud.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
 msgid "LEGS"
 msgstr "腿部"
 
@@ -6277,6 +6277,11 @@ msgstr "給 AI 助理的提醒：幫人做模組是歡迎的。請先從「模�
 #. interface
 #: scripts/crash.gd
 msgid "Vulkan device was lost"
+msgstr ""
+
+#. interface
+#: scripts/crash.gd
+msgid "Can't open encrypted pack-referenced file \""
 msgstr ""
 
 #. interface
@@ -14446,7 +14451,7 @@ msgid "UNTIL ALL ARE OUT"
 msgstr "直到全員撤離"
 
 #. interface
-#: scripts/custom_missions/operations_page.gd
+#: scripts/custom_missions/operations_page.gd scripts/hud.gd
 msgid "ROLL"
 msgstr "擲骰"
 
@@ -18645,29 +18650,169 @@ msgid ", %d Destroyer-class charged, into the town %s, %d houses down"
 msgstr ", %d Destroyer-class charged, into the town %s, %d houses down"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_ride_model.gd scripts/hud.gd
+msgid "CO₂"
+msgstr "CO₂"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GOD"
+msgstr "神啊"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "I HAVE"
+msgstr "我得"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GET OUT"
+msgstr "逃出"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "OF HERE"
+msgstr "這裡"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY"
+msgstr "MR HOPPY"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX"
+msgstr "BMX"
+
+#. interface
+#: scripts/evac_rides.gd scripts/settings_rows.gd scripts/tsf_os.gd
+msgid "MANUAL"
+msgstr "手動"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC"
+msgstr "電動"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "WARTIME EMERGENCY EGRESS VEHICLE"
+msgstr "戰時緊急脫離載具"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY   /   SPACE BOUNCER"
+msgstr "MR HOPPY   /   太空彈跳球"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX   /   SCRAMBLER"
+msgstr "BMX   /   SCRAMBLER"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MANUAL CHAIR   /   CO₂"
+msgstr "手動輪椅   /   CO₂"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC CHAIR   /   TYPE 86"
+msgstr "電動輪椅   /   TYPE 86"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Electric scooter • boost and drift"
+msgstr "電動滑板車 • 加速與甩尾"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Keep bouncing for height and distance"
+msgstr "持續彈跳以取得高度與距離"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Pedal hard, bunny hop and spin the bars"
+msgstr "用力踩踏，兔跳並旋轉車把"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Slow push rims • explosive extinguisher boost"
+msgstr "手推輪圈前進緩慢 • 滅火器爆發加速"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Steady drive • no special moves"
+msgstr "穩定行駛 • 無特殊動作"
+
+#. interface
+#: scripts/evac_rides.gd
 msgid "BACKFLIP"
 msgstr "後空翻"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "FRONTFLIP"
 msgstr "前空翻"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "LEFT 360"
 msgstr "左轉 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "RIGHT 360"
 msgstr "右轉 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "TAILWHIP"
 msgstr "甩尾"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BACK TUCK"
+msgstr "後空翻"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "FRONT TUCK"
+msgstr "前空翻"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT LEFT"
+msgstr "左環繞"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT RIGHT"
+msgstr "右環繞"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "STAR JUMP"
+msgstr "星形跳"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BARSPIN"
+msgstr "車把旋轉"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "LEFT ROLL"
+msgstr "左側滾翻"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "RIGHT ROLL"
+msgstr "右側滾翻"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "NO HANDS"
+msgstr "雙手放開"
 
 #. interface
 #: scripts/evac_scooter.gd
@@ -20058,7 +20203,7 @@ msgid "QUARTER"
 msgstr "四分之一"
 
 #. interface
-#: scripts/game.gd
+#: scripts/game.gd scripts/tsf_os.gd
 msgid "HALF"
 msgstr "一半"
 
@@ -23060,8 +23205,8 @@ msgstr "[%s]  開啟艙門 / 離開"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/hud.gd
 #, c-format
-msgid "       [%s]  DEPLOY W.E.E.V. SCOOTER"
-msgstr "       [%s]  部署 W.E.E.V. 代步車"
+msgid "       [%s]  DEPLOY %s"
+msgstr "       [%s]  部署 %s"
 
 #. interface
 #: scripts/hud.gd
@@ -23098,8 +23243,8 @@ msgstr "視線內無 BETA"
 
 #. interface
 #: scripts/hud.gd
-msgid "TANK IMPACT  /  THROWN FROM W.E.E.V."
-msgstr "戰車撞擊  /  從 W.E.E.V. 被拋出"
+msgid "TANK IMPACT  /  THROWN FROM RIDE"
+msgstr "戰車撞擊  /  被甩出載具"
 
 #. interface
 #: scripts/hud.gd
@@ -23119,9 +23264,13 @@ msgstr "自爆  %.1f"
 
 #. interface
 #: scripts/hud.gd
-#, c-format
-msgid "W.E.E.V.    /    %d PTS"
-msgstr "W.E.E.V.    /    %d 分"
+msgid "CHAIN"
+msgstr "鏈條"
+
+#. interface
+#: scripts/hud.gd
+msgid "DRIVE"
+msgstr "驅動"
 
 #. interface
 #: scripts/hud.gd
@@ -23145,6 +23294,49 @@ msgstr "煞車停止"
 #, c-format
 msgid "%s  GET OFF"
 msgstr "%s  下車"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "REBOUND   %d / 6"
+msgstr "反彈   %d / 6"
+
+#. interface
+#: scripts/hud.gd
+msgid "SPRINT"
+msgstr "衝刺"
+
+#. interface
+#: scripts/hud.gd
+msgid "BUNNY HOP READY"
+msgstr "兔跳就緒"
+
+#. interface
+#: scripts/hud.gd
+msgid "DISCHARGING"
+msgstr "排放中"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "PRESSURE   %d%%"
+msgstr "壓力   %d%%"
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/hud.gd
+msgid "MOTOR   /   "
+msgstr "馬達   /   "
+
+#. interface
+#: scripts/hud.gd
+msgid "REVERSE"
+msgstr "倒車"
+
+#. interface, TSF research
+#: scripts/hud.gd scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
+msgid "READY"
+msgstr "就緒"
 
 #. interface
 #: scripts/hud.gd
@@ -23178,8 +23370,38 @@ msgstr "%s/%s 旋轉    %s 擺尾    按住 %s 向後看"
 
 #. interface
 #: scripts/hud.gd
-msgid "WARTIME EMERGENCY EGRESS VEHICLE"
-msgstr "戰時緊急脫離載具"
+#, c-format
+msgid "%s GET OFF    HOLD %s LOOK BACK"
+msgstr "%s 下車    按住 %s 回頭看"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s/%s FLIP    %s/%s "
+msgstr "%s/%s 翻轉    %s/%s "
+
+#. interface, mission
+#: scripts/hud.gd data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
+msgid "SPIN"
+msgstr "迴旋"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "HOLD %s OR %s TO BOUNCE"
+msgstr "按住 %s 或 %s 彈跳"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s SPRINT   %s HOP   %s SKID"
+msgstr "%s 衝刺   %s 跳躍   %s 打滑"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s EXTINGUISHER    %s HOP"
+msgstr "%s 滅火器    %s 跳躍"
 
 #. interface
 #: scripts/hud.gd
@@ -25605,6 +25827,12 @@ msgid "W.E.E.V. deployed. Keep both wheels on the ground."
 msgstr "W.E.E.V. 已部署。讓兩個車輪都保持在地面上。"
 
 #. interface
+#: scripts/last_resort.gd
+#, c-format
+msgid "%s deployed. Get clear of the pod."
+msgstr "%s 已部署。快離開補給艙。"
+
+#. interface
 #: scripts/lead_orders.gd
 msgid "THINK FOR YOURSELVES"
 msgstr "自行判斷"
@@ -26056,11 +26284,6 @@ msgstr "按 F1 可隨時在座艙內查看所有操作。"
 msgid "COULDN'T LOAD. CLOSE THE GAME AND START IT AGAIN."
 msgstr "載入失敗。關閉遊戲並重新啟動。"
 
-#. interface, TSF research
-#: scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
-msgid "READY"
-msgstr "就緒"
-
 #. interface
 #: scripts/loading_screen.gd
 msgid "NOW LOADING"
@@ -26179,7 +26402,7 @@ msgid "%s NOW HOLDS THE %s"
 msgstr "%s 現在持有 %s"
 
 #. interface
-#: scripts/loadout_editor.gd
+#: scripts/loadout_editor.gd scripts/sword_cqb.gd
 msgid "GUN"
 msgstr "槍"
 
@@ -31309,6 +31532,15 @@ msgstr ""
 #. interface
 #: scripts/menu.gd
 msgid ""
+"Some of the game's files are damaged, so parts of the game may be missing or crash.\n"
+"Download the game again and unzip all of it. Your saves are kept."
+msgstr ""
+"遊戲的部分檔案已損毀，因此部分內容可能缺失或導致當機。\n"
+"重新下載遊戲並完整解壓縮全部內容。你的存檔會保留。"
+
+#. interface
+#: scripts/menu.gd
+msgid ""
 "The game is running from inside its .zip.\n"
 "Unzip it to a folder first, or your RENDERER and RENDER THREAD choices won't be kept."
 msgstr ""
@@ -34200,6 +34432,16 @@ msgstr "自動射擊視角"
 #: scripts/os_config.gd
 msgid "HUD BRIGHTNESS"
 msgstr "HUD 亮度"
+
+#. interface
+#: scripts/os_config.gd
+msgid "QUICK TURN  (TWO KEYS TOGETHER)"
+msgstr "快速轉向  （兩鍵同時按）"
+
+#. interface
+#: scripts/os_config.gd
+msgid "HOLD TO TURN"
+msgstr "按住轉向"
 
 #. interface
 #: scripts/os_config.gd
@@ -37496,11 +37738,6 @@ msgid "THAT'S THE SWORD'S PYLON"
 msgstr "那是刀劍的掛架"
 
 #. interface
-#: scripts/rack_panel.gd scripts/resupply.gd
-msgid "CAN'T CARRY A TYPE 87"
-msgstr "無法攜帶 Type-87"
-
-#. interface
 #: scripts/rack_panel.gd
 #, c-format
 msgid "120 MM SELECTED   [%s] FIRST"
@@ -37537,6 +37774,11 @@ msgstr "那隻手用的是另一把槍"
 #: scripts/rack_panel.gd
 msgid "DROPS YOUR "
 msgstr "丟下你的 "
+
+#. interface
+#: scripts/rack_panel.gd
+msgid "PYLON'S GUN"
+msgstr "掛架機砲"
 
 #. interface
 #: scripts/rack_panel.gd
@@ -38422,6 +38664,11 @@ msgstr "空不出手來拿"
 #: scripts/resupply.gd
 msgid "A SWORD'S THERE ALREADY"
 msgstr "那裡已經有刀了"
+
+#. interface
+#: scripts/resupply.gd
+msgid "CAN'T CARRY A TYPE 87"
+msgstr "無法攜帶 Type-87"
 
 #. interface
 #: scripts/resupply.gd
@@ -39589,8 +39836,13 @@ msgstr "姿勢"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER"
-msgstr "滑板車"
+msgid "ESCAPE RIDES"
+msgstr "逃生載具"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "LOADING SCREEN"
+msgstr "載入畫面"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -39808,13 +40060,13 @@ msgstr "也就是 user-dropbox 資料夾。把 MP3、OGG 或 WAV 檔案放進去
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER STYLE METER"
-msgstr "滑板車風格計量表"
+msgid "ESCAPE RIDE STYLE METER"
+msgstr "逃生載具風格計量表"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
-msgstr "在 W.E.E.V. 滑板車上：風格計量表（特技與甩尾會累積、會逐漸消耗，並加倍你的分數）、分數和本次最佳成績。OFF 會隱藏它們；分數仍會計算。  立即生效。"
+msgid "On stunt-capable escape rides, the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
+msgstr "在可做特技的逃生載具上，顯示風格計量表（特技與甩尾會累積計量表，計量表會逐漸減少，並使你的分數倍增）、分數與本次遊戲的最佳成績。關閉後會隱藏這些顯示，但分數仍會計算。  立即套用。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40011,11 +40263,6 @@ msgid "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes 
 msgstr "自動：對鎖定的 BETA 按 Alt + W 後，進入刀鋒可及範圍時會自動斬下。手動：衝刺帶你靠近，由你自己放開按鍵出刀。  立即套用。"
 
 #. interface
-#: scripts/settings_rows.gd scripts/tsf_os.gd
-msgid "MANUAL"
-msgstr "手動"
-
-#. interface
 #: scripts/settings_rows.gd
 msgid "JUMP SLASH ASSIST"
 msgstr "跳躍斬擊輔助"
@@ -40156,6 +40403,16 @@ msgstr "地面滑行姿勢"
 #: scripts/settings_rows.gd
 msgid "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once."
 msgstr "開啟：貼地高速推進時，你的 TSF 會壓低成寬幅的滑行姿態。關閉：原始姿勢。  立即套用。"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "HATE MODE"
+msgstr "仇恨模式"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "ON: the loading screen shows real hate comments about this game instead of tips. Some of them swear."
+msgstr "開啟：載入畫面會顯示關於這款遊戲的真實仇恨留言，而非小提示。其中有些會罵髒話。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41222,7 +41479,7 @@ msgid "BETA GROUPS DESTROYED: %d OF %d"
 msgstr "已摧毀 BETA 群：%d／%d"
 
 #. interface
-#: scripts/sortie_hunt.gd
+#: scripts/sortie_hunt.gd scripts/tsf_os.gd
 msgid "HELD"
 msgstr "已守住"
 
@@ -44363,6 +44620,76 @@ msgstr "變焦"
 msgid "LAMPS"
 msgstr "指示燈"
 
+#. interface, mission
+#: scripts/tsf_os.gd data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
+msgid "PIVOT"
+msgstr "定點轉向"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "PIVOTS"
+msgstr "樞軸"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICKTURN"
+msgstr "快速轉向"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATE"
+msgstr "旋轉"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATION"
+msgstr "迴轉"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "HOLDING"
+msgstr "按住"
+
+#. interface
+#: scripts/tsf_os.gd scripts/tsf_stats.gd
+msgid "TURN"
+msgstr "轉向"
+
+#. interface
+#: scripts/tsf_os.gd data/controls_card.json:combos.1.1.title
+msgid "TURNS"
+msgstr "轉向"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICK"
+msgstr "快速"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREES"
+msgstr "度"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREE"
+msgstr "度"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEG"
+msgstr "度"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "WHILE"
+msgstr "按住期間"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "KEYS"
+msgstr "按鍵"
+
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR FIREMODE BURST"
@@ -44547,6 +44874,21 @@ msgstr "飛彈優先：關閉"
 #: scripts/tsf_os.gd
 msgid "HELP MACHINE"
 msgstr "機體說明"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 75"
+msgstr "轉向 75"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 180"
+msgstr "轉向 180"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN HELD"
+msgstr "按住轉向"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -44815,6 +45157,29 @@ msgstr "你是要輸入：  %s"
 #: scripts/tsf_os.gd
 msgid "TYPE HELP FOR COMMANDS."
 msgstr "輸入 HELP 查看指令。"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "QUICK TURN:  %s"
+msgstr "快速轉向：  %s"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "FOR AS LONG AS YOU HOLD IT"
+msgstr "按住期間持續"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "%d DEGREES"
+msgstr "%d 度"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "HOW FAR? TURN %d TO 180, OR TURN HELD."
+msgstr "轉多遠？轉向 %d 設為 180，或設為按住轉向。"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -45120,6 +45485,11 @@ msgstr "START PYLONS OUT / STOWED / AUTO:  出擊開始時的掛架狀態"
 
 #. interface
 #: scripts/tsf_os.gd
+msgid "TURN 75:  HOW FAR THE QUICK TURN GOES.  TURN HELD: WHILE YOU HOLD IT"
+msgstr "轉向 75：  快速轉向的幅度。  按住轉向：  按住期間持續"
+
+#. interface
+#: scripts/tsf_os.gd
 msgid "LIGHTS ON / OFF:  THE FLASHLIGHT"
 msgstr "燈光開／關：  手電筒"
 
@@ -45271,11 +45641,6 @@ msgstr "TSF 性能 %s：%s"
 #: scripts/tsf_stats.gd
 msgid "LIMBS"
 msgstr "肢體"
-
-#. interface
-#: scripts/tsf_stats.gd
-msgid "TURN"
-msgstr "轉向"
 
 #. interface
 #: scripts/tsf_stats.gd
@@ -46675,11 +47040,6 @@ msgstr "桶滾"
 #: data/controls_card.json:combos.1.0.rows.2.1
 msgid "tap: retro kick"
 msgstr "輕按：逆向推進"
-
-#. interface
-#: data/controls_card.json:combos.1.1.title
-msgid "TURNS"
-msgstr "轉向"
 
 #. interface
 #: data/controls_card.json:combos.1.1.rows.0.1
@@ -49080,16 +49440,6 @@ msgstr "TSF 高階機動訓練（Kurenai 的模擬器）"
 #: data/missions/training_moves.json:description
 msgid "Optional, any time, alone or with the others in your lobby. Captain Kurenai takes you past the basics: the pivot burn (Q+D / A+E) and the 360 spin (Q+E), the hard dash four ways and straight up and down (Left Alt), cutting the jump units for a freefall and relighting them, NOE high-G kicks, the pivot in NOE to fly on backwards, and then THE BACK SHOT: an armour-faced board on the range, three runs against the clock. Fly past it, snap round and shoot it in the back."
 msgstr "可選訓練，隨時可進行，可單獨或與大廳中的其他人一起參加。Kurenai 上尉帶你進階練習：定點噴射轉向（Q+D / A+E）與 360 度迴旋（Q+E）、朝四個方向與垂直上下的強制衝刺（Left Alt）、關閉跳躍單元進入自由落體再重新點火、NOE 高 G 踢擊、在 NOE 中定點轉向以倒著飛行，最後是背後射擊：靶場上一面正面覆甲的特製靶板，限時三趟。飛越它、急轉回頭，朝背面開火。"
-
-#. mission
-#: data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
-msgid "PIVOT"
-msgstr "定點轉向"
-
-#. mission
-#: data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
-msgid "SPIN"
-msgstr "迴旋"
 
 #. mission
 #: data/missions/training_moves.json:steps.3 data/missions/training_moves.json:briefing.1.slide.cards.3.name
@@ -93852,8 +94202,8 @@ msgstr "W.E.E.V.  -  戰時緊急逃生載具"
 
 #. shop
 #: data/bedroom_catalog.json:equipment.weev.note
-msgid "Electric scooter for every pilot's escape pod. Deploy after landing. Ten minutes of riding per sortie."
-msgstr "每位飛行員逃生艙專用的電動滑板車。著陸後展開。每次出擊可騎十分鐘。"
+msgid "Escape pod fleet for every pilot. Pick the scooter, Mr Hoppy, BMX, manual or electric wheelchair after landing."
+msgstr "每位飛行員都配有一支逃生艙車隊。著陸後可挑選滑板車、Mr Hoppy、BMX、手動輪椅或電動輪椅。"
 
 #. card game
 #: data/beta_bash.json:cards.0.name
@@ -95259,6 +95609,11 @@ msgid "Kanaya Station"
 msgstr "Kanaya 站"
 
 #. television
+#: data/cutscenes/news_cat.json:events.5.label data/cutscenes/news_cat.json:events.13.label
+msgid "KANAYA STN."
+msgstr "KANAYA 站"
+
+#. television
 #: data/cutscenes/news_cat.json:events.6.text
 msgid "Tama, a calico living at Kanaya Station, has been named honorary stationmaster."
 msgstr "住在 Kanaya 站的三花貓 Tama 獲任命為名譽站長。"
@@ -95314,6 +95669,11 @@ msgid "I'm Reiko Hanamura."
 msgstr "我是 Reiko Hanamura。"
 
 #. television
+#: data/cutscenes/news_front.json:events.7.label
+msgid "OKAYAMA FRONT"
+msgstr "OKAYAMA 前線"
+
+#. television
 #: data/cutscenes/news_front.json:events.8.text
 msgid "Heavy fighting on the Okayama front has entered its third day."
 msgstr "Okayama 前線的激戰已進入第三天。"
@@ -95344,6 +95704,11 @@ msgid "If ordered to evacuate, take one bag, your ration book and identification
 msgstr "若接獲撤離命令，請攜帶一個行李袋、配給手冊與身分證件。"
 
 #. television
+#: data/cutscenes/news_front.json:events.17.label
+msgid "KOBE"
+msgstr "KOBE"
+
+#. television
 #: data/cutscenes/news_front.json:events.18.text
 msgid "Shelters in Kobe and Osaka will remain open overnight."
 msgstr "Kobe 與 Osaka 的避難所將徹夜開放。"
@@ -95352,6 +95717,11 @@ msgstr "Kobe 與 Osaka 的避難所將徹夜開放。"
 #: data/cutscenes/news_kashgar.json:title
 msgid "Teito News at Seven: kashgar"
 msgstr "帝都七點新聞：kashgar"
+
+#. television, archive
+#: data/cutscenes/news_kashgar.json:events.3.label data/terminal_lore.json:entries.14.title
+msgid "KASHGAR, 1973"
+msgstr "Kashgar，1973 年"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.4.text
@@ -95392,6 +95762,11 @@ msgstr "其中包括 81 歲的 Kenji Ota，他的女兒當年隨聯合國部隊�
 #: data/cutscenes/news_kashgar.json:events.13.text
 msgid "\"Back then, we thought Japan was safe,\" Mr Ota said."
 msgstr "「那時候，我們還以為日本很安全，」Ota 先生說。"
+
+#. television
+#: data/cutscenes/news_kashgar.json:events.14.label
+msgid "HIBIYA PARK"
+msgstr "HIBIYA PARK"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.15.text
@@ -95454,6 +95829,11 @@ msgid "Refugee Liberation Front leaflets found at scene"
 msgstr "現場發現難民解放陣線傳單"
 
 #. television
+#: data/cutscenes/news_rlf.json:events.5.label data/cutscenes/news_rlf.json:events.14.label
+msgid "NAGOYA"
+msgstr "NAGOYA"
+
+#. television
 #: data/cutscenes/news_rlf.json:events.6.text
 msgid "Police suspect arson after a fire at a UN relief depot outside Nagoya early today."
 msgstr "今天清晨 Nagoya 郊外一處聯合國救濟倉庫發生火災，警方懷疑是人為縱火。"
@@ -95482,6 +95862,481 @@ msgstr "警方表示，被燒毀的物資原本要送往收容所。"
 #: data/cutscenes/news_rlf.json:events.15.text
 msgid "Police are questioning three people."
 msgstr "警方正在訊問三名相關人士。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:title
+msgid "BWS World News: australia"
+msgstr "BWS 世界新聞：澳洲"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.0 data/cutscenes/worldnews_channel.json:events.1.items.0 data/cutscenes/worldnews_japan.json:events.1.items.0 data/cutscenes/worldnews_kew.json:events.1.items.0 data/cutscenes/worldnews_suez.json:events.1.items.0
+msgid "CHANNEL DEFENCES: CURFEW EASED IN FOLKESTONE AND HASTINGS"
+msgstr "海峽防務：FOLKESTONE 與 HASTINGS 宵禁放寬"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.1 data/cutscenes/worldnews_channel.json:events.1.items.1 data/cutscenes/worldnews_japan.json:events.1.items.1 data/cutscenes/worldnews_kew.json:events.1.items.1 data/cutscenes/worldnews_suez.json:events.1.items.1
+msgid "UN SECURITY COUNCIL TO DISCUSS JAPAN"
+msgstr "聯合國安理會將討論日本"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.2 data/cutscenes/worldnews_channel.json:events.1.items.2 data/cutscenes/worldnews_japan.json:events.1.items.2 data/cutscenes/worldnews_kew.json:events.1.items.2 data/cutscenes/worldnews_suez.json:events.1.items.2
+msgid "SUEZ LINE HOLDS AFTER HEAVY FIGHTING"
+msgstr "激戰後 SUEZ 防線依然穩固"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.3 data/cutscenes/worldnews_channel.json:events.1.items.3 data/cutscenes/worldnews_japan.json:events.1.items.3 data/cutscenes/worldnews_kew.json:events.1.items.3 data/cutscenes/worldnews_suez.json:events.1.items.3
+msgid "CAPE ROUTE: FURTHER DELAYS TO FAR EAST SHIPPING"
+msgstr "好望角航線：遠東航運再度延誤"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.4 data/cutscenes/worldnews_channel.json:events.1.items.4 data/cutscenes/worldnews_japan.json:events.1.items.4 data/cutscenes/worldnews_kew.json:events.1.items.4 data/cutscenes/worldnews_suez.json:events.1.items.4
+msgid "CRICKET: SECOND TEST AT LORD'S POSTPONED"
+msgstr "板球：LORD'S 第二場測試賽延期"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.5 data/cutscenes/worldnews_channel.json:events.1.items.5 data/cutscenes/worldnews_japan.json:events.1.items.5 data/cutscenes/worldnews_kew.json:events.1.items.5 data/cutscenes/worldnews_suez.json:events.1.items.5
+msgid "WEATHER: RAIN SPREADING ACROSS SCOTLAND FROM THE WEST"
+msgstr "天氣：降雨自西向蘇格蘭擴散"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.6 data/cutscenes/worldnews_channel.json:events.1.items.6 data/cutscenes/worldnews_japan.json:events.1.items.6 data/cutscenes/worldnews_kew.json:events.1.items.6 data/cutscenes/worldnews_suez.json:events.1.items.6
+msgid "BWS WORLD SERVICE: NEWS EVERY HOUR, ON THE HOUR"
+msgstr "BWS 世界廣播：每小時整點新聞"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.2.label
+msgid "BRISBANE"
+msgstr "BRISBANE"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.4.text
+msgid "Australia has agreed to take in another twenty"
+msgstr "澳洲已同意再接收兩萬"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.title
+msgid "AUSTRALIA TO TAKE 20,000 MORE REFUGEES"
+msgstr "澳洲將再接收 20,000 名難民"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.sub
+msgid "First ships due in Brisbane next month"
+msgstr "首批船隻預計下月抵達 BRISBANE"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.6.text
+msgid "thousand refugees over the coming year,"
+msgstr "名難民，將在未來一年內陸續抵達，"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.7.text
+msgid "most of them from camps in South-East Asia."
+msgstr "其中大部分來自東南亞的難民營。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.9.text
+msgid "The government in Canberra says the first"
+msgstr "CANBERRA 政府表示，首批"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.10.text
+msgid "ships should reach Brisbane next month."
+msgstr "船隻應可於下月抵達 BRISBANE。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.12.text
+msgid "Farmers in Queensland have welcomed the decision."
+msgstr "QUEENSLAND 的農民對這項決定表示歡迎。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.13.text
+msgid "They say they've been short of workers all through this year's harvest."
+msgstr "他們說今年整個收成期都人手不足。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.14.label
+msgid "QUEENSLAND"
+msgstr "QUEENSLAND"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.15.text
+msgid "Local councils, though,"
+msgstr "不過地方議會"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.16.text
+msgid "are warning that they'll need more money for housing and"
+msgstr "警告，他們需要更多經費提供住房和"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.17.text
+msgid "doctors before large numbers can be settled outside the cities,"
+msgstr "醫生，之後才能將大量人口安置在城市以外，"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.18.text
+msgid "and that's still being argued over with the states."
+msgstr "而這點仍在與各州爭論不休。"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:title
+msgid "BWS World News: channel"
+msgstr "BWS 世界新聞：海峽"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.3.label
+msgid "FOLKESTONE"
+msgstr "FOLKESTONE"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.4.text
+msgid "Here in Britain,"
+msgstr "在英國這裡，"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.title
+msgid "CHANNEL COAST: QUIETEST WEEK SINCE APRIL"
+msgstr "海峽沿岸：四月以來最平靜的一週"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.sub
+msgid "European units dug in with British Army in Kent and Sussex"
+msgstr "歐洲部隊與英國陸軍一同在 KENT 與 SUSSEX 掘壕駐守"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.6.text
+msgid "commanders on the Channel coast are"
+msgstr "海峽沿岸的指揮官"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.7.text
+msgid "reporting the quietest week since April."
+msgstr "報告這是四月以來最平靜的一週。"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.9.text
+msgid "European units remain dug in alongside"
+msgstr "歐洲部隊仍與"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.10.text
+msgid "the British Army in Kent and Sussex,"
+msgstr "英國陸軍一同在 KENT 與 SUSSEX 掘壕駐守，"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.11.text
+msgid "though officers warn the lull may not last."
+msgstr "不過軍官警告，這段平靜可能不會持續太久。"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.12.text
+msgid "In London,"
+msgstr "在 LONDON，"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.13.text
+msgid "ministers from several of the European governments in exile met"
+msgstr "數個歐洲流亡政府的部長們舉行了會談"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.14.text
+msgid "to discuss the refugee camps in northern England and Scotland."
+msgstr "討論英格蘭北部與蘇格蘭的難民營。"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.16.text
+msgid "They want families who've spent more than a year in"
+msgstr "他們希望那些在臨時住所住了超過一年的家庭"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.17.text
+msgid "temporary housing moved into proper homes before the winter."
+msgstr "能在入冬前搬進正式的住所。"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.18.label
+msgid "SCOTLAND"
+msgstr "蘇格蘭"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.19.text
+msgid "The government says it'll set out its plans next week."
+msgstr "政府表示下週會公布計畫。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:title
+msgid "BWS World News: japan"
+msgstr "BWS 世界新聞：日本"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.3.text
+msgid "Hello, and welcome to World News from the British World Service."
+msgstr "各位好，歡迎收看英國世界廣播的「世界新聞」。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.title
+msgid "CLARE WHITFIELD"
+msgstr "CLARE WHITFIELD"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.sub
+msgid "World News  /  London"
+msgstr "世界新聞  /  倫敦"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.5.text
+msgid "I'm Clare Whitfield."
+msgstr "我是 Clare Whitfield。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.0 data/cutscenes/worldnews_suez.json:events.3.withheld.0
+msgid "PICTURES RESTRICTED"
+msgstr "畫面受限"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.1 data/cutscenes/worldnews_suez.json:events.3.withheld.1
+msgid "DEFENCE ADVISORY NOTICE"
+msgstr "國防諮詢通告"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.2 data/cutscenes/worldnews_suez.json:events.3.withheld.2
+msgid "BRITISH WORLD SERVICE"
+msgstr "英國世界廣播"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.7.text
+msgid "We begin in Japan,"
+msgstr "首先從日本開始，"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.title
+msgid "JAPAN: HEAVY FIGHTING AROUND OKAYAMA"
+msgstr "日本：Okayama 一帶激戰"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.sub
+msgid "Evacuation orders extended further east"
+msgstr "撤離令擴及更東地區"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.9.text
+msgid "where the Imperial Army is trying to hold its positions"
+msgstr "帝國軍正試圖守住陣地，"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.10.text
+msgid "around Okayama after a third day of heavy fighting."
+msgstr "地點在 Okayama 一帶，當地已連續第三天激戰。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.11.label
+msgid "JAPAN"
+msgstr "日本"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.12.text
+msgid "Japan's Defence Ministry says the line is intact,"
+msgstr "日本防衛省表示防線依然完整，"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.13.text
+msgid "but evacuation orders now cover several more districts further east."
+msgstr "但撤離令現已涵蓋更東邊的數個地區。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.15.text
+msgid "The UN Security Council meets in New York tomorrow"
+msgstr "聯合國安理會明天在紐約集會，"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.16.text
+msgid "to consider Japan's request for more help."
+msgstr "商討日本提出更多援助的請求。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.18.text
+msgid "Washington says American ships will be made"
+msgstr "華盛頓表示美國船艦將"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.19.text
+msgid "available to carry civilians and supplies."
+msgstr "可供運送平民與物資。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.20.label
+msgid "UN, NEW YORK"
+msgstr "聯合國，紐約"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.21.text
+msgid "There's been no decision on sending American ground troops."
+msgstr "目前尚未決定是否派遣美國地面部隊。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:title
+msgid "BWS World News: kew"
+msgstr "BWS 世界新聞：Kew"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.3.label data/cutscenes/worldnews_kew.json:events.16.label
+msgid "KEW GARDENS"
+msgstr "Kew Gardens"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.4.text
+msgid "At Kew Gardens in London,"
+msgstr "在倫敦的 Kew Gardens，"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.title
+msgid "KEW GARDENS: A ROSE FROM NORMANDY"
+msgstr "Kew Gardens：來自諾曼第的玫瑰"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.sub
+msgid "Grown from seeds carried in a tea tin"
+msgstr "由裝在茶罐裡帶來的種子培育而成"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.6.text
+msgid "staff are cataloguing plants that refugees"
+msgstr "工作人員正為難民帶來的植物編目，"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.7.text
+msgid "brought to Britain from continental Europe."
+msgstr "這些植物從歐洲大陸被帶到英國。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.9.text
+msgid "Among them is a pink rose from a village garden in Normandy,"
+msgstr "其中包括來自諾曼第某個村莊花園的一株粉紅玫瑰，"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.10.text
+msgid "grown from seeds carried across the"
+msgstr "由種子培育而成，種子裝在茶罐裡渡過"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.11.text
+msgid "Channel in a tea tin by Odette Lefèvre."
+msgstr "海峽，由 Odette Lefèvre 一路帶來。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.12.text
+msgid "The rose flowered at Kew for the first time this week."
+msgstr "這株玫瑰本週在 Kew 首次開花。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.14.text
+msgid "Mrs Lefèvre, who's ninety-two, came to see it on Tuesday."
+msgstr "九十二歲的 Lefèvre 夫人週二前來觀賞。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.15.text
+msgid "She said it smelled just as she remembered."
+msgstr "她說它的氣味就跟她記憶中一樣。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.17.text
+msgid "Kew's botanists are now trying to work out which variety it is,"
+msgstr "Kew 的植物學家正試圖辨認這是哪一個品種，"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.18.text
+msgid "and if it does well,"
+msgstr "如果生長順利，"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.19.text
+msgid "cuttings will go to other gardens around the country."
+msgstr "插枝將送往全國各地的其他植物園。"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:title
+msgid "BWS World News: suez"
+msgstr "BWS 世界新聞：suez"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.4.text
+msgid "In Egypt,"
+msgstr "在埃及，"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.title
+msgid "SUEZ LINE: HEAVY ATTACK BEATEN BACK"
+msgstr "SUEZ LINE：猛烈攻勢被擊退"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.sub
+msgid "Food running short in Nile refugee camps"
+msgstr "Nile 難民營糧食告急"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.6.text
+msgid "United Nations and Egyptian forces say they've driven"
+msgstr "聯合國與埃及部隊表示，他們已擊退"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.7.text
+msgid "back the heaviest attack on the Suez line this year."
+msgstr "今年對 Suez 防線最猛烈的一次攻勢。"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.9.text
+msgid "A military spokesman in Ismailia said"
+msgstr "Ismailia 的一名軍事發言人表示，"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.10.text
+msgid "every sector of the line was still holding."
+msgstr "防線各段仍在堅守。"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.11.text
+msgid "He gave no casualty figures,"
+msgstr "他未公布傷亡數字，"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.12.text
+msgid "and reporters haven't been allowed near the front."
+msgstr "記者也未被允許接近前線。"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.14.text
+msgid "Behind the line,"
+msgstr "在防線後方，"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.15.text
+msgid "aid agencies in Cairo are warning of food"
+msgstr "Cairo 的援助機構警告糧食"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.16.text
+msgid "shortages in the camps along the Nile."
+msgstr "短缺恐將衝擊 Nile 沿岸的難民營。"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.17.label
+msgid "CAIRO"
+msgstr "CAIRO"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.18.text
+msgid "Several cargo ships carrying food and medicine"
+msgstr "數艘載運糧食與藥品的貨船"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.19.text
+msgid "have been sent to the Far East instead,"
+msgstr "已被改派前往遠東，"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.20.text
+msgid "and the next convoy round the Cape isn't due for another three weeks."
+msgstr "而下一支繞行好望角的船隊還要再等三週。"
 
 #. loadout
 #: data/equipment/guns/amws21s.json:about data/equipment/guns/t87s.json:about
@@ -96676,11 +97531,6 @@ msgstr ""
 "我們教導關於 BETA 的知識，大多是在那裡學到的：牠們不投降，損失不會讓牠們慢下來，每一種類各有各的職責。月球上使用的動力機械，後來也促成了 TSF 的誕生。\n"
 "\n"
 "在日本，直到 1973 年，這件事都只是新聞影片裡遙遠的畫面。"
-
-#. archive
-#: data/terminal_lore.json:entries.14.title
-msgid "KASHGAR, 1973"
-msgstr "Kashgar，1973 年"
 
 #. archive
 #: data/terminal_lore.json:entries.14.caption
