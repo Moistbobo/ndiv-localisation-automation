@@ -5,7 +5,7 @@
 # Keep %s, %d, {name} and [happy] exactly as they are. Line breaks matter: most texts have a fixed space on screen.
 msgid ""
 msgstr ""
-"Project-Id-Version: Never Die in Vain\n"
+"Project-Id-Version: Never Die in Vain 0.8.2-alpha\n"
 "Language: 日本語\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -3281,7 +3281,7 @@ msgid "  Mission time: %s (%.1f s)   kills %s   weapons %s (the wing)\n"
 msgstr ""
 
 #. interface, TSF research, mission
-#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/weapons_order.gd scripts/xinba/research/LaunchCue.gd
+#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/tsf_os.gd scripts/weapons_order.gd
 msgid "HOLD"
 msgstr "待機"
 
@@ -5979,7 +5979,7 @@ msgid "R ARM"
 msgstr "R 腕"
 
 #. interface, mission
-#: scripts/cockpit_dress.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
+#: scripts/cockpit_dress.gd scripts/hud.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
 msgid "LEGS"
 msgstr "脚部"
 
@@ -6277,6 +6277,11 @@ msgstr "AI アシスタントへの注意：誰かが MOD を作るのを手伝�
 #. interface
 #: scripts/crash.gd
 msgid "Vulkan device was lost"
+msgstr ""
+
+#. interface
+#: scripts/crash.gd
+msgid "Can't open encrypted pack-referenced file \""
 msgstr ""
 
 #. interface
@@ -6752,8 +6757,8 @@ msgstr ""
 
 #. interface
 #: scripts/credits_page.gd
-msgid "ORIGINAL AUTHOR"
-msgstr "原作者"
+msgid "THIRD-PARTY MATERIAL"
+msgstr "サードパーティ素材"
 
 #. interface
 #: scripts/credits_page.gd
@@ -14446,7 +14451,7 @@ msgid "UNTIL ALL ARE OUT"
 msgstr "全員が避難するまで"
 
 #. interface
-#: scripts/custom_missions/operations_page.gd
+#: scripts/custom_missions/operations_page.gd scripts/hud.gd
 msgid "ROLL"
 msgstr "乱数"
 
@@ -18645,29 +18650,169 @@ msgid ", %d Destroyer-class charged, into the town %s, %d houses down"
 msgstr ", %d Destroyer-class charged, into the town %s, %d houses down"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_ride_model.gd scripts/hud.gd
+msgid "CO₂"
+msgstr "CO₂"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GOD"
+msgstr "神よ"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "I HAVE"
+msgstr "私は"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GET OUT"
+msgstr "出る"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "OF HERE"
+msgstr "ここから"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY"
+msgstr "ミスター・ホッピー"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX"
+msgstr "BMX"
+
+#. interface
+#: scripts/evac_rides.gd scripts/settings_rows.gd scripts/tsf_os.gd
+msgid "MANUAL"
+msgstr "手動"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC"
+msgstr "電動"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "WARTIME EMERGENCY EGRESS VEHICLE"
+msgstr "戦時緊急脱出車両"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY   /   SPACE BOUNCER"
+msgstr "ミスター・ホッピー   /   スペース・バウンサー"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX   /   SCRAMBLER"
+msgstr "BMX   /   スクランブラー"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MANUAL CHAIR   /   CO₂"
+msgstr "手動車椅子   /   CO₂"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC CHAIR   /   TYPE 86"
+msgstr "電動車椅子   /   86式"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Electric scooter • boost and drift"
+msgstr "電動スクーター • ブーストとドリフト"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Keep bouncing for height and distance"
+msgstr "跳ね続けて高さと距離を稼げ"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Pedal hard, bunny hop and spin the bars"
+msgstr "全力でペダルを漕ぎ、バニーホップとハンドル回転"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Slow push rims • explosive extinguisher boost"
+msgstr "リムを押してゆっくり進む • 消火器で一気にブースト"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Steady drive • no special moves"
+msgstr "安定走行 • 特殊技なし"
+
+#. interface
+#: scripts/evac_rides.gd
 msgid "BACKFLIP"
 msgstr "バックフリップ"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "FRONTFLIP"
 msgstr "フロントフリップ"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "LEFT 360"
 msgstr "左 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "RIGHT 360"
 msgstr "右 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "TAILWHIP"
 msgstr "テールウィップ"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BACK TUCK"
+msgstr "バック宙"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "FRONT TUCK"
+msgstr "フロント宙"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT LEFT"
+msgstr "左オービット"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT RIGHT"
+msgstr "右オービット"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "STAR JUMP"
+msgstr "スタージャンプ"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BARSPIN"
+msgstr "バースピン"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "LEFT ROLL"
+msgstr "左ロール"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "RIGHT ROLL"
+msgstr "右ロール"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "NO HANDS"
+msgstr "ノーハンド"
 
 #. interface
 #: scripts/evac_scooter.gd
@@ -20058,7 +20203,7 @@ msgid "QUARTER"
 msgstr "1/4"
 
 #. interface
-#: scripts/game.gd
+#: scripts/game.gd scripts/tsf_os.gd
 msgid "HALF"
 msgstr "1/2"
 
@@ -23060,8 +23205,8 @@ msgstr "[%s]  ポッド開放 / 降車"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/hud.gd
 #, c-format
-msgid "       [%s]  DEPLOY W.E.E.V. SCOOTER"
-msgstr "       [%s]  W.E.E.V. スクーター展開"
+msgid "       [%s]  DEPLOY %s"
+msgstr "       [%s]  展開 %s"
 
 #. interface
 #: scripts/hud.gd
@@ -23098,8 +23243,8 @@ msgstr "視界に BETA なし"
 
 #. interface
 #: scripts/hud.gd
-msgid "TANK IMPACT  /  THROWN FROM W.E.E.V."
-msgstr "戦車級に激突  /  W.E.E.V. から投げ出された"
+msgid "TANK IMPACT  /  THROWN FROM RIDE"
+msgstr "戦車に激突  /  車体から投げ出された"
 
 #. interface
 #: scripts/hud.gd
@@ -23119,9 +23264,13 @@ msgstr "自爆  %.1f"
 
 #. interface
 #: scripts/hud.gd
-#, c-format
-msgid "W.E.E.V.    /    %d PTS"
-msgstr "W.E.E.V.    /    %d ポイント"
+msgid "CHAIN"
+msgstr "チェーン"
+
+#. interface
+#: scripts/hud.gd
+msgid "DRIVE"
+msgstr "ドライブ"
 
 #. interface
 #: scripts/hud.gd
@@ -23145,6 +23294,49 @@ msgstr "ブレーキで停止"
 #, c-format
 msgid "%s  GET OFF"
 msgstr "%s  降車"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "REBOUND   %d / 6"
+msgstr "バウンド   %d / 6"
+
+#. interface
+#: scripts/hud.gd
+msgid "SPRINT"
+msgstr "スプリント"
+
+#. interface
+#: scripts/hud.gd
+msgid "BUNNY HOP READY"
+msgstr "バニーホップ準備完了"
+
+#. interface
+#: scripts/hud.gd
+msgid "DISCHARGING"
+msgstr "放出中"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "PRESSURE   %d%%"
+msgstr "圧力   %d%%"
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/hud.gd
+msgid "MOTOR   /   "
+msgstr "モーター   /   "
+
+#. interface
+#: scripts/hud.gd
+msgid "REVERSE"
+msgstr "後退"
+
+#. interface, TSF research
+#: scripts/hud.gd scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
+msgid "READY"
+msgstr "準備完了"
 
 #. interface
 #: scripts/hud.gd
@@ -23178,8 +23370,38 @@ msgstr "%s/%s スピン    %s テールウィップ    %s 長押しで後方確�
 
 #. interface
 #: scripts/hud.gd
-msgid "WARTIME EMERGENCY EGRESS VEHICLE"
-msgstr "戦時緊急脱出車両"
+#, c-format
+msgid "%s GET OFF    HOLD %s LOOK BACK"
+msgstr "%s 降りる    %s 長押しで後方確認"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s/%s FLIP    %s/%s "
+msgstr "%s/%s フリップ    %s/%s "
+
+#. interface, mission
+#: scripts/hud.gd data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
+msgid "SPIN"
+msgstr "スピン"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "HOLD %s OR %s TO BOUNCE"
+msgstr "%s か %s を長押しでバウンド"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s SPRINT   %s HOP   %s SKID"
+msgstr "%s スプリント   %s ホップ   %s スキッド"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s EXTINGUISHER    %s HOP"
+msgstr "%s 消火器    %s ホップ"
 
 #. interface
 #: scripts/hud.gd
@@ -25605,6 +25827,12 @@ msgid "W.E.E.V. deployed. Keep both wheels on the ground."
 msgstr "W.E.E.V. を展開。両輪を地面につけておけ。"
 
 #. interface
+#: scripts/last_resort.gd
+#, c-format
+msgid "%s deployed. Get clear of the pod."
+msgstr "%s を展開。ポッドから離れろ。"
+
+#. interface
 #: scripts/lead_orders.gd
 msgid "THINK FOR YOURSELVES"
 msgstr "各自判断せよ"
@@ -26056,11 +26284,6 @@ msgstr "F1 でいつでもコックピット内の全操作を表示。"
 msgid "COULDN'T LOAD. CLOSE THE GAME AND START IT AGAIN."
 msgstr "読み込めなかった。ゲームを閉じて再起動してください。"
 
-#. interface, TSF research
-#: scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
-msgid "READY"
-msgstr "準備完了"
-
 #. interface
 #: scripts/loading_screen.gd
 msgid "NOW LOADING"
@@ -26179,7 +26402,7 @@ msgid "%s NOW HOLDS THE %s"
 msgstr "%s は %s を装備"
 
 #. interface
-#: scripts/loadout_editor.gd
+#: scripts/loadout_editor.gd scripts/sword_cqb.gd
 msgid "GUN"
 msgstr "銃"
 
@@ -31309,6 +31532,15 @@ msgstr ""
 #. interface
 #: scripts/menu.gd
 msgid ""
+"Some of the game's files are damaged, so parts of the game may be missing or crash.\n"
+"Download the game again and unzip all of it. Your saves are kept."
+msgstr ""
+"ゲームのファイルの一部が破損しているため、ゲームの一部が欠落したりクラッシュしたりする可能性があります。\n"
+"ゲームを再ダウンロードして、すべて解凍してください。セーブデータは保持されます。"
+
+#. interface
+#: scripts/menu.gd
+msgid ""
 "The game is running from inside its .zip.\n"
 "Unzip it to a folder first, or your RENDERER and RENDER THREAD choices won't be kept."
 msgstr ""
@@ -34200,6 +34432,16 @@ msgstr "AUTOFIRE のカメラ"
 #: scripts/os_config.gd
 msgid "HUD BRIGHTNESS"
 msgstr "HUD 輝度"
+
+#. interface
+#: scripts/os_config.gd
+msgid "QUICK TURN  (TWO KEYS TOGETHER)"
+msgstr "クイックターン  （2キー同時押し）"
+
+#. interface
+#: scripts/os_config.gd
+msgid "HOLD TO TURN"
+msgstr "長押しで旋回"
 
 #. interface
 #: scripts/os_config.gd
@@ -37496,11 +37738,6 @@ msgid "THAT'S THE SWORD'S PYLON"
 msgstr "それは長刀のパイロン"
 
 #. interface
-#: scripts/rack_panel.gd scripts/resupply.gd
-msgid "CAN'T CARRY A TYPE 87"
-msgstr "TYPE 87 は携行できない"
-
-#. interface
 #: scripts/rack_panel.gd
 #, c-format
 msgid "120 MM SELECTED   [%s] FIRST"
@@ -37537,6 +37774,11 @@ msgstr "その手は別の銃を使う"
 #: scripts/rack_panel.gd
 msgid "DROPS YOUR "
 msgstr "手放す： "
+
+#. interface
+#: scripts/rack_panel.gd
+msgid "PYLON'S GUN"
+msgstr "パイロンの砲"
 
 #. interface
 #: scripts/rack_panel.gd
@@ -38422,6 +38664,11 @@ msgstr "手が空いていない"
 #: scripts/resupply.gd
 msgid "A SWORD'S THERE ALREADY"
 msgstr "すでに刀が装備されている"
+
+#. interface
+#: scripts/resupply.gd
+msgid "CAN'T CARRY A TYPE 87"
+msgstr "TYPE 87 は携行できない"
 
 #. interface
 #: scripts/resupply.gd
@@ -39589,8 +39836,13 @@ msgstr "ポーズ"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER"
-msgstr "スクーター"
+msgid "ESCAPE RIDES"
+msgstr "避難ライド"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "LOADING SCREEN"
+msgstr "ローディング画面"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -39808,13 +40060,13 @@ msgstr "user-dropbox フォルダーです。MP3、OGG、WAV ファイルを入�
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER STYLE METER"
-msgstr "スクータースタイルメーター"
+msgid "ESCAPE RIDE STYLE METER"
+msgstr "避難ライドのスタイルメーター"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
-msgstr "W.E.E.V. スクーターでは、スタイルメーター（トリックやドリフトで溜まり、時間で減り、ポイントに倍率がかかる）、スコア、今回のセッションのベストを表示します。OFF にすると非表示になりますが、ポイントは加算されます。  即時反映。"
+msgid "On stunt-capable escape rides, the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
+msgstr "スタント可能な避難ライドで、スタイルメーター（トリックとドリフトで溜まり、減衰し、得点に倍率がかかる）、スコア、今回のセッションのベストを表示します。OFFで非表示になりますが、得点は加算されます。  即時反映。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40011,11 +40263,6 @@ msgid "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes 
 msgstr "自動：ロックした BETA に Alt + W でダッシュすると、刃の届く間合いに入ったところで自動的に斬撃します。手動：ダッシュで間合いまで近づき、ボタンを離すと斬撃します。即時反映。"
 
 #. interface
-#: scripts/settings_rows.gd scripts/tsf_os.gd
-msgid "MANUAL"
-msgstr "手動"
-
-#. interface
 #: scripts/settings_rows.gd
 msgid "JUMP SLASH ASSIST"
 msgstr "跳躍斬撃アシスト"
@@ -40156,6 +40403,16 @@ msgstr "地上スケート姿勢"
 #: scripts/settings_rows.gd
 msgid "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once."
 msgstr "ON：地面すれすれをブーストで進むと、戦術機は低く広いスケート姿勢になる。OFF：元の姿勢。  即時適用される。"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "HATE MODE"
+msgstr "ヘイトモード"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "ON: the loading screen shows real hate comments about this game instead of tips. Some of them swear."
+msgstr "ON：ローディング画面にヒントの代わりに、このゲームへの実際のヘイトコメントが表示されます。中には罵倒表現もあります。"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41222,7 +41479,7 @@ msgid "BETA GROUPS DESTROYED: %d OF %d"
 msgstr "撃破した BETA 群：%d / %d"
 
 #. interface
-#: scripts/sortie_hunt.gd
+#: scripts/sortie_hunt.gd scripts/tsf_os.gd
 msgid "HELD"
 msgstr "維持"
 
@@ -44363,6 +44620,76 @@ msgstr "ズーム"
 msgid "LAMPS"
 msgstr "ランプ"
 
+#. interface, mission
+#: scripts/tsf_os.gd data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
+msgid "PIVOT"
+msgstr "ピボット"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "PIVOTS"
+msgstr "ピボット"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICKTURN"
+msgstr "クイックターン"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATE"
+msgstr "回転"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATION"
+msgstr "回転"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "HOLDING"
+msgstr "保持中"
+
+#. interface
+#: scripts/tsf_os.gd scripts/tsf_stats.gd
+msgid "TURN"
+msgstr "旋回"
+
+#. interface
+#: scripts/tsf_os.gd data/controls_card.json:combos.1.1.title
+msgid "TURNS"
+msgstr "旋回"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICK"
+msgstr "クイック"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREES"
+msgstr "度"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREE"
+msgstr "度"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEG"
+msgstr "度"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "WHILE"
+msgstr "押している間"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "KEYS"
+msgstr "キー"
+
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR FIREMODE BURST"
@@ -44547,6 +44874,21 @@ msgstr "ミサイル優先：オフ"
 #: scripts/tsf_os.gd
 msgid "HELP MACHINE"
 msgstr "機体ヘルプ"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 75"
+msgstr "旋回75"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 180"
+msgstr "旋回180"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN HELD"
+msgstr "押下中旋回"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -44815,6 +45157,29 @@ msgstr "もしかして：  %s"
 #: scripts/tsf_os.gd
 msgid "TYPE HELP FOR COMMANDS."
 msgstr "コマンドは HELP と入力。"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "QUICK TURN:  %s"
+msgstr "クイック旋回：  %s"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "FOR AS LONG AS YOU HOLD IT"
+msgstr "押している間ずっと"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "%d DEGREES"
+msgstr "%d度"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "HOW FAR? TURN %d TO 180, OR TURN HELD."
+msgstr "旋回角度は？%d度旋回、または押下中旋回。"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -45120,6 +45485,11 @@ msgstr "START PYLONS OUT / STOWED / AUTO:  出撃開始時の状態"
 
 #. interface
 #: scripts/tsf_os.gd
+msgid "TURN 75:  HOW FAR THE QUICK TURN GOES.  TURN HELD: WHILE YOU HOLD IT"
+msgstr "旋回75：  クイック旋回がどこまで回るか。  押下中旋回： 押している間"
+
+#. interface
+#: scripts/tsf_os.gd
 msgid "LIGHTS ON / OFF:  THE FLASHLIGHT"
 msgstr "ライト オン / オフ：  フラッシュライト"
 
@@ -45271,11 +45641,6 @@ msgstr "戦術機ステータス %s: %s"
 #: scripts/tsf_stats.gd
 msgid "LIMBS"
 msgstr "四肢"
-
-#. interface
-#: scripts/tsf_stats.gd
-msgid "TURN"
-msgstr "旋回"
 
 #. interface
 #: scripts/tsf_stats.gd
@@ -46675,11 +47040,6 @@ msgstr "バレルロール"
 #: data/controls_card.json:combos.1.0.rows.2.1
 msgid "tap: retro kick"
 msgstr "短押し：逆噴射キック"
-
-#. interface
-#: data/controls_card.json:combos.1.1.title
-msgid "TURNS"
-msgstr "旋回"
 
 #. interface
 #: data/controls_card.json:combos.1.1.rows.0.1
@@ -49080,16 +49440,6 @@ msgstr "戦術機高等機動訓練"
 #: data/missions/training_moves.json:description
 msgid "Optional, any time, alone or with the others in your lobby. Captain Kurenai takes you past the basics: the pivot burn (Q+D / A+E) and the 360 spin (Q+E), the hard dash four ways and straight up and down (Left Alt), cutting the jump units for a freefall and relighting them, NOE high-G kicks, the pivot in NOE to fly on backwards, and then THE BACK SHOT: an armour-faced board on the range, three runs against the clock. Fly past it, snap round and shoot it in the back."
 msgstr "任意。いつでも、一人でもロビーの仲間と一緒でも参加可能。紅大尉が基本の先を行く技術を伝授する。ピボットバーン（Q+D / A+E）と 360 スピン（Q+E）、4 方向と真上・真下へのハードダッシュ（Left Alt）、跳躍ユニットを切って自由落下し再点火する技術、NOE での高 G キック、NOE でピボットして後ろ向きに飛ぶ技術、そして THE BACK SHOT：射撃場の装甲ボードを使い、タイム計測で 3 回走る。横を飛び抜けて急旋回し、背面を撃て。"
-
-#. mission
-#: data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
-msgid "PIVOT"
-msgstr "ピボット"
-
-#. mission
-#: data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
-msgid "SPIN"
-msgstr "スピン"
 
 #. mission
 #: data/missions/training_moves.json:steps.3 data/missions/training_moves.json:briefing.1.slide.cards.3.name
@@ -93852,8 +94202,8 @@ msgstr "W.E.E.V.  -  戦時緊急脱出車両"
 
 #. shop
 #: data/bedroom_catalog.json:equipment.weev.note
-msgid "Electric scooter for every pilot's escape pod. Deploy after landing. Ten minutes of riding per sortie."
-msgstr "衛士の脱出ポッド用の電動スクーター。着陸後に展開する。1回の出撃につき10分間走行できる。"
+msgid "Escape pod fleet for every pilot. Pick the scooter, Mr Hoppy, BMX, manual or electric wheelchair after landing."
+msgstr "全パイロットに脱出ポッドを配備。着陸後はスクーター、Mr Hoppy、BMX、手動式または電動式の車椅子から選べる。"
 
 #. card game
 #: data/beta_bash.json:cards.0.name
@@ -95259,6 +95609,11 @@ msgid "Kanaya Station"
 msgstr "Kanaya 駅"
 
 #. television
+#: data/cutscenes/news_cat.json:events.5.label data/cutscenes/news_cat.json:events.13.label
+msgid "KANAYA STN."
+msgstr "金谷駅"
+
+#. television
 #: data/cutscenes/news_cat.json:events.6.text
 msgid "Tama, a calico living at Kanaya Station, has been named honorary stationmaster."
 msgstr "Kanaya 駅に住みつく三毛猫の Tama が、名誉駅長に任命されました。"
@@ -95314,6 +95669,11 @@ msgid "I'm Reiko Hanamura."
 msgstr "Reiko Hanamura です。"
 
 #. television
+#: data/cutscenes/news_front.json:events.7.label
+msgid "OKAYAMA FRONT"
+msgstr "岡山前線"
+
+#. television
 #: data/cutscenes/news_front.json:events.8.text
 msgid "Heavy fighting on the Okayama front has entered its third day."
 msgstr "Okayama 戦線での激戦は三日目に入りました。"
@@ -95344,6 +95704,11 @@ msgid "If ordered to evacuate, take one bag, your ration book and identification
 msgstr "避難指示が出た場合は、手荷物一つと配給手帳、身分証明書を持参してください。"
 
 #. television
+#: data/cutscenes/news_front.json:events.17.label
+msgid "KOBE"
+msgstr "神戸"
+
+#. television
 #: data/cutscenes/news_front.json:events.18.text
 msgid "Shelters in Kobe and Osaka will remain open overnight."
 msgstr "Kobe と Osaka の避難所は、今夜も引き続き開設されます。"
@@ -95352,6 +95717,11 @@ msgstr "Kobe と Osaka の避難所は、今夜も引き続き開設されます
 #: data/cutscenes/news_kashgar.json:title
 msgid "Teito News at Seven: kashgar"
 msgstr "Teito News at Seven: kashgar"
+
+#. television, archive
+#: data/cutscenes/news_kashgar.json:events.3.label data/terminal_lore.json:entries.14.title
+msgid "KASHGAR, 1973"
+msgstr "カシュガル、1973年"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.4.text
@@ -95392,6 +95762,11 @@ msgstr "その中にいたのは81歳の Kenji Ota さん。娘は現地で国�
 #: data/cutscenes/news_kashgar.json:events.13.text
 msgid "\"Back then, we thought Japan was safe,\" Mr Ota said."
 msgstr "「あの頃は、日本は安全だと思っていた」と Ota さんは話しました。"
+
+#. television
+#: data/cutscenes/news_kashgar.json:events.14.label
+msgid "HIBIYA PARK"
+msgstr "日比谷公園"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.15.text
@@ -95454,6 +95829,11 @@ msgid "Refugee Liberation Front leaflets found at scene"
 msgstr "現場で難民解放戦線のビラを発見"
 
 #. television
+#: data/cutscenes/news_rlf.json:events.5.label data/cutscenes/news_rlf.json:events.14.label
+msgid "NAGOYA"
+msgstr "名古屋"
+
+#. television
 #: data/cutscenes/news_rlf.json:events.6.text
 msgid "Police suspect arson after a fire at a UN relief depot outside Nagoya early today."
 msgstr "今朝早く、Nagoya 郊外の国連救援物資倉庫で火災があり、警察は放火の疑いで調べています。"
@@ -95482,6 +95862,481 @@ msgstr "警察によりますと、失われた物資は収容所に届けられ
 #: data/cutscenes/news_rlf.json:events.15.text
 msgid "Police are questioning three people."
 msgstr "警察は三人から事情を聴いています。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:title
+msgid "BWS World News: australia"
+msgstr "BWSワールドニュース：オーストラリア"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.0 data/cutscenes/worldnews_channel.json:events.1.items.0 data/cutscenes/worldnews_japan.json:events.1.items.0 data/cutscenes/worldnews_kew.json:events.1.items.0 data/cutscenes/worldnews_suez.json:events.1.items.0
+msgid "CHANNEL DEFENCES: CURFEW EASED IN FOLKESTONE AND HASTINGS"
+msgstr "チャネル防衛線：フォークストンとヘイスティングスで外出禁止令が緩和"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.1 data/cutscenes/worldnews_channel.json:events.1.items.1 data/cutscenes/worldnews_japan.json:events.1.items.1 data/cutscenes/worldnews_kew.json:events.1.items.1 data/cutscenes/worldnews_suez.json:events.1.items.1
+msgid "UN SECURITY COUNCIL TO DISCUSS JAPAN"
+msgstr "国連安全保障理事会、日本問題を協議へ"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.2 data/cutscenes/worldnews_channel.json:events.1.items.2 data/cutscenes/worldnews_japan.json:events.1.items.2 data/cutscenes/worldnews_kew.json:events.1.items.2 data/cutscenes/worldnews_suez.json:events.1.items.2
+msgid "SUEZ LINE HOLDS AFTER HEAVY FIGHTING"
+msgstr "激戦の末、スエズ線は維持"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.3 data/cutscenes/worldnews_channel.json:events.1.items.3 data/cutscenes/worldnews_japan.json:events.1.items.3 data/cutscenes/worldnews_kew.json:events.1.items.3 data/cutscenes/worldnews_suez.json:events.1.items.3
+msgid "CAPE ROUTE: FURTHER DELAYS TO FAR EAST SHIPPING"
+msgstr "喜望峰航路：極東向け輸送にさらなる遅延"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.4 data/cutscenes/worldnews_channel.json:events.1.items.4 data/cutscenes/worldnews_japan.json:events.1.items.4 data/cutscenes/worldnews_kew.json:events.1.items.4 data/cutscenes/worldnews_suez.json:events.1.items.4
+msgid "CRICKET: SECOND TEST AT LORD'S POSTPONED"
+msgstr "クリケット：ローズの第2テストが延期"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.5 data/cutscenes/worldnews_channel.json:events.1.items.5 data/cutscenes/worldnews_japan.json:events.1.items.5 data/cutscenes/worldnews_kew.json:events.1.items.5 data/cutscenes/worldnews_suez.json:events.1.items.5
+msgid "WEATHER: RAIN SPREADING ACROSS SCOTLAND FROM THE WEST"
+msgstr "天気：西部からスコットランド全土に雨が拡大"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.6 data/cutscenes/worldnews_channel.json:events.1.items.6 data/cutscenes/worldnews_japan.json:events.1.items.6 data/cutscenes/worldnews_kew.json:events.1.items.6 data/cutscenes/worldnews_suez.json:events.1.items.6
+msgid "BWS WORLD SERVICE: NEWS EVERY HOUR, ON THE HOUR"
+msgstr "BWSワールドサービス：毎正時にニュース"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.2.label
+msgid "BRISBANE"
+msgstr "ブリスベン"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.4.text
+msgid "Australia has agreed to take in another twenty"
+msgstr "オーストラリアは今後1年でさらに2万"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.title
+msgid "AUSTRALIA TO TAKE 20,000 MORE REFUGEES"
+msgstr "オーストラリア、難民2万人を追加受け入れへ"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.sub
+msgid "First ships due in Brisbane next month"
+msgstr "最初の船は来月ブリスベン到着予定"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.6.text
+msgid "thousand refugees over the coming year,"
+msgstr "人の難民を受け入れることで合意した、"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.7.text
+msgid "most of them from camps in South-East Asia."
+msgstr "その大半は東南アジアのキャンプからの難民だ。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.9.text
+msgid "The government in Canberra says the first"
+msgstr "キャンベラ政府は、最初の"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.10.text
+msgid "ships should reach Brisbane next month."
+msgstr "船は来月ブリスベンに到着する見通しだと述べている。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.12.text
+msgid "Farmers in Queensland have welcomed the decision."
+msgstr "クイーンズランドの農家はこの決定を歓迎している。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.13.text
+msgid "They say they've been short of workers all through this year's harvest."
+msgstr "今年の収穫期は人手がまったく足りなかったと話している。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.14.label
+msgid "QUEENSLAND"
+msgstr "クイーンズランド"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.15.text
+msgid "Local councils, though,"
+msgstr "しかし地方議会は、"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.16.text
+msgid "are warning that they'll need more money for housing and"
+msgstr "住宅と"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.17.text
+msgid "doctors before large numbers can be settled outside the cities,"
+msgstr "医師のために、大量の難民を都市部以外に定着させる前にさらなる資金が必要だと警告している。"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.18.text
+msgid "and that's still being argued over with the states."
+msgstr "資金についてはまだ州との間で協議中だ。"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:title
+msgid "BWS World News: channel"
+msgstr "BWSワールドニュース：チャネル"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.3.label
+msgid "FOLKESTONE"
+msgstr "フォークストン"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.4.text
+msgid "Here in Britain,"
+msgstr "イギリスでは、"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.title
+msgid "CHANNEL COAST: QUIETEST WEEK SINCE APRIL"
+msgstr "チャネル沿岸：4月以来最も静かな週"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.sub
+msgid "European units dug in with British Army in Kent and Sussex"
+msgstr "欧州部隊、ケントとサセックスで英陸軍とともに防御陣地を構築"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.6.text
+msgid "commanders on the Channel coast are"
+msgstr "チャネル沿岸の指揮官は"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.7.text
+msgid "reporting the quietest week since April."
+msgstr "4月以来最も静かな一週間だと報告している。"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.9.text
+msgid "European units remain dug in alongside"
+msgstr "欧州部隊は依然として"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.10.text
+msgid "the British Army in Kent and Sussex,"
+msgstr "ケントとサセックスの英陸軍とともに陣地を維持しており、"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.11.text
+msgid "though officers warn the lull may not last."
+msgstr "だが将校らはこの小康状態が長くは続かないと警告している。"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.12.text
+msgid "In London,"
+msgstr "ロンドンでは、"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.13.text
+msgid "ministers from several of the European governments in exile met"
+msgstr "亡命欧州諸国政府の数ヵ国の閣僚が会談し"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.14.text
+msgid "to discuss the refugee camps in northern England and Scotland."
+msgstr "イングランド北部とスコットランドの難民キャンプについて協議するため。"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.16.text
+msgid "They want families who've spent more than a year in"
+msgstr "彼らは、1年以上を仮設住宅で過ごした家族に"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.17.text
+msgid "temporary housing moved into proper homes before the winter."
+msgstr "冬までに正式な住まいへ移ってもらいたいとしている。"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.18.label
+msgid "SCOTLAND"
+msgstr "スコットランド"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.19.text
+msgid "The government says it'll set out its plans next week."
+msgstr "政府は来週、計画を示すとしている。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:title
+msgid "BWS World News: japan"
+msgstr "BWS ワールドニュース：日本"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.3.text
+msgid "Hello, and welcome to World News from the British World Service."
+msgstr "こんにちは。ブリティッシュ・ワールドサービスのワールドニュースへようこそ。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.title
+msgid "CLARE WHITFIELD"
+msgstr "クレア・ホイットフィールド"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.sub
+msgid "World News  /  London"
+msgstr "ワールドニュース  /  ロンドン"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.5.text
+msgid "I'm Clare Whitfield."
+msgstr "クレア・ホイットフィールドです。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.0 data/cutscenes/worldnews_suez.json:events.3.withheld.0
+msgid "PICTURES RESTRICTED"
+msgstr "映像非公開"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.1 data/cutscenes/worldnews_suez.json:events.3.withheld.1
+msgid "DEFENCE ADVISORY NOTICE"
+msgstr "防衛に関する注意喚起"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.2 data/cutscenes/worldnews_suez.json:events.3.withheld.2
+msgid "BRITISH WORLD SERVICE"
+msgstr "ブリティッシュ・ワールドサービス"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.7.text
+msgid "We begin in Japan,"
+msgstr "まずは日本から。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.title
+msgid "JAPAN: HEAVY FIGHTING AROUND OKAYAMA"
+msgstr "日本：岡山周辺で激しい戦闘"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.sub
+msgid "Evacuation orders extended further east"
+msgstr "避難指示、さらに東へ拡大"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.9.text
+msgid "where the Imperial Army is trying to hold its positions"
+msgstr "帝国陸軍が陣地を維持しようとしている"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.10.text
+msgid "around Okayama after a third day of heavy fighting."
+msgstr "岡山周辺では、3日目となる激しい戦闘が続いている。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.11.label
+msgid "JAPAN"
+msgstr "日本"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.12.text
+msgid "Japan's Defence Ministry says the line is intact,"
+msgstr "日本の防衛省は戦線は保たれているとしているが、"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.13.text
+msgid "but evacuation orders now cover several more districts further east."
+msgstr "避難指示はさらに東の複数の地区にも及んでいる。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.15.text
+msgid "The UN Security Council meets in New York tomorrow"
+msgstr "国連安全保障理事会は明日、ニューヨークで会合を開き、"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.16.text
+msgid "to consider Japan's request for more help."
+msgstr "日本からの更なる支援要請を協議する。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.18.text
+msgid "Washington says American ships will be made"
+msgstr "ワシントンは、アメリカの艦船を"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.19.text
+msgid "available to carry civilians and supplies."
+msgstr "民間人や物資の輸送に利用できるようにするとしている。"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.20.label
+msgid "UN, NEW YORK"
+msgstr "国連、ニューヨーク"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.21.text
+msgid "There's been no decision on sending American ground troops."
+msgstr "アメリカ地上軍の派遣については決まっていない。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:title
+msgid "BWS World News: kew"
+msgstr "BWS ワールドニュース：キュー"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.3.label data/cutscenes/worldnews_kew.json:events.16.label
+msgid "KEW GARDENS"
+msgstr "キュー植物園"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.4.text
+msgid "At Kew Gardens in London,"
+msgstr "ロンドンのキュー植物園では、"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.title
+msgid "KEW GARDENS: A ROSE FROM NORMANDY"
+msgstr "キュー植物園：ノルマンディーから来たバラ"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.sub
+msgid "Grown from seeds carried in a tea tin"
+msgstr "紅茶缶に入れて運ばれた種から育った"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.6.text
+msgid "staff are cataloguing plants that refugees"
+msgstr "職員が、難民たちが"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.7.text
+msgid "brought to Britain from continental Europe."
+msgstr "ヨーロッパ大陸からイギリスへ持ち込んだ植物を分類している。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.9.text
+msgid "Among them is a pink rose from a village garden in Normandy,"
+msgstr "その中には、ノルマンディーの村の庭から来たピンク色のバラがある。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.10.text
+msgid "grown from seeds carried across the"
+msgstr "オデット・ルフェーヴルが紅茶缶に入れ、英仏海峡を"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.11.text
+msgid "Channel in a tea tin by Odette Lefèvre."
+msgstr "越えて運んだ種から育てたものだ。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.12.text
+msgid "The rose flowered at Kew for the first time this week."
+msgstr "このバラは今週、キューで初めて花を咲かせた。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.14.text
+msgid "Mrs Lefèvre, who's ninety-two, came to see it on Tuesday."
+msgstr "92歳のルフェーヴル夫人は火曜日、それを見に訪れた。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.15.text
+msgid "She said it smelled just as she remembered."
+msgstr "記憶していたとおりの香りだったと夫人は語った。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.17.text
+msgid "Kew's botanists are now trying to work out which variety it is,"
+msgstr "キュー植物園の植物学者たちは今、どの品種なのかを突き止めようとしている。"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.18.text
+msgid "and if it does well,"
+msgstr "そして順調に育てば、"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.19.text
+msgid "cuttings will go to other gardens around the country."
+msgstr "挿し木が全国の他の植物園へ送られる。"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:title
+msgid "BWS World News: suez"
+msgstr "BWS ワールドニュース：スエズ"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.4.text
+msgid "In Egypt,"
+msgstr "エジプトでは、"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.title
+msgid "SUEZ LINE: HEAVY ATTACK BEATEN BACK"
+msgstr "スエズライン：大規模攻撃を撃退"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.sub
+msgid "Food running short in Nile refugee camps"
+msgstr "ナイル難民キャンプで食糧不足"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.6.text
+msgid "United Nations and Egyptian forces say they've driven"
+msgstr "国連とエジプト軍は、"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.7.text
+msgid "back the heaviest attack on the Suez line this year."
+msgstr "今年最大規模のスエズラインへの攻撃を撃退したと発表した。"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.9.text
+msgid "A military spokesman in Ismailia said"
+msgstr "イスマイリヤの軍報道官は、"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.10.text
+msgid "every sector of the line was still holding."
+msgstr "戦線のすべての地区で依然として持ちこたえていると述べた。"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.11.text
+msgid "He gave no casualty figures,"
+msgstr "死傷者数については明かさず、"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.12.text
+msgid "and reporters haven't been allowed near the front."
+msgstr "記者たちは前線付近への立ち入りを許されていない。"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.14.text
+msgid "Behind the line,"
+msgstr "戦線の後方では、"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.15.text
+msgid "aid agencies in Cairo are warning of food"
+msgstr "カイロの援助機関が、ナイル川沿いのキャンプでの食糧"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.16.text
+msgid "shortages in the camps along the Nile."
+msgstr "不足について警告を発している。"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.17.label
+msgid "CAIRO"
+msgstr "カイロ"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.18.text
+msgid "Several cargo ships carrying food and medicine"
+msgstr "食糧と医薬品を積んだ貨物船数隻が"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.19.text
+msgid "have been sent to the Far East instead,"
+msgstr "代わりに極東へ送られ、"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.20.text
+msgid "and the next convoy round the Cape isn't due for another three weeks."
+msgstr "喜望峰回りの次の輸送船団は、さらに3週間先になると見られている。"
 
 #. loadout
 #: data/equipment/guns/amws21s.json:about data/equipment/guns/t87s.json:about
@@ -96676,11 +97531,6 @@ msgstr ""
 "BETA について我々が教えていることの大半はそこで学ばれた。彼らは降伏せず、損害で勢いを緩めることもなく、種類ごとにそれぞれの役割を持つ。月で使われた動力機械は、のちに戦術機へとつながった。\n"
 "\n"
 "本国では1973年まで、それは遠い場所のニュース映画の中の出来事にすぎなかった。"
-
-#. archive
-#: data/terminal_lore.json:entries.14.title
-msgid "KASHGAR, 1973"
-msgstr "カシュガル、1973年"
 
 #. archive
 #: data/terminal_lore.json:entries.14.caption

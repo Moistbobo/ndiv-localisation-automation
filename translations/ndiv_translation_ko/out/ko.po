@@ -5,7 +5,7 @@
 # Keep %s, %d, {name} and [happy] exactly as they are. Line breaks matter: most texts have a fixed space on screen.
 msgid ""
 msgstr ""
-"Project-Id-Version: Never Die in Vain\n"
+"Project-Id-Version: Never Die in Vain 0.8.2-alpha\n"
 "Language: 한국어\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -3281,7 +3281,7 @@ msgid "  Mission time: %s (%.1f s)   kills %s   weapons %s (the wing)\n"
 msgstr ""
 
 #. interface, TSF research, mission
-#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/weapons_order.gd scripts/xinba/research/LaunchCue.gd
+#: scripts/bug_note.gd scripts/custom_missions/operation_editor.gd scripts/custom_missions/operations_page.gd scripts/quick_menu.gd scripts/tsf_os.gd scripts/weapons_order.gd
 msgid "HOLD"
 msgstr "유지"
 
@@ -5979,7 +5979,7 @@ msgid "R ARM"
 msgstr "R 팔"
 
 #. interface, mission
-#: scripts/cockpit_dress.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
+#: scripts/cockpit_dress.gd scripts/hud.gd scripts/pilot_mech.gd scripts/sim_bout.gd scripts/wingman_damage.gd data/missions/prologue_01.json:steps.0
 msgid "LEGS"
 msgstr "다리"
 
@@ -6277,6 +6277,11 @@ msgstr "AI 어시스턴트에게 보내는 참고: 누군가 모드를 만드는
 #. interface
 #: scripts/crash.gd
 msgid "Vulkan device was lost"
+msgstr ""
+
+#. interface
+#: scripts/crash.gd
+msgid "Can't open encrypted pack-referenced file \""
 msgstr ""
 
 #. interface
@@ -6752,8 +6757,8 @@ msgstr ""
 
 #. interface
 #: scripts/credits_page.gd
-msgid "ORIGINAL AUTHOR"
-msgstr "원작자"
+msgid "THIRD-PARTY MATERIAL"
+msgstr "제3자 소재"
 
 #. interface
 #: scripts/credits_page.gd
@@ -14446,7 +14451,7 @@ msgid "UNTIL ALL ARE OUT"
 msgstr "전원 탈출까지"
 
 #. interface
-#: scripts/custom_missions/operations_page.gd
+#: scripts/custom_missions/operations_page.gd scripts/hud.gd
 msgid "ROLL"
 msgstr "무작위"
 
@@ -18645,29 +18650,169 @@ msgid ", %d Destroyer-class charged, into the town %s, %d houses down"
 msgstr ", %d 돌격급 돌진, 마을 %s 쪽으로, 가옥 %d채 붕괴"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_ride_model.gd scripts/hud.gd
+msgid "CO₂"
+msgstr "CO₂"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GOD"
+msgstr "맙소사"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "I HAVE"
+msgstr "난"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "GET OUT"
+msgstr "여기서 나가야"
+
+#. interface
+#: scripts/evac_ride_model.gd
+msgid "OF HERE"
+msgstr "해"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY"
+msgstr "MR HOPPY"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX"
+msgstr "BMX"
+
+#. interface
+#: scripts/evac_rides.gd scripts/settings_rows.gd scripts/tsf_os.gd
+msgid "MANUAL"
+msgstr "수동"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC"
+msgstr "전동"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "WARTIME EMERGENCY EGRESS VEHICLE"
+msgstr "전시 비상 탈출 차량"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MR HOPPY   /   SPACE BOUNCER"
+msgstr "MR HOPPY   /   우주 바운서"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BMX   /   SCRAMBLER"
+msgstr "BMX   /   스크램블러"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "MANUAL CHAIR   /   CO₂"
+msgstr "수동 휠체어   /   CO₂"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ELECTRIC CHAIR   /   TYPE 86"
+msgstr "전동 휠체어   /   TYPE 86"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Electric scooter • boost and drift"
+msgstr "전동 스쿠터 • 부스트 및 드리프트"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Keep bouncing for height and distance"
+msgstr "계속 튀어 오를수록 높이와 거리가 늘어납니다"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Pedal hard, bunny hop and spin the bars"
+msgstr "페달을 힘껏 밟고, 바니 홉과 핸들 스핀을 구사하십시오"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Slow push rims • explosive extinguisher boost"
+msgstr "느린 푸시 림 • 소화기 폭발 부스트"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "Steady drive • no special moves"
+msgstr "안정적인 주행 • 특수 동작 없음"
+
+#. interface
+#: scripts/evac_rides.gd
 msgid "BACKFLIP"
 msgstr "백플립"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "FRONTFLIP"
 msgstr "프론트플립"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "LEFT 360"
 msgstr "좌 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "RIGHT 360"
 msgstr "우 360"
 
 #. interface
-#: scripts/evac_scooter.gd
+#: scripts/evac_rides.gd
 msgid "TAILWHIP"
 msgstr "테일휩"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BACK TUCK"
+msgstr "백 텀블링"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "FRONT TUCK"
+msgstr "앞 텀블링"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT LEFT"
+msgstr "좌측 궤도"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "ORBIT RIGHT"
+msgstr "우측 궤도"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "STAR JUMP"
+msgstr "스타 점프"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "BARSPIN"
+msgstr "바스핀"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "LEFT ROLL"
+msgstr "좌측 롤"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "RIGHT ROLL"
+msgstr "우측 롤"
+
+#. interface
+#: scripts/evac_rides.gd
+msgid "NO HANDS"
+msgstr "노 핸즈"
 
 #. interface
 #: scripts/evac_scooter.gd
@@ -20058,7 +20203,7 @@ msgid "QUARTER"
 msgstr "1/4"
 
 #. interface
-#: scripts/game.gd
+#: scripts/game.gd scripts/tsf_os.gd
 msgid "HALF"
 msgstr "1/2"
 
@@ -23060,8 +23205,8 @@ msgstr "[%s]  포드 열기 / 나가기"
 #. Part of a longer text: joined to other words in the game.
 #: scripts/hud.gd
 #, c-format
-msgid "       [%s]  DEPLOY W.E.E.V. SCOOTER"
-msgstr "       [%s]  W.E.E.V. 스쿠터 전개"
+msgid "       [%s]  DEPLOY %s"
+msgstr "       [%s]  배치 %s"
 
 #. interface
 #: scripts/hud.gd
@@ -23098,8 +23243,8 @@ msgstr "시야에 BETA 없음"
 
 #. interface
 #: scripts/hud.gd
-msgid "TANK IMPACT  /  THROWN FROM W.E.E.V."
-msgstr "전차급 충돌  /  W.E.E.V.에서 튕겨 나감"
+msgid "TANK IMPACT  /  THROWN FROM RIDE"
+msgstr "탱크 충격  /  탑승 기체에서 튕겨 나감"
 
 #. interface
 #: scripts/hud.gd
@@ -23119,9 +23264,13 @@ msgstr "자폭  %.1f"
 
 #. interface
 #: scripts/hud.gd
-#, c-format
-msgid "W.E.E.V.    /    %d PTS"
-msgstr "W.E.E.V.    /    %d점"
+msgid "CHAIN"
+msgstr "체인"
+
+#. interface
+#: scripts/hud.gd
+msgid "DRIVE"
+msgstr "구동"
 
 #. interface
 #: scripts/hud.gd
@@ -23145,6 +23294,49 @@ msgstr "브레이크로 정지"
 #, c-format
 msgid "%s  GET OFF"
 msgstr "%s  내리기"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "REBOUND   %d / 6"
+msgstr "반동   %d / 6"
+
+#. interface
+#: scripts/hud.gd
+msgid "SPRINT"
+msgstr "질주"
+
+#. interface
+#: scripts/hud.gd
+msgid "BUNNY HOP READY"
+msgstr "버니 홉 준비"
+
+#. interface
+#: scripts/hud.gd
+msgid "DISCHARGING"
+msgstr "방출 중"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "PRESSURE   %d%%"
+msgstr "압력   %d%%"
+
+#. interface
+#. Part of a longer text: joined to other words in the game.
+#: scripts/hud.gd
+msgid "MOTOR   /   "
+msgstr "모터   /   "
+
+#. interface
+#: scripts/hud.gd
+msgid "REVERSE"
+msgstr "후진"
+
+#. interface, TSF research
+#: scripts/hud.gd scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
+msgid "READY"
+msgstr "준비 완료"
 
 #. interface
 #: scripts/hud.gd
@@ -23178,8 +23370,38 @@ msgstr "%s/%s 스핀    %s 테일휩    %s 누른 채 뒤돌아보기"
 
 #. interface
 #: scripts/hud.gd
-msgid "WARTIME EMERGENCY EGRESS VEHICLE"
-msgstr "전시 비상 탈출 차량"
+#, c-format
+msgid "%s GET OFF    HOLD %s LOOK BACK"
+msgstr "%s 내리기    %s 길게 눌러 뒤돌아보기"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s/%s FLIP    %s/%s "
+msgstr "%s/%s 뒤집기    %s/%s "
+
+#. interface, mission
+#: scripts/hud.gd data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
+msgid "SPIN"
+msgstr "회전"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "HOLD %s OR %s TO BOUNCE"
+msgstr "%s 또는 %s 길게 눌러 튕기기"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s SPRINT   %s HOP   %s SKID"
+msgstr "%s 질주   %s 도약   %s 스키드"
+
+#. interface
+#: scripts/hud.gd
+#, c-format
+msgid "%s EXTINGUISHER    %s HOP"
+msgstr "%s 소화기    %s 도약"
 
 #. interface
 #: scripts/hud.gd
@@ -25605,6 +25827,12 @@ msgid "W.E.E.V. deployed. Keep both wheels on the ground."
 msgstr "W.E.E.V. 전개 완료. 두 바퀴 모두 지면에 붙이십시오."
 
 #. interface
+#: scripts/last_resort.gd
+#, c-format
+msgid "%s deployed. Get clear of the pod."
+msgstr "%s 전개 완료. 포드에서 벗어나십시오."
+
+#. interface
 #: scripts/lead_orders.gd
 msgid "THINK FOR YOURSELVES"
 msgstr "스스로 판단"
@@ -26056,11 +26284,6 @@ msgstr "F1은 언제든 조종석의 모든 조작법을 보여 줍니다."
 msgid "COULDN'T LOAD. CLOSE THE GAME AND START IT AGAIN."
 msgstr "불러오지 못했습니다. 게임을 닫고 다시 실행하십시오."
 
-#. interface, TSF research
-#: scripts/loading_screen.gd scripts/lore_graphic.gd scripts/xinba/research/LaunchCue.gd scripts/xinba/research/PodFX.gd
-msgid "READY"
-msgstr "준비 완료"
-
 #. interface
 #: scripts/loading_screen.gd
 msgid "NOW LOADING"
@@ -26179,7 +26402,7 @@ msgid "%s NOW HOLDS THE %s"
 msgstr "%s: 이제 %s 장착"
 
 #. interface
-#: scripts/loadout_editor.gd
+#: scripts/loadout_editor.gd scripts/sword_cqb.gd
 msgid "GUN"
 msgstr "화기"
 
@@ -31309,6 +31532,15 @@ msgstr ""
 #. interface
 #: scripts/menu.gd
 msgid ""
+"Some of the game's files are damaged, so parts of the game may be missing or crash.\n"
+"Download the game again and unzip all of it. Your saves are kept."
+msgstr ""
+"게임 파일 일부가 손상되어 게임의 일부가 누락되거나 충돌할 수 있습니다.\n"
+"게임을 다시 다운로드해 전부 압축 해제하십시오. 세이브 파일은 유지됩니다."
+
+#. interface
+#: scripts/menu.gd
+msgid ""
 "The game is running from inside its .zip.\n"
 "Unzip it to a folder first, or your RENDERER and RENDER THREAD choices won't be kept."
 msgstr ""
@@ -34200,6 +34432,16 @@ msgstr "자동 사격 카메라"
 #: scripts/os_config.gd
 msgid "HUD BRIGHTNESS"
 msgstr "HUD 밝기"
+
+#. interface
+#: scripts/os_config.gd
+msgid "QUICK TURN  (TWO KEYS TOGETHER)"
+msgstr "빠른 회전  (두 키 동시 입력)"
+
+#. interface
+#: scripts/os_config.gd
+msgid "HOLD TO TURN"
+msgstr "눌러서 회전"
 
 #. interface
 #: scripts/os_config.gd
@@ -37496,11 +37738,6 @@ msgid "THAT'S THE SWORD'S PYLON"
 msgstr "검 전용 파일런입니다"
 
 #. interface
-#: scripts/rack_panel.gd scripts/resupply.gd
-msgid "CAN'T CARRY A TYPE 87"
-msgstr "TYPE 87은 휴대할 수 없습니다"
-
-#. interface
 #: scripts/rack_panel.gd
 #, c-format
 msgid "120 MM SELECTED   [%s] FIRST"
@@ -37537,6 +37774,11 @@ msgstr "그 손은 다른 총을 씁니다"
 #: scripts/rack_panel.gd
 msgid "DROPS YOUR "
 msgstr "내려놓습니다: "
+
+#. interface
+#: scripts/rack_panel.gd
+msgid "PYLON'S GUN"
+msgstr "파일런의 포"
 
 #. interface
 #: scripts/rack_panel.gd
@@ -38422,6 +38664,11 @@ msgstr "빈 손이 없음"
 #: scripts/resupply.gd
 msgid "A SWORD'S THERE ALREADY"
 msgstr "이미 검을 들고 있음"
+
+#. interface
+#: scripts/resupply.gd
+msgid "CAN'T CARRY A TYPE 87"
+msgstr "TYPE 87은 휴대할 수 없습니다"
 
 #. interface
 #: scripts/resupply.gd
@@ -39589,8 +39836,13 @@ msgstr "포즈"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER"
-msgstr "스쿠터"
+msgid "ESCAPE RIDES"
+msgstr "탈출용 탈것"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "LOADING SCREEN"
+msgstr "로딩 화면"
 
 #. interface
 #: scripts/settings_rows.gd
@@ -39808,13 +40060,13 @@ msgstr "user-dropbox 폴더입니다. MP3, OGG, WAV 파일을 넣으면 게임 �
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "SCOOTER STYLE METER"
-msgstr "스쿠터 스타일 미터"
+msgid "ESCAPE RIDE STYLE METER"
+msgstr "탈출용 탈것 스타일 미터"
 
 #. interface
 #: scripts/settings_rows.gd
-msgid "On the W.E.E.V. scooter: the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
-msgstr "W.E.E.V. 스쿠터에서: 스타일 미터(트릭과 드리프트로 채워지고, 서서히 줄어들며, 점수에 배율을 적용), 점수, 이번 세션 최고 기록을 표시합니다. 끄면 표시되지 않지만 점수는 그대로 계산됩니다.  즉시 적용됩니다."
+msgid "On stunt-capable escape rides, the style meter (tricks and drifts fill it, it drains, and it multiplies your points), the score and your best this session. OFF hides them; points are still counted.  Applies at once."
+msgstr "묘기가 가능한 탈출용 탈것에서는 스타일 미터(묘기와 드리프트로 채워지고, 시간이 지나면 줄어들며, 점수에 배율을 적용), 점수, 이번 세션 최고 기록이 표시됩니다. OFF로 두면 모두 숨겨지지만 점수는 계속 계산됩니다.  즉시 적용됩니다."
 
 #. interface
 #: scripts/settings_rows.gd
@@ -40011,11 +40263,6 @@ msgid "AUTO: after Alt + W at a locked BETA, the cut goes by itself as it comes 
 msgstr "자동: 고정된 BETA에게 Alt + W를 쓰면, 검 사거리에 들어오는 순간 베기가 자동으로 나갑니다. 수동: 대시로 접근한 뒤 버튼을 직접 놓아야 베기가 나갑니다.  즉시 적용됩니다."
 
 #. interface
-#: scripts/settings_rows.gd scripts/tsf_os.gd
-msgid "MANUAL"
-msgstr "수동"
-
-#. interface
 #: scripts/settings_rows.gd
 msgid "JUMP SLASH ASSIST"
 msgstr "점프 베기 보조"
@@ -40156,6 +40403,16 @@ msgstr "지상 스케이트 자세"
 #: scripts/settings_rows.gd
 msgid "ON: boosting along right over the ground, your TSF drops into a low, wide skating stance. OFF: the original pose.  Applies at once."
 msgstr "ON: 지면 바로 위를 부스트로 달리면 전술기가 낮고 넓게 스케이트를 타는 자세로 내려앉습니다. OFF: 원래 자세.  즉시 적용됩니다."
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "HATE MODE"
+msgstr "혐오 모드"
+
+#. interface
+#: scripts/settings_rows.gd
+msgid "ON: the loading screen shows real hate comments about this game instead of tips. Some of them swear."
+msgstr "ON: 로딩 화면에 팁 대신 이 게임에 대한 실제 악플이 표시됩니다. 일부에는 욕설이 포함되어 있습니다."
 
 #. interface
 #: scripts/settings_rows.gd
@@ -41222,7 +41479,7 @@ msgid "BETA GROUPS DESTROYED: %d OF %d"
 msgstr "BETA 그룹 격파: %d / %d"
 
 #. interface
-#: scripts/sortie_hunt.gd
+#: scripts/sortie_hunt.gd scripts/tsf_os.gd
 msgid "HELD"
 msgstr "사수"
 
@@ -44363,6 +44620,76 @@ msgstr "확대"
 msgid "LAMPS"
 msgstr "램프"
 
+#. interface, mission
+#: scripts/tsf_os.gd data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
+msgid "PIVOT"
+msgstr "피벗"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "PIVOTS"
+msgstr "피벗"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICKTURN"
+msgstr "빠른 회전"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATE"
+msgstr "회전"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "ROTATION"
+msgstr "회전"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "HOLDING"
+msgstr "유지 중"
+
+#. interface
+#: scripts/tsf_os.gd scripts/tsf_stats.gd
+msgid "TURN"
+msgstr "선회"
+
+#. interface
+#: scripts/tsf_os.gd data/controls_card.json:combos.1.1.title
+msgid "TURNS"
+msgstr "회전"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "QUICK"
+msgstr "신속"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREES"
+msgstr "도"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEGREE"
+msgstr "도"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "DEG"
+msgstr "도"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "WHILE"
+msgstr "동안"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "KEYS"
+msgstr "키"
+
 #. interface
 #: scripts/tsf_os.gd
 msgid "PYLON LR FIREMODE BURST"
@@ -44547,6 +44874,21 @@ msgstr "미사일 우선순위 끔"
 #: scripts/tsf_os.gd
 msgid "HELP MACHINE"
 msgstr "기체 도움말"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 75"
+msgstr "75도 선회"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN 180"
+msgstr "180도 선회"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "TURN HELD"
+msgstr "유지 선회"
 
 #. interface
 #: scripts/tsf_os.gd
@@ -44815,6 +45157,29 @@ msgstr "혹시 이걸 찾으십니까:  %s"
 #: scripts/tsf_os.gd
 msgid "TYPE HELP FOR COMMANDS."
 msgstr "명령어 목록은 HELP를 입력하십시오."
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "QUICK TURN:  %s"
+msgstr "신속 선회:  %s"
+
+#. interface
+#: scripts/tsf_os.gd
+msgid "FOR AS LONG AS YOU HOLD IT"
+msgstr "누르고 있는 동안"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "%d DEGREES"
+msgstr "%d도"
+
+#. interface
+#: scripts/tsf_os.gd
+#, c-format
+msgid "HOW FAR? TURN %d TO 180, OR TURN HELD."
+msgstr "얼마나? %d도에서 180도로 선회, 또는 유지 선회."
 
 #. interface
 #: scripts/tsf_os.gd
@@ -45120,6 +45485,11 @@ msgstr "출격 시 파일런 전개 / 수납 / 자동:  출격이 시작될 때"
 
 #. interface
 #: scripts/tsf_os.gd
+msgid "TURN 75:  HOW FAR THE QUICK TURN GOES.  TURN HELD: WHILE YOU HOLD IT"
+msgstr "75도 선회:  신속 선회의 각도.  유지 선회: 누르고 있는 동안"
+
+#. interface
+#: scripts/tsf_os.gd
 msgid "LIGHTS ON / OFF:  THE FLASHLIGHT"
 msgstr "라이트 켜기 / 끄기:  손전등"
 
@@ -45271,11 +45641,6 @@ msgstr "TSF 능력치 %s: %s"
 #: scripts/tsf_stats.gd
 msgid "LIMBS"
 msgstr "사지"
-
-#. interface
-#: scripts/tsf_stats.gd
-msgid "TURN"
-msgstr "선회"
 
 #. interface
 #: scripts/tsf_stats.gd
@@ -46675,11 +47040,6 @@ msgstr "배럴 롤"
 #: data/controls_card.json:combos.1.0.rows.2.1
 msgid "tap: retro kick"
 msgstr "탭: 역추진 킥"
-
-#. interface
-#: data/controls_card.json:combos.1.1.title
-msgid "TURNS"
-msgstr "회전"
 
 #. interface
 #: data/controls_card.json:combos.1.1.rows.0.1
@@ -49080,16 +49440,6 @@ msgstr "TSF 고급 기동 (Kurenai의 시뮬레이터)"
 #: data/missions/training_moves.json:description
 msgid "Optional, any time, alone or with the others in your lobby. Captain Kurenai takes you past the basics: the pivot burn (Q+D / A+E) and the 360 spin (Q+E), the hard dash four ways and straight up and down (Left Alt), cutting the jump units for a freefall and relighting them, NOE high-G kicks, the pivot in NOE to fly on backwards, and then THE BACK SHOT: an armour-faced board on the range, three runs against the clock. Fly past it, snap round and shoot it in the back."
 msgstr "선택 사항이며, 언제든 혼자 또는 로비의 다른 인원과 함께할 수 있습니다. Kurenai 대위가 기초를 넘어서는 과정을 가르쳐 줍니다: 피벗 번(Q+D / A+E)과 360도 회전(Q+E), 네 방향과 위아래로 곧장 하는 강한 대시(Left Alt), 점프 유닛을 꺼 자유 낙하한 뒤 다시 켜기, NOE 고중력 킥, NOE에서 피벗으로 뒤로 날기, 그리고 THE BACK SHOT: 사격장에 세워진 장갑을 두른 판을 상대로 시간을 재는 세 번의 주행. 옆을 지나쳐 빠르게 돌아선 뒤 등 뒤를 쏘십시오."
-
-#. mission
-#: data/missions/training_moves.json:steps.0 data/missions/training_moves.json:briefing.1.slide.cards.0.name
-msgid "PIVOT"
-msgstr "피벗"
-
-#. mission
-#: data/missions/training_moves.json:steps.1 data/missions/training_moves.json:briefing.1.slide.cards.1.name
-msgid "SPIN"
-msgstr "회전"
 
 #. mission
 #: data/missions/training_moves.json:steps.3 data/missions/training_moves.json:briefing.1.slide.cards.3.name
@@ -93852,8 +94202,8 @@ msgstr "W.E.E.V.  -  Wartime Emergency Egress Vehicle"
 
 #. shop
 #: data/bedroom_catalog.json:equipment.weev.note
-msgid "Electric scooter for every pilot's escape pod. Deploy after landing. Ten minutes of riding per sortie."
-msgstr "모든 조종사의 탈출 포드에 들어 있는 전동 스쿠터. 착륙 후 전개하십시오. 출격당 10분 주행할 수 있습니다."
+msgid "Escape pod fleet for every pilot. Pick the scooter, Mr Hoppy, BMX, manual or electric wheelchair after landing."
+msgstr "모든 조종사를 위한 탈출 포드 플릿. 착륙 후 스쿠터, Mr Hoppy, BMX, 수동 또는 전동 휠체어 중에서 선택하십시오."
 
 #. card game
 #: data/beta_bash.json:cards.0.name
@@ -95259,6 +95609,11 @@ msgid "Kanaya Station"
 msgstr "Kanaya역"
 
 #. television
+#: data/cutscenes/news_cat.json:events.5.label data/cutscenes/news_cat.json:events.13.label
+msgid "KANAYA STN."
+msgstr "KANAYA역"
+
+#. television
 #: data/cutscenes/news_cat.json:events.6.text
 msgid "Tama, a calico living at Kanaya Station, has been named honorary stationmaster."
 msgstr "Kanaya역에 사는 삼색 고양이 Tama가 명예 역장으로 임명됐습니다."
@@ -95314,6 +95669,11 @@ msgid "I'm Reiko Hanamura."
 msgstr "저는 Reiko Hanamura입니다."
 
 #. television
+#: data/cutscenes/news_front.json:events.7.label
+msgid "OKAYAMA FRONT"
+msgstr "OKAYAMA 전선"
+
+#. television
 #: data/cutscenes/news_front.json:events.8.text
 msgid "Heavy fighting on the Okayama front has entered its third day."
 msgstr "Okayama 전선의 격전이 사흘째로 접어들었습니다."
@@ -95344,6 +95704,11 @@ msgid "If ordered to evacuate, take one bag, your ration book and identification
 msgstr "대피 명령이 내려지면 가방 하나, 배급 수첩, 신분증을 챙기십시오."
 
 #. television
+#: data/cutscenes/news_front.json:events.17.label
+msgid "KOBE"
+msgstr "KOBE"
+
+#. television
 #: data/cutscenes/news_front.json:events.18.text
 msgid "Shelters in Kobe and Osaka will remain open overnight."
 msgstr "Kobe와 Osaka의 대피소는 밤새 개방됩니다."
@@ -95352,6 +95717,11 @@ msgstr "Kobe와 Osaka의 대피소는 밤새 개방됩니다."
 #: data/cutscenes/news_kashgar.json:title
 msgid "Teito News at Seven: kashgar"
 msgstr "Teito News at Seven: kashgar"
+
+#. television, archive
+#: data/cutscenes/news_kashgar.json:events.3.label data/terminal_lore.json:entries.14.title
+msgid "KASHGAR, 1973"
+msgstr "Kashgar, 1973"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.4.text
@@ -95392,6 +95762,11 @@ msgstr "그중에는 그곳에서 UN군으로 복무하다 숨진 딸을 둔 81�
 #: data/cutscenes/news_kashgar.json:events.13.text
 msgid "\"Back then, we thought Japan was safe,\" Mr Ota said."
 msgstr "“그때만 해도 일본은 안전하다고 생각했습니다.”라고 Ota 씨는 말했습니다."
+
+#. television
+#: data/cutscenes/news_kashgar.json:events.14.label
+msgid "HIBIYA PARK"
+msgstr "HIBIYA 공원"
 
 #. television
 #: data/cutscenes/news_kashgar.json:events.15.text
@@ -95454,6 +95829,11 @@ msgid "Refugee Liberation Front leaflets found at scene"
 msgstr "현장에서 Refugee Liberation Front 전단 발견"
 
 #. television
+#: data/cutscenes/news_rlf.json:events.5.label data/cutscenes/news_rlf.json:events.14.label
+msgid "NAGOYA"
+msgstr "NAGOYA"
+
+#. television
 #: data/cutscenes/news_rlf.json:events.6.text
 msgid "Police suspect arson after a fire at a UN relief depot outside Nagoya early today."
 msgstr "오늘 새벽 Nagoya 외곽의 UN 구호 보급소에서 불이 나 경찰은 방화로 보고 있습니다."
@@ -95482,6 +95862,481 @@ msgstr "경찰은 소실된 물자가 수용소로 보낼 물품이었다고 밝
 #: data/cutscenes/news_rlf.json:events.15.text
 msgid "Police are questioning three people."
 msgstr "경찰은 3명을 조사하고 있습니다."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:title
+msgid "BWS World News: australia"
+msgstr "BWS World News: 호주"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.0 data/cutscenes/worldnews_channel.json:events.1.items.0 data/cutscenes/worldnews_japan.json:events.1.items.0 data/cutscenes/worldnews_kew.json:events.1.items.0 data/cutscenes/worldnews_suez.json:events.1.items.0
+msgid "CHANNEL DEFENCES: CURFEW EASED IN FOLKESTONE AND HASTINGS"
+msgstr "해협 방어선: Folkestone과 Hastings 통금 완화"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.1 data/cutscenes/worldnews_channel.json:events.1.items.1 data/cutscenes/worldnews_japan.json:events.1.items.1 data/cutscenes/worldnews_kew.json:events.1.items.1 data/cutscenes/worldnews_suez.json:events.1.items.1
+msgid "UN SECURITY COUNCIL TO DISCUSS JAPAN"
+msgstr "UN 안전보장이사회, 일본 문제 논의"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.2 data/cutscenes/worldnews_channel.json:events.1.items.2 data/cutscenes/worldnews_japan.json:events.1.items.2 data/cutscenes/worldnews_kew.json:events.1.items.2 data/cutscenes/worldnews_suez.json:events.1.items.2
+msgid "SUEZ LINE HOLDS AFTER HEAVY FIGHTING"
+msgstr "격전 끝에 SUEZ 전선 사수"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.3 data/cutscenes/worldnews_channel.json:events.1.items.3 data/cutscenes/worldnews_japan.json:events.1.items.3 data/cutscenes/worldnews_kew.json:events.1.items.3 data/cutscenes/worldnews_suez.json:events.1.items.3
+msgid "CAPE ROUTE: FURTHER DELAYS TO FAR EAST SHIPPING"
+msgstr "희망봉 항로: 극동 해운 추가 지연"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.4 data/cutscenes/worldnews_channel.json:events.1.items.4 data/cutscenes/worldnews_japan.json:events.1.items.4 data/cutscenes/worldnews_kew.json:events.1.items.4 data/cutscenes/worldnews_suez.json:events.1.items.4
+msgid "CRICKET: SECOND TEST AT LORD'S POSTPONED"
+msgstr "크리켓: Lord's 2차 테스트 경기 연기"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.5 data/cutscenes/worldnews_channel.json:events.1.items.5 data/cutscenes/worldnews_japan.json:events.1.items.5 data/cutscenes/worldnews_kew.json:events.1.items.5 data/cutscenes/worldnews_suez.json:events.1.items.5
+msgid "WEATHER: RAIN SPREADING ACROSS SCOTLAND FROM THE WEST"
+msgstr "날씨: 서쪽에서 스코틀랜드 전역으로 비 확산"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.1.items.6 data/cutscenes/worldnews_channel.json:events.1.items.6 data/cutscenes/worldnews_japan.json:events.1.items.6 data/cutscenes/worldnews_kew.json:events.1.items.6 data/cutscenes/worldnews_suez.json:events.1.items.6
+msgid "BWS WORLD SERVICE: NEWS EVERY HOUR, ON THE HOUR"
+msgstr "BWS WORLD SERVICE: 매시 정각 뉴스"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.2.label
+msgid "BRISBANE"
+msgstr "BRISBANE"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.4.text
+msgid "Australia has agreed to take in another twenty"
+msgstr "호주가 추가로 난민 20,000"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.title
+msgid "AUSTRALIA TO TAKE 20,000 MORE REFUGEES"
+msgstr "호주, 난민 20,000명 추가 수용"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.5.sub
+msgid "First ships due in Brisbane next month"
+msgstr "첫 선박, 다음 달 Brisbane 도착 예정"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.6.text
+msgid "thousand refugees over the coming year,"
+msgstr "명을 앞으로 1년간 받아들이기로 합의했습니다."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.7.text
+msgid "most of them from camps in South-East Asia."
+msgstr "대부분은 동남아시아 수용소 출신입니다."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.9.text
+msgid "The government in Canberra says the first"
+msgstr "Canberra 정부는 첫"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.10.text
+msgid "ships should reach Brisbane next month."
+msgstr "선박들이 다음 달 Brisbane에 도착할 것이라고 밝혔습니다."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.12.text
+msgid "Farmers in Queensland have welcomed the decision."
+msgstr "Queensland 농민들은 이 결정을 환영했습니다."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.13.text
+msgid "They say they've been short of workers all through this year's harvest."
+msgstr "올해 수확 내내 일손이 부족했다고 합니다."
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.14.label
+msgid "QUEENSLAND"
+msgstr "QUEENSLAND"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.15.text
+msgid "Local councils, though,"
+msgstr "하지만 지방 의회들은"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.16.text
+msgid "are warning that they'll need more money for housing and"
+msgstr "대규모 인원이 도시 밖에 정착하려면 주택과 의료"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.17.text
+msgid "doctors before large numbers can be settled outside the cities,"
+msgstr "인력에 더 많은 예산이 필요하다고 경고하며,"
+
+#. television
+#: data/cutscenes/worldnews_australia.json:events.18.text
+msgid "and that's still being argued over with the states."
+msgstr "이 문제는 아직 주 정부와 논쟁 중입니다."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:title
+msgid "BWS World News: channel"
+msgstr "BWS World News: 영국 해협"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.3.label
+msgid "FOLKESTONE"
+msgstr "FOLKESTONE"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.4.text
+msgid "Here in Britain,"
+msgstr "영국에서는,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.title
+msgid "CHANNEL COAST: QUIETEST WEEK SINCE APRIL"
+msgstr "해협 연안: 4월 이후 가장 조용한 한 주"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.5.sub
+msgid "European units dug in with British Army in Kent and Sussex"
+msgstr "유럽 부대, Kent와 Sussex의 영국군과 함께 진지 구축"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.6.text
+msgid "commanders on the Channel coast are"
+msgstr "해협 연안의 지휘관들은"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.7.text
+msgid "reporting the quietest week since April."
+msgstr "4월 이후 가장 조용한 한 주였다고 보고했습니다."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.9.text
+msgid "European units remain dug in alongside"
+msgstr "유럽 부대는 여전히 함께 진지를 구축한 채"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.10.text
+msgid "the British Army in Kent and Sussex,"
+msgstr "Kent와 Sussex의 영국군과 나란히 있으며,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.11.text
+msgid "though officers warn the lull may not last."
+msgstr "장교들은 이 소강 상태가 오래가지 않을 수 있다고 경고합니다."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.12.text
+msgid "In London,"
+msgstr "런던에서는,"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.13.text
+msgid "ministers from several of the European governments in exile met"
+msgstr "망명 중인 여러 유럽 정부의 장관들이 회동했습니다"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.14.text
+msgid "to discuss the refugee camps in northern England and Scotland."
+msgstr "잉글랜드 북부와 스코틀랜드의 난민 캠프를 논의하기 위해"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.16.text
+msgid "They want families who've spent more than a year in"
+msgstr "그들은 임시 주거지에서 1년 넘게 지낸 가족들이"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.17.text
+msgid "temporary housing moved into proper homes before the winter."
+msgstr "겨울이 오기 전에 제대로 된 집으로 옮겨 가기를 바란다고 합니다."
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.18.label
+msgid "SCOTLAND"
+msgstr "스코틀랜드"
+
+#. television
+#: data/cutscenes/worldnews_channel.json:events.19.text
+msgid "The government says it'll set out its plans next week."
+msgstr "정부는 다음 주에 계획을 발표할 것이라고 밝혔습니다."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:title
+msgid "BWS World News: japan"
+msgstr "BWS World News: 일본"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.3.text
+msgid "Hello, and welcome to World News from the British World Service."
+msgstr "안녕하십니까, British World Service의 World News에 오신 것을 환영합니다."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.title
+msgid "CLARE WHITFIELD"
+msgstr "CLARE WHITFIELD"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.4.sub
+msgid "World News  /  London"
+msgstr "World News  /  London"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.5.text
+msgid "I'm Clare Whitfield."
+msgstr "저는 Clare Whitfield입니다."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.0 data/cutscenes/worldnews_suez.json:events.3.withheld.0
+msgid "PICTURES RESTRICTED"
+msgstr "영상 사용 제한"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.1 data/cutscenes/worldnews_suez.json:events.3.withheld.1
+msgid "DEFENCE ADVISORY NOTICE"
+msgstr "국방 자문 공지"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.6.withheld.2 data/cutscenes/worldnews_suez.json:events.3.withheld.2
+msgid "BRITISH WORLD SERVICE"
+msgstr "BRITISH WORLD SERVICE"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.7.text
+msgid "We begin in Japan,"
+msgstr "일본에서 시작합니다,"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.title
+msgid "JAPAN: HEAVY FIGHTING AROUND OKAYAMA"
+msgstr "일본: Okayama 주변 격전"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.8.sub
+msgid "Evacuation orders extended further east"
+msgstr "대피 명령, 동쪽으로 더 확대"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.9.text
+msgid "where the Imperial Army is trying to hold its positions"
+msgstr "제국군이 사흘째 치열한 전투 끝에"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.10.text
+msgid "around Okayama after a third day of heavy fighting."
+msgstr "Okayama 주변에서 진지를 지키려 하고 있는 곳입니다."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.11.label
+msgid "JAPAN"
+msgstr "일본"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.12.text
+msgid "Japan's Defence Ministry says the line is intact,"
+msgstr "일본 방위성은 방어선이 유지되고 있다고 밝혔습니다,"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.13.text
+msgid "but evacuation orders now cover several more districts further east."
+msgstr "그러나 대피 명령은 동쪽의 여러 구역으로 더 확대되었습니다."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.15.text
+msgid "The UN Security Council meets in New York tomorrow"
+msgstr "UN 안전보장이사회는 내일 New York에서 회의를 열어"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.16.text
+msgid "to consider Japan's request for more help."
+msgstr "일본의 추가 지원 요청을 논의합니다."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.18.text
+msgid "Washington says American ships will be made"
+msgstr "Washington은 미국 함정을 민간인과 보급품 수송에"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.19.text
+msgid "available to carry civilians and supplies."
+msgstr "투입할 수 있도록 제공하겠다고 밝혔습니다."
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.20.label
+msgid "UN, NEW YORK"
+msgstr "UN, New York"
+
+#. television
+#: data/cutscenes/worldnews_japan.json:events.21.text
+msgid "There's been no decision on sending American ground troops."
+msgstr "미국 지상군 파병에는 아직 결정이 내려지지 않았습니다."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:title
+msgid "BWS World News: kew"
+msgstr "BWS World News: kew"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.3.label data/cutscenes/worldnews_kew.json:events.16.label
+msgid "KEW GARDENS"
+msgstr "KEW GARDENS"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.4.text
+msgid "At Kew Gardens in London,"
+msgstr "London의 Kew Gardens에서는,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.title
+msgid "KEW GARDENS: A ROSE FROM NORMANDY"
+msgstr "KEW GARDENS: Normandy에서 온 장미"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.5.sub
+msgid "Grown from seeds carried in a tea tin"
+msgstr "차 통에 담아 옮겨온 씨앗에서 자랐습니다."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.6.text
+msgid "staff are cataloguing plants that refugees"
+msgstr "직원들은 난민들이 유럽 대륙에서 영국으로"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.7.text
+msgid "brought to Britain from continental Europe."
+msgstr "가져온 식물들을 목록화하고 있습니다."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.9.text
+msgid "Among them is a pink rose from a village garden in Normandy,"
+msgstr "그중에는 Normandy의 한 마을 정원에서 온 분홍 장미가 있습니다,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.10.text
+msgid "grown from seeds carried across the"
+msgstr "Odette Lefèvre가 차 통에 담아 Channel을 건너온"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.11.text
+msgid "Channel in a tea tin by Odette Lefèvre."
+msgstr "씨앗에서 자란 장미입니다."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.12.text
+msgid "The rose flowered at Kew for the first time this week."
+msgstr "이 장미는 이번 주 Kew에서 처음으로 꽃을 피웠습니다."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.14.text
+msgid "Mrs Lefèvre, who's ninety-two, came to see it on Tuesday."
+msgstr "92세인 Lefèvre 여사는 화요일 이 장미를 보러 왔습니다."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.15.text
+msgid "She said it smelled just as she remembered."
+msgstr "여사는 기억했던 그대로의 향기였다고 말했습니다."
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.17.text
+msgid "Kew's botanists are now trying to work out which variety it is,"
+msgstr "Kew의 식물학자들은 이제 어떤 품종인지 밝혀내려 하고 있으며,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.18.text
+msgid "and if it does well,"
+msgstr "잘 자라면,"
+
+#. television
+#: data/cutscenes/worldnews_kew.json:events.19.text
+msgid "cuttings will go to other gardens around the country."
+msgstr "삽목을 전국의 다른 식물원으로 보낼 것입니다."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:title
+msgid "BWS World News: suez"
+msgstr "BWS 세계 뉴스: suez"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.4.text
+msgid "In Egypt,"
+msgstr "이집트에서는,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.title
+msgid "SUEZ LINE: HEAVY ATTACK BEATEN BACK"
+msgstr "SUEZ LINE: 대규모 공격 격퇴"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.5.sub
+msgid "Food running short in Nile refugee camps"
+msgstr "나일강 난민 캠프에 식량 부족"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.6.text
+msgid "United Nations and Egyptian forces say they've driven"
+msgstr "유엔과 이집트군은 올해 Suez 방어선에 대한 최대 규모의 공격을"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.7.text
+msgid "back the heaviest attack on the Suez line this year."
+msgstr "격퇴했다고 밝혔습니다."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.9.text
+msgid "A military spokesman in Ismailia said"
+msgstr "Ismailia의 한 군 대변인은"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.10.text
+msgid "every sector of the line was still holding."
+msgstr "방어선의 모든 구역이 여전히 지켜지고 있다고 말했습니다."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.11.text
+msgid "He gave no casualty figures,"
+msgstr "그는 사상자 수치를 밝히지 않았고,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.12.text
+msgid "and reporters haven't been allowed near the front."
+msgstr "기자들은 전선 근처에도 접근할 수 없었습니다."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.14.text
+msgid "Behind the line,"
+msgstr "방어선 뒤편에서는,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.15.text
+msgid "aid agencies in Cairo are warning of food"
+msgstr "Cairo의 구호 단체들이 나일강변 캠프의 식량"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.16.text
+msgid "shortages in the camps along the Nile."
+msgstr "부족을 경고하고 있습니다."
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.17.label
+msgid "CAIRO"
+msgstr "CAIRO"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.18.text
+msgid "Several cargo ships carrying food and medicine"
+msgstr "식량과 의약품을 실은 화물선 여러 척이"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.19.text
+msgid "have been sent to the Far East instead,"
+msgstr "대신 극동으로 보내졌으며,"
+
+#. television
+#: data/cutscenes/worldnews_suez.json:events.20.text
+msgid "and the next convoy round the Cape isn't due for another three weeks."
+msgstr "희망봉을 도는 다음 선단은 3주가 더 지나야 도착합니다."
 
 #. loadout
 #: data/equipment/guns/amws21s.json:about data/equipment/guns/t87s.json:about
@@ -96676,11 +97531,6 @@ msgstr ""
 "BETA에 대해 우리가 가르치는 내용의 대부분은 그곳에서 배운 것입니다. 그들은 항복하지 않고, 손실로 느려지지 않으며, 각 종류가 맡은 역할이 따로 있다는 것입니다. 달에서 쓰인 동력 장비는 훗날 TSF로 이어졌습니다.\n"
 "\n"
 "고국에서는 1973년까지 아주 먼 곳의 뉴스 영상 속 이야기일 뿐이었습니다."
-
-#. archive
-#: data/terminal_lore.json:entries.14.title
-msgid "KASHGAR, 1973"
-msgstr "Kashgar, 1973"
 
 #. archive
 #: data/terminal_lore.json:entries.14.caption

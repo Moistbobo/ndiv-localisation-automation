@@ -320,8 +320,17 @@ tests/                pytest suite: fixture POTs, fixture workspace, fake provid
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Anyone is free to do anything they want with the code and the generated
-translations: use, copy, modify, merge, publish, distribute, sublicense, and/or sell them.
+The automation code is MIT, see [LICENSE](LICENSE).
+
+The MIT license does not cover the game's text or the translations of it:
+
+- `pot/` is text from NEVER DIE IN VAIN, © Cigar-Frog Games, and other contributors. It keeps the game's own terms.
+- The translations, glossaries and release files are offered under
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), as far as we have rights in them:
+  free to use, change and share with credit, not to sell.
+- Xinba's text, and Muv-Luv names and designs, belong to their owners and are not licensed here.
+
+This is an unofficial, non-commercial fan project.
 
 Note on running it yourself: translation runs call an LLM API and are billed to the `LLM_API_KEY` you supply.
 A full translation of one language costs up to about **$1**; an update for a new game version costs roughly
